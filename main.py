@@ -460,11 +460,42 @@ For each Short:
     return shorts
 
 
+def fact_check_short(client, cfg: Config, short: dict) -> dict:
+    """Search-grounded pass that fixes wrong facts in the narration before any image is paid for."""
+    if not cfg.use_search_grounding:
+        return short
+    from google.genai import types
+
+    lines = [sc["narration"] for sc in short["scenes"]]
+    prompt = (f"Fact-check this YouTube Short titled \"{short['title']}\" using Google Search. Fix any wrong year, "
+              "number, place, name or claim, and soften anything uncertain (\"reportedly\"). Keep the wording, "
+              "length and storytelling of correct lines exactly as they are. Numbers stay written as words.\n"
+              f"Return ONLY a JSON array of exactly {len(lines)} strings, one per line, in order.\n\n"
+              + json.dumps(lines, ensure_ascii=False))
+    try:
+        resp = retry(lambda: client.models.generate_content(
+            model=cfg.text_model, contents=prompt,
+            config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.1),
+        ), what="fact check", attempts=3)
+        m = re.search(r"\[[\s\S]*\]", resp.text or "")
+        fixed = json.loads(m.group(0)) if m else None
+        if isinstance(fixed, list) and len(fixed) == len(lines) and all(isinstance(x, str) and x.strip() for x in fixed):
+            changed = sum(1 for a_, b_ in zip(lines, fixed) if a_.strip() != b_.strip())
+            for sc, line in zip(short["scenes"], fixed):
+                sc["narration"] = line.strip()
+            log.info("Fact check '%s': %d line(s) corrected", short["title"], changed)
+        else:
+            log.warning("Fact check '%s' returned an unusable answer, keeping the original", short["title"])
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Fact check unavailable for '%s': %s", short["title"], exc)
+    return short
+
+
 def plan_script(client, cfg: Config) -> dict:
     today = dt.date.today().strftime("%A, %B %d, %Y")
     headlines = "\n".join(fetch_headlines())
     avoid = recent_titles()
-    shorts = plan_shorts(client, cfg, today, headlines, avoid)
+    shorts = [fact_check_short(client, cfg, sh) for sh in plan_shorts(client, cfg, today, headlines, avoid)]
     script: dict[str, Any] = {"topic": shorts[0]["title"] if shorts else "",
                               "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
                               "long_form": {"scenes": []}, "shorts": shorts}
