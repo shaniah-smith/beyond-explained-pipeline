@@ -104,7 +104,7 @@
   ],
   "scenes": [
    {
-    "narration": "A grown man once stood beside a radar machine and felt the candy bar in his pocket turn to goo. That accident is sitting in your kitchen right now.",
+    "narration": "A man's candy bar melted inside his pocket, and nothing around him was hot. No stove. No flame. That accident is sitting in your kitchen right now.",
     "image_prompt": "Percy Spencer in a nineteen forties lab staring in shock at a melted chocolate bar dripping from his shirt pocket beside a glowing radar tube.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -113,21 +113,23 @@
       "name": "Percy",
       "pose": "hold",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "MELTED CANDY BAR",
+    "card_text": "RAYTHEON LAB",
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 1,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": "MELTED?!"
    },
    {
-    "narration": "His name was Percy Spencer, and the machine was pumping out invisible energy for military radar. He had not touched a stove, a flame, or anything hot.",
+    "narration": "His name was Percy Spencer, and he was standing next to a machine pumping out invisible energy for military radar. He had not touched anything hot. So why was his pocket full of goo?",
     "image_prompt": "Percy looking around the lab in confusion, no flame or stove anywhere, only humming radar equipment.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -136,7 +138,8 @@
       "name": "Percy",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -147,10 +150,11 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 2,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": ""
    },
    {
-    "narration": "So what melted the chocolate through his clothes without warming the air? The answer would change how almost every family on Earth eats dinner.",
+    "narration": "Whatever melted that chocolate went right through his clothes without warming the air. And the answer would change how almost every family on Earth eats dinner.",
     "image_prompt": "Percy pointing at a glowing magnetron tube with a puzzled, thinking face.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -159,21 +163,23 @@
       "name": "Percy",
       "pose": "point",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "WHAT MELTED IT",
+    "card_text": "WHAT MELTED IT?",
     "icon": "globe",
     "sfx": "none",
     "scene_number": 3,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": ""
    },
    {
-    "narration": "Fast forward about eighty years to a kid named Mia, waiting on a plate of cold pizza. She taps two buttons, the box hums, and her food gets hot.",
+    "narration": "Fast forward about eighty years. A kid named Mia stares at a plate of cold pizza. Two button taps, a low hum, and her food is hot.",
     "image_prompt": "Mia holding a plate of cold pizza in front of a humming microwave in a modern kitchen.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -182,21 +188,23 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Mia"
     ],
-    "card_text": "EIGHTY YEARS LATER",
+    "card_text": "80 YEARS LATER",
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 4,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": ""
    },
    {
-    "narration": "Mia asks her grandpa Joe, a retired engineer, how a box with no fire can cook anything. Joe grins, because the real story is weirder than she thinks.",
+    "narration": "Grandpa, you're an engineer. So how does a box with no fire cook my pizza?",
     "image_prompt": "Mia shrugging at the microwave while Grandpa Joe stands with hands on hips, grinning knowingly.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -205,28 +213,31 @@
       "name": "Mia",
       "pose": "shrug",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "coffee"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mia",
     "characters": [
      "Mia",
      "Joe"
     ],
-    "card_text": "NO FIRE",
+    "card_text": "NO FIRE?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 5,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": ""
    },
    {
-    "narration": "It involves a farm boy, a world war, an exploding egg, and a two dollar reward. So let's rewind to the very beginning.",
+    "narration": "Joe grins, because the real story is wilder than she thinks. It involves a farm boy, a world war, an exploding egg, and a reward of just two dollars. Let's rewind.",
     "image_prompt": "Joe pointing back in time with a storyteller look while Mia's jaw drops.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -235,13 +246,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -251,12 +264,13 @@
     ],
     "card_text": "REWIND",
     "icon": "clock",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 6,
-    "chapter": "Cold Open: The Melting Pocket"
+    "chapter": "Cold Open: The Melting Pocket",
+    "popup": "$2?!"
    },
    {
-    "narration": "Percy Spencer was born in Maine in eighteen ninety four. His father died when he was a baby, and his mother left, so an aunt and uncle raised him.",
+    "narration": "Percy Spencer was born in Maine in eighteen ninety four. His father died when he was a baby, his mother left, and an aunt and uncle raised him.",
     "image_prompt": "Young Percy standing alone in front of a snowy Maine farmhouse at dawn.",
     "setting": "snow",
     "background": "a snowy Maine farm at dawn with a weathered wooden barn, stacked firewood and dark pine trees on a hill",
@@ -265,21 +279,23 @@
       "name": "Percy",
       "pose": "idle",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "BORN IN MAINE",
+    "card_text": "MAINE, 1894",
     "icon": "house",
     "sfx": "paper_flip",
     "scene_number": 7,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "Money was tight on the farm, and then his uncle died too. At about twelve years old, Percy went to work in a spool mill from sunrise to sunset.",
+    "narration": "Then his uncle died too, and money got even tighter. So at about twelve years old, Percy went to work in a spool mill, from sunrise to sunset.",
     "image_prompt": "Young Percy carrying firewood across the snowy farm with a worried face.",
     "setting": "snow",
     "background": "a snowy Maine farm at dawn with a weathered wooden barn, stacked firewood and dark pine trees on a hill",
@@ -288,21 +304,23 @@
       "name": "Percy",
       "pose": "hold",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "WORKING AT TWELVE",
+    "card_text": "SPOOL MILL",
     "icon": "clock",
     "sfx": "none",
     "scene_number": 8,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "He never finished grammar school. But when a local paper mill switched to electricity, few people nearby understood it, so Percy taught himself and helped install it.",
+    "narration": "He never finished grammar school. But when a local paper mill switched to electricity, almost nobody nearby understood it. So Percy taught himself, and helped install it.",
     "image_prompt": "Young Percy in an old mill pointing proudly at a newly installed electric light bulb.",
     "setting": "factory",
     "background": "an old brick mill with spinning leather belts, wooden spools stacked high and dusty sunbeams through tall windows",
@@ -311,7 +329,8 @@
       "name": "Percy",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
@@ -322,10 +341,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 9,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "In nineteen twelve, the Titanic sank, and the wireless operators who radioed for help were hailed as heroes. Inspired, Percy joined the Navy and learned radio.",
+    "narration": "In nineteen twelve, the Titanic sank, and the wireless operators who radioed for help were hailed as heroes. Percy was hooked. He joined the Navy to learn radio.",
     "image_prompt": "Percy in a navy uniform waving inside a cramped ship radio room full of brass dials.",
     "setting": "office",
     "background": "a cramped navy ship radio room with brass dials, headphones on hooks and a round porthole showing a grey ocean",
@@ -334,21 +354,23 @@
       "name": "Percy",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "JOINED THE NAVY",
+    "card_text": "1912: TITANIC",
     "icon": "globe",
     "sfx": "paper_flip",
     "scene_number": 10,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "He studied textbooks on his own during long night watches, soaking up math and physics. Before long, he was a radio expert with no diploma at all.",
+    "narration": "On long night watches, he taught himself from textbooks. Math. Physics. Radio. Before long, he was a radio expert with no diploma at all.",
     "image_prompt": "Percy reading a thick textbook by lamplight beside the radio set at night.",
     "setting": "office",
     "background": "a cramped navy ship radio room with brass dials, headphones on hooks and a round porthole showing a grey ocean",
@@ -357,21 +379,23 @@
       "name": "Percy",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "NO DIPLOMA",
+    "card_text": "NIGHT WATCH",
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 11,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "He later joined a small Massachusetts company that would become Raytheon, a giant of electronics. That is where a strange tube called a magnetron enters our story.",
+    "narration": "He later joined a small Massachusetts company that would become Raytheon, a giant of electronics. And that is where a strange tube called a magnetron enters our story.",
     "image_prompt": "Percy in a lab coat pointing at a shiny copper magnetron tube on a workbench.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -380,21 +404,23 @@
       "name": "Percy",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "ENTER THE MAGNETRON",
+    "card_text": "RAYTHEON",
     "icon": "chip",
     "sfx": "paper_flip",
     "scene_number": 12,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "Mia frowns and asks what a magnetron even is. Joe grabs an empty soda bottle from the recycling bin to explain it like she is five.",
+    "narration": "Wait, Grandpa. What even is a magnetron? It sounds like a robot villain.",
     "image_prompt": "Mia scratching her head while Joe holds up an empty soda bottle with a smile.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -403,28 +429,31 @@
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "hold",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mia",
     "characters": [
      "Mia",
      "Joe"
     ],
-    "card_text": "WHAT IS IT",
+    "card_text": "MAGNE-WHAT?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 13,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "Blow across the top of a bottle and the air inside starts vibrating, making a whistle. A magnetron does a similar trick, but with electrons instead of breath.",
+    "narration": "Joe grabs an empty soda bottle and blows across the top. The air inside starts vibrating and whistles. A magnetron pulls a similar trick, but with electrons instead of breath.",
     "image_prompt": "Joe blowing across the bottle top while Mia cheers at the whistle sound.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -433,13 +462,15 @@
       "name": "Joe",
       "pose": "hold",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Mia",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -451,7 +482,8 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 14,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
     "narration": "Inside, a cloud of electrons whirls past little copper chambers, kept spinning by a strong magnet. The chambers ring out with invisible waves called microwaves.",
@@ -463,13 +495,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -481,7 +515,8 @@
     "icon": "power",
     "sfx": "none",
     "scene_number": 15,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
     "narration": "Microwaves belong to the same family as light and radio, just a size your eyes cannot see. Each wave in your oven is roughly as long as your hand.",
@@ -493,13 +528,15 @@
       "name": "Joe",
       "pose": "wave",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "hold",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -511,10 +548,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 16,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "Now picture a water molecule as a tiny ball with a plus end and a minus end. It acts like a compass needle, turning whenever the push changes direction.",
+    "narration": "Now picture a water molecule as a tiny ball with a plus end and a minus end. Like a compass needle, it turns whenever the push changes direction.",
     "image_prompt": "Joe pointing at a big model water molecule with plus and minus ends while Mia studies it.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -523,13 +561,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -541,10 +581,11 @@
     "icon": "scale",
     "sfx": "crayon_scribble",
     "scene_number": 17,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "Microwaves flip that push back and forth about two and a half billion times every second. The water molecules keep twisting to keep up, bumping into their neighbors.",
+    "narration": "Here's where it gets crazy. Microwaves flip that push back and forth about two and a half billion times every second. The water molecules twist to keep up, slamming into their neighbors.",
     "image_prompt": "Cartoon water molecules spinning wildly on the chalkboard as Mia stares wide eyed.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -553,13 +594,15 @@
       "name": "Joe",
       "pose": "hold",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -567,29 +610,32 @@
      "Joe",
      "Mia"
     ],
-    "card_text": "BILLIONS OF FLIPS",
+    "card_text": "FLIP! FLIP! FLIP!",
     "icon": "clock",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 18,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": "BILLIONS/SEC"
    },
    {
-    "narration": "All that frantic twisting and bumping turns into heat. Rub your hands together fast and they get warm, and that is the same basic idea, just much smaller.",
+    "narration": "All that frantic twisting and bumping turns into heat. Rub your hands together fast, right now. Feel that warmth? Same basic idea, just way smaller.",
     "image_prompt": "Mia rubbing her hands together fast with a happy face while Joe nods smugly.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
     "actors": [
      {
       "name": "Mia",
-      "pose": "hold",
+      "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -597,14 +643,15 @@
      "Mia",
      "Joe"
     ],
-    "card_text": "WIGGLE MEANS HEAT",
+    "card_text": "WIGGLE = HEAT",
     "icon": "power",
     "sfx": "none",
     "scene_number": 19,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "So a microwave does not heat the air or the plate first. It heats the water, fats and sugars hiding inside the food, like the inside of a chocolate bar.",
+    "narration": "So a microwave does not heat the air or the plate first. It heats the water, fats and sugars hiding inside the food, like the inside of a chocolate bar. Which brings us back to Percy, and a war that desperately needed his tubes.",
     "image_prompt": "Mia pointing at a chocolate bar drawing on the chalkboard in sudden realization.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -613,13 +660,15 @@
       "name": "Mia",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -631,10 +680,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 20,
-    "chapter": "The Farm Boy and the Wiggling Water"
+    "chapter": "The Farm Boy and the Wiggling Water",
+    "popup": ""
    },
    {
-    "narration": "When World War Two arrived, British scientists had built a powerful new magnetron for radar but could not make enough. In nineteen forty, Britain shared the secret with America.",
+    "narration": "When World War Two arrived, British scientists had built a powerful new magnetron for radar, but they could not make enough. In nineteen forty, Britain shared the secret with America.",
     "image_prompt": "Percy standing on a wartime factory floor looking at a single precious magnetron under a lamp.",
     "setting": "factory",
     "background": "a wartime factory floor with long assembly benches, rows of shiny copper magnetron parts and hanging industrial lamps",
@@ -643,21 +693,23 @@
       "name": "Percy",
       "pose": "idle",
       "expression": "neutral",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "TOP SECRET RADAR",
+    "card_text": "WARTIME RADAR",
     "icon": "warning",
     "sfx": "paper_flip",
     "scene_number": 21,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "TOP SECRET"
    },
    {
-    "narration": "Back then, skilled workers built magnetrons slowly, almost by hand. Raytheon was reportedly making only about seventeen a day while the war needed thousands.",
+    "narration": "Back then, skilled workers built magnetrons slowly, almost by hand. Raytheon was reportedly making only about seventeen a day. The war needed thousands.",
     "image_prompt": "Percy frowning at a nearly empty shelf of finished magnetrons.",
     "setting": "factory",
     "background": "a wartime factory floor with long assembly benches, rows of shiny copper magnetron parts and hanging industrial lamps",
@@ -666,21 +718,23 @@
       "name": "Percy",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "SEVENTEEN A DAY",
+    "card_text": "TOO SLOW",
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 22,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "17 A DAY"
    },
    {
-    "narration": "Percy redesigned the tube so it could be built from thin stamped metal pieces instead of carefully carved copper. Output reportedly jumped to around two thousand six hundred a day.",
+    "narration": "Percy's fix? Build the tube from thin stamped metal pieces instead of carefully carved copper. Output reportedly jumped to around two thousand six hundred a day.",
     "image_prompt": "Percy cheering as conveyor rows overflow with shiny stamped magnetrons.",
     "setting": "factory",
     "background": "a wartime factory floor with long assembly benches, rows of shiny copper magnetron parts and hanging industrial lamps",
@@ -689,7 +743,8 @@
       "name": "Percy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
@@ -700,10 +755,11 @@
     "icon": "chart_up",
     "sfx": "bass_thud",
     "scene_number": 23,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "2,600 A DAY"
    },
    {
-    "narration": "His tubes helped Allied radar spot enemy planes and ships in the dark. Percy became one of the most respected engineers at Raytheon, still without a diploma.",
+    "narration": "His tubes helped Allied radar spot enemy planes and ships in the dark. Percy became one of the most respected engineers at Raytheon. Still without a diploma.",
     "image_prompt": "Percy waving proudly beside crates of magnetrons stamped for shipment.",
     "setting": "factory",
     "background": "a wartime factory floor with long assembly benches, rows of shiny copper magnetron parts and hanging industrial lamps",
@@ -712,7 +768,8 @@
       "name": "Percy",
       "pose": "wave",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "trophy"
      }
     ],
     "speaker": "narrator",
@@ -723,10 +780,11 @@
     "icon": "globe",
     "sfx": "none",
     "scene_number": 24,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "Then, in the mid nineteen forties, came the candy bar. Percy was standing near a running magnetron when he noticed the chocolate in his pocket had melted.",
+    "narration": "And then, in the mid nineteen forties, came the candy bar. Percy was standing near a running magnetron when he noticed it. The chocolate in his pocket had melted.",
     "image_prompt": "Percy holding up a gooey melted candy bar next to a glowing magnetron, eyes wide.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -735,7 +793,8 @@
       "name": "Percy",
       "pose": "hold",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -746,10 +805,11 @@
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 25,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "MELTED!"
    },
    {
-    "narration": "Plenty of people would have wiped off their pocket and moved on. Percy did the opposite, because he could not stop wondering why it happened.",
+    "narration": "Plenty of people would have wiped off their pocket and moved on. Percy did the opposite. He could not stop wondering why it happened.",
     "image_prompt": "Percy rubbing his chin, staring at the magnetron with deep curiosity.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -758,21 +818,23 @@
       "name": "Percy",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "GET CURIOUS",
+    "card_text": "WHY?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 26,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "According to the classic story, he placed some popcorn kernels near the tube. Within moments, the kernels started popping all over the lab bench.",
+    "narration": "According to the classic story, he placed some popcorn kernels near the tube. Within moments, pop! Pop! Pop! Kernels were bursting all over the lab bench.",
     "image_prompt": "Popcorn bursting into the air around a magnetron while Percy points delightedly.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -781,7 +843,8 @@
       "name": "Percy",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -792,10 +855,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 27,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "POP!"
    },
    {
-    "narration": "Next, the team tried an egg. Steam built up inside so fast that the egg burst, leaving a very memorable mess around the lab.",
+    "narration": "But that wasn't even the wildest test. Next, the team tried an egg. Steam built up inside so fast that the egg burst, leaving a very memorable mess around the lab.",
     "image_prompt": "Percy shrugging in shock as egg splatter flies across the lab bench.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -804,18 +868,20 @@
       "name": "Percy",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "EGG EXPLOSION",
+    "card_text": "EGG TEST",
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 28,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "BOOM!"
    },
    {
     "narration": "Percy realized the energy was not just warming the surface like a flame does. It was soaking into the food and shaking the water inside it.",
@@ -827,7 +893,8 @@
       "name": "Percy",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -838,7 +905,8 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 29,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
     "narration": "To trap that energy, he aimed the microwaves into a metal box, because metal bounces them like a mirror bounces light. Food inside got hit from every side.",
@@ -850,7 +918,8 @@
       "name": "Percy",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -861,10 +930,11 @@
     "icon": "factory",
     "sfx": "none",
     "scene_number": 30,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "On October eighth, nineteen forty five, Raytheon filed a patent for cooking food with microwaves. It was granted in nineteen fifty, and a strange new industry was born.",
+    "narration": "On October eighth, nineteen forty five, Raytheon filed a patent for cooking food with microwaves. It was granted in nineteen fifty. A strange new industry was born.",
     "image_prompt": "Percy cheering while holding up an official patent document stamped with a seal.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -873,7 +943,8 @@
       "name": "Percy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -884,10 +955,11 @@
     "icon": "scale",
     "sfx": "paper_flip",
     "scene_number": 31,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "PATENT: 1945"
    },
    {
-    "narration": "Mia jumps in with a question about the oven door, because she can see right through it. If light gets out, why don't the microwaves escape?",
+    "narration": "Hold on. I can see right through the oven door. If light gets out, why don't the microwaves escape too?",
     "image_prompt": "Mia pointing at the see through microwave door while Joe strokes his chin.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -896,28 +968,31 @@
       "name": "Mia",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mia",
     "characters": [
      "Mia",
      "Joe"
     ],
-    "card_text": "WHY THE DOOR",
+    "card_text": "WHY THE DOOR?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 32,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "Joe points at the little metal mesh inside the window. Those holes are only about a millimeter wide, while the microwaves are about twelve centimeters long.",
+    "narration": "Joe taps the little metal mesh inside the window. Those holes are only about a millimeter wide, while the microwaves are about twelve centimeters long.",
     "image_prompt": "Close view of the microwave door mesh with Joe pointing and Mia leaning in.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -926,13 +1001,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -940,14 +1017,15 @@
      "Joe",
      "Mia"
     ],
-    "card_text": "TINY HOLES",
+    "card_text": "HOLES: 1 MM",
     "icon": "scale",
     "sfx": "none",
     "scene_number": 33,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "Light is tiny enough to slip through, so you can watch your food. Microwaves are too big, so they bounce back like a beach ball hitting a fence.",
+    "narration": "Light is tiny enough to slip through, so you can watch your food. Microwaves are too big. They bounce back like a beach ball hitting a fence.",
     "image_prompt": "Mia amazed as Joe mimes a beach ball bouncing off a fence next to the microwave.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -956,13 +1034,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -974,10 +1054,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 34,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": "TOO BIG!"
    },
    {
-    "narration": "And that spinning plate is not decoration. The waves form hot and cold spots a few centimeters apart, so turning the food spreads the heat around.",
+    "narration": "And that spinning plate is not decoration. The waves form hot and cold spots a few centimeters apart, so turning the food spreads the heat around. Percy had built something amazing. There was just one problem. Nobody wanted it.",
     "image_prompt": "Joe pointing at the rotating glass turntable inside the microwave as Mia smiles.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -986,13 +1067,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
-      "expression": "happy",
-      "position": "right"
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1004,10 +1087,11 @@
     "icon": "clock",
     "sfx": "none",
     "scene_number": 35,
-    "chapter": "The Big Bet: Cooking With Radar"
+    "chapter": "The Big Bet: Cooking With Radar",
+    "popup": ""
    },
    {
-    "narration": "Here is the twist. The invention that would conquer kitchens flopped for about twenty years, and the first one was as tall as a refrigerator.",
+    "narration": "Here is the twist. The invention that would conquer kitchens flopped for about twenty years. And the first one was as tall as a refrigerator.",
     "image_prompt": "A diner cook staring up in shock at a towering steel cabinet oven in a nineteen fifties kitchen.",
     "setting": "kitchen",
     "background": "a nineteen fifties diner kitchen with a chrome counter, a giant steel cabinet oven against the wall and checkered floor tiles",
@@ -1016,7 +1100,8 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1027,10 +1112,11 @@
     "icon": "chart_down",
     "sfx": "bass_thud",
     "scene_number": 36,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "FLOP"
    },
    {
-    "narration": "Raytheon's first Radarange, sold around nineteen forty seven, stood nearly six feet tall and weighed about seven hundred fifty pounds. It reportedly cost around five thousand dollars.",
+    "narration": "Raytheon's first Radarange, sold around nineteen forty seven, stood nearly six feet tall and weighed about seven hundred fifty pounds. The price tag? Reportedly around five thousand dollars.",
     "image_prompt": "The cook measuring herself against the giant Radarange, which towers over her.",
     "setting": "kitchen",
     "background": "a nineteen fifties diner kitchen with a chrome counter, a giant steel cabinet oven against the wall and checkered floor tiles",
@@ -1039,18 +1125,20 @@
       "name": "Dana",
       "pose": "think",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "SIX FEET TALL",
+    "card_text": "750 POUNDS",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 37,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "$5,000"
    },
    {
     "narration": "It even needed plumbing, because water had to keep the hot magnetron cool. Nobody was squeezing that monster next to the toaster at home.",
@@ -1062,7 +1150,8 @@
       "name": "Dana",
       "pose": "hips",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
@@ -1073,10 +1162,11 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 38,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "So the first buyers were businesses like restaurants and ships. Picture a nineteen fifties diner cook, let's call her Dana, staring at this giant steel cabinet.",
+    "narration": "So the first buyers were businesses like restaurants and ships. Picture a nineteen fifties diner cook, let's call her Dana, staring up at this giant steel cabinet.",
     "image_prompt": "Dana the diner cook in a pink apron eyeing the huge steel oven nervously.",
     "setting": "kitchen",
     "background": "a nineteen fifties diner kitchen with a chrome counter, a giant steel cabinet oven against the wall and checkered floor tiles",
@@ -1085,7 +1175,8 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -1096,10 +1187,11 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 39,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "Not every cook was impressed. A steak heated in a microwave comes out grey, because without a hot pan there is no browned crust.",
+    "narration": "Not every cook was impressed. A steak heated in a microwave comes out grey, because without a hot pan there is no browned crust. Grey steak. Yum.",
     "image_prompt": "Dana shrugging angrily at a pale grey steak on a plate.",
     "setting": "kitchen",
     "background": "a nineteen fifties diner kitchen with a chrome counter, a giant steel cabinet oven against the wall and checkered floor tiles",
@@ -1108,18 +1200,20 @@
       "name": "Dana",
       "pose": "shrug",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "GREY STEAK",
+    "card_text": "TODAY: STEAK",
     "icon": "warning",
     "sfx": "none",
     "scene_number": 40,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "GREY STEAK?!"
    },
    {
     "narration": "Browning needs surfaces much hotter than boiling water. A microwave mostly heats water, so food tends to steam in its own juice instead of searing.",
@@ -1131,7 +1225,8 @@
       "name": "Dana",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1142,10 +1237,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 41,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "Then came the scary rumors. People worried the strange box would make food radioactive, or leak rays that cooked whoever stood nearby.",
+    "narration": "But that wasn't even the worst part. Scary rumors spread. People worried the strange box would make food radioactive, or leak rays that cooked whoever stood nearby.",
     "image_prompt": "Dana clutching a newspaper with a worried face, stepping back from the oven.",
     "setting": "kitchen",
     "background": "a nineteen fifties diner kitchen with a chrome counter, a giant steel cabinet oven against the wall and checkered floor tiles",
@@ -1154,7 +1250,8 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -1163,12 +1260,13 @@
     ],
     "card_text": "SCARY RUMORS",
     "icon": "warning",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 42,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "RADIOACTIVE?"
    },
    {
-    "narration": "Joe tells Mia the truth. Microwaves are non ionizing, which means they can heat food but cannot make it radioactive or change its atoms.",
+    "narration": "Joe sets the record straight. Microwaves are non ionizing, which means they can heat food but cannot make it radioactive or change its atoms.",
     "image_prompt": "Joe pointing to a chalkboard chart of light types while Mia listens closely.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1177,13 +1275,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1195,7 +1295,8 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 43,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
     "narration": "Once the oven switches off, the waves are gone, like a room going dark when you flip off a light. Government rules also limit how much an oven may leak.",
@@ -1207,13 +1308,15 @@
       "name": "Joe",
       "pose": "hips",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1225,10 +1328,11 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 44,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "Mia has one more question, because her friend swears microwaves cook food from the inside out. Joe laughs, because that is one of the biggest myths around.",
+    "narration": "My friend swears microwaves cook food from the inside out. Grandpa, is that true?",
     "image_prompt": "Mia shrugging with a question while Joe laughs with hands on hips.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1237,28 +1341,31 @@
       "name": "Mia",
       "pose": "shrug",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mia",
     "characters": [
      "Mia",
      "Joe"
     ],
-    "card_text": "INSIDE OUT",
+    "card_text": "INSIDE OUT?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 45,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "Microwaves only soak about a centimeter or two into most food. The middle of a big roast warms up slowly, as heat spreads inward from that outer layer.",
+    "narration": "Joe laughs. Total myth. Microwaves only soak about a centimeter or two into most food. The middle of a big roast warms up slowly, as heat spreads inward from that outer layer.",
     "image_prompt": "Joe pointing at a cutaway drawing of a roast with a thin glowing outer ring.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1267,13 +1374,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1283,9 +1392,10 @@
     ],
     "card_text": "ONLY SKIN DEEP",
     "icon": "scale",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 46,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "MYTH!"
    },
    {
     "narration": "That is why labels say stir halfway or let it stand. Standing time lets heat reach the cold center, so the edges are not lava while the middle stays ice.",
@@ -1297,13 +1407,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1315,10 +1427,11 @@
     "icon": "clock",
     "sfx": "none",
     "scene_number": 47,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "Ice is another surprise, because frozen water barely absorbs microwaves at all. Its molecules are locked in a stiff crystal, so they cannot twist freely.",
+    "narration": "And ice? Ice is stubborn. Frozen water barely absorbs microwaves at all, because its molecules are locked in a stiff crystal and cannot twist freely.",
     "image_prompt": "Mia staring at a frozen ice block drawing as Joe holds up a model ice crystal.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1327,13 +1440,15 @@
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "hold",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1345,10 +1460,11 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 48,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "So defrost mode pulses the power on and off, letting a little melted water form and spread the heat. Otherwise you get boiling spots next to frozen chunks.",
+    "narration": "So defrost mode pulses the power on and off, letting a little melted water form and spread the heat. Otherwise you get boiling spots right next to frozen chunks.",
     "image_prompt": "Mia cheering as Joe points at a chart showing power switching on and off.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1357,13 +1473,15 @@
       "name": "Mia",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1375,10 +1493,11 @@
     "icon": "clock",
     "sfx": "none",
     "scene_number": 49,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": ""
    },
    {
-    "narration": "And metal? Thin or pointy metal, like a fork or crumpled foil, lets electric charge pile up at the tips until it jumps through the air as sparks.",
+    "narration": "And metal? Thin or pointy metal, like a fork or crumpled foil, lets electric charge pile up at the tips until it jumps through the air as sparks. Grey steak, scary rumors, sparking forks. The microwave looked doomed. And then everything changed.",
     "image_prompt": "A cartoon fork throwing bright sparks inside the demo microwave as Mia jumps back.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1387,13 +1506,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1401,14 +1522,15 @@
      "Joe",
      "Mia"
     ],
-    "card_text": "FORK SPARKS",
+    "card_text": "NO FORKS!",
     "icon": "power",
     "sfx": "bass_thud",
     "scene_number": 50,
-    "chapter": "The Twist: Nobody Wanted It"
+    "chapter": "The Twist: Nobody Wanted It",
+    "popup": "SPARKS!"
    },
    {
-    "narration": "The turning point came after Raytheon bought an appliance maker called Amana in nineteen sixty five. In nineteen sixty seven, Amana launched a countertop Radarange for ordinary homes.",
+    "narration": "Raytheon bought an appliance maker called Amana in nineteen sixty five. Then, in nineteen sixty seven, Amana launched a countertop Radarange for ordinary homes.",
     "image_prompt": "Dana in a nineteen sixties appliance showroom pointing excitedly at a sleek countertop microwave.",
     "setting": "store",
     "background": "a nineteen sixties appliance showroom with shiny countertop ovens on display stands, wood paneling and bright ceiling lights",
@@ -1417,7 +1539,8 @@
       "name": "Dana",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1428,7 +1551,8 @@
     "icon": "house",
     "sfx": "paper_flip",
     "scene_number": 51,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "1967"
    },
    {
     "narration": "It plugged into a normal wall outlet and cost four hundred ninety five dollars. That was still a lot of money, worth several thousand dollars today.",
@@ -1440,18 +1564,20 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "FOUR NINETY FIVE",
+    "card_text": "PRICE: $495",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 52,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "$495"
    },
    {
     "narration": "Over the next two decades, competition and mass production kept pushing prices down. Cheaper magnetrons turned a luxury gadget into an ordinary appliance.",
@@ -1463,7 +1589,8 @@
       "name": "Dana",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1474,10 +1601,11 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 53,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
-    "narration": "In nineteen seventy one, fewer than one percent of American households owned a microwave. By nineteen eighty six, about one in four did, according to federal labor statistics.",
+    "narration": "Now watch this. In nineteen seventy one, fewer than one percent of American households owned a microwave. By nineteen eighty six, about one in four did, according to federal labor statistics.",
     "image_prompt": "Joe pointing at a city skyline where more and more windows glow with microwave light as Mia gasps.",
     "setting": "night_city",
     "background": "a glowing city skyline at night with lit apartment windows and antennas on the rooftops",
@@ -1486,13 +1614,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "laptop"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1500,11 +1630,12 @@
      "Joe",
      "Mia"
     ],
-    "card_text": "ONE IN FOUR",
+    "card_text": "UNDER 1% IN 1971",
     "icon": "chart_up",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 54,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "1 IN 4"
    },
    {
     "narration": "By the late nineteen nineties, roughly nine in ten American homes had one. Few machines in history went from weird to everywhere so fast.",
@@ -1516,13 +1647,15 @@
       "name": "Joe",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
-      "pose": "idle",
+      "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1534,7 +1667,8 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 55,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "9 IN 10"
    },
    {
     "narration": "So who won? Frozen food companies hit the jackpot, filling freezers with meals designed to go straight from the box into the microwave.",
@@ -1546,13 +1680,15 @@
       "name": "Mia",
       "pose": "point",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
@@ -1560,11 +1696,12 @@
      "Mia",
      "Joe"
     ],
-    "card_text": "BIG WINNER",
+    "card_text": "JACKPOT",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 56,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "Microwave popcorn became one of the best known microwave foods of all. Fittingly, popcorn was one of the very first things Percy tested with a magnetron.",
@@ -1576,13 +1713,15 @@
       "name": "Mia",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1590,11 +1729,12 @@
      "Mia",
      "Joe"
     ],
-    "card_text": "POPCORN FULL CIRCLE",
+    "card_text": "FULL CIRCLE",
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 57,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "Busy families won too. A meal that once needed an hour in the oven could be reheated in a few minutes, freeing up evenings for everything else.",
@@ -1606,13 +1746,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1624,7 +1766,8 @@
     "icon": "clock",
     "sfx": "none",
     "scene_number": 58,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "Office workers got hot lunches at their desks, and night shift nurses got warm meals at three in the morning. The break room microwave line became a ritual.",
@@ -1636,13 +1779,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "idle",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1654,10 +1799,11 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 59,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
-    "narration": "So who lost? Strangely, one of the biggest losers on paper was Percy Spencer himself, the man whose pocket started it all.",
+    "narration": "But here's the part that stings. So who lost? Strangely, one of the biggest losers on paper was Percy Spencer himself, the man whose pocket started it all.",
     "image_prompt": "Mia shocked and Joe looking sad in the kitchen as the mood turns serious.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -1666,13 +1812,15 @@
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "idle",
       "expression": "sad",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1680,14 +1828,15 @@
      "Mia",
      "Joe"
     ],
-    "card_text": "WHO LOST",
+    "card_text": "WHO LOST?",
     "icon": "question",
     "sfx": "bass_thud",
     "scene_number": 60,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
-    "narration": "Raytheon owned the patent, as companies usually do with inventions made by their employees. Percy reportedly received the standard patent bonus Raytheon paid, which was just two dollars.",
+    "narration": "Raytheon owned the patent, as companies usually do with inventions made by their employees. Percy reportedly received the standard patent bonus Raytheon paid. Just two dollars.",
     "image_prompt": "Percy holding two small dollar bills with a sad little smile in the lab.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -1696,21 +1845,23 @@
       "name": "Percy",
       "pose": "hold",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "TWO DOLLARS",
+    "card_text": "PATENT BONUS",
     "icon": "coin",
     "sfx": "cash_register",
     "scene_number": 61,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "$2"
    },
    {
-    "narration": "Two dollars, for an idea that ended up in hundreds of millions of kitchens. To be fair, Percy stayed at Raytheon for decades and earned enormous respect there.",
+    "narration": "Two dollars. For an idea that ended up in hundreds of millions of kitchens. To be fair, Percy stayed at Raytheon for decades and earned enormous respect there.",
     "image_prompt": "Percy shrugging good naturedly beside a wall of framed awards.",
     "setting": "lab",
     "background": "a nineteen forties electronics laboratory with wooden workbenches, glowing glass vacuum tubes, coiled cables and tall grey metal radar cabinets",
@@ -1719,7 +1870,8 @@
       "name": "Percy",
       "pose": "shrug",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1730,7 +1882,8 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 62,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "He collected around three hundred patents over his life and received an honorary doctorate, despite never finishing grammar school. Not bad for a mill kid from Maine.",
@@ -1742,18 +1895,20 @@
       "name": "Percy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "trophy"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Percy"
     ],
-    "card_text": "THREE HUNDRED PATENTS",
+    "card_text": "HONORARY DOCTOR",
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 63,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "300 PATENTS"
    },
    {
     "narration": "Traditional cooks felt like losers for a while, too. Some critics worried microwaves would kill home cooking and turn every dinner into reheated mush.",
@@ -1765,18 +1920,20 @@
       "name": "Dana",
       "pose": "hips",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "COOKING IS DEAD",
+    "card_text": "COOKING IS DEAD?",
     "icon": "warning",
     "sfx": "none",
     "scene_number": 64,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "But the stove never disappeared. Most kitchens simply kept both, using the oven for browning and the microwave for speed and leftovers.",
@@ -1788,7 +1945,8 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -1799,7 +1957,8 @@
     "icon": "house",
     "sfx": "none",
     "scene_number": 65,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "For ordinary people, the biggest change is almost invisible. Microwaves quietly changed what we buy, how big our freezers are, and how food packaging is designed.",
@@ -1811,13 +1970,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1829,7 +1990,8 @@
     "icon": "globe",
     "sfx": "none",
     "scene_number": 66,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "Ever notice the shiny grey patch inside some popcorn bags and pizza sleeves? That is a susceptor, a thin metal layer that gets hot so food can actually crisp.",
@@ -1841,13 +2003,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1857,9 +2021,10 @@
     ],
     "card_text": "SECRET SHINY PATCH",
     "icon": "lightbulb",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 67,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": "SUSCEPTOR"
    },
    {
     "narration": "It is one place where carefully designed metal belongs in a microwave. The layer is so thin that it heats up instead of throwing sparks.",
@@ -1871,13 +2036,15 @@
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1889,7 +2056,8 @@
     "icon": "power",
     "sfx": "none",
     "scene_number": 68,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "There are a few real safety rules, though. Water heated in a very smooth cup can get hotter than boiling without bubbling, then suddenly erupt when disturbed.",
@@ -1901,13 +2069,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1919,7 +2089,8 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 69,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
     "narration": "And never run a microwave empty, because with nothing to absorb the energy, it can bounce back and damage the magnetron. Food is the target it is built for.",
@@ -1931,13 +2102,15 @@
       "name": "Joe",
       "pose": "hold",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1949,10 +2122,11 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 70,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
-    "narration": "So Mia's cold pizza and Percy's melted chocolate run on the same physics. Wiggling water, trapped waves, and a metal box doing all the work.",
+    "narration": "So Mia's cold pizza and Percy's melted chocolate run on the same physics. Wiggling water, trapped waves, and a metal box doing all the work. But the strangest part? That same kind of wave might be messing with your WiFi right now.",
     "image_prompt": "Mia cheering in front of a chalkboard summary while Joe smiles proudly.",
     "setting": "classroom",
     "background": "a cheerful science classroom with a chalkboard covered in wavy lines, a big model water molecule and a demo microwave on a desk",
@@ -1961,13 +2135,15 @@
       "name": "Mia",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1979,10 +2155,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 71,
-    "chapter": "Who Won, Who Lost, and Your Dinner"
+    "chapter": "Who Won, Who Lost, and Your Dinner",
+    "popup": ""
    },
    {
-    "narration": "Here is a fun bonus. Many home WiFi networks use almost the same frequency as your microwave, around two point four gigahertz.",
+    "narration": "Many home WiFi networks use almost the same frequency as your microwave, around two point four gigahertz.",
     "image_prompt": "Joe pointing at rooftop antennas in the night skyline as Mia looks amazed.",
     "setting": "night_city",
     "background": "a glowing city skyline at night with lit apartment windows and antennas on the rooftops",
@@ -1991,13 +2168,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2007,9 +2186,10 @@
     ],
     "card_text": "WIFI COUSIN",
     "icon": "phone",
-    "sfx": "paper_flip",
+    "sfx": "bass_thud",
     "scene_number": 72,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": "2.4 GHz"
    },
    {
     "narration": "That is why some video calls stutter when someone reheats soup. The oven's shielding is good, but a tiny bit of leakage can add noise to a weak signal.",
@@ -2021,13 +2201,15 @@
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2039,7 +2221,8 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 73,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Engineers are now building solid state chips that can replace the old magnetron tube. They can steer energy more precisely toward the parts of a meal that need it.",
@@ -2051,13 +2234,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "laptop"
      },
      {
       "name": "Mia",
       "pose": "idle",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2069,7 +2254,8 @@
     "icon": "chip",
     "sfx": "none",
     "scene_number": 74,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Microwave energy already dries lumber and cooks snacks in factories. Doctors also use it in some treatments that heat and destroy tumors.",
@@ -2081,13 +2267,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2099,7 +2287,8 @@
     "icon": "factory",
     "sfx": "none",
     "scene_number": 75,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Researchers are also exploring microwave heating to help recycle plastics and make industrial chemistry cleaner. The same wiggling trick keeps finding new jobs.",
@@ -2111,13 +2300,15 @@
       "name": "Joe",
       "pose": "hold",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2129,7 +2320,8 @@
     "icon": "robot",
     "sfx": "none",
     "scene_number": 76,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Back in the kitchen, Mia's pizza is finally hot. She stares at the humming box like it is a tiny piece of history, because it is.",
@@ -2141,13 +2333,15 @@
       "name": "Mia",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2159,7 +2353,8 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 77,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Joe says the real lesson is not about chocolate or radar. It is about paying attention when something weird happens, instead of brushing it off.",
@@ -2171,13 +2366,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2189,7 +2386,8 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 78,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Percy could have cleaned his pocket and gone back to work. Instead, a melted snack became a question, and the question became an experiment that changed dinner everywhere.",
@@ -2201,7 +2399,8 @@
       "name": "Percy",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -2212,7 +2411,8 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 79,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "He did it without a diploma, using a habit he built in a Navy radio room. He kept reading, kept tinkering, and kept asking why.",
@@ -2224,7 +2424,8 @@
       "name": "Percy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -2235,10 +2436,11 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 80,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
-    "narration": "With grandpa watching, Mia melts a layer of chocolate on a plate with the turntable taken out. The melted spots appear a few centimeters apart in a neat pattern.",
+    "narration": "Want to see those hot spots yourself? With grandpa watching, Mia takes out the turntable and melts a layer of chocolate on a plate. The melted spots appear a few centimeters apart, in a neat pattern.",
     "image_prompt": "Mia pointing at a plate of chocolate with evenly spaced melted spots as Joe smiles.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -2247,13 +2449,15 @@
       "name": "Mia",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Joe",
       "pose": "hips",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2265,10 +2469,11 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 81,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
-    "narration": "Measure the gap between spots, double it, and multiply by the oven's frequency. You get something close to the speed of light, using a snack and a ruler.",
+    "narration": "Measure the gap between spots, double it, and multiply by the oven's frequency. You get something close to the speed of light. With a snack and a ruler.",
     "image_prompt": "Mia cheering with a ruler over the chocolate plate as Joe points at the math.",
     "setting": "kitchen",
     "background": "a bright modern home kitchen with white cabinets, a steel microwave on the counter, a plate of cold pizza and warm evening light through a window",
@@ -2277,13 +2482,15 @@
       "name": "Joe",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -2291,11 +2498,12 @@
      "Joe",
      "Mia"
     ],
-    "card_text": "SPEED OF LIGHT",
+    "card_text": "SNACK SCIENCE",
     "icon": "lightbulb",
     "sfx": "bass_thud",
     "scene_number": 82,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": "SPEED OF LIGHT"
    },
    {
     "narration": "So that's why your microwave hums. It is a wartime radar tube, trapped in a metal box, shaking the water in your leftovers billions of times a second.",
@@ -2307,13 +2515,15 @@
       "name": "Joe",
       "pose": "hips",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Mia",
       "pose": "hold",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -2325,7 +2535,8 @@
     "icon": "power",
     "sfx": "none",
     "scene_number": 83,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    },
    {
     "narration": "Now it is your turn, so tell us in the comments. If something weird melted in your pocket tomorrow, what everyday accident could spark the next big invention?",
@@ -2337,13 +2548,15 @@
       "name": "Mia",
       "pose": "wave",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Joe",
       "pose": "wave",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2355,7 +2568,8 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 84,
-    "chapter": "What Comes Next and the Real Lesson"
+    "chapter": "What Comes Next and the Real Lesson",
+    "popup": ""
    }
   ]
  },
@@ -2412,7 +2626,8 @@
        "name": "Leo",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2421,10 +2636,11 @@
      ],
      "card_text": "ONION TEAR GAS",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "TEAR GAS?!"
     },
     {
-     "narration": "Leo got hired at a busy diner, and his first job was chopping fifty onions.",
+     "narration": "Leo just got hired at a busy diner. His first job? Chop fifty onions. Easy, right?",
      "image_prompt": "Leo cheerfully pointing at a towering pile of onions on the prep counter.",
      "setting": "kitchen",
      "background": "a busy diner kitchen with a steel prep counter, a wooden cutting board piled with onions and steam rising from pots",
@@ -2433,16 +2649,18 @@
        "name": "Leo",
        "pose": "point",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Leo"
      ],
-     "card_text": "FIFTY ONIONS",
+     "card_text": "PREP: 50 ONIONS",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "50 ONIONS"
     },
     {
      "narration": "Ten minutes in, his eyes burned so badly he could barely see the cutting board.",
@@ -2454,13 +2672,15 @@
        "name": "Leo",
        "pose": "hold",
        "expression": "sad",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Grace",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2470,10 +2690,11 @@
      ],
      "card_text": "EYES ON FIRE",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Chef Grace laughed and told him the onion was defending itself, just like it evolved to.",
+     "narration": "Chef Grace laughed. That onion isn't just stinky, she said. It's fighting back.",
      "image_prompt": "Grace pointing at the onion as Leo shrugs in disbelief.",
      "setting": "kitchen",
      "background": "a busy diner kitchen with a steel prep counter, a wooden cutting board piled with onions and steam rising from pots",
@@ -2482,13 +2703,15 @@
        "name": "Grace",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Leo",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2498,10 +2721,11 @@
      ],
      "card_text": "ONION DEFENSE",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Inside every onion cell, harmless chemicals and an enzyme are stored in separate little compartments.",
+     "narration": "Inside every onion cell, harmless chemicals and an enzyme are stored in separate little compartments, like a trap.",
      "image_prompt": "Grace pointing at a giant magnified onion cell with two separate compartments as Leo studies it.",
      "setting": "lab",
      "background": "a bright food science lab with a giant microscope, glass beakers and a sliced onion under a lamp",
@@ -2510,13 +2734,15 @@
        "name": "Grace",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "magnifier"
       },
       {
        "name": "Leo",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2526,10 +2752,11 @@
      ],
      "card_text": "SEPARATE ROOMS",
      "icon": "lightbulb",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": ""
     },
     {
-     "narration": "Slicing smashes those walls, the chemicals mix, and a second enzyme builds an irritating gas.",
+     "narration": "Your knife smashes those walls. The chemicals mix, and a second enzyme builds an irritating gas.",
      "image_prompt": "A cartoon onion cell bursting open and releasing a yellow cloud as Leo gasps.",
      "setting": "lab",
      "background": "a bright food science lab with a giant microscope, glass beakers and a sliced onion under a lamp",
@@ -2538,13 +2765,15 @@
        "name": "Leo",
        "pose": "idle",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Grace",
        "pose": "hold",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2554,10 +2783,11 @@
      ],
      "card_text": "GAS ATTACK",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "GAS ATTACK"
     },
     {
-     "narration": "That gas drifts upward, hits the nerves in your eyes, and your body floods them with tears.",
+     "narration": "That gas drifts upward, hits the nerves in your eyes, and your body panics, flooding them with tears.",
      "image_prompt": "Leo rubbing his watery eyes as Grace points at a diagram of gas reaching an eye.",
      "setting": "lab",
      "background": "a bright food science lab with a giant microscope, glass beakers and a sliced onion under a lamp",
@@ -2566,13 +2796,15 @@
        "name": "Leo",
        "pose": "hold",
        "expression": "sad",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Grace",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2582,10 +2814,11 @@
      ],
      "card_text": "TEAR FLOOD",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Grace chilled the onions and handed Leo a razor sharp knife that crushes fewer cells.",
+     "narration": "So Grace chilled the onions and handed Leo a razor sharp knife, because a clean slice crushes fewer cells.",
      "image_prompt": "Grace handing Leo a gleaming knife and a bowl of chilled onions.",
      "setting": "kitchen",
      "background": "a busy diner kitchen with a steel prep counter, a wooden cutting board piled with onions and steam rising from pots",
@@ -2594,13 +2827,15 @@
        "name": "Grace",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Leo",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2608,12 +2843,13 @@
       "Grace",
       "Leo"
      ],
-     "card_text": "COLD AND SHARP",
+     "card_text": "CHILL IT FIRST",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "COLD + SHARP"
     },
     {
-     "narration": "Fewer broken cells means less gas, so now Leo never forgets one sneaky fact.",
+     "narration": "Fewer broken cells means less gas and dry eyes. Leo finished the whole pile grinning, because now he knows that",
      "image_prompt": "Leo cheering dry eyed over neatly chopped onions as Grace nods.",
      "setting": "kitchen",
      "background": "a busy diner kitchen with a steel prep counter, a wooden cutting board piled with onions and steam rising from pots",
@@ -2622,13 +2858,15 @@
        "name": "Leo",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "trophy"
       },
       {
        "name": "Grace",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2638,7 +2876,8 @@
      ],
      "card_text": "SNEAKY FACT",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -2694,7 +2933,8 @@
        "name": "Nina",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2703,10 +2943,11 @@
      ],
      "card_text": "ONCE YELLOW",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "YELLOW?!"
     },
     {
-     "narration": "Nina was learning to drive when she asked Mr Grant why stop signs have eight sides.",
+     "narration": "Mid driving lesson, Nina blurted out a question. Why do stop signs have eight sides?",
      "image_prompt": "Nina pointing at the stop sign while Mr Grant smiles from the passenger side.",
      "setting": "city_street",
      "background": "a quiet suburban intersection on a sunny day with a red octagonal stop sign, crosswalk stripes and leafy trees",
@@ -2715,13 +2956,15 @@
        "name": "Nina",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Mr Grant",
        "pose": "idle",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2729,12 +2972,13 @@
       "Nina",
       "Mr Grant"
      ],
-     "card_text": "WHY EIGHT SIDES",
+     "card_text": "WHY EIGHT SIDES?",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Grant grinned and said the shape is a secret code about danger, invented in the nineteen twenties.",
+     "narration": "Mr Grant grinned. The shape, he said, is a secret code about danger, invented in the nineteen twenties.",
      "image_prompt": "Mr Grant pointing knowingly at the octagon as Nina thinks.",
      "setting": "city_street",
      "background": "a quiet suburban intersection on a sunny day with a red octagonal stop sign, crosswalk stripes and leafy trees",
@@ -2743,13 +2987,15 @@
        "name": "Mr Grant",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Nina",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2759,7 +3005,8 @@
      ],
      "card_text": "SECRET CODE",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "In nineteen twenty three, Midwest highway officials ranked road signs by how dangerous the spot ahead was.",
@@ -2771,13 +3018,15 @@
        "name": "Mr Grant",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Nina",
        "pose": "idle",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2787,10 +3036,11 @@
      ],
      "card_text": "DANGER RANKING",
      "icon": "chart_up",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "1923"
     },
     {
-     "narration": "Their rule was simple, the more sides a sign had, the more danger it warned about.",
+     "narration": "Their rule was simple. The more sides a sign had, the more danger it warned about.",
      "image_prompt": "Mr Grant pointing along a row of sign shapes with more and more sides as Nina gasps.",
      "setting": "office",
      "background": "a nineteen twenties meeting room with a long wooden table, rolled road maps and cardboard sign shapes pinned to the wall",
@@ -2799,13 +3049,15 @@
        "name": "Mr Grant",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Nina",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2813,12 +3065,13 @@
       "Mr Grant",
       "Nina"
      ],
-     "card_text": "MORE SIDES MORE DANGER",
+     "card_text": "MORE SIDES = DANGER",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "A circle has endless sides, so it was saved for the deadliest spot, railroad crossings.",
+     "narration": "A circle has endless sides, so it was saved for the deadliest spot of all. Railroad crossings.",
      "image_prompt": "A round warning sign beside railroad tracks on a lonely country road as Nina stares.",
      "setting": "outdoors_grass",
      "background": "a lonely country road crossing railroad tracks through flat green farmland under a wide blue sky",
@@ -2827,13 +3080,15 @@
        "name": "Nina",
        "pose": "hold",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Mr Grant",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2841,9 +3096,10 @@
       "Nina",
       "Mr Grant"
      ],
-     "card_text": "CIRCLE FOR TRAINS",
+     "card_text": "CIRCLE = TRAINS",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "DEADLIEST"
     },
     {
      "narration": "The octagon came next, for places where drivers absolutely had to stop, like busy intersections.",
@@ -2855,13 +3111,15 @@
        "name": "Mr Grant",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Nina",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2869,12 +3127,13 @@
       "Mr Grant",
       "Nina"
      ],
-     "card_text": "OCTAGON MEANS STOP",
+     "card_text": "OCTAGON = STOP",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Early stop signs were mostly yellow, and red became official in nineteen fifty four.",
+     "narration": "And the color? Early stop signs were mostly yellow. Red only became official in nineteen fifty four.",
      "image_prompt": "An old yellow stop sign magically turning red as Nina stares in surprise.",
      "setting": "city_street",
      "background": "a quiet suburban intersection on a sunny day with a red octagonal stop sign, crosswalk stripes and leafy trees",
@@ -2883,13 +3142,15 @@
        "name": "Nina",
        "pose": "idle",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Mr Grant",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2897,12 +3158,13 @@
       "Nina",
       "Mr Grant"
      ],
-     "card_text": "RED IN FIFTY FOUR",
+     "card_text": "RED IN 1954",
      "icon": "clock",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "RED: 1954"
     },
     {
-     "narration": "Nina braked at the red octagon and smiled, because now she knows something most drivers don't.",
+     "narration": "Nina braked at the red octagon and smiled. Most drivers never learn that",
      "image_prompt": "Nina cheering at a perfect stop as Mr Grant gives a thumbs up wave.",
      "setting": "city_street",
      "background": "a quiet suburban intersection on a sunny day with a red octagonal stop sign, crosswalk stripes and leafy trees",
@@ -2911,13 +3173,15 @@
        "name": "Nina",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Mr Grant",
        "pose": "wave",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2927,7 +3191,8 @@
      ],
      "card_text": "NOW SHE KNOWS",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -2983,7 +3248,8 @@
        "name": "Max",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2992,10 +3258,11 @@
      ],
      "card_text": "LIFESAVER HOLE",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "LIFESAVER"
     },
     {
-     "narration": "Max chewed his pen cap all through math class, like half the kids around him.",
+     "narration": "Max chewed his pen cap all through math class, just like half the kids around him.",
      "image_prompt": "Max happily chewing a pen cap at his desk.",
      "setting": "classroom",
      "background": "a sunny classroom with rows of wooden desks, a green chalkboard and a cup full of ballpoint pens",
@@ -3004,7 +3271,8 @@
        "name": "Max",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -3013,10 +3281,11 @@
      ],
      "card_text": "CAP CHEWER",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "He noticed a tiny hole on top and figured it stopped the ink from drying out.",
+     "narration": "Then he noticed a tiny hole on top. Probably stops the ink from drying out, he figured.",
      "image_prompt": "Max squinting at the hole in his cap while Miss Lopez walks by.",
      "setting": "classroom",
      "background": "a sunny classroom with rows of wooden desks, a green chalkboard and a cup full of ballpoint pens",
@@ -3025,13 +3294,15 @@
        "name": "Max",
        "pose": "think",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Miss Lopez",
        "pose": "idle",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3039,12 +3310,13 @@
       "Max",
       "Miss Lopez"
      ],
-     "card_text": "INK THEORY",
+     "card_text": "INK THEORY?",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Miss Lopez said nope, the real reason is much scarier, and it involves breathing.",
+     "narration": "Miss Lopez shook her head. Nope. The real reason is much scarier, and it involves breathing.",
      "image_prompt": "Miss Lopez pointing at the cap as Max shrugs nervously.",
      "setting": "classroom",
      "background": "a sunny classroom with rows of wooden desks, a green chalkboard and a cup full of ballpoint pens",
@@ -3053,13 +3325,15 @@
        "name": "Miss Lopez",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Max",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3069,10 +3343,11 @@
      ],
      "card_text": "SCARIER REASON",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "WRONG!"
     },
     {
-     "narration": "Kids sometimes accidentally inhale pen caps, and a solid cap can block the airway completely.",
+     "narration": "Kids sometimes accidentally inhale pen caps. And a solid cap can block the airway completely.",
      "image_prompt": "Miss Lopez pointing at a throat diagram on a hospital wall as Max looks worried.",
      "setting": "hospital",
      "background": "a calm hospital exam room with a padded table, a wall chart of the human throat and soft blue light",
@@ -3081,13 +3356,15 @@
        "name": "Miss Lopez",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Max",
        "pose": "idle",
        "expression": "worried",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3097,7 +3374,8 @@
      ],
      "card_text": "BLOCKED AIRWAY",
      "icon": "warning",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": ""
     },
     {
      "narration": "So an international safety standard asks pen makers for caps that still let air through.",
@@ -3109,13 +3387,15 @@
        "name": "Miss Lopez",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Max",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3125,7 +3405,8 @@
      ],
      "card_text": "SAFETY STANDARD",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "That little hole lets some air squeeze past, buying precious time for help to arrive.",
@@ -3137,13 +3418,15 @@
        "name": "Max",
        "pose": "idle",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Miss Lopez",
        "pose": "hips",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3153,10 +3436,11 @@
      ],
      "card_text": "PRECIOUS TIME",
      "icon": "clock",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "AIR GETS THROUGH"
     },
     {
-     "narration": "A stuck cap is still a real emergency, and the hole is only a backup.",
+     "narration": "But a stuck cap is still a real emergency. The hole is only a backup, never a guarantee.",
      "image_prompt": "Miss Lopez raising a cautious finger as Max holds his cap sadly.",
      "setting": "hospital",
      "background": "a calm hospital exam room with a padded table, a wall chart of the human throat and soft blue light",
@@ -3165,13 +3449,15 @@
        "name": "Miss Lopez",
        "pose": "point",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Max",
        "pose": "hold",
        "expression": "sad",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3181,10 +3467,11 @@
      ],
      "card_text": "STILL AN EMERGENCY",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Max stopped chewing, pulled the cap away, and stared at it, because now he knows.",
+     "narration": "Max pulled the cap out of his mouth and stared at it for a long time. Because it turns out",
      "image_prompt": "Max holding the cap at arm's length, staring at it, as Miss Lopez smiles.",
      "setting": "classroom",
      "background": "a sunny classroom with rows of wooden desks, a green chalkboard and a cup full of ballpoint pens",
@@ -3193,13 +3480,15 @@
        "name": "Max",
        "pose": "hold",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Miss Lopez",
        "pose": "hips",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3209,7 +3498,8 @@
      ],
      "card_text": "NOW HE KNOWS",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3265,7 +3555,8 @@
        "name": "Kai",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3274,10 +3565,11 @@
      ],
      "card_text": "Y K K",
      "icon": "question",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "YKK"
     },
     {
-     "narration": "Kai's jacket, backpack, and jeans all had the same three tiny letters stamped on the zipper.",
+     "narration": "Kai checked. His jacket, his backpack, his jeans. Every zipper had the same three tiny letters stamped on it.",
      "image_prompt": "Kai pointing at a jacket, a backpack and jeans laid out on the tailor's counter.",
      "setting": "store",
      "background": "a cozy tailor shop with a sewing machine, spools of colorful thread and a rack of jackets with shiny zippers",
@@ -3286,7 +3578,8 @@
        "name": "Kai",
        "pose": "point",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3295,7 +3588,8 @@
      ],
      "card_text": "SAME LETTERS",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "He asked his aunt June, a tailor, whether YKK was some kind of secret code.",
@@ -3307,13 +3601,15 @@
        "name": "Kai",
        "pose": "shrug",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Aunt June",
        "pose": "idle",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3321,9 +3617,10 @@
       "Kai",
       "Aunt June"
      ],
-     "card_text": "SECRET CODE",
+     "card_text": "SECRET CODE?",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "June laughed and said it stands for Yoshida Kogyo Kabushikikaisha, a Japanese company name.",
@@ -3335,13 +3632,15 @@
        "name": "Aunt June",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Kai",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3351,10 +3650,11 @@
      ],
      "card_text": "A COMPANY NAME",
      "icon": "globe",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Tadao Yoshida started the business in Tokyo in nineteen thirty four, selling zippers before making them.",
+     "narration": "Tadao Yoshida started the business in Tokyo in nineteen thirty four, selling zippers before he ever made them.",
      "image_prompt": "Aunt June holding an old zipper in a factory full of zipper tape as Kai thinks.",
      "setting": "factory",
      "background": "a gleaming zipper factory with glowing brass furnaces, spinning thread machines and long ribbons of zipper tape",
@@ -3363,13 +3663,15 @@
        "name": "Aunt June",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "box"
       },
       {
        "name": "Kai",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3379,10 +3681,11 @@
      ],
      "card_text": "TOKYO START",
      "icon": "clock",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "TOKYO 1934"
     },
     {
-     "narration": "His trick was doing everything in house, from making the brass to spinning the thread.",
+     "narration": "His trick? Doing everything in house, from making the brass to spinning the thread.",
      "image_prompt": "Aunt June pointing at a glowing brass furnace and spinning thread machines as Kai gasps.",
      "setting": "factory",
      "background": "a gleaming zipper factory with glowing brass furnaces, spinning thread machines and long ribbons of zipper tape",
@@ -3391,13 +3694,15 @@
        "name": "Aunt June",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "wrench"
       },
       {
        "name": "Kai",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3405,12 +3710,13 @@
       "Aunt June",
       "Kai"
      ],
-     "card_text": "DO IT ALL",
+     "card_text": "IN HOUSE",
      "icon": "factory",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "DO IT ALL"
     },
     {
-     "narration": "That means every zipper comes out nearly identical, whether it's made in Japan or Georgia.",
+     "narration": "That means every zipper comes out nearly identical, whether it's made in Japan or in Georgia.",
      "image_prompt": "Kai holding two identical zippers side by side as Aunt June nods.",
      "setting": "factory",
      "background": "a gleaming zipper factory with glowing brass furnaces, spinning thread machines and long ribbons of zipper tape",
@@ -3419,13 +3725,15 @@
        "name": "Kai",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "box"
       },
       {
        "name": "Aunt June",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3435,10 +3743,11 @@
      ],
      "card_text": "ALWAYS IDENTICAL",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "For clothing brands, a cheap zipper breaking can ruin an expensive jacket, so they pay for reliability.",
+     "narration": "And for clothing brands, one cheap zipper breaking can ruin an expensive jacket. So they happily pay for reliability.",
      "image_prompt": "Aunt June holding up a jacket with a broken zipper as Kai thinks it over.",
      "setting": "store",
      "background": "a cozy tailor shop with a sewing machine, spools of colorful thread and a rack of jackets with shiny zippers",
@@ -3447,13 +3756,15 @@
        "name": "Aunt June",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "money"
       },
       {
        "name": "Kai",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3463,10 +3774,11 @@
      ],
      "card_text": "NO BROKEN ZIPPERS",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": ""
     },
     {
-     "narration": "Kai zipped his jacket without a single snag, then grinned at those tiny letters again.",
+     "narration": "Kai zipped his jacket without a single snag, then grinned at those tiny letters again. Go ahead, check yours.",
      "image_prompt": "Kai cheering as his jacket zips up smoothly while Aunt June waves.",
      "setting": "store",
      "background": "a cozy tailor shop with a sewing machine, spools of colorful thread and a rack of jackets with shiny zippers",
@@ -3475,13 +3787,15 @@
        "name": "Kai",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Aunt June",
        "pose": "wave",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3489,9 +3803,10 @@
       "Kai",
       "Aunt June"
      ],
-     "card_text": "NO SNAGS",
+     "card_text": "CHECK YOURS",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3547,19 +3862,21 @@
        "name": "Ben",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Ben"
      ],
-     "card_text": "TRAPPED AIR",
+     "card_text": "CLOUDY ICE",
      "icon": "question",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "TRAPPED AIR"
     },
     {
-     "narration": "Ben froze a tray of tap water, hoping for crystal clear cubes like fancy bars.",
+     "narration": "Ben froze a tray of tap water, dreaming of crystal clear cubes like the ones at fancy bars.",
      "image_prompt": "Ben happily sliding a tray of water into the freezer.",
      "setting": "kitchen",
      "background": "a cozy home kitchen with an open freezer, a plastic ice tray and a glass of soda on the counter",
@@ -3568,7 +3885,8 @@
        "name": "Ben",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3577,7 +3895,8 @@
      ],
      "card_text": "CLEAR ICE DREAMS",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "Instead, every single cube came out with a foggy white heart right in the middle.",
@@ -3589,13 +3908,15 @@
        "name": "Ben",
        "pose": "shrug",
        "expression": "sad",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Rita",
        "pose": "idle",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3605,10 +3926,11 @@
      ],
      "card_text": "FOGGY CENTERS",
      "icon": "chart_down",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "CLOUDY!"
     },
     {
-     "narration": "His friend Rita, a bartender, said the fog is gas that got trapped while freezing.",
+     "narration": "His friend Rita, a bartender, laughed. That fog, she said, is gas that got trapped while freezing.",
      "image_prompt": "Rita pointing at the cloudy center of a cube as Ben thinks.",
      "setting": "kitchen",
      "background": "a cozy home kitchen with an open freezer, a plastic ice tray and a glass of soda on the counter",
@@ -3617,13 +3939,15 @@
        "name": "Rita",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Ben",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3633,10 +3957,11 @@
      ],
      "card_text": "TRAPPED GAS",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Liquid water holds dissolved air, but growing ice crystals push that air out of the way.",
+     "narration": "Liquid water holds dissolved air, but growing ice crystals shove that air out of the way.",
      "image_prompt": "Rita holding up a cube as tiny air bubbles get shoved aside by growing crystals.",
      "setting": "kitchen",
      "background": "a cozy home kitchen with an open freezer, a plastic ice tray and a glass of soda on the counter",
@@ -3645,13 +3970,15 @@
        "name": "Rita",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Ben",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3661,7 +3988,8 @@
      ],
      "card_text": "ICE PUSHES AIR",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "In a tray, cubes freeze from the outside in, shoving the bubbles toward the center.",
@@ -3673,13 +4001,15 @@
        "name": "Rita",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Ben",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3689,7 +4019,8 @@
      ],
      "card_text": "OUTSIDE IN",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "With nowhere left to escape, the air gets locked in the middle as tiny cloudy bubbles.",
@@ -3701,13 +4032,15 @@
        "name": "Ben",
        "pose": "idle",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Rita",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3715,9 +4048,10 @@
       "Ben",
       "Rita"
      ],
-     "card_text": "LOCKED IN",
+     "card_text": "NO ESCAPE",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "LOCKED IN"
     },
     {
      "narration": "Bars fix it by freezing water from one direction, so the bubbles get pushed to one end.",
@@ -3729,13 +4063,15 @@
        "name": "Rita",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Ben",
        "pose": "idle",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3743,12 +4079,13 @@
       "Rita",
       "Ben"
      ],
-     "card_text": "ONE DIRECTION",
+     "card_text": "BAR TRICK",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "ONE DIRECTION"
     },
     {
-     "narration": "Rita trimmed the cloudy end off, and Ben finally saw what that white fog really was.",
+     "narration": "Rita trimmed the cloudy end off, and Ben finally understood what that white fog really was. Because",
      "image_prompt": "Ben cheering as Rita holds up a crystal clear ice cube against the city lights.",
      "setting": "night_city",
      "background": "a stylish rooftop bar at night with city lights, a polished wooden counter and a crystal clear block of ice",
@@ -3757,13 +4094,15 @@
        "name": "Ben",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Rita",
        "pose": "hold",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3773,7 +4112,8 @@
      ],
      "card_text": "CRYSTAL CLEAR",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   }

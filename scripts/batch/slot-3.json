@@ -117,8 +117,8 @@
   ],
   "scenes": [
    {
-    "narration": "In the year two thousand, two young founders flew to Dallas to sell their tiny company for fifty million dollars. The buyer was Blockbuster, the king of movie night.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Reed looks smiling, holding something up while Marc looks smiling, waving while Antioco looks smug, hands on hips, with the idea 'fifty million offer' front and center.",
+    "narration": "Two young founders once offered to sell Netflix to Blockbuster for fifty million dollars. Today Netflix is worth many billions. Blockbuster is down to one single store.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Reed looks smiling, holding something up with a paper while Marc looks smiling, waving while Antioco looks smug, hands on hips with a briefcase, with the idea 'fifty million offer' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -126,19 +126,22 @@
       "name": "Reed",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Marc",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      },
      {
       "name": "Antioco",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -151,41 +154,45 @@
     "icon": "money",
     "sfx": "bass_thud",
     "scene_number": 1,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": "$50,000,000"
    },
    {
-    "narration": "Netflix was losing money, and Blockbuster had thousands of stores. Marc Randolph later wrote that Blockbuster's boss, John Antioco, seemed to be struggling not to laugh.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smug, thinking hard while Marc looks worried, shrugging, with the idea 'trying not to laugh' front and center.",
+    "narration": "Picture the room. A glossy Dallas boardroom, two nervous guys from a money losing website, and the boss of a giant. Marc Randolph later wrote that Blockbuster's chief, John Antioco, seemed to be struggling not to laugh.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Marc looks worried, shrugging with a paper while Antioco looks smug, hand on chin, with the idea 'trying not to laugh' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
      {
-      "name": "Antioco",
-      "pose": "think",
-      "expression": "smug",
-      "position": "right"
-     },
-     {
       "name": "Marc",
       "pose": "shrug",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Antioco",
+      "pose": "think",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
-     "Antioco",
-     "Marc"
+     "Marc",
+     "Antioco"
     ],
     "card_text": "TRYING NOT TO LAUGH",
     "icon": "person",
     "sfx": "none",
     "scene_number": 2,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": ""
    },
    {
-    "narration": "Blockbuster said no thanks, and the two founders flew home empty handed. At the time, it looked like the easiest no in business history.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, waving while Reed looks sad, standing while Marc looks sad, standing, with the idea 'no thanks' front and center.",
+    "narration": "Blockbuster said no thanks. The two founders flew home empty handed. At the time, it looked like the easiest no in business history.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, waving with cash while Reed looks sad, standing while Marc looks sad, standing, with the idea 'no thanks' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -193,19 +200,22 @@
       "name": "Antioco",
       "pose": "wave",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "money"
      },
      {
       "name": "Reed",
       "pose": "idle",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "idle",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -216,13 +226,14 @@
     ],
     "card_text": "NO THANKS",
     "icon": "warning",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 3,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": "NO DEAL"
    },
    {
-    "narration": "Ten years later, Blockbuster was bankrupt, and Netflix had about twenty million subscribers. Today that tiny website is worth many billions of dollars.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, cheering while Antioco looks shocked, standing, with the idea 'the tables turn' front and center.",
+    "narration": "Now fast forward ten years. Blockbuster is bankrupt. Netflix has about twenty million subscribers. The laugh had switched sides.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, arms up cheering with a trophy while Antioco looks shocked, standing, with the idea 'ten years later' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -230,13 +241,15 @@
       "name": "Reed",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "trophy"
      },
      {
       "name": "Antioco",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -244,15 +257,16 @@
      "Reed",
      "Antioco"
     ],
-    "card_text": "THE TABLES TURN",
+    "card_text": "TEN YEARS LATER",
     "icon": "chart_up",
     "sfx": "bass_thud",
     "scene_number": 4,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": "BANKRUPT"
    },
    {
-    "narration": "So how does a company with nine thousand stores lose to a company mailing DVDs in paper envelopes? The answer is hiding in a tiny fee everyone hated.",
-    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks puzzled, thinking hard, with the idea 'how did this happen' front and center.",
+    "narration": "So how does a giant with nine thousand stores lose to a company mailing DVDs in paper envelopes? Stick around, because the answer is hiding in a tiny fee everyone hated.",
+    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks thinking hard, hand on chin with a magnifying glass, with the idea 'how did this happen' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
     "actors": [
@@ -260,7 +274,8 @@
       "name": "Dana",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -271,10 +286,11 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 5,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": ""
    },
    {
-    "narration": "To understand the fall, we have to rewind to Dallas, Texas. It is nineteen eighty five, and a brand new store is stuffed with videotapes.",
+    "narration": "And here is the part almost nobody remembers. Blockbuster actually saw Netflix coming, and fought back. But first, we have to rewind to Dallas, Texas, nineteen eighty five.",
     "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smiling, waving, with the idea 'rewind to 1985' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
@@ -283,7 +299,8 @@
       "name": "Dana",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -294,11 +311,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 6,
-    "chapter": "The Fifty Million Dollar Laugh"
+    "chapter": "The Fifty Million Dollar Laugh",
+    "popup": "1985"
    },
    {
-    "narration": "Imagine a library, but for movies, and instead of free, every rental costs a few dollars. That is basically what a video rental store was.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks mid-sentence, pointing while Tyler looks puzzled, thinking hard, with the idea 'a library for movies' front and center.",
+    "narration": "Imagine a library, but for movies. And instead of free, every rental costs you a few dollars. That is basically what a video rental store was.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks talking, pointing with a box while Tyler looks thinking hard, hand on chin, with the idea 'a library for movies' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -306,13 +324,15 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Tyler",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -322,13 +342,14 @@
     ],
     "card_text": "A LIBRARY FOR MOVIES",
     "icon": "lightbulb",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 7,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
     "narration": "In October nineteen eighty five, a businessman named David Cook opened the first Blockbuster in Dallas. It opened with about ten thousand tapes, far more than most rival stores.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smiling, holding something up, with the idea 'the first store' front and center.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smiling, holding something up with a box, with the idea 'dallas, 1985' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -336,21 +357,23 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "THE FIRST STORE",
+    "card_text": "DALLAS, 1985",
     "icon": "house",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 8,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "10,000 TAPES"
    },
    {
-    "narration": "Meet Dana, a made up store clerk, standing behind the counter. Her job is to hand out movies, take money, and rewind returned tapes.",
+    "narration": "Meet Dana, a made up clerk with a sticky counter and a tape rewinder that never stops whirring. Her job? Hand out movies, take money, and rewind, rewind, rewind.",
     "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smiling, waving, with the idea 'meet dana' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
@@ -359,7 +382,8 @@
       "name": "Dana",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -370,11 +394,12 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 9,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "And meet Tyler, also made up, a kid with a big weekend plan. He wants the newest action movie, a bag of popcorn, and zero homework.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, cheering while Dana looks smiling, standing, with the idea 'meet tyler' front and center.",
+    "narration": "And meet Tyler, also made up, a kid with a huge weekend plan. The newest action movie, a bag of popcorn, and absolutely zero homework.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, arms up cheering with food while Dana looks smiling, standing, with the idea 'meet tyler' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -382,13 +407,15 @@
       "name": "Tyler",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "food"
      },
      {
       "name": "Dana",
       "pose": "idle",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -400,11 +427,12 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 10,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
     "narration": "Here is how the store makes money. Each tape is bought once, then rented again and again, like a bike you rent out to a new kid every afternoon.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks mid-sentence, pointing while Tyler looks smiling, holding something up, with the idea 'rent it again and again' front and center.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks talking, pointing while Tyler looks smiling, holding something up with a box, with the idea 'rent it again' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -412,13 +440,15 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Tyler",
       "pose": "hold",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -426,15 +456,16 @@
      "Dana",
      "Tyler"
     ],
-    "card_text": "RENT IT AGAIN AND AGAIN",
+    "card_text": "RENT IT AGAIN",
     "icon": "coin",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 11,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "A tape might cost the store a lot of money up front. But rent it out fifty times, and suddenly that one tape is a little money printer.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smug, holding something up, with the idea 'a tiny money printer' front and center.",
+    "narration": "A tape might cost the store a lot up front. But rent it out fifty times, and suddenly that one plastic box is a little money printer.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks smug, holding something up with cash, with the idea 'rented fifty times' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -442,52 +473,49 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "A TINY MONEY PRINTER",
+    "card_text": "RENTED FIFTY TIMES",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 12,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "MONEY PRINTER"
    },
    {
-    "narration": "In nineteen eighty seven, a businessman named Wayne Huizenga bought into Blockbuster. He had helped build a giant garbage company, and he knew how to grow fast.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks calm, standing while Dana looks puzzled, thinking hard, with the idea 'grow fast' front and center.",
+    "narration": "In nineteen eighty seven, a businessman named Wayne Huizenga bought into Blockbuster. He had helped build a giant garbage company. From trash to tapes. And he knew how to grow fast.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Dana looks thinking hard, hand on chin with a paper, with the idea 'enter huizenga' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
      {
-      "name": "Antioco",
-      "pose": "idle",
-      "expression": "neutral",
-      "position": "right"
-     },
-     {
       "name": "Dana",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
-     "Antioco",
      "Dana"
     ],
-    "card_text": "GROW FAST",
+    "card_text": "ENTER HUIZENGA",
     "icon": "chart_up",
     "sfx": "paper_flip",
     "scene_number": 13,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Under Huizenga, Blockbuster opened stores at a wild pace across America. Soon a blue and yellow sign seemed to glow on every other street corner.",
-    "image_prompt": "Cartoon frame in a strip mall at dusk: Tyler looks shocked, pointing while Dana looks smiling, cheering, with the idea 'stores everywhere' front and center.",
+    "narration": "And then everything exploded. Blockbuster opened stores at a wild pace across America, and soon that blue and yellow sign seemed to glow on every other street corner.",
+    "image_prompt": "Cartoon frame in a strip mall at dusk: Tyler looks shocked, pointing while Dana looks smiling, arms up cheering, with the idea 'stores everywhere' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
     "actors": [
@@ -495,13 +523,15 @@
       "name": "Tyler",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -513,11 +543,12 @@
     "icon": "globe",
     "sfx": "none",
     "scene_number": 14,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "EVERYWHERE"
    },
    {
-    "narration": "The stores were huge, bright, and packed with copies of new hits. Blockbuster promised you would find the movie you wanted, instead of an empty shelf.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, pointing while Dana looks smiling, holding something up, with the idea 'walls of new hits' front and center.",
+    "narration": "The stores were huge, bright, and packed with copies of new hits. The promise? You would find the movie you wanted, instead of an empty shelf.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, pointing while Dana looks smiling, holding something up with a box, with the idea 'walls of new hits' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -525,13 +556,15 @@
       "name": "Tyler",
       "pose": "point",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -543,34 +576,45 @@
     "icon": "house",
     "sfx": "none",
     "scene_number": 15,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
     "narration": "In nineteen ninety four, the media giant Viacom bought Blockbuster in a deal valued at about eight point four billion dollars. Renting movies had become serious money.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, cheering, with the idea '8.4 billion deal' front and center.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Dana looks smiling, arms up cheering with cash while Tyler looks shocked, standing, with the idea 'viacom buys in' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
      {
-      "name": "Antioco",
+      "name": "Dana",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Tyler",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
-     "Antioco"
+     "Dana",
+     "Tyler"
     ],
-    "card_text": "8.4 BILLION DEAL",
+    "card_text": "VIACOM BUYS IN",
     "icon": "bank",
     "sfx": "cash_register",
     "scene_number": 16,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "$8.4 BILLION"
    },
    {
-    "narration": "Tyler grows up with Friday night trips to Blockbuster. Walking the aisles, grabbing candy, and fighting over which movie to rent becomes a family ritual.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks smiling, holding something up, with the idea 'friday movie night' front and center.",
+    "narration": "Tyler grows up on Friday night Blockbuster trips. Walking the aisles, grabbing candy, fighting over which movie to rent. It becomes a family ritual.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks smiling, holding something up with food, with the idea 'friday movie night' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -578,7 +622,8 @@
       "name": "Tyler",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -589,11 +634,12 @@
     "icon": "house",
     "sfx": "none",
     "scene_number": 17,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "But there was one rule hanging over every single rental. Bring the movie back on time, or you will pay a price at the counter.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks calm, pointing while Tyler looks worried, standing, with the idea 'bring it back' front and center.",
+    "narration": "But one rule hung over every single rental like a storm cloud. Bring the movie back on time, or you pay the price at the counter.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks calm, pointing while Tyler looks worried, standing, with the idea 'be kind, rewind' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -601,13 +647,15 @@
       "name": "Dana",
       "pose": "point",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Tyler",
       "pose": "idle",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -615,15 +663,16 @@
      "Dana",
      "Tyler"
     ],
-    "card_text": "BRING IT BACK",
+    "card_text": "BE KIND, REWIND",
     "icon": "clock",
     "sfx": "none",
     "scene_number": 18,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Dana sees it every day. A customer slides a tape across the counter, and their smile vanishes when she reads the screen.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks worried, holding something up while Tyler looks shocked, standing, with the idea 'the smile vanishes' front and center.",
+    "narration": "Dana sees it every day. A customer slides a tape across the counter, smiling. Then she reads the screen, and the smile vanishes.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks worried, holding something up with a box while Tyler looks shocked, standing, with the idea 'the smile vanishes' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -631,13 +680,15 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Tyler",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -649,11 +700,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 19,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "That screen shows a late fee. And those little fees were about to become one of the biggest secrets of Blockbuster's success.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks mid-sentence, pointing, with the idea 'the late fee' front and center.",
+    "narration": "Sorry! This one came back late, so there is a late fee on your account.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks talking, pointing with a paper while Tyler looks shocked, shrugging, with the idea 'late fee' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -661,22 +713,32 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Tyler",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Dana",
     "characters": [
-     "Dana"
+     "Dana",
+     "Tyler"
     ],
-    "card_text": "THE LATE FEE",
+    "card_text": "LATE FEE",
     "icon": "money",
     "sfx": "bass_thud",
     "scene_number": 20,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "LATE FEE!"
    },
    {
-    "narration": "By two thousand four, Blockbuster had around nine thousand stores and tens of thousands of workers. It looked too big to ever fail.",
-    "image_prompt": "Cartoon frame in a strip mall at dusk: Antioco looks smug, hands on hips, with the idea 'nine thousand stores' front and center.",
+    "narration": "Those little fees were one of the biggest secrets of Blockbuster's success. By two thousand four, it had around nine thousand stores. It looked too big to ever fail. It was not.",
+    "image_prompt": "Cartoon frame in a strip mall at dusk: Antioco looks smug, hands on hips with a briefcase, with the idea 'nine thousand stores' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
     "actors": [
@@ -684,7 +746,8 @@
       "name": "Antioco",
       "pose": "hips",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -695,11 +758,12 @@
     "icon": "chart_up",
     "sfx": "paper_flip",
     "scene_number": 21,
-    "chapter": "A Video Store Explained Like You're Five"
+    "chapter": "A Video Store Explained Like You're Five",
+    "popup": "9,000 STORES"
    },
    {
     "narration": "So what was the big bet? Blockbuster bet that people would always want to walk into a store, pick a movie, and walk out holding it.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Antioco looks mid-sentence, pointing while Dana looks calm, standing, with the idea 'the big bet' front and center.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Antioco looks talking, pointing while Dana looks calm, standing with a box, with the idea 'the big bet' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -707,13 +771,15 @@
       "name": "Antioco",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "idle",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -725,11 +791,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 22,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "And in a way, they built their whole money machine around customers who forgot. Every overdue movie meant extra cash for doing nothing.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Antioco looks smug, holding something up while Tyler looks worried, shrugging, with the idea 'profit from forgetting' front and center.",
+    "narration": "And quietly, it built a money machine around people who forgot. Every overdue movie meant extra cash for doing absolutely nothing.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Antioco looks smug, holding something up with cash while Tyler looks worried, shrugging, with the idea 'profit from forgetting' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -737,13 +804,15 @@
       "name": "Antioco",
       "pose": "hold",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "money"
      },
      {
       "name": "Tyler",
       "pose": "shrug",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -755,11 +824,12 @@
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 23,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "Think of it like a parking meter. The longer you leave your car, the more you pay, even though nobody did any extra work.",
-    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks mid-sentence, pointing, with the idea 'like a parking meter' front and center.",
+    "narration": "Think of a parking meter. The longer your car sits there, the more you pay, even though nobody did any extra work.",
+    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks talking, pointing, with the idea 'like a parking meter' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
     "actors": [
@@ -767,7 +837,8 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -776,13 +847,14 @@
     ],
     "card_text": "LIKE A PARKING METER",
     "icon": "clock",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 24,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "Reports say that in the year two thousand, Blockbuster collected around eight hundred million dollars in late fees. That is a mountain of money from forgetful people.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, cheering, with the idea '800 million in fees' front and center.",
+    "narration": "Reports say that in the year two thousand, Blockbuster collected around eight hundred million dollars in late fees. Eight hundred million. From forgetting.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, arms up cheering with cash, with the idea 'late fees: $800m' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -790,22 +862,24 @@
       "name": "Antioco",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Antioco"
     ],
-    "card_text": "800 MILLION IN FEES",
+    "card_text": "LATE FEES: $800M",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 25,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": "$800 MILLION"
    },
    {
-    "narration": "Tyler learns this the hard way. He forgets a movie under his bed for a week, and his mom gets the bill.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks shocked, shrugging, with the idea 'forgotten tape' front and center.",
+    "narration": "Tyler learns this the hard way. A movie slides under his bed for a whole week, and his mom gets the bill. Ouch.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks shocked, shrugging with a paper, with the idea 'forgotten tape' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -813,7 +887,8 @@
       "name": "Tyler",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -824,41 +899,45 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 26,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "Dana feels awkward charging him. Customers love the movies, but they hate the store a little bit every time a fee pops up.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks sad, holding something up while Tyler looks angry, hands on hips, with the idea 'love and hate' front and center.",
+    "narration": "Wait, I owe how much? For a movie I did not even watch?",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks angry, hands on hips with a paper while Dana looks sad, holding something up, with the idea 'you owe what' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
      {
-      "name": "Dana",
-      "pose": "hold",
-      "expression": "sad",
-      "position": "left"
-     },
-     {
       "name": "Tyler",
       "pose": "hips",
       "expression": "angry",
-      "position": "right"
+      "position": "right",
+      "prop": "paper"
+     },
+     {
+      "name": "Dana",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "left",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "characters": [
-     "Dana",
-     "Tyler"
+     "Tyler",
+     "Dana"
     ],
-    "card_text": "LOVE AND HATE",
+    "card_text": "YOU OWE WHAT",
     "icon": "scale",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 27,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": "WHAT?!"
    },
    {
-    "narration": "Meanwhile, in California, two men named Reed Hastings and Marc Randolph were brainstorming. They had worked together at a software company and wanted a new idea.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks puzzled, thinking hard while Marc looks mid-sentence, pointing, with the idea 'meanwhile in california' front and center.",
+    "narration": "Every fee made customers hate the store a little more. Meanwhile, in California, Reed Hastings and Marc Randolph, who had worked together at a software company, were hunting for a new idea.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks thinking hard, hand on chin while Marc looks talking, pointing, with the idea 'meanwhile, california' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -866,13 +945,15 @@
       "name": "Reed",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -880,15 +961,16 @@
      "Reed",
      "Marc"
     ],
-    "card_text": "MEANWHILE IN CALIFORNIA",
+    "card_text": "MEANWHILE, CALIFORNIA",
     "icon": "lightbulb",
     "sfx": "paper_flip",
     "scene_number": 28,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "Hastings has said a forty dollar late fee helped spark the idea. Randolph has said the real story was messier and involved many failed ideas.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks mid-sentence, holding something up while Marc looks smug, shrugging, with the idea 'two versions' front and center.",
+    "narration": "Hastings has said a forty dollar late fee helped spark the idea. Randolph has said the real story was messier, with plenty of failed ideas. Either way, the target was clear.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks talking, holding something up with a paper while Marc looks smug, shrugging, with the idea 'two versions' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -896,13 +978,15 @@
       "name": "Reed",
       "pose": "hold",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Marc",
       "pose": "shrug",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -914,11 +998,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 29,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": "$40 LATE FEE"
    },
    {
     "narration": "Their big question was simple. Could you rent movies through the mail, so nobody ever had to drive to a store again?",
-    "image_prompt": "Cartoon frame in a cramped startup office: Marc looks puzzled, thinking hard while Reed looks mid-sentence, pointing, with the idea 'movies by mail' front and center.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Marc looks thinking hard, hand on chin while Reed looks talking, pointing, with the idea 'movies by mail' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -926,13 +1011,15 @@
       "name": "Marc",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Reed",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -944,11 +1031,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 30,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "DVDs were brand new, thin and light, unlike chunky videotapes. To test the idea, the founders mailed a music CD to themselves in a greeting card envelope.",
-    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, holding something up while Reed looks puzzled, thinking hard, with the idea 'the envelope test' front and center.",
+    "narration": "DVDs were brand new, thin and light, unlike chunky videotapes. So the founders mailed a music CD to themselves in a greeting card envelope. Then they waited.",
+    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, holding something up with a paper while Reed looks thinking hard, hand on chin, with the idea 'the envelope test' front and center.",
     "setting": "city_street",
     "background": "a quiet neighborhood sidewalk with a row of mailboxes, green lawns and a white mail truck parked at the curb",
     "actors": [
@@ -956,13 +1044,15 @@
       "name": "Marc",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Reed",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -974,11 +1064,12 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 31,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
     "narration": "The disc arrived the next day without a scratch. In August nineteen ninety seven, Netflix was officially founded in the small town of Scotts Valley, California.",
-    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, cheering while Reed looks smiling, cheering, with the idea 'it worked' front and center.",
+    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, arms up cheering while Reed looks smiling, arms up cheering, with the idea 'it worked' front and center.",
     "setting": "city_street",
     "background": "a quiet neighborhood sidewalk with a row of mailboxes, green lawns and a white mail truck parked at the curb",
     "actors": [
@@ -986,13 +1077,15 @@
       "name": "Marc",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Reed",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1004,11 +1097,12 @@
     "icon": "chart_up",
     "sfx": "bass_thud",
     "scene_number": 32,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": "IT WORKED!"
    },
    {
     "narration": "At first, Netflix charged per rental, a lot like Blockbuster. Then in nineteen ninety nine, it switched to a simple monthly subscription plan.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks mid-sentence, pointing, with the idea 'monthly plan' front and center.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks talking, pointing with a laptop, with the idea 'monthly plan' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1016,7 +1110,8 @@
       "name": "Reed",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "laptop"
      }
     ],
     "speaker": "narrator",
@@ -1027,11 +1122,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 33,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
     "narration": "Here was the trick. Keep a DVD as long as you want, and when you mail it back, the next one on your list ships out.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Marc looks mid-sentence, pointing while Reed looks smug, hands on hips, with the idea 'the trick' front and center.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Marc looks talking, pointing with a paper while Reed looks smug, hands on hips, with the idea 'the trick' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1039,13 +1135,15 @@
       "name": "Marc",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Reed",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1057,11 +1155,12 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 34,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "Netflix also built a system that guessed which movie you might like next. It was like a store clerk who remembered every movie you ever rented.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks mid-sentence, pointing while Marc looks puzzled, thinking hard, with the idea 'it knows your taste' front and center.",
+    "narration": "Netflix also built a system that guessed which movie you might like next. Like a store clerk who remembered every movie you ever rented.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks talking, pointing with a laptop while Marc looks thinking hard, hand on chin, with the idea 'it knows your taste' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1069,13 +1168,15 @@
       "name": "Reed",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "laptop"
      },
      {
       "name": "Marc",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1087,11 +1188,12 @@
     "icon": "chip",
     "sfx": "none",
     "scene_number": 35,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "In other words, there were no late fees, ever. Netflix turned Blockbuster's favorite money maker into its very own biggest selling point.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smiling, cheering while Marc looks smiling, cheering, with the idea 'no late fees' front and center.",
+    "narration": "Which meant one thing. No late fees. Ever. Netflix turned Blockbuster's favorite money maker into its very own biggest selling point.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smiling, arms up cheering while Marc looks smiling, arms up cheering, with the idea 'no late fees' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1099,13 +1201,15 @@
       "name": "Reed",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1117,11 +1221,12 @@
     "icon": "chart_up",
     "sfx": "bass_thud",
     "scene_number": 36,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": "NO LATE FEES"
    },
    {
-    "narration": "But the early years were rough. Netflix was losing money fast, and the dot com bubble was about to pop all around them.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks worried, standing while Marc looks worried, shrugging, with the idea 'losing money' front and center.",
+    "narration": "But Netflix was losing money fast, and the dot com bubble was about to pop all around them. To survive, the founders made a bold move. They went straight to the giant.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks worried, standing with a laptop while Marc looks worried, shrugging, with the idea 'losing money' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1129,13 +1234,15 @@
       "name": "Reed",
       "pose": "idle",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "laptop"
      },
      {
       "name": "Marc",
       "pose": "shrug",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1147,11 +1254,12 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 37,
-    "chapter": "The Late Fee Machine"
+    "chapter": "The Late Fee Machine",
+    "popup": ""
    },
    {
-    "narration": "That brings us back to the year two thousand. Hastings and Randolph flew to Dallas to meet Blockbuster's leaders, hoping for a partnership or a sale.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Reed looks calm, standing while Marc looks smiling, standing while Antioco looks calm, hands on hips, with the idea 'back to dallas' front and center.",
+    "narration": "That brings us back to the year two thousand. Hastings and Randolph fly to Dallas to meet Blockbuster's leaders, hoping for a partnership or a sale.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Reed looks calm, standing with a briefcase while Marc looks smiling, standing while Antioco looks calm, hands on hips, with the idea 'back to dallas' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1159,19 +1267,22 @@
       "name": "Reed",
       "pose": "idle",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "briefcase"
      },
      {
       "name": "Marc",
       "pose": "idle",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      },
      {
       "name": "Antioco",
       "pose": "hips",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1184,11 +1295,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 38,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Their pitch was that Netflix could run Blockbuster's online side, while Blockbuster ran the stores. The reported price for the whole company was fifty million dollars.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Marc looks mid-sentence, pointing while Antioco looks puzzled, thinking hard, with the idea 'the pitch' front and center.",
+    "narration": "Their pitch? Netflix runs Blockbuster's online side, Blockbuster runs the stores. And the reported price for the whole company was fifty million dollars.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Marc looks talking, pointing with a paper while Antioco looks thinking hard, hand on chin, with the idea 'the pitch' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1196,13 +1308,15 @@
       "name": "Marc",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Antioco",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1214,11 +1328,12 @@
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 39,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "$50 MILLION"
    },
    {
-    "narration": "To Blockbuster, fifty million was pocket change, but Netflix looked like a tiny money losing website. Why buy a puppy when you already own the dog show?",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smug, shrugging while Reed looks worried, standing, with the idea 'pocket change' front and center.",
+    "narration": "To Blockbuster, fifty million was pocket change, and Netflix looked like a tiny money losing website. Why buy a puppy when you already own the dog show?",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smug, shrugging with cash while Reed looks worried, standing, with the idea 'pocket change' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1226,13 +1341,15 @@
       "name": "Antioco",
       "pose": "shrug",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "money"
      },
      {
       "name": "Reed",
       "pose": "idle",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1244,7 +1361,8 @@
     "icon": "coin",
     "sfx": "none",
     "scene_number": 40,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
     "narration": "According to Randolph's account, Antioco was not interested. Antioco himself has played down how serious the talks were, so the details depend on who tells it.",
@@ -1256,13 +1374,15 @@
       "name": "Antioco",
       "pose": "wave",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "idle",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1274,11 +1394,12 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 41,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Either way, the founders left Dallas with nothing. Back in California, they had to decide whether to keep fighting a giant that ignored them.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks puzzled, thinking hard while Marc looks worried, hands on hips, with the idea 'keep fighting' front and center.",
+    "narration": "Either way, the founders left Dallas with nothing. Back in California, they faced a choice. Give up, or keep fighting a giant that had just waved them away.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks thinking hard, hand on chin while Marc looks worried, hands on hips, with the idea 'give up?' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1286,13 +1407,15 @@
       "name": "Reed",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "hips",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1300,15 +1423,16 @@
      "Reed",
      "Marc"
     ],
-    "card_text": "KEEP FIGHTING",
+    "card_text": "GIVE UP?",
     "icon": "question",
     "sfx": "none",
     "scene_number": 42,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
     "narration": "They kept fighting. Netflix slowly grew, one red envelope at a time, as more and more families bought their very first DVD players.",
-    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, holding something up while Tyler looks smiling, waving, with the idea 'one envelope at a time' front and center.",
+    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks smiling, holding something up with a paper while Tyler looks smiling, waving, with the idea 'one envelope at a time' front and center.",
     "setting": "city_street",
     "background": "a quiet neighborhood sidewalk with a row of mailboxes, green lawns and a white mail truck parked at the curb",
     "actors": [
@@ -1316,13 +1440,15 @@
       "name": "Marc",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Tyler",
       "pose": "wave",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1334,11 +1460,12 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 43,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
     "narration": "Tyler, now a teenager, tries it. He picks movies online, they show up in his mailbox, and he never pays a single late fee.",
-    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Tyler looks smiling, cheering, with the idea 'no fees ever' front and center.",
+    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Tyler looks smiling, arms up cheering with a laptop, with the idea 'no fees ever' front and center.",
     "setting": "city_street",
     "background": "a quiet neighborhood sidewalk with a row of mailboxes, green lawns and a white mail truck parked at the curb",
     "actors": [
@@ -1346,7 +1473,8 @@
       "name": "Tyler",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "laptop"
      }
     ],
     "speaker": "narrator",
@@ -1357,10 +1485,11 @@
     "icon": "house",
     "sfx": "none",
     "scene_number": 44,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Here is the twist that most people miss. Blockbuster actually did see the threat coming, and for a while, it fought back hard.",
+    "narration": "But here is where it gets crazy. Blockbuster actually did see the threat coming, and for a while, it fought back hard.",
     "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks angry, pointing, with the idea 'they saw it coming' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
@@ -1369,7 +1498,8 @@
       "name": "Antioco",
       "pose": "point",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1380,11 +1510,12 @@
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 45,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "PLOT TWIST"
    },
    {
     "narration": "In December two thousand four, Blockbuster announced it would end late fees starting the next month. It was a direct shot at Netflix.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks shocked, cheering while Tyler looks smiling, cheering, with the idea 'late fees gone' front and center.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks shocked, arms up cheering while Tyler looks smiling, arms up cheering, with the idea 'late fees gone' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -1392,13 +1523,15 @@
       "name": "Dana",
       "pose": "cheer",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Tyler",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1410,11 +1543,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 46,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "NO MORE FEES"
    },
    {
-    "narration": "But it was expensive. Blockbuster itself estimated that losing late fees could cost it two hundred fifty to three hundred million dollars in operating income in two thousand five.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks worried, holding something up, with the idea 'a costly move' front and center.",
+    "narration": "But it hurt. Blockbuster itself estimated that losing late fees could cost it two hundred fifty to three hundred million dollars in operating income in two thousand five.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks worried, holding something up with cash, with the idea 'the price tag' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1422,22 +1556,24 @@
       "name": "Antioco",
       "pose": "hold",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Antioco"
     ],
-    "card_text": "A COSTLY MOVE",
+    "card_text": "THE PRICE TAG",
     "icon": "chart_down",
     "sfx": "cash_register",
     "scene_number": 47,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "$250-300M"
    },
    {
-    "narration": "Then in two thousand six, Blockbuster upgraded its online service into something called Total Access. You could rent online and return movies to any store.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks mid-sentence, pointing while Tyler looks puzzled, thinking hard, with the idea 'total access' front and center.",
+    "narration": "Then in two thousand six, Blockbuster upgraded its online service into something called Total Access. Rent online, then return your movies to any store.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks talking, pointing while Tyler looks thinking hard, hand on chin, with the idea 'total access' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -1445,13 +1581,15 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Tyler",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1463,11 +1601,12 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 48,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Tyler loves it. He returns an envelope at the store, grabs a free movie on the spot, and Netflix suddenly looks a little slow.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, cheering while Dana looks smiling, pointing, with the idea 'instant swap' front and center.",
+    "narration": "Wait, I drop off my envelope here and grab a free movie right now? Netflix suddenly looks kind of slow.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks smiling, arms up cheering with a box while Dana looks smiling, pointing, with the idea 'instant swap' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -1475,16 +1614,18 @@
       "name": "Tyler",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      },
      {
       "name": "Dana",
       "pose": "point",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "characters": [
      "Tyler",
      "Dana"
@@ -1493,11 +1634,12 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 49,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "It was actually a brilliant idea. By early two thousand seven, Blockbuster said Total Access already had more than two million subscribers signed up.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, cheering, with the idea 'two million signups' front and center.",
+    "narration": "It was a genuinely brilliant idea. By early two thousand seven, Blockbuster said Total Access already had more than two million subscribers signed up.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks smiling, arms up cheering with a trophy, with the idea 'two million signups' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1505,7 +1647,8 @@
       "name": "Antioco",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "trophy"
      }
     ],
     "speaker": "narrator",
@@ -1514,13 +1657,14 @@
     ],
     "card_text": "TWO MILLION SIGNUPS",
     "icon": "chart_up",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 50,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "2,000,000+"
    },
    {
-    "narration": "Some business writers argue Netflix was genuinely worried at this point. The giant had finally woken up and was swinging its fists.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks worried, thinking hard while Marc looks shocked, standing, with the idea 'the giant wakes up' front and center.",
+    "narration": "Some business writers argue Netflix was genuinely worried at this point. The sleeping giant had finally woken up, and it was swinging its fists.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks worried, hand on chin with a laptop while Marc looks shocked, standing, with the idea 'the giant wakes up' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1528,13 +1672,15 @@
       "name": "Reed",
       "pose": "think",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "laptop"
      },
      {
       "name": "Marc",
       "pose": "idle",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1546,11 +1692,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 51,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "But fighting back was costing a fortune, and not everyone inside Blockbuster liked the bill. Enter a famous activist investor named Carl Icahn.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks worried, shrugging, with the idea 'enter carl icahn' front and center.",
+    "narration": "But that was not even the real twist. Fighting back cost a fortune, and not everyone inside Blockbuster liked the bill. Enter a famous activist investor named Carl Icahn.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks worried, shrugging with a paper, with the idea 'enter carl icahn' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1558,7 +1705,8 @@
       "name": "Antioco",
       "pose": "shrug",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -1569,7 +1717,8 @@
     "icon": "person",
     "sfx": "bass_thud",
     "scene_number": 52,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": "CARL ICAHN"
    },
    {
     "narration": "Icahn sat on Blockbuster's board, and he clashed with Antioco over the company's profits and over Antioco's bonus. The fight got very public.",
@@ -1581,7 +1730,8 @@
       "name": "Antioco",
       "pose": "hips",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1592,11 +1742,12 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 53,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "In two thousand seven, Antioco left. The new chief executive, Jim Keyes, steered attention back toward the stores rather than the expensive online war.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks sad, waving, with the idea 'a new boss' front and center.",
+    "narration": "In two thousand seven, Antioco left. The new chief executive, Jim Keyes, steered attention back toward the stores and away from the expensive online war.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks sad, waving with a briefcase, with the idea 'a new boss' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -1604,7 +1755,8 @@
       "name": "Antioco",
       "pose": "wave",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -1615,10 +1767,11 @@
     "icon": "person",
     "sfx": "paper_flip",
     "scene_number": 54,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Imagine a team leading in the fourth quarter, then deciding to stop running plays. That is how many people now describe that moment.",
+    "narration": "Imagine a team leading in the fourth quarter that suddenly stops running plays. That is how many people now describe that moment. And the other team was about to change the whole game.",
     "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks worried, shrugging, with the idea 'stopped playing' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
@@ -1627,7 +1780,8 @@
       "name": "Dana",
       "pose": "shrug",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1638,11 +1792,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 55,
-    "chapter": "The Twist Nobody Remembers"
+    "chapter": "The Twist Nobody Remembers",
+    "popup": ""
    },
    {
-    "narration": "Meanwhile, the next big wave was already rolling in. In two thousand seven, Netflix began letting its subscribers stream movies over the internet.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smiling, pointing, with the idea 'streaming arrives' front and center.",
+    "narration": "Because in two thousand seven, Netflix began letting its subscribers stream movies over the internet. No discs. No envelopes. No store.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smiling, pointing with a laptop, with the idea 'streaming arrives' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1650,7 +1805,8 @@
       "name": "Reed",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "laptop"
      }
     ],
     "speaker": "narrator",
@@ -1661,11 +1817,12 @@
     "icon": "globe",
     "sfx": "bass_thud",
     "scene_number": 56,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "STREAMING"
    },
    {
     "narration": "At first, the streaming library was small and the picture was fuzzy. But Hastings had been betting on internet video for years.",
-    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smug, hands on hips while Marc looks puzzled, thinking hard, with the idea 'the long bet' front and center.",
+    "image_prompt": "Cartoon frame in a cramped startup office: Reed looks smug, hands on hips while Marc looks thinking hard, hand on chin, with the idea 'the long bet' front and center.",
     "setting": "office",
     "background": "a cramped California startup office with folding tables, beige computers, stacks of red paper mailers and a messy whiteboard",
     "actors": [
@@ -1673,13 +1830,15 @@
       "name": "Reed",
       "pose": "hips",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Marc",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1691,11 +1850,12 @@
     "icon": "chip",
     "sfx": "none",
     "scene_number": 57,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Then came the red kiosks. Redbox machines outside grocery stores rented DVDs for about a dollar a night, right where people already shopped.",
-    "image_prompt": "Cartoon frame in a grocery store parking lot: Tyler looks smiling, holding something up, with the idea 'a dollar a night' front and center.",
+    "image_prompt": "Cartoon frame in a grocery store parking lot: Tyler looks smiling, holding something up with food, with the idea 'a dollar a night' front and center.",
     "setting": "city_street",
     "background": "a grocery store parking lot in daylight with a bright red movie rental kiosk standing beside the sliding entrance doors",
     "actors": [
@@ -1703,7 +1863,8 @@
       "name": "Tyler",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -1714,10 +1875,11 @@
     "icon": "coin",
     "sfx": "cash_register",
     "scene_number": 58,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "$1 A NIGHT"
    },
    {
-    "narration": "So Blockbuster was squeezed from both sides. Cheap kiosks took the quick renters, and Netflix took the people who wanted to stay home.",
+    "narration": "Now Blockbuster was squeezed from both sides. Cheap kiosks grabbed the quick renters. Netflix grabbed everyone who wanted to stay home.",
     "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks worried, shrugging, with the idea 'squeezed' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
@@ -1726,7 +1888,8 @@
       "name": "Dana",
       "pose": "shrug",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1737,11 +1900,12 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 59,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "Dana notices it first. Friday nights that used to be packed now feel quiet, and the new release wall is barely touched.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks sad, standing, with the idea 'quiet fridays' front and center.",
+    "narration": "It is Friday night, and nobody is here. Nobody has even touched the new release wall.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Dana looks sad, standing with a box, with the idea 'quiet fridays' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -1749,10 +1913,11 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Dana",
     "characters": [
      "Dana"
     ],
@@ -1760,30 +1925,33 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 60,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "Blockbuster also carried a heavy load of debt. When customers walked away, the rent on thousands of big stores did not shrink with them.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks worried, thinking hard, with the idea 'heavy debt' front and center.",
+    "narration": "And here is the hidden killer. Blockbuster carried a heavy load of debt, and when customers walked away, the rent on thousands of big stores did not shrink with them.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Dana looks worried, hand on chin with a paper, with the idea 'heavy debt' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
      {
-      "name": "Antioco",
+      "name": "Dana",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
-     "Antioco"
+     "Dana"
     ],
     "card_text": "HEAVY DEBT",
     "icon": "bank",
     "sfx": "none",
     "scene_number": 61,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "DEBT"
    },
    {
     "narration": "Then the two thousand eight financial crisis hit. Money got tight everywhere, and lenders grew nervous about lending to a shrinking video chain.",
@@ -1795,7 +1963,8 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1806,11 +1975,12 @@
     "icon": "chart_down",
     "sfx": "bass_thud",
     "scene_number": 62,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "In two thousand ten, Blockbuster even brought late fees back in some form, according to reports. Customers noticed, and they were not happy.",
-    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks angry, hands on hips while Dana looks sad, shrugging, with the idea 'fees are back' front and center.",
+    "narration": "In two thousand ten, according to reports, Blockbuster even brought late fees back in some form. Customers noticed. And they were not happy.",
+    "image_prompt": "Cartoon frame in a busy blue and yellow video store: Tyler looks angry, hands on hips while Dana looks sad, shrugging with a paper, with the idea 'fees are back' front and center.",
     "setting": "store",
     "background": "a bright video rental store with blue and yellow walls, long aisles of videotape shelves, a new releases wall and a checkout counter",
     "actors": [
@@ -1818,13 +1988,15 @@
       "name": "Tyler",
       "pose": "hips",
       "expression": "angry",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "shrug",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -1836,11 +2008,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 63,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "In September two thousand ten, Blockbuster filed for bankruptcy protection. Its filing listed roughly one point four six billion dollars of debt.",
-    "image_prompt": "Cartoon frame in a bankruptcy courtroom: Dana looks shocked, standing, with the idea 'bankrupt' front and center.",
+    "image_prompt": "Cartoon frame in a bankruptcy courtroom: Dana looks shocked, standing with a paper, with the idea 'chapter 11, 2010' front and center.",
     "setting": "courtroom",
     "background": "a wood-paneled courtroom with a tall judge's bench, flags, and rows of polished benches under cold fluorescent light",
     "actors": [
@@ -1848,22 +2021,24 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Dana"
     ],
-    "card_text": "BANKRUPT",
+    "card_text": "CHAPTER 11, 2010",
     "icon": "scale",
     "sfx": "bass_thud",
     "scene_number": 64,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "BANKRUPT"
    },
    {
     "narration": "That same year, Netflix ended with about twenty million subscribers. The tiny company Blockbuster passed on had become the new king of movie night.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, cheering while Marc looks smiling, cheering, with the idea 'new king' front and center.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, arms up cheering with a trophy while Marc looks smiling, arms up cheering, with the idea 'new king' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -1871,13 +2046,15 @@
       "name": "Reed",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "trophy"
      },
      {
       "name": "Marc",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1889,11 +2066,12 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 65,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "20 MILLION"
    },
    {
     "narration": "Dana's store gets a closing sign taped to the door. The shelves are marked down, and customers dig through bins of cheap used DVDs.",
-    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks sad, holding something up while Tyler looks sad, thinking hard, with the idea 'closing sale' front and center.",
+    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks sad, holding something up with a box while Tyler looks sad, hand on chin, with the idea 'closing sale' front and center.",
     "setting": "store",
     "background": "an abandoned video store with bare shelves, scattered empty movie cases on the floor and one dim flickering ceiling light",
     "actors": [
@@ -1901,13 +2079,15 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Tyler",
       "pose": "think",
       "expression": "sad",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1919,11 +2099,12 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 66,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "In two thousand eleven, the satellite company Dish won Blockbuster at auction with a bid of about three hundred twenty million dollars.",
-    "image_prompt": "Cartoon frame in a bankruptcy courtroom: Dana looks shocked, thinking hard, with the idea 'sold at auction' front and center.",
+    "image_prompt": "Cartoon frame in a bankruptcy courtroom: Dana looks shocked, hand on chin, with the idea 'sold at auction' front and center.",
     "setting": "courtroom",
     "background": "a wood-paneled courtroom with a tall judge's bench, flags, and rows of polished benches under cold fluorescent light",
     "actors": [
@@ -1931,7 +2112,8 @@
       "name": "Dana",
       "pose": "think",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1942,10 +2124,11 @@
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 67,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "$320 MILLION"
    },
    {
-    "narration": "Think about that. A company Viacom bought for billions sold for a few hundred million, a bit like trading a mansion for a garage.",
+    "narration": "Think about that. A company Viacom bought for billions sold for a few hundred million. That is like trading a mansion for a garage.",
     "image_prompt": "Cartoon frame in a strip mall at dusk: Tyler looks shocked, pointing while Dana looks sad, shrugging, with the idea 'mansion to garage' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
@@ -1954,13 +2137,15 @@
       "name": "Tyler",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "shrug",
       "expression": "sad",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1970,13 +2155,14 @@
     ],
     "card_text": "MANSION TO GARAGE",
     "icon": "house",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 68,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "So who lost? Shareholders watched their stock sink, and many workers like Dana lost their jobs as stores closed one after another.",
-    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks sad, holding something up, with the idea 'who lost' front and center.",
+    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks sad, holding something up with a box, with the idea 'who lost' front and center.",
     "setting": "store",
     "background": "an abandoned video store with bare shelves, scattered empty movie cases on the floor and one dim flickering ceiling light",
     "actors": [
@@ -1984,7 +2170,8 @@
       "name": "Dana",
       "pose": "hold",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1995,7 +2182,8 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 69,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Landlords lost too. Strip malls across America suddenly had giant empty boxes where those blue and yellow signs used to glow every night.",
@@ -2007,7 +2195,8 @@
       "name": "Dana",
       "pose": "idle",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2018,11 +2207,12 @@
     "icon": "house",
     "sfx": "none",
     "scene_number": 70,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "And who won? Mostly customers like Tyler, who can now watch thousands of shows from his couch without ever worrying about a late fee.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks smiling, cheering, with the idea 'who won' front and center.",
+    "narration": "And who won? Mostly people like you and Tyler, who can watch thousands of shows from the couch without ever worrying about a late fee.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks smiling, arms up cheering with food, with the idea 'who won' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -2030,7 +2220,8 @@
       "name": "Tyler",
       "pose": "cheer",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
@@ -2041,11 +2232,12 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 71,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Netflix won big, of course. It went from shipping discs in red envelopes to making its own hit shows and movies for the whole world.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, pointing, with the idea 'from discs to hits' front and center.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks smiling, pointing with a trophy, with the idea 'from discs to hits' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -2053,7 +2245,8 @@
       "name": "Reed",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "trophy"
      }
     ],
     "speaker": "narrator",
@@ -2064,11 +2257,12 @@
     "icon": "globe",
     "sfx": "none",
     "scene_number": 72,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Movie studios and actors felt the shift too. The money that once flowed through video store counters now flows into streaming deals.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Marc looks puzzled, thinking hard, with the idea 'money moves' front and center.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Marc looks thinking hard, hand on chin with cash, with the idea 'money moves' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -2076,7 +2270,8 @@
       "name": "Marc",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
@@ -2087,11 +2282,12 @@
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 73,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "And here is the uncomfortable lesson for ordinary people. The fee you hate today might be the exact thing a competitor uses to win you over.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks puzzled, thinking hard, with the idea 'the fee you hate' front and center.",
+    "narration": "And here is the uncomfortable lesson for you. The fee you hate today might be the exact thing a competitor uses to win you over.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks thinking hard, hand on chin with a phone, with the idea 'the fee you hate' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -2099,7 +2295,8 @@
       "name": "Tyler",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -2110,7 +2307,8 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 74,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Blockbuster's late fees made money in the short run. But they also built up years of quiet anger that Netflix could turn into loyalty.",
@@ -2122,13 +2320,15 @@
       "name": "Tyler",
       "pose": "hips",
       "expression": "angry",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Dana",
       "pose": "idle",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2140,7 +2340,8 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 75,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Some former Blockbuster leaders argue Netflix did not kill them alone. They point to debt, the economy, and the cheap kiosks too.",
@@ -2152,7 +2353,8 @@
       "name": "Antioco",
       "pose": "shrug",
       "expression": "neutral",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2163,11 +2365,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 76,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "That is fair. Big collapses usually have many causes, like a bridge that fails because of rust, weight, and storms all at once.",
-    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks mid-sentence, pointing, with the idea 'many causes' front and center.",
+    "narration": "That is fair. Big collapses usually have many causes, like a bridge that fails from rust, weight, and storms all at once. But the story was not over. One store refused to die.",
+    "image_prompt": "Cartoon frame in an abandoned video store: Dana looks talking, pointing, with the idea 'many causes' front and center.",
     "setting": "store",
     "background": "an abandoned video store with bare shelves, scattered empty movie cases on the floor and one dim flickering ceiling light",
     "actors": [
@@ -2175,7 +2378,8 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2184,12 +2388,13 @@
     ],
     "card_text": "MANY CAUSES",
     "icon": "warning",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 77,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "So where does the story go from here? After buying Blockbuster, Dish closed the remaining company owned stores within just a few years.",
+    "narration": "After buying Blockbuster, Dish closed the remaining company owned stores within just a few years. The lights went out, one sign at a time.",
     "image_prompt": "Cartoon frame in an abandoned video store: Dana looks sad, waving, with the idea 'lights out' front and center.",
     "setting": "store",
     "background": "an abandoned video store with bare shelves, scattered empty movie cases on the floor and one dim flickering ceiling light",
@@ -2198,7 +2403,8 @@
       "name": "Dana",
       "pose": "wave",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2209,11 +2415,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 78,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "But one franchise store simply refused to die. In Bend, Oregon, the last Blockbuster on Earth still rents movies to curious visitors.",
-    "image_prompt": "Cartoon frame in a small Oregon town: Tyler looks shocked, pointing while Dana looks smiling, cheering, with the idea 'the last one' front and center.",
+    "narration": "Except one. In Bend, Oregon, a single franchise store still rents movies to curious visitors. The last Blockbuster on Earth.",
+    "image_prompt": "Cartoon frame in a small Oregon town: Tyler looks shocked, pointing with a phone while Dana looks smiling, arms up cheering, with the idea 'bend, oregon' front and center.",
     "setting": "city_street",
     "background": "a small-town strip mall under tall pine trees and snowy mountains with one retro blue and yellow storefront",
     "actors": [
@@ -2221,13 +2428,15 @@
       "name": "Tyler",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Dana",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2235,15 +2444,16 @@
      "Tyler",
      "Dana"
     ],
-    "card_text": "THE LAST ONE",
+    "card_text": "BEND, OREGON",
     "icon": "house",
     "sfx": "bass_thud",
     "scene_number": 79,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": "LAST ONE LEFT"
    },
    {
     "narration": "People travel there from far away just to take selfies under the sign. A store that once sold convenience now mostly sells nostalgia.",
-    "image_prompt": "Cartoon frame in a small Oregon town: Tyler looks smiling, holding something up, with the idea 'selling nostalgia' front and center.",
+    "image_prompt": "Cartoon frame in a small Oregon town: Tyler looks smiling, holding something up with a phone, with the idea 'selling nostalgia' front and center.",
     "setting": "city_street",
     "background": "a small-town strip mall under tall pine trees and snowy mountains with one retro blue and yellow storefront",
     "actors": [
@@ -2251,7 +2461,8 @@
       "name": "Tyler",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -2262,11 +2473,12 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 80,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
     "narration": "Meanwhile, streaming itself is getting crowded. Dozens of services fight for your monthly payment, and some now add ads or raise prices.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks worried, shrugging, with the idea 'streaming wars' front and center.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks worried, shrugging with a phone, with the idea 'streaming wars' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -2274,7 +2486,8 @@
       "name": "Tyler",
       "pose": "shrug",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -2285,10 +2498,11 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 81,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "Even Netflix has stumbled. In twenty eleven, it tried splitting its DVD service into a separate brand called Qwikster, and customers revolted until it backed down.",
+    "narration": "Even Netflix has stumbled. In twenty eleven, it tried splitting its DVD service into a separate brand called Qwikster. Customers revolted, and it backed down.",
     "image_prompt": "Cartoon frame in a cozy family living room: Tyler looks angry, hands on hips, with the idea 'the qwikster flop' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
@@ -2297,7 +2511,8 @@
       "name": "Tyler",
       "pose": "hips",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2308,11 +2523,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 82,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": "QWIKSTER?!"
    },
    {
     "narration": "Netflix finally shut down its own DVD by mail service in twenty twenty three. The red envelopes that beat Blockbuster became history too.",
-    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks sad, waving, with the idea 'red envelopes retire' front and center.",
+    "image_prompt": "Cartoon frame in a quiet neighborhood sidewalk: Marc looks sad, waving with a paper, with the idea 'red envelopes retire' front and center.",
     "setting": "city_street",
     "background": "a quiet neighborhood sidewalk with a row of mailboxes, green lawns and a white mail truck parked at the curb",
     "actors": [
@@ -2320,7 +2536,8 @@
       "name": "Marc",
       "pose": "wave",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -2331,11 +2548,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 83,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "Netflix reported more than three hundred million paid memberships by early twenty twenty five. Now it has to avoid becoming the next Blockbuster.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks puzzled, thinking hard, with the idea '300 million members' front and center.",
+    "narration": "Netflix reported more than three hundred million paid memberships by early twenty twenty five. Its new job? Not becoming the next Blockbuster.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Reed looks thinking hard, hand on chin with a laptop, with the idea '300 million members' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -2343,7 +2561,8 @@
       "name": "Reed",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "laptop"
      }
     ],
     "speaker": "narrator",
@@ -2354,11 +2573,12 @@
     "icon": "globe",
     "sfx": "none",
     "scene_number": 84,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": "300M+"
    },
    {
     "narration": "That is the real lesson here. Being big does not protect you if your customers find something easier, cheaper, or less annoying.",
-    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks mid-sentence, pointing, with the idea 'big is not safe' front and center.",
+    "image_prompt": "Cartoon frame in a strip mall at dusk: Dana looks talking, pointing, with the idea 'big is not safe' front and center.",
     "setting": "city_street",
     "background": "a suburban strip mall at dusk with a glowing blue and yellow storefront, a half-empty parking lot and palm trees",
     "actors": [
@@ -2366,7 +2586,8 @@
       "name": "Dana",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2377,11 +2598,12 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 85,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "Blockbuster did not lose because it was stupid. It lost because changing meant giving up the money it was already making every single day.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks sad, thinking hard, with the idea 'the real trap' front and center.",
+    "narration": "Blockbuster did not lose because it was stupid. It lost because changing meant giving up money it was already making every single day.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks sad, hand on chin with cash, with the idea 'the real trap' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -2389,7 +2611,8 @@
       "name": "Antioco",
       "pose": "think",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
@@ -2400,11 +2623,12 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 86,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
     "narration": "Business people even have a name for this trap, the innovator's dilemma. Protecting the profits of today can quietly cost you the entire business of tomorrow.",
-    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Marc looks mid-sentence, pointing while Antioco looks worried, standing, with the idea 'innovator's dilemma' front and center.",
+    "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Marc looks talking, pointing while Antioco looks worried, standing with a briefcase, with the idea 'innovator's dilemma' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
     "actors": [
@@ -2412,13 +2636,15 @@
       "name": "Marc",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Antioco",
       "pose": "idle",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -2428,13 +2654,14 @@
     ],
     "card_text": "INNOVATOR'S DILEMMA",
     "icon": "lightbulb",
-    "sfx": "crayon_scribble",
+    "sfx": "none",
     "scene_number": 87,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "Dana now works somewhere new, and Tyler streams movies on his phone. Neither of them has paid a late fee in years.",
-    "image_prompt": "Cartoon frame in a cozy family living room: Dana looks smiling, waving while Tyler looks smiling, holding something up, with the idea 'life moves on' front and center.",
+    "narration": "Dana works somewhere new now, and Tyler streams movies on his phone. Neither of them has paid a late fee in years.",
+    "image_prompt": "Cartoon frame in a cozy family living room: Dana looks smiling, waving with a coffee cup while Tyler looks smiling, holding something up with a phone, with the idea 'life moves on' front and center.",
     "setting": "home",
     "background": "a cozy suburban living room with a boxy television, a tape player, a worn plaid couch and a bowl of popcorn on the coffee table",
     "actors": [
@@ -2442,13 +2669,15 @@
       "name": "Dana",
       "pose": "wave",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Tyler",
       "pose": "hold",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -2460,10 +2689,11 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 88,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    },
    {
-    "narration": "So the fifty million dollar laugh became one of the most famous passes in business history. Hindsight makes it look obvious, but it was not.",
+    "narration": "So the fifty million dollar laugh became one of the most famous passes in business history. Hindsight makes it look obvious. But it was not.",
     "image_prompt": "Cartoon frame in a sleek Dallas boardroom: Antioco looks calm, shrugging while Reed looks smug, hands on hips, with the idea 'the famous pass' front and center.",
     "setting": "office",
     "background": "a sleek corporate boardroom high above Dallas with a long glossy table, leather chairs and floor-to-ceiling windows over the city skyline",
@@ -2472,13 +2702,15 @@
       "name": "Antioco",
       "pose": "shrug",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      },
      {
       "name": "Reed",
       "pose": "hips",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2490,11 +2722,12 @@
     "icon": "money",
     "sfx": "bass_thud",
     "scene_number": 89,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": "$50,000,000"
    },
    {
     "narration": "Now it is your turn. Which giant company today do you think is laughing at its future replacement? Tell us in the comments.",
-    "image_prompt": "Cartoon frame in a glowing city at night: Tyler looks mid-sentence, pointing while Dana looks puzzled, thinking hard, with the idea 'your turn' front and center.",
+    "image_prompt": "Cartoon frame in a glowing city at night: Tyler looks talking, pointing with a phone while Dana looks thinking hard, hand on chin, with the idea 'your turn' front and center.",
     "setting": "night_city",
     "background": "a glittering downtown skyline at night with glowing office towers and giant colorful screens lighting up the streets",
     "actors": [
@@ -2502,13 +2735,15 @@
       "name": "Tyler",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Dana",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2520,7 +2755,8 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 90,
-    "chapter": "The Last Store Standing"
+    "chapter": "The Last Store Standing",
+    "popup": ""
    }
   ]
  },
@@ -2582,7 +2818,7 @@
    "scenes": [
     {
      "narration": "McDonald's is secretly your burger's landlord.",
-     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks shocked, holding something up, with the idea 'secret landlord' front and center.",
+     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks shocked, holding something up with food, with the idea 'secret landlord' front and center.",
      "setting": "kitchen",
      "background": "a shiny fast food restaurant kitchen with steel grills, fry baskets, a heat lamp counter and red and yellow tiles",
      "actors": [
@@ -2590,7 +2826,8 @@
        "name": "Rosa",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2599,11 +2836,12 @@
      ],
      "card_text": "SECRET LANDLORD",
      "icon": "house",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "LANDLORD?!"
     },
     {
-     "narration": "Rosa just bought a McDonald's franchise, and she thinks her biggest bill will be beef.",
-     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks smiling, cheering, with the idea 'new owner' front and center.",
+     "narration": "Rosa just bought a McDonald's franchise. She is sure her biggest bill will be beef.",
+     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks smiling, arms up cheering with food, with the idea 'new owner' front and center.",
      "setting": "kitchen",
      "background": "a shiny fast food restaurant kitchen with steel grills, fry baskets, a heat lamp counter and red and yellow tiles",
      "actors": [
@@ -2611,7 +2849,8 @@
        "name": "Rosa",
        "pose": "cheer",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2620,11 +2859,12 @@
      ],
      "card_text": "NEW OWNER",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Then her friend Ben reads the contract and freezes. One of the biggest checks goes to rent.",
-     "image_prompt": "Cartoon frame in a cramped back office: Ben looks shocked, holding something up while Rosa looks worried, thinking hard, with the idea 'the rent check' front and center.",
+     "narration": "Her friend Ben reads the contract and freezes. One of her biggest checks goes to rent.",
+     "image_prompt": "Cartoon frame in a cramped back office: Ben looks shocked, holding something up with a paper while Rosa looks worried, hand on chin, with the idea 'the rent check' front and center.",
      "setting": "office",
      "background": "a small back office with a cluttered desk, a calculator, a filing cabinet and stacks of contract papers",
      "actors": [
@@ -2632,13 +2872,15 @@
        "name": "Ben",
        "pose": "hold",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       },
       {
        "name": "Rosa",
        "pose": "think",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2648,11 +2890,12 @@
      ],
      "card_text": "THE RENT CHECK",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "RENT"
     },
     {
-     "narration": "Back in the nineteen fifties, a finance man named Harry Sonneborn spotted a hidden money machine.",
-     "image_prompt": "Cartoon frame in a nineteen-fifties roadside: Harry looks puzzled, thinking hard, with the idea 'the nineteen fifties' front and center.",
+     "narration": "Why? Rewind to the nineteen fifties, when a finance man named Harry Sonneborn spotted a hidden money machine.",
+     "image_prompt": "Cartoon frame in a nineteen-fifties roadside: Harry looks thinking hard, hand on chin with a magnifying glass, with the idea 'the 1950s' front and center.",
      "setting": "city_street",
      "background": "a sunny nineteen-fifties American roadside with a vacant lot, a classic car, telephone poles and a burger stand",
      "actors": [
@@ -2660,20 +2903,22 @@
        "name": "Harry",
        "pose": "think",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "magnifier"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Harry"
      ],
-     "card_text": "THE NINETEEN FIFTIES",
+     "card_text": "THE 1950s",
      "icon": "lightbulb",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "1950s"
     },
     {
-     "narration": "McDonald's would buy or lease the land, then rent it to franchise owners at a markup.",
-     "image_prompt": "Cartoon frame in a nineteen-fifties roadside: Harry looks smug, pointing while Rosa looks shocked, standing, with the idea 'buy land rent it' front and center.",
+     "narration": "His plan? McDonald's would buy or lease the land, then rent it to franchise owners at a markup.",
+     "image_prompt": "Cartoon frame in a nineteen-fifties roadside: Harry looks smug, pointing with cash while Rosa looks shocked, standing, with the idea 'buy land, rent it' front and center.",
      "setting": "city_street",
      "background": "a sunny nineteen-fifties American roadside with a vacant lot, a classic car, telephone poles and a burger stand",
      "actors": [
@@ -2681,13 +2926,15 @@
        "name": "Harry",
        "pose": "point",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "money"
       },
       {
        "name": "Rosa",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2695,13 +2942,14 @@
       "Harry",
       "Rosa"
      ],
-     "card_text": "BUY LAND RENT IT",
+     "card_text": "BUY LAND, RENT IT",
      "icon": "house",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "MARKUP"
     },
     {
-     "narration": "Burgers can have a bad month, but rent is due every single month, no matter what.",
-     "image_prompt": "Cartoon frame in a cramped back office: Ben looks mid-sentence, pointing while Rosa looks worried, shrugging, with the idea 'rent never sleeps' front and center.",
+     "narration": "Burgers can have a bad month. But rent is due every single month, no matter what.",
+     "image_prompt": "Cartoon frame in a cramped back office: Ben looks talking, pointing with a paper while Rosa looks worried, shrugging, with the idea 'rent never sleeps' front and center.",
      "setting": "office",
      "background": "a small back office with a cluttered desk, a calculator, a filing cabinet and stacks of contract papers",
      "actors": [
@@ -2709,27 +2957,30 @@
        "name": "Ben",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Rosa",
        "pose": "shrug",
        "expression": "worried",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
-     "speaker": "narrator",
+     "speaker": "Ben",
      "characters": [
       "Ben",
       "Rosa"
      ],
      "card_text": "RENT NEVER SLEEPS",
      "icon": "clock",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Today about ninety five percent of McDonald's restaurants are run by franchise owners like Rosa.",
-     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks calm, waving while Ben looks mid-sentence, pointing, with the idea '95 percent franchised' front and center.",
+     "narration": "And it is huge. Today about ninety five percent of McDonald's restaurants are run by franchise owners like Rosa.",
+     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks calm, waving while Ben looks talking, pointing, with the idea '95% franchised' front and center.",
      "setting": "kitchen",
      "background": "a shiny fast food restaurant kitchen with steel grills, fry baskets, a heat lamp counter and red and yellow tiles",
      "actors": [
@@ -2737,13 +2988,15 @@
        "name": "Rosa",
        "pose": "wave",
        "expression": "neutral",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Ben",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2751,13 +3004,14 @@
       "Rosa",
       "Ben"
      ],
-     "card_text": "95 PERCENT FRANCHISED",
+     "card_text": "95% FRANCHISED",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "95%"
     },
     {
-     "narration": "They pay royalties on sales, plus rent that is partly based on a percent of sales.",
-     "image_prompt": "Cartoon frame in a cramped back office: Ben looks mid-sentence, holding something up while Rosa looks angry, hands on hips, with the idea 'rent plus royalties' front and center.",
+     "narration": "They pay royalties on sales, plus rent that is partly based on a percent of sales. Sell more, pay more.",
+     "image_prompt": "Cartoon frame in a cramped back office: Ben looks talking, holding something up with cash while Rosa looks angry, hands on hips with food, with the idea 'rent + royalties' front and center.",
      "setting": "office",
      "background": "a small back office with a cluttered desk, a calculator, a filing cabinet and stacks of contract papers",
      "actors": [
@@ -2765,13 +3019,15 @@
        "name": "Ben",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "money"
       },
       {
        "name": "Rosa",
        "pose": "hips",
        "expression": "angry",
-       "position": "right"
+       "position": "right",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2779,13 +3035,14 @@
       "Ben",
       "Rosa"
      ],
-     "card_text": "RENT PLUS ROYALTIES",
+     "card_text": "RENT + ROYALTIES",
      "icon": "coin",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": ""
     },
     {
-     "narration": "So Rosa flips the burgers, and the company quietly cashes in, because it turns out",
-     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks smug, shrugging while Ben looks smiling, standing, with the idea 'so that's why' front and center.",
+     "narration": "So Rosa flips the burgers, and the company cashes the rent check, because it turns out",
+     "image_prompt": "Cartoon frame in a fast food kitchen: Rosa looks smug, shrugging with food while Ben looks smiling, standing, with the idea 'so that's why' front and center.",
      "setting": "kitchen",
      "background": "a shiny fast food restaurant kitchen with steel grills, fry baskets, a heat lamp counter and red and yellow tiles",
      "actors": [
@@ -2793,13 +3050,15 @@
        "name": "Rosa",
        "pose": "shrug",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Ben",
        "pose": "idle",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2809,7 +3068,8 @@
      ],
      "card_text": "SO THAT'S WHY",
      "icon": "bank",
-     "sfx": "bass_thud"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -2870,7 +3130,7 @@
    "scenes": [
     {
      "narration": "Costco's hot dog price has never moved.",
-     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks shocked, holding something up, with the idea 'price never moves' front and center.",
+     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks shocked, holding something up with food, with the idea 'price never moves' front and center.",
      "setting": "store",
      "background": "a giant warehouse store food court with red tables, towering pallet shelves behind, and a bright menu board",
      "actors": [
@@ -2878,7 +3138,8 @@
        "name": "Mia",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2887,11 +3148,12 @@
      ],
      "card_text": "PRICE NEVER MOVES",
      "icon": "coin",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "$1.50"
     },
     {
-     "narration": "Since nineteen eighty five, the hot dog and soda combo has cost one dollar fifty.",
-     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks smiling, holding something up, with the idea 'one dollar fifty' front and center.",
+     "narration": "Since nineteen eighty five, the hot dog and soda combo has cost one dollar fifty. Decades later, same price.",
+     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks smiling, holding something up with food, with the idea 'one dollar fifty' front and center.",
      "setting": "store",
      "background": "a giant warehouse store food court with red tables, towering pallet shelves behind, and a bright menu board",
      "actors": [
@@ -2899,7 +3161,8 @@
        "name": "Mia",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2908,11 +3171,12 @@
      ],
      "card_text": "ONE DOLLAR FIFTY",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "SINCE 1985"
     },
     {
-     "narration": "Mia grabs one after shopping and wonders how a giant company survives selling food this cheap.",
-     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks puzzled, thinking hard, with the idea 'how is this possible' front and center.",
+     "narration": "Mia grabs one and wonders how a giant company survives selling a whole lunch this cheap.",
+     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks thinking hard, hand on chin with food, with the idea 'how is this possible' front and center.",
      "setting": "store",
      "background": "a giant warehouse store food court with red tables, towering pallet shelves behind, and a bright menu board",
      "actors": [
@@ -2920,7 +3184,8 @@
        "name": "Mia",
        "pose": "think",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -2929,11 +3194,12 @@
      ],
      "card_text": "HOW IS THIS POSSIBLE",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Years ago, Costco boss Craig Jelinek has said he told cofounder Jim Sinegal they were losing money.",
-     "image_prompt": "Cartoon frame in a plain corporate office: Craig looks worried, pointing while Jim looks calm, standing, with the idea 'we are losing money' front and center.",
+     "narration": "Costco boss Craig Jelinek has said that years ago, he told cofounder Jim Sinegal they were losing money on it.",
+     "image_prompt": "Cartoon frame in a plain corporate office: Craig looks worried, pointing with a paper while Jim looks calm, standing, with the idea 'we are losing money' front and center.",
      "setting": "office",
      "background": "a plain corporate office with a wooden desk, a window over a parking lot, and stacks of sales reports",
      "actors": [
@@ -2941,13 +3207,15 @@
        "name": "Craig",
        "pose": "point",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Jim",
        "pose": "idle",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2957,11 +3225,12 @@
      ],
      "card_text": "WE ARE LOSING MONEY",
      "icon": "chart_down",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "LOSING MONEY"
     },
     {
-     "narration": "Sinegal's answer, as Jelinek tells it, was a very colorful no. The price stays put.",
-     "image_prompt": "Cartoon frame in a plain corporate office: Jim looks angry, pointing while Craig looks shocked, shrugging, with the idea 'the price stays' front and center.",
+     "narration": "Sinegal's answer, as Jelinek tells it, was a very colorful no. The price stays put. Period.",
+     "image_prompt": "Cartoon frame in a plain corporate office: Jim looks angry, pointing while Craig looks shocked, shrugging with a paper, with the idea 'the price stays' front and center.",
      "setting": "office",
      "background": "a plain corporate office with a wooden desk, a window over a parking lot, and stacks of sales reports",
      "actors": [
@@ -2969,13 +3238,15 @@
        "name": "Jim",
        "pose": "point",
        "expression": "angry",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       },
       {
        "name": "Craig",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2985,11 +3256,12 @@
      ],
      "card_text": "THE PRICE STAYS",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "NO!"
     },
     {
      "narration": "So Costco got creative and started making its own hot dogs to help keep costs down.",
-     "image_prompt": "Cartoon frame in a spotless food factory: Craig looks smiling, holding something up while Jim looks smiling, cheering, with the idea 'make your own' front and center.",
+     "image_prompt": "Cartoon frame in a spotless food factory: Craig looks smiling, holding something up with food while Jim looks smiling, arms up cheering, with the idea 'make your own' front and center.",
      "setting": "factory",
      "background": "a spotless food factory with stainless steel conveyor belts, mixing tanks and bright overhead lights",
      "actors": [
@@ -2997,13 +3269,15 @@
        "name": "Craig",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Jim",
        "pose": "cheer",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3013,11 +3287,12 @@
      ],
      "card_text": "MAKE YOUR OWN",
      "icon": "factory",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "But here is the twist. Costco does not really need the hot dog to make money.",
-     "image_prompt": "Cartoon frame in a plain corporate office: Jim looks smug, hands on hips while Craig looks puzzled, thinking hard, with the idea 'the twist' front and center.",
+     "narration": "But here is the real twist. Costco does not actually need the hot dog to make money.",
+     "image_prompt": "Cartoon frame in a plain corporate office: Jim looks smug, hands on hips while Craig looks thinking hard, hand on chin, with the idea 'the twist' front and center.",
      "setting": "office",
      "background": "a plain corporate office with a wooden desk, a window over a parking lot, and stacks of sales reports",
      "actors": [
@@ -3025,13 +3300,15 @@
        "name": "Jim",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       },
       {
        "name": "Craig",
        "pose": "think",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3041,11 +3318,12 @@
      ],
      "card_text": "THE TWIST",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "TWIST"
     },
     {
-     "narration": "Membership fees bring in roughly two thirds of Costco's profit, so cheap food keeps members coming back.",
-     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks shocked, holding something up while Craig looks mid-sentence, pointing, with the idea 'membership money' front and center.",
+     "narration": "Membership fees bring in roughly two thirds of Costco's profit, so the cheap hot dog keeps members coming back.",
+     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks shocked, holding something up with food while Craig looks talking, pointing with cash, with the idea 'membership money' front and center.",
      "setting": "store",
      "background": "a giant warehouse store food court with red tables, towering pallet shelves behind, and a bright menu board",
      "actors": [
@@ -3053,13 +3331,15 @@
        "name": "Mia",
        "pose": "hold",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Craig",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "money"
       }
      ],
      "speaker": "narrator",
@@ -3069,11 +3349,12 @@
      ],
      "card_text": "MEMBERSHIP MONEY",
      "icon": "bank",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "2/3 OF PROFIT"
     },
     {
-     "narration": "Mia happily renews her membership card every single year, and that is exactly why",
-     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks smiling, cheering while Craig looks smug, waving, with the idea 'so that's why' front and center.",
+     "narration": "So Mia happily renews her membership card every year, and that is exactly why",
+     "image_prompt": "Cartoon frame in a warehouse store food court: Mia looks smiling, arms up cheering with a paper while Craig looks smug, waving, with the idea 'so that's why' front and center.",
      "setting": "store",
      "background": "a giant warehouse store food court with red tables, towering pallet shelves behind, and a bright menu board",
      "actors": [
@@ -3081,13 +3362,15 @@
        "name": "Mia",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Craig",
        "pose": "wave",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3097,7 +3380,8 @@
      ],
      "card_text": "SO THAT'S WHY",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3158,7 +3442,7 @@
    "scenes": [
     {
      "narration": "United once mortgaged its frequent flyer miles.",
-     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks worried, holding something up, with the idea 'mortgaged miles' front and center.",
+     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks worried, holding something up with a paper, with the idea 'mortgaged miles' front and center.",
      "setting": "night_city",
      "background": "a quiet airport at night with rows of parked jets on the tarmac under orange floodlights and a city skyline behind",
      "actors": [
@@ -3166,7 +3450,8 @@
        "name": "Pete",
        "pose": "hold",
        "expression": "worried",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -3175,11 +3460,12 @@
      ],
      "card_text": "MORTGAGED MILES",
      "icon": "bank",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "MORTGAGED?!"
     },
     {
-     "narration": "Jay swipes his airline credit card for groceries and earns miles, feeling like he is winning.",
-     "image_prompt": "Cartoon frame in a grocery store checkout: Jay looks smiling, cheering, with the idea 'free miles' front and center.",
+     "narration": "Jay swipes his airline credit card for groceries and earns miles. He feels like he is winning.",
+     "image_prompt": "Cartoon frame in a grocery store checkout: Jay looks smiling, arms up cheering with food, with the idea 'free miles' front and center.",
      "setting": "store",
      "background": "a busy grocery store checkout lane with a card reader, a conveyor belt and shelves of snacks",
      "actors": [
@@ -3187,7 +3473,8 @@
        "name": "Jay",
        "pose": "cheer",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -3196,11 +3483,12 @@
      ],
      "card_text": "FREE MILES",
      "icon": "coin",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": ""
     },
     {
-     "narration": "But Nora, who works at a bank, explains who is really getting paid here.",
-     "image_prompt": "Cartoon frame in a grocery store checkout: Nora looks mid-sentence, pointing while Jay looks puzzled, thinking hard, with the idea 'who gets paid' front and center.",
+     "narration": "But Nora, who works at a bank, leans in and explains who is really getting paid here.",
+     "image_prompt": "Cartoon frame in a grocery store checkout: Nora looks talking, pointing with a laptop while Jay looks thinking hard, hand on chin, with the idea 'who gets paid' front and center.",
      "setting": "store",
      "background": "a busy grocery store checkout lane with a card reader, a conveyor belt and shelves of snacks",
      "actors": [
@@ -3208,13 +3496,15 @@
        "name": "Nora",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "laptop"
       },
       {
        "name": "Jay",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3224,11 +3514,12 @@
      ],
      "card_text": "WHO GETS PAID",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "Banks buy miles from airlines by the billions, then hand them out to card swipers like Jay.",
-     "image_prompt": "Cartoon frame in a sleek bank office: Nora looks smug, holding something up while Pete looks smiling, cheering, with the idea 'banks buy miles' front and center.",
+     "image_prompt": "Cartoon frame in a sleek bank office: Nora looks smug, holding something up with cash while Pete looks smiling, arms up cheering, with the idea 'banks buy miles' front and center.",
      "setting": "office",
      "background": "a glass-walled bank office with a sleek desk, a big monitor full of charts and a potted plant",
      "actors": [
@@ -3236,13 +3527,15 @@
        "name": "Nora",
        "pose": "hold",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "money"
       },
       {
        "name": "Pete",
        "pose": "cheer",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3252,11 +3545,12 @@
      ],
      "card_text": "BANKS BUY MILES",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "BILLIONS"
     },
     {
-     "narration": "Delta reportedly earned over eight billion dollars from American Express in twenty twenty five alone.",
-     "image_prompt": "Cartoon frame in a sleek bank office: Pete looks smiling, cheering while Nora looks mid-sentence, pointing, with the idea 'eight billion' front and center.",
+     "narration": "And the numbers get wild. Delta reportedly earned over eight billion dollars from American Express in twenty twenty five alone.",
+     "image_prompt": "Cartoon frame in a sleek bank office: Pete looks smiling, arms up cheering with a trophy while Nora looks talking, pointing, with the idea 'delta x amex' front and center.",
      "setting": "office",
      "background": "a glass-walled bank office with a sleek desk, a big monitor full of charts and a potted plant",
      "actors": [
@@ -3264,13 +3558,15 @@
        "name": "Pete",
        "pose": "cheer",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "trophy"
       },
       {
        "name": "Nora",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3278,13 +3574,14 @@
       "Pete",
       "Nora"
      ],
-     "card_text": "EIGHT BILLION",
+     "card_text": "DELTA x AMEX",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "$8 BILLION"
     },
     {
-     "narration": "The airline decides how many miles a seat costs, so it controls its own currency.",
-     "image_prompt": "Cartoon frame in a sleek bank office: Pete looks smug, hands on hips while Jay looks shocked, shrugging, with the idea 'its own currency' front and center.",
+     "narration": "Even better, the airline decides how many miles a seat costs. It controls its very own currency.",
+     "image_prompt": "Cartoon frame in a sleek bank office: Pete looks smug, hands on hips with cash while Jay looks shocked, shrugging, with the idea 'its own currency' front and center.",
      "setting": "office",
      "background": "a glass-walled bank office with a sleek desk, a big monitor full of charts and a potted plant",
      "actors": [
@@ -3292,13 +3589,15 @@
        "name": "Pete",
        "pose": "hips",
        "expression": "smug",
-       "position": "center"
+       "position": "center",
+       "prop": "money"
       },
       {
        "name": "Jay",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3308,11 +3607,12 @@
      ],
      "card_text": "ITS OWN CURRENCY",
      "icon": "coin",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "In twenty twenty, with planes grounded, United valued its MileagePlus program at about twenty two billion dollars.",
-     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks worried, thinking hard while Nora looks mid-sentence, holding something up, with the idea '22 billion' front and center.",
+     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks worried, hand on chin while Nora looks talking, holding something up with a paper, with the idea 'grounded, 2020' front and center.",
      "setting": "night_city",
      "background": "a quiet airport at night with rows of parked jets on the tarmac under orange floodlights and a city skyline behind",
      "actors": [
@@ -3320,13 +3620,15 @@
        "name": "Pete",
        "pose": "think",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Nora",
        "pose": "hold",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -3334,13 +3636,14 @@
       "Pete",
       "Nora"
      ],
-     "card_text": "22 BILLION",
+     "card_text": "GROUNDED, 2020",
      "icon": "scale",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "$22 BILLION"
     },
     {
      "narration": "Then it borrowed billions using that program as collateral, like a house backing a mortgage.",
-     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks mid-sentence, pointing while Jay looks shocked, standing, with the idea 'miles as collateral' front and center.",
+     "image_prompt": "Cartoon frame in a quiet airport at night: Pete looks talking, pointing with a paper while Jay looks shocked, standing, with the idea 'miles as collateral' front and center.",
      "setting": "night_city",
      "background": "a quiet airport at night with rows of parked jets on the tarmac under orange floodlights and a city skyline behind",
      "actors": [
@@ -3348,13 +3651,15 @@
        "name": "Pete",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Jay",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3364,11 +3669,12 @@
      ],
      "card_text": "MILES AS COLLATERAL",
      "icon": "house",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "COLLATERAL"
     },
     {
-     "narration": "So every single grocery swipe pays the airline first, which is exactly why",
-     "image_prompt": "Cartoon frame in a grocery store checkout: Jay looks shocked, holding something up while Nora looks smug, hands on hips, with the idea 'so that's why' front and center.",
+     "narration": "So every single grocery swipe quietly feeds the airline's money machine, which is exactly why",
+     "image_prompt": "Cartoon frame in a grocery store checkout: Jay looks shocked, holding something up with food while Nora looks smug, hands on hips, with the idea 'so that's why' front and center.",
      "setting": "store",
      "background": "a busy grocery store checkout lane with a card reader, a conveyor belt and shelves of snacks",
      "actors": [
@@ -3376,13 +3682,15 @@
        "name": "Jay",
        "pose": "hold",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "food"
       },
       {
        "name": "Nora",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3392,7 +3700,8 @@
      ],
      "card_text": "SO THAT'S WHY",
      "icon": "money",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3461,7 +3770,8 @@
        "name": "Emma",
        "pose": "idle",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3470,11 +3780,12 @@
      ],
      "card_text": "NO OWNER",
      "icon": "question",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "NO OWNER?!"
     },
     {
-     "narration": "Emma stares at a Rolex in a shop window and asks who pockets all that money.",
-     "image_prompt": "Cartoon frame in an elegant watch boutique: Emma looks puzzled, pointing while Leo looks smug, standing, with the idea 'who gets rich' front and center.",
+     "narration": "Emma stares at a Rolex in a shop window and asks the obvious question. Who pockets all that money?",
+     "image_prompt": "Cartoon frame in an elegant watch boutique: Emma looks thinking hard, pointing while Leo looks smug, standing with a box, with the idea 'who gets rich' front and center.",
      "setting": "store",
      "background": "an elegant watch boutique with glass display cases, green velvet trays, gold trim and soft spotlights",
      "actors": [
@@ -3482,13 +3793,15 @@
        "name": "Emma",
        "pose": "point",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Leo",
        "pose": "idle",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3498,11 +3811,12 @@
      ],
      "card_text": "WHO GETS RICH",
      "icon": "money",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "The answer starts in London in nineteen oh five, when Hans Wilsdorf started a small watch business.",
-     "image_prompt": "Cartoon frame in an old London street: Hans looks smiling, holding something up, with the idea 'london nineteen oh five' front and center.",
+     "image_prompt": "Cartoon frame in an old London street: Hans looks smiling, holding something up with a briefcase, with the idea 'london, 1905' front and center.",
      "setting": "city_street",
      "background": "a foggy old London street with brick shops, gas lamps and cobblestones in the early nineteen hundreds",
      "actors": [
@@ -3510,20 +3824,22 @@
        "name": "Hans",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "briefcase"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Hans"
      ],
-     "card_text": "LONDON NINETEEN OH FIVE",
+     "card_text": "LONDON, 1905",
      "icon": "clock",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "1905"
     },
     {
      "narration": "He named his watches Rolex in nineteen oh eight, then later moved the company to Geneva, Switzerland.",
-     "image_prompt": "Cartoon frame in an old London street: Hans looks mid-sentence, pointing while Leo looks puzzled, thinking hard, with the idea 'the name rolex' front and center.",
+     "image_prompt": "Cartoon frame in an old London street: Hans looks talking, pointing with a paper while Leo looks thinking hard, hand on chin, with the idea 'the name rolex' front and center.",
      "setting": "city_street",
      "background": "a foggy old London street with brick shops, gas lamps and cobblestones in the early nineteen hundreds",
      "actors": [
@@ -3531,13 +3847,15 @@
        "name": "Hans",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Leo",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3547,10 +3865,11 @@
      ],
      "card_text": "THE NAME ROLEX",
      "icon": "globe",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Hans and his wife Florence had no children, and in nineteen forty four she died.",
+     "narration": "Then came heartbreak. Hans and his wife Florence had no children, and in nineteen forty four, she died.",
      "image_prompt": "Cartoon frame in a nineteen-forties Geneva study: Hans looks sad, standing, with the idea 'a quiet loss' front and center.",
      "setting": "home",
      "background": "a quiet nineteen-forties Geneva study with a fireplace, a writing desk, framed photos and tall windows over a lake",
@@ -3559,7 +3878,8 @@
        "name": "Hans",
        "pose": "idle",
        "expression": "sad",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3568,11 +3888,12 @@
      ],
      "card_text": "A QUIET LOSS",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "A year later, Hans created a foundation, and eventually it received his entire ownership of Rolex.",
-     "image_prompt": "Cartoon frame in a nineteen-forties Geneva study: Hans looks calm, holding something up, with the idea 'the foundation' front and center.",
+     "image_prompt": "Cartoon frame in a nineteen-forties Geneva study: Hans looks calm, holding something up with a paper, with the idea 'the foundation' front and center.",
      "setting": "home",
      "background": "a quiet nineteen-forties Geneva study with a fireplace, a writing desk, framed photos and tall windows over a lake",
      "actors": [
@@ -3580,7 +3901,8 @@
        "name": "Hans",
        "pose": "hold",
        "expression": "neutral",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -3589,11 +3911,12 @@
      ],
      "card_text": "THE FOUNDATION",
      "icon": "bank",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "100% GIVEN"
     },
     {
-     "narration": "That foundation still owns Rolex today, so there are no shareholders and no stock to buy.",
-     "image_prompt": "Cartoon frame in an elegant watch boutique: Leo looks mid-sentence, pointing while Emma looks shocked, shrugging, with the idea 'no stock to buy' front and center.",
+     "narration": "That foundation still owns Rolex today. So there are no shareholders, and no stock you can buy.",
+     "image_prompt": "Cartoon frame in an elegant watch boutique: Leo looks talking, pointing while Emma looks shocked, shrugging, with the idea 'no stock to buy' front and center.",
      "setting": "store",
      "background": "an elegant watch boutique with glass display cases, green velvet trays, gold trim and soft spotlights",
      "actors": [
@@ -3601,13 +3924,15 @@
        "name": "Leo",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       },
       {
        "name": "Emma",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3617,11 +3942,12 @@
      ],
      "card_text": "NO STOCK TO BUY",
      "icon": "chart_down",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "NO STOCK"
     },
     {
      "narration": "Analysts estimate Rolex sells over ten billion francs of watches a year, and the foundation supports charities.",
-     "image_prompt": "Cartoon frame in an elegant watch boutique: Leo looks mid-sentence, holding something up while Emma looks puzzled, thinking hard, with the idea 'billions for charity' front and center.",
+     "image_prompt": "Cartoon frame in an elegant watch boutique: Leo looks talking, holding something up with cash while Emma looks thinking hard, hand on chin, with the idea 'billions for charity' front and center.",
      "setting": "store",
      "background": "an elegant watch boutique with glass display cases, green velvet trays, gold trim and soft spotlights",
      "actors": [
@@ -3629,13 +3955,15 @@
        "name": "Leo",
        "pose": "hold",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "money"
       },
       {
        "name": "Emma",
        "pose": "think",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3645,11 +3973,12 @@
      ],
      "card_text": "BILLIONS FOR CHARITY",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "10B+ FRANCS"
     },
     {
      "narration": "So when Emma asks who gets rich from her watch, the strange answer is",
-     "image_prompt": "Cartoon frame in an elegant watch boutique: Emma looks puzzled, shrugging while Leo looks smug, hands on hips, with the idea 'so that's why' front and center.",
+     "image_prompt": "Cartoon frame in an elegant watch boutique: Emma looks thinking hard, shrugging while Leo looks smug, hands on hips, with the idea 'so that's why' front and center.",
      "setting": "store",
      "background": "an elegant watch boutique with glass display cases, green velvet trays, gold trim and soft spotlights",
      "actors": [
@@ -3657,13 +3986,15 @@
        "name": "Emma",
        "pose": "shrug",
        "expression": "thinking",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Leo",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3673,7 +4004,8 @@
      ],
      "card_text": "SO THAT'S WHY",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3734,7 +4066,7 @@
    "scenes": [
     {
      "narration": "Kodak invented the camera that crushed Kodak.",
-     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks shocked, holding something up, with the idea 'kodak vs kodak' front and center.",
+     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks shocked, holding something up with a box, with the idea 'kodak vs kodak' front and center.",
      "setting": "lab",
      "background": "a nineteen-seventies electronics lab with workbenches, tangled wires, oscilloscopes and a boxy television",
      "actors": [
@@ -3742,7 +4074,8 @@
        "name": "Steve",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3751,11 +4084,12 @@
      ],
      "card_text": "KODAK VS KODAK",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "KODAK vs KODAK"
     },
     {
      "narration": "In nineteen seventy five, young Kodak engineer Steve Sasson built a toaster sized camera with no film.",
-     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks smiling, holding something up, with the idea 'no film needed' front and center.",
+     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks smiling, holding something up with a box, with the idea 'no film needed' front and center.",
      "setting": "lab",
      "background": "a nineteen-seventies electronics lab with workbenches, tangled wires, oscilloscopes and a boxy television",
      "actors": [
@@ -3763,7 +4097,8 @@
        "name": "Steve",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3772,11 +4107,12 @@
      ],
      "card_text": "NO FILM NEEDED",
      "icon": "lightbulb",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "1975"
     },
     {
      "narration": "It weighed about eight pounds and needed twenty three seconds to save one tiny picture.",
-     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks puzzled, thinking hard, with the idea 'twenty three seconds' front and center.",
+     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks thinking hard, hand on chin, with the idea '23 seconds' front and center.",
      "setting": "lab",
      "background": "a nineteen-seventies electronics lab with workbenches, tangled wires, oscilloscopes and a boxy television",
      "actors": [
@@ -3784,20 +4120,22 @@
        "name": "Steve",
        "pose": "think",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Steve"
      ],
-     "card_text": "TWENTY THREE SECONDS",
+     "card_text": "23 SECONDS",
      "icon": "clock",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "23 SECONDS"
     },
     {
-     "narration": "The image was just one hundred by one hundred pixels, played back on a television screen.",
-     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks mid-sentence, pointing while Gail looks shocked, standing, with the idea 'tiny picture' front and center.",
+     "narration": "That picture? Just one hundred by one hundred pixels, played back on a television screen.",
+     "image_prompt": "Cartoon frame in a nineteen-seventies electronics lab: Steve looks talking, pointing while Gail looks shocked, standing, with the idea 'tiny picture' front and center.",
      "setting": "lab",
      "background": "a nineteen-seventies electronics lab with workbenches, tangled wires, oscilloscopes and a boxy television",
      "actors": [
@@ -3805,13 +4143,15 @@
        "name": "Steve",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Gail",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3821,11 +4161,12 @@
      ],
      "card_text": "TINY PICTURE",
      "icon": "chip",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": "100 x 100"
     },
     {
      "narration": "Sasson showed it to Kodak managers. He later recalled curiosity and skepticism, not excitement.",
-     "image_prompt": "Cartoon frame in a corporate meeting room: Steve looks mid-sentence, holding something up while Gail looks puzzled, thinking hard, with the idea 'meet the bosses' front and center.",
+     "image_prompt": "Cartoon frame in a corporate meeting room: Steve looks talking, holding something up with a box while Gail looks thinking hard, hand on chin, with the idea 'meet the bosses' front and center.",
      "setting": "office",
      "background": "a wood-paneled corporate meeting room with a long table, film canisters on display and yellow walls",
      "actors": [
@@ -3833,13 +4174,15 @@
        "name": "Steve",
        "pose": "hold",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "box"
       },
       {
        "name": "Gail",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3849,11 +4192,12 @@
      ],
      "card_text": "MEET THE BOSSES",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "The problem was simple. Kodak made huge profits selling film, and this camera needed none at all.",
-     "image_prompt": "Cartoon frame in a corporate meeting room: Gail looks worried, hands on hips while Steve looks worried, shrugging, with the idea 'film is profit' front and center.",
+     "narration": "Here is the problem. Kodak made huge profits selling film, and this camera needed none at all.",
+     "image_prompt": "Cartoon frame in a corporate meeting room: Gail looks worried, hands on hips with cash while Steve looks worried, shrugging, with the idea 'film is profit' front and center.",
      "setting": "office",
      "background": "a wood-paneled corporate meeting room with a long table, film canisters on display and yellow walls",
      "actors": [
@@ -3861,13 +4205,15 @@
        "name": "Gail",
        "pose": "hips",
        "expression": "worried",
-       "position": "right"
+       "position": "right",
+       "prop": "money"
       },
       {
        "name": "Steve",
        "pose": "shrug",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3877,11 +4223,12 @@
      ],
      "card_text": "FILM IS PROFIT",
      "icon": "money",
-     "sfx": "cash_register"
+     "sfx": "cash_register",
+     "popup": "NO FILM?!"
     },
     {
      "narration": "Kodak did sell digital cameras later, but phones turned everyone into photographers, and film sales collapsed.",
-     "image_prompt": "Cartoon frame in a modern city sidewalk: Lily looks smiling, holding something up while Gail looks shocked, standing, with the idea 'phones take over' front and center.",
+     "image_prompt": "Cartoon frame in a modern city sidewalk: Lily looks smiling, holding something up with a phone while Gail looks shocked, standing, with the idea 'phones take over' front and center.",
      "setting": "city_street",
      "background": "a busy modern city sidewalk with shop windows, street trees and people-free benches in afternoon sun",
      "actors": [
@@ -3889,13 +4236,15 @@
        "name": "Lily",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "phone"
       },
       {
        "name": "Gail",
        "pose": "idle",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3905,11 +4254,12 @@
      ],
      "card_text": "PHONES TAKE OVER",
      "icon": "phone",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "In January twenty twelve, Kodak filed for bankruptcy. It survived, smaller, but its film empire was gone.",
-     "image_prompt": "Cartoon frame in a corporate meeting room: Gail looks sad, standing while Steve looks sad, standing, with the idea 'bankrupt' front and center.",
+     "image_prompt": "Cartoon frame in a corporate meeting room: Gail looks sad, standing with a paper while Steve looks sad, standing, with the idea 'january 2012' front and center.",
      "setting": "office",
      "background": "a wood-paneled corporate meeting room with a long table, film canisters on display and yellow walls",
      "actors": [
@@ -3917,13 +4267,15 @@
        "name": "Gail",
        "pose": "idle",
        "expression": "sad",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       },
       {
        "name": "Steve",
        "pose": "idle",
        "expression": "sad",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3931,13 +4283,14 @@
       "Gail",
       "Steve"
      ],
-     "card_text": "BANKRUPT",
+     "card_text": "JANUARY 2012",
      "icon": "chart_down",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "BANKRUPT"
     },
     {
      "narration": "Today Lily snaps a thousand photos a year on her phone, never knowing that",
-     "image_prompt": "Cartoon frame in a modern city sidewalk: Lily looks smiling, cheering while Steve looks smug, waving, with the idea 'so that's why' front and center.",
+     "image_prompt": "Cartoon frame in a modern city sidewalk: Lily looks smiling, arms up cheering with a phone while Steve looks smug, waving, with the idea 'so that's why' front and center.",
      "setting": "city_street",
      "background": "a busy modern city sidewalk with shop windows, street trees and people-free benches in afternoon sun",
      "actors": [
@@ -3945,13 +4298,15 @@
        "name": "Lily",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "phone"
       },
       {
        "name": "Steve",
        "pose": "wave",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3961,7 +4316,8 @@
      ],
      "card_text": "SO THAT'S WHY",
      "icon": "phone",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   }

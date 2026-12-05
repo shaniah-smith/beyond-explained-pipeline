@@ -1,0 +1,3923 @@
+{
+ "topic": "The Real Reason Coca-Cola Killed Its Own Recipe",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "The Real Reason Coca-Cola Killed Its Own Recipe",
+  "alt_titles": [
+   "Why New Coke Was Coca-Cola's Biggest Disaster",
+   "How New Coke Actually Made Coca-Cola Stronger",
+   "New Coke Explained Like You're 5",
+   "The 79 Days That Almost Broke Coca-Cola"
+  ],
+  "description": "In 1985 Coca-Cola replaced the most famous recipe on Earth after nearly 200,000 taste tests said people would love it. Seventy-nine days and thousands of furious phone calls later, the company surrendered, and the blunder made Coke stronger than ever.",
+  "hashtags": [
+   "#explained",
+   "#storytime",
+   "#animation"
+  ],
+  "tags": [
+   "new coke",
+   "coca cola",
+   "new coke explained",
+   "cola wars",
+   "pepsi challenge",
+   "coca cola classic",
+   "marketing fail",
+   "biggest business mistakes",
+   "brand history",
+   "1985",
+   "roberto goizueta",
+   "don keough",
+   "taste test",
+   "stranger things new coke",
+   "business story",
+   "explained",
+   "animated explainer",
+   "pepsi vs coke",
+   "famous brands",
+   "storytime"
+  ],
+  "thumbnail_prompt": "A furious crowd of cartoon fans hurling red soda cans at a nervous executive holding a shiny new can on a stage, while a giant ringing phone looms behind him",
+  "thumbnail_text": "79 DAYS OF RAGE",
+  "thumbnail_icon": "warning",
+  "characters": [
+   {
+    "name": "Roberto",
+    "look": "Confident Cuban American chief executive with slicked dark hair, wire glasses and a navy pinstripe suit",
+    "skin": "tan",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#1A237E",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Don",
+    "look": "Warm, broad shouldered company president with white hair and a charcoal suit with a red tie",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "white",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#424242",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Gay",
+    "look": "Feisty Seattle retiree with grey hair, glasses, a plaid red shirt and a ball cap",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": true,
+    "outfit": "shirt",
+    "top": "#C62828",
+    "bottom": "#3E2723",
+    "hat": "cap"
+   },
+   {
+    "name": "Tina",
+    "look": "Cheerful small town diner owner with curly red hair, a mint green blouse and a white apron",
+    "skin": "medium",
+    "hair": "curly",
+    "hair_color": "red",
+    "beard": false,
+    "glasses": false,
+    "outfit": "apron",
+    "top": "#80CBC4",
+    "bottom": "#5D4037",
+    "hat": "none"
+   },
+   {
+    "name": "Pemberton",
+    "look": "Nineteenth century Atlanta pharmacist with a bushy brown beard, a waistcoat and rolled sleeves",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": true,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#6D4C41",
+    "bottom": "#2E2E2E",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "Seventy Nine Days of Fury",
+   "A Drink Like Your Favorite Teddy Bear",
+   "Project Kansas: The Secret Bet",
+   "The Taste Test That Lied",
+   "Who Won, Who Lost, and Why It Matters",
+   "New Coke's Last Surprise"
+  ],
+  "scenes": [
+   {
+    "narration": "In the summer of nineteen eighty five, one soda company was getting up to eight thousand furious phone calls a day. Its crime? It changed the taste of Coke.",
+    "image_prompt": "Cartoon frame of Don clutching a ringing phone as every phone in the room lights up, in a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins.",
+    "setting": "office",
+    "background": "a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "HOTLINE MELTDOWN",
+    "icon": "phone",
+    "sfx": "bass_thud",
+    "scene_number": 1,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": "8,000 CALLS/DAY"
+   },
+   {
+    "narration": "People hoarded cases of the old drink in their basements like the world was ending. In Seattle, one furious man even started a group to fight the company.",
+    "image_prompt": "Cartoon frame of Tina hugging a stack of soda cases while Gay points angrily down the street, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "left",
+      "prop": "box"
+     },
+     {
+      "name": "Gay",
+      "pose": "point",
+      "expression": "angry",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Gay"
+    ],
+    "card_text": "HOARD IT ALL",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 2,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": ""
+   },
+   {
+    "narration": "Complaint letters poured in by the tens of thousands, some calling the new taste an insult to their childhood. Inside the world's most famous drink company, executives were genuinely scared.",
+    "image_prompt": "Cartoon frame of Roberto and Don buried under mountains of letters, in a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins.",
+    "setting": "office",
+    "background": "a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "40,000 LETTERS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 3,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": ""
+   },
+   {
+    "narration": "Then, one hot July afternoon, a TV news anchor cut into a daytime soap opera with breaking news. The old Coke was coming back.",
+    "image_prompt": "Cartoon frame of Tina leaping off the sofa as the television flashes a news bulletin, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "BREAKING NEWS",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "scene_number": 4,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": "BREAKING NEWS"
+   },
+   {
+    "narration": "So how does the smartest marketing machine on Earth get hated by its own fans in under three months? The answer is hiding in one tiny unmarked cup at a shopping mall. And the ending? Nobody saw it coming.",
+    "image_prompt": "Cartoon frame of Roberto and Don staring at each other across the boardroom table, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "79 DAYS",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 5,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": ""
+   },
+   {
+    "narration": "To find it, we have to rewind about a hundred years, to a pharmacy in Atlanta. Because the real reason Coke killed its recipe starts with how much people loved it.",
+    "image_prompt": "Cartoon frame of Pemberton standing behind an old soda fountain counter, in an old eighteen eighties pharmacy with wooden shelves of glass bottles, a marble soda fountain counter and brass gas lamps.",
+    "setting": "store",
+    "background": "an old eighteen eighties pharmacy with wooden shelves of glass bottles, a marble soda fountain counter and brass gas lamps",
+    "actors": [
+     {
+      "name": "Pemberton",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pemberton"
+    ],
+    "card_text": "ATLANTA, 1886",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 6,
+    "chapter": "Seventy Nine Days of Fury",
+    "popup": "1886"
+   },
+   {
+    "narration": "In eighteen eighty six, a pharmacist named John Pemberton cooked up a sweet syrup in Atlanta. Mixed with fizzy water at a soda fountain, it became Coca-Cola.",
+    "image_prompt": "Cartoon frame of Pemberton proudly holding up a fizzing glass of dark syrup and soda, in an old eighteen eighties pharmacy with wooden shelves of glass bottles, a marble soda fountain counter and brass gas lamps.",
+    "setting": "store",
+    "background": "an old eighteen eighties pharmacy with wooden shelves of glass bottles, a marble soda fountain counter and brass gas lamps",
+    "actors": [
+     {
+      "name": "Pemberton",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pemberton"
+    ],
+    "card_text": "THE FIRST GLASS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 7,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "Over the next few decades, that fountain drink became one of the most famous brands on the planet. Soldiers drank it in World War Two, and families toasted with it.",
+    "image_prompt": "Cartoon frame of Tina and Don raising glass bottles on a festive street, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "food"
+     },
+     {
+      "name": "Don",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Don"
+    ],
+    "card_text": "AMERICA'S DRINK",
+    "icon": "globe",
+    "sfx": "none",
+    "scene_number": 8,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "After the war, by one count, Coke held about sixty percent of the cola market. Pepsi was the scrappy little brother nobody took very seriously.",
+    "image_prompt": "Cartoon frame of Don leaning back smugly beside a giant rising sales chart, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Roberto",
+      "pose": "point",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "60% OF ALL COLA",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 9,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": "60%"
+   },
+   {
+    "narration": "Here is the easy way to think about it. Coke was like your favorite teddy bear, the one you have had forever, even if it looks a little worn out.",
+    "image_prompt": "Cartoon frame of Tina hugging a battered old teddy bear on the sofa, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE TEDDY BEAR",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 10,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "Now imagine a new kid shows up with a shinier, softer bear. And one by one, your friends start saying they like his bear better.",
+    "image_prompt": "Cartoon frame of Tina frowning at a sparkling new teddy bear across the room, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE SHINY NEW BEAR",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 11,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "That new kid was Pepsi, and its shiny bear was the Pepsi Challenge, which began in nineteen seventy five. It was brilliantly simple, and brutally hard to argue with.",
+    "image_prompt": "Cartoon frame of Tina walking up to a mall table lined with paper cups, in a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights.",
+    "setting": "store",
+    "background": "a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE CHALLENGE, 1975",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "scene_number": 12,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "Shoppers at malls tasted two unmarked cups of cola and picked their favorite. Then the cups were revealed. And over and over again, the winner was Pepsi.",
+    "image_prompt": "Cartoon frame of Tina pointing at the cup she chose, stunned by the reveal, in a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights.",
+    "setting": "store",
+    "background": "a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "BLIND TASTE TEST",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "scene_number": 13,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": "PEPSI WINS"
+   },
+   {
+    "narration": "Pepsi filmed these reactions and put them on television across America. Imagine being a Coke fan, watching people just like you choose the other guy on camera.",
+    "image_prompt": "Cartoon frame of Tina and Don watching a taste test commercial on the boxy TV, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "think",
+      "expression": "angry",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Don"
+    ],
+    "card_text": "ON EVERY TV",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 14,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "But that wasn't even the worst part. Inside Coca-Cola's headquarters, the numbers were getting scary. By nineteen eighty three, by that same count, Coke's share had slid under twenty four percent.",
+    "image_prompt": "Cartoon frame of Don holding a chart with a line crashing downward, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "UNDER 24%",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "scene_number": 15,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": "UNDER 24%"
+   },
+   {
+    "narration": "Pepsi was gaining fast in grocery stores, where families made their weekly choices. Coke still had restaurants and vending machines, but the gap was shrinking every year.",
+    "image_prompt": "Cartoon frame of Don pointing at a soda aisle where blue cans crowd out red ones, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "THE GAP SHRINKS",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 16,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "So Coke did something painful for its pride. It ran its own secret blind taste tests, hoping to prove Pepsi wrong.",
+    "image_prompt": "Cartoon frame of Don carrying a tray of unmarked cups into the lab, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "SECRET TESTS",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 17,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "The results came back, and the executives went pale. In their own tests, run by their own people, drinkers preferred the sweeter taste of Pepsi.",
+    "image_prompt": "Cartoon frame of Don and Roberto staring in horror at a clipboard of results, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Roberto",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "PEPSI WINS AGAIN",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "scene_number": 18,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": "PEPSI. AGAIN."
+   },
+   {
+    "narration": "In nineteen eighty one, a chemical engineer named Roberto Goizueta took over as the new boss. He wanted to shake up a company he felt had grown too comfortable.",
+    "image_prompt": "Cartoon frame of Roberto pointing firmly at the head of the boardroom table, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "NEW BOSS, 1981",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "scene_number": 19,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "His right hand man was the company president, a warm, plainspoken executive named Don Keough. Together, they were about to ask a question almost no one at Coke had dared to ask. And the answer would set off a firestorm.",
+    "image_prompt": "Cartoon frame of Don greeting Roberto as both lean over the boardroom table, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "THE BIG QUESTION",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 20,
+    "chapter": "A Drink Like Your Favorite Teddy Bear",
+    "popup": ""
+   },
+   {
+    "narration": "The question was terrifying. What if the problem was not the ads, or the bottles, but the taste of Coke itself?",
+    "image_prompt": "Cartoon frame of Roberto rubbing his chin while Don looks stunned, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "WHAT IF?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 21,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "WHAT IF?"
+   },
+   {
+    "narration": "So the company launched a top secret mission, code named Project Kansas. The goal? Build a brand new Coke that could beat Pepsi in a blind sip.",
+    "image_prompt": "Cartoon frame of Roberto pointing at a locked lab door marked top secret, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "TOP SECRET",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 22,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "PROJECT KANSAS"
+   },
+   {
+    "narration": "Think of it like a chef secretly tweaking grandma's famous cookie recipe. A little more sugar here, a little less bite there, until the testers start smiling.",
+    "image_prompt": "Cartoon frame of Don pouring syrup into a beaker like a careful chef, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "TWEAK THE RECIPE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 23,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "The new formula came out smoother and sweeter than the original. In other words, it tasted a lot more like Pepsi.",
+    "image_prompt": "Cartoon frame of Tina sipping from a paper cup while Don points at it eagerly, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "food"
+     },
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Don"
+    ],
+    "card_text": "SWEETER, SMOOTHER",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 24,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Then came the tests. From nineteen eighty one to nineteen eighty four, Coke tested its new flavor on more than one hundred ninety thousand people. That is a whole city of tasters.",
+    "image_prompt": "Cartoon frame of Don holding a towering stack of survey sheets, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "190,000 TASTERS",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "scene_number": 25,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "190,000 TASTERS"
+   },
+   {
+    "narration": "And the new recipe won. It beat the old Coke, roughly fifty five percent to forty five. It even beat Pepsi. It felt like finding a cheat code.",
+    "image_prompt": "Cartoon frame of Roberto and Don cheering in front of a winning bar chart, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "trophy"
+     },
+     {
+      "name": "Don",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "55% TO 45%",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 26,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "55% vs 45%"
+   },
+   {
+    "narration": "To the executives, the math looked crystal clear. If more people preferred the new taste, switching should win back the customers Pepsi had stolen.",
+    "image_prompt": "Cartoon frame of Roberto pointing at numbers on a boardroom easel, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "THE MATH",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 27,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "But one huge decision was still left. Should they sell the new Coke alongside the old one, or replace the original completely?",
+    "image_prompt": "Cartoon frame of Don and Roberto pacing on opposite sides of the table, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "ADD OR REPLACE?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 28,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Selling both meant Coke would be fighting itself on the shelf. So they made the boldest call in company history. They would retire the ninety nine year old recipe.",
+    "image_prompt": "Cartoon frame of Roberto standing tall with hands on hips, decision made, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "RETIRE THE RECIPE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 29,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "RETIRED"
+   },
+   {
+    "narration": "On April twenty third, nineteen eighty five, the company held a giant press conference in New York. Reporters packed the room, and the cameras started rolling.",
+    "image_prompt": "Cartoon frame of Roberto waving from the podium as Don stands beside him, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "APRIL 23, 1985",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 30,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Goizueta told the room the new taste was better than ever. The drink he unveiled would soon be known everywhere as New Coke.",
+    "image_prompt": "Cartoon frame of Roberto at the podium proudly presenting a shiny new can, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "MEET NEW COKE",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 31,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "NEW COKE"
+   },
+   {
+    "narration": "Reporters were confused and a little suspicious. Why would anyone change the most famous recipe on Earth if it was not broken?",
+    "image_prompt": "Cartoon frame of Don shrugging awkwardly as reporters fire questions, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Roberto",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "IF IT AIN'T BROKE",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 32,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Over at Pepsi, the reaction was pure joy. Pepsi ran a full page newspaper ad saying the other guy just blinked, and gave its employees a day off to celebrate.",
+    "image_prompt": "Cartoon frame of Tina gaping at a giant newspaper headline at the newsstand, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE OTHER GUY BLINKED",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 33,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": "THEY BLINKED"
+   },
+   {
+    "narration": "Within weeks, the new formula was rolling out of bottling plants across the country. The old Coke was disappearing from store shelves forever, or so everyone thought.",
+    "image_prompt": "Cartoon frame of Don watching new cans race down a conveyor belt, in a busy bottling plant with conveyor belts carrying glass bottles past shiny steel tanks and stacked wooden crates.",
+    "setting": "factory",
+    "background": "a busy bottling plant with conveyor belts carrying glass bottles past shiny steel tanks and stacked wooden crates",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "OUT WITH THE OLD",
+    "icon": "factory",
+    "sfx": "none",
+    "scene_number": 34,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Coke had built a better tasting drink, tested it on nearly two hundred thousand people, and launched it like a rocket. What could possibly go wrong? Well. Almost everything.",
+    "image_prompt": "Cartoon frame of Roberto and Don relaxing confidently in the boardroom, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "WHAT COULD GO WRONG?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 35,
+    "chapter": "Project Kansas: The Secret Bet",
+    "popup": ""
+   },
+   {
+    "narration": "Here's where it gets crazy. Almost immediately, the phones started ringing. Before the change, the hotline got about four hundred calls a day. By June, it was getting about fifteen hundred.",
+    "image_prompt": "Cartoon frame of Don juggling three ringing phones at once, in a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins.",
+    "setting": "office",
+    "background": "a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "1,500 CALLS A DAY",
+    "icon": "phone",
+    "sfx": "bass_thud",
+    "scene_number": 36,
+    "chapter": "The Taste Test That Lied",
+    "popup": "1,500 A DAY"
+   },
+   {
+    "narration": "Some reports say the worst days hit eight thousand calls. Callers were not complaining politely, they were heartbroken, and many were furious.",
+    "image_prompt": "Cartoon frame of Don and Roberto wincing as angry voices pour out of the phones, in a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins.",
+    "setting": "office",
+    "background": "a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "8,000 ANGRY CALLS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 37,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "Picture Tina, a made up diner owner standing in for millions of real fans. She drove from store to store, buying every last case of the original she could find.",
+    "image_prompt": "Cartoon frame of Tina hauling an overloaded cart of red soda cases, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "LAST CASES LEFT",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 38,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "I do not care what some taste test says. My basement is a cola bunker now, and I want my Coke back!",
+    "image_prompt": "Cartoon frame of Tina glaring with hands on hips behind the diner counter, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "Tina",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "WE WANT OLD COKE",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 39,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "In Seattle, a retiree named Gay Mullins formed a group called Old Cola Drinkers of America. Its mission was to make Coke bring back the original.",
+    "image_prompt": "Cartoon frame of Gay pointing defiantly while leading a small protest, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Gay",
+      "pose": "point",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gay"
+    ],
+    "card_text": "OLD COLA DRINKERS",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "scene_number": 40,
+    "chapter": "The Taste Test That Lied",
+    "popup": "OLD COLA DRINKERS"
+   },
+   {
+    "narration": "Mullins even went to court, arguing that putting a new drink in the classic cans misled customers. The judge dismissed the case, but the publicity was enormous.",
+    "image_prompt": "Cartoon frame of Gay making his case at the witness stand, in a wood paneled courtroom with a raised judge's bench, a witness stand and tall shuttered windows.",
+    "setting": "courtroom",
+    "background": "a wood paneled courtroom with a raised judge's bench, a witness stand and tall shuttered windows",
+    "actors": [
+     {
+      "name": "Gay",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gay"
+    ],
+    "card_text": "CASE DISMISSED",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 41,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "And then came the most delicious twist of all. In a news report, Mullins took a blind taste test of old Coke versus New Coke. And he could not tell them apart.",
+    "image_prompt": "Cartoon frame of Gay holding two identical paper cups with a baffled face, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Gay",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gay"
+    ],
+    "card_text": "WHICH IS WHICH?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 42,
+    "chapter": "The Taste Test That Lied",
+    "popup": "CAN'T TELL!"
+   },
+   {
+    "narration": "Think about that for a second. The man leading the war against New Coke could not pick it out with his eyes closed.",
+    "image_prompt": "Cartoon frame of Gay shrugging helplessly between two cups, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Gay",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gay"
+    ],
+    "card_text": "EYES CLOSED",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 43,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "So this fight was never really about the taste at all. It was about something that no taste test could ever measure.",
+    "image_prompt": "Cartoon frame of Tina leaning on the counter, deep in thought, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "NOT ABOUT TASTE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 44,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "Remember the teddy bear? Nobody loves an old teddy bear because it is the softest bear in the store, they love it because it is theirs.",
+    "image_prompt": "Cartoon frame of Tina hugging her worn out teddy bear tightly, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "IT'S MINE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 45,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "Coke's tests asked people which sip tasted better. They never asked how people would feel if their old favorite was taken away forever.",
+    "image_prompt": "Cartoon frame of Roberto and Don looking at a survey with one missing question, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "THE WRONG QUESTION",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 46,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "There was a sneakier problem too, the one hiding in that tiny cup. Experts later argued that in one small sip the sweeter drink usually wins, but a whole can can feel far too sweet.",
+    "image_prompt": "Cartoon frame of Don pointing between a tiny sample cup and a full can, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "SIP VS CAN",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "scene_number": 47,
+    "chapter": "The Taste Test That Lied",
+    "popup": "SIP vs CAN"
+   },
+   {
+    "narration": "Inside headquarters, the mood went from proud to panicked. The anger had turned into a national news story, and it was growing every single day.",
+    "image_prompt": "Cartoon frame of Roberto and Don surrounded by stacks of angry newspapers, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "PANIC MODE",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 48,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "Comedians joked about it, and newspapers covered it like a scandal. Coke, a symbol of America itself, had somehow become the villain.",
+    "image_prompt": "Cartoon frame of Tina waving a newspaper with a giant red headline, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "COKE THE VILLAIN",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 49,
+    "chapter": "The Taste Test That Lied",
+    "popup": ""
+   },
+   {
+    "narration": "On July eleventh, nineteen eighty five, just seventy nine days after the launch, the company gave in. The original would return under a new name, Coca-Cola Classic. And what happened next, nobody expected.",
+    "image_prompt": "Cartoon frame of Don announcing the comeback at the podium while Roberto stands quietly, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Roberto",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "JULY 11, 1985",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "scene_number": 50,
+    "chapter": "The Taste Test That Lied",
+    "popup": "79 DAYS"
+   },
+   {
+    "narration": "The news was so big that ABC anchor Peter Jennings interrupted the soap opera General Hospital to report it. That is how much America cared about a soft drink.",
+    "image_prompt": "Cartoon frame of Tina jumping for joy in front of the television, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "IT'S BACK",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "scene_number": 51,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": "IT'S BACK!"
+   },
+   {
+    "narration": "In the two days after the announcement, the hotline took more than thirty one thousand calls. This time, many of them were people saying thank you.",
+    "image_prompt": "Cartoon frame of Don smiling with a phone to his ear, in a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins.",
+    "setting": "office",
+    "background": "a crowded nineteen eighties call center with rows of desks, beige corded telephones, blinking switchboard lights and overflowing mail bins",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "31,600 CALLS",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 52,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": "31,600 CALLS"
+   },
+   {
+    "narration": "Don Keough faced reporters and admitted the company had underestimated its fans. He said all that research could not measure the deep emotional attachment people felt to the original.",
+    "image_prompt": "Cartoon frame of Don speaking humbly at the podium, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "WE GOT IT WRONG",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 53,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Some people suspected the whole thing was a genius trick to grab free publicity. Keough had a famous answer, saying the company was not that dumb, and not that smart.",
+    "image_prompt": "Cartoon frame of Don grinning at reporters as Roberto chuckles, in a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods.",
+    "setting": "office",
+    "background": "a packed press conference hall with a raised stage, a wooden podium, rows of folding chairs and camera tripods",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Roberto",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "NOT THAT DUMB",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 54,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "So who actually won? In the short run, Pepsi got to dance on its biggest rival's mistake, and it enjoyed every second.",
+    "image_prompt": "Cartoon frame of Tina shrugging beside a glum Don on the sidewalk, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Don"
+    ],
+    "card_text": "WHO WON?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 55,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "But here is the twist nobody expected. Within months, Coca-Cola Classic was outselling New Coke, and it was back on top, ahead of Pepsi.",
+    "image_prompt": "Cartoon frame of Don and Roberto celebrating in a soda aisle full of red cans, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Roberto",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Roberto"
+    ],
+    "card_text": "BACK ON TOP",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 56,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": "BACK ON TOP"
+   },
+   {
+    "narration": "The fury had reminded millions of Americans just how much they loved the original. Losing it for seventy nine days made people want it more than ever.",
+    "image_prompt": "Cartoon frame of Tina pouring a frosty glass of the original, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "LOVED MORE THAN EVER",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 57,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "It is a bit like losing your phone for a weekend. You never appreciate it more than the moment you finally get it back.",
+    "image_prompt": "Cartoon frame of Tina hugging a phone with relief, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "MISSED IT",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 58,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "To be fair, not everyone agrees on why sales jumped. Some historians note that Coke also launched Cherry Coke that year, which may deserve some credit.",
+    "image_prompt": "Cartoon frame of Don studying a shelf with a new cherry flavored can, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "CHERRY COKE, 1985",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 59,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "And what happened to New Coke itself? It hung around on shelves for years, but sales kept shrinking as fans stuck with Classic.",
+    "image_prompt": "Cartoon frame of Tina walking past a dusty shelf of unwanted cans, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "NEW COKE FADES",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 60,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "In nineteen ninety, the company renamed it Coke Two, hoping for a fresh start. It did not work, and the drink was finally dropped in two thousand two.",
+    "image_prompt": "Cartoon frame of Don sadly holding a can with a new label, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "COKE II, 1990",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "scene_number": 61,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Now here's the part most people miss. So who actually lost? The biggest loser was an idea, that numbers alone can always tell you exactly what people really want.",
+    "image_prompt": "Cartoon frame of Roberto and Don staring at a pile of useless spreadsheets, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Don",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "WHO LOST?",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 62,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Coke had nearly two hundred thousand taste tests saying yes. But it never tested the one thing that mattered most, how people would feel about losing something they loved.",
+    "image_prompt": "Cartoon frame of Roberto alone in the lab with rows of empty cups, in a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window.",
+    "setting": "lab",
+    "background": "a white taste testing lab with long counters, rows of unmarked paper cups, clipboards and a one way mirror window",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "THE MISSING TEST",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 63,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Business schools still teach New Coke as a classic warning. Change a beloved product, and you might be changing something people see as part of who they are.",
+    "image_prompt": "Cartoon frame of Don pointing at a chalkboard as if teaching a class, in a bright university lecture hall with tiered wooden desks, tall windows and a huge green chalkboard.",
+    "setting": "classroom",
+    "background": "a bright university lecture hall with tiered wooden desks, tall windows and a huge green chalkboard",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "LESSON ONE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 64,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "For Gay Mullins and the old cola rebels, it felt like total victory. Ordinary customers, armed with phones, letters and stubbornness, had beaten a giant corporation.",
+    "image_prompt": "Cartoon frame of Gay and Tina cheering together on the street, in a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars.",
+    "setting": "city_street",
+    "background": "a sunny American downtown street with brick storefronts, a corner newsstand and parked nineteen eighties cars",
+    "actors": [
+     {
+      "name": "Gay",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "trophy"
+     },
+     {
+      "name": "Tina",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gay",
+     "Tina"
+    ],
+    "card_text": "WE WON",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "scene_number": 65,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": "WE WON!"
+   },
+   {
+    "narration": "And that is the part that matters for regular people. A company might own the recipe, but its customers own the feelings attached to it.",
+    "image_prompt": "Cartoon frame of Tina pointing confidently from behind the counter, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "YOU OWN THE FEELING",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 66,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Companies learned to be careful about touching beloved products. Many now try new flavors as limited editions, instead of replacing the classic outright.",
+    "image_prompt": "Cartoon frame of Don holding a quirky limited edition can beside the classic, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don"
+    ],
+    "card_text": "LIMITED EDITION",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 67,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "You see it every time a snack brand releases a weird new flavor for a few months. The original stays right there on the shelf, just in case.",
+    "image_prompt": "Cartoon frame of Tina comparing a strange new snack flavor with the original, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE ORIGINAL STAYS",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 68,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "And here's the wildest part. Goizueta, the man who approved New Coke, did not lose his job. He led Coca-Cola until his death in nineteen ninety seven, and the company's value grew enormously under him.",
+    "image_prompt": "Cartoon frame of Roberto standing confidently by a soaring chart, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto"
+    ],
+    "card_text": "STILL THE BOSS",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 69,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "In a strange way, the biggest blunder in marketing history proved how valuable the original really was. The recipe Coke tried to kill became more famous than ever.",
+    "image_prompt": "Cartoon frame of Roberto and Don smiling in the boardroom, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "MORE FAMOUS THAN EVER",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 70,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "Today, the secret formula is famously kept in a vault at the World of Coca-Cola in Atlanta. Some things are worth more because they never change. But New Coke? It had one last trick up its sleeve.",
+    "image_prompt": "Cartoon frame of Don pointing at a huge vault door while Tina admires it, in a dramatic museum vault room with a giant round steel door, glowing spotlights and red velvet ropes.",
+    "setting": "office",
+    "background": "a dramatic museum vault room with a giant round steel door, glowing spotlights and red velvet ropes",
+    "actors": [
+     {
+      "name": "Don",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Tina",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Don",
+     "Tina"
+    ],
+    "card_text": "THE VAULT",
+    "icon": "bank",
+    "sfx": "none",
+    "scene_number": 71,
+    "chapter": "Who Won, Who Lost, and Why It Matters",
+    "popup": ""
+   },
+   {
+    "narration": "And then, decades later, New Coke rose from the dead. In twenty nineteen, Coca-Cola briefly brought it back for Stranger Things, a show set in the summer of nineteen eighty five.",
+    "image_prompt": "Cartoon frame of Tina staring at a retro can on the TV screen, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "IT'S BACK, 2019",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "scene_number": 72,
+    "chapter": "New Coke's Last Surprise",
+    "popup": "2019"
+   },
+   {
+    "narration": "The company made fewer than five hundred thousand cans, and fans hunted them down like treasure. The drink that once sparked thousands of angry calls had become a collector's item.",
+    "image_prompt": "Cartoon frame of Tina triumphantly holding up a rare retro can, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "UNDER 500,000 CANS",
+    "icon": "coin",
+    "sfx": "none",
+    "scene_number": 73,
+    "chapter": "New Coke's Last Surprise",
+    "popup": "UNDER 500K CANS"
+   },
+   {
+    "narration": "So what is the real lesson here? It is not that change is always bad, because companies change their products all the time.",
+    "image_prompt": "Cartoon frame of Tina wiping the counter, lost in thought, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "THE REAL LESSON",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 74,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "The lesson is that a taste test measures your tongue, but not your memories. And memories are a lot harder to replace than a recipe.",
+    "image_prompt": "Cartoon frame of Tina pointing to her heart behind the counter, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "TONGUE VS MEMORY",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 75,
+    "chapter": "New Coke's Last Surprise",
+    "popup": "TONGUE vs MEMORY"
+   },
+   {
+    "narration": "Think about your own favorites, like the cereal you ate as a kid or your road trip snack. If someone changed it tomorrow, you would notice instantly.",
+    "image_prompt": "Cartoon frame of Tina holding a cereal box on the sofa, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "YOUR FAVORITE",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 76,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "And even if the new version was technically better, you might still be upset. That is not silly, that is just how people work.",
+    "image_prompt": "Cartoon frame of Tina shrugging with a smile, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "JUST HUMAN",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 77,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Coca-Cola learned that lesson in the most public way possible, with the whole country watching. It reportedly cost millions of dollars and handed Pepsi one of its happiest days.",
+    "image_prompt": "Cartoon frame of Roberto and Don slumped over the boardroom table, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Don",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "AN EXPENSIVE LESSON",
+    "icon": "money",
+    "sfx": "cash_register",
+    "scene_number": 78,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "But it also gave Coke something that money usually cannot buy. It got loud, undeniable proof that people truly loved the original.",
+    "image_prompt": "Cartoon frame of Roberto and Don grinning at a wall of thank you letters, in a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline.",
+    "setting": "office",
+    "background": "a sleek nineteen eighties corporate boardroom with a long polished wood table, red leather chairs and tall windows over the Atlanta skyline",
+    "actors": [
+     {
+      "name": "Roberto",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Don",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Roberto",
+     "Don"
+    ],
+    "card_text": "PRICELESS PROOF",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 79,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "So the next time a company announces a new and improved version of something you love, remember New Coke. Sometimes the customers know better than the data.",
+    "image_prompt": "Cartoon frame of Tina pointing skeptically at a new and improved label, in a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights.",
+    "setting": "store",
+    "background": "a bright supermarket soda aisle with tall shelves stacked with red cans and glass bottles under fluorescent lights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "NEW AND IMPROVED?",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 80,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "And now it is your turn. Has a company ever changed something you loved, a snack, a drink, an app, and made you furious?",
+    "image_prompt": "Cartoon frame of Tina leaning over the counter toward the viewer, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "YOUR TURN",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 81,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Tell us in the comments what it was, and whether they ever changed it back. Would you have joined the old cola rebels?",
+    "image_prompt": "Cartoon frame of Tina waving while Gay cheers at the diner counter, in a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor.",
+    "setting": "kitchen",
+    "background": "a retro small town diner with a chrome counter, red vinyl stools, a soda fountain tap and a black and white checkered floor",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Gay",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina",
+     "Gay"
+    ],
+    "card_text": "TELL US BELOW",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 82,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Somewhere out there, there is probably still a basement holding a dusty case of old Coke. Its owner is just waiting in case history repeats itself.",
+    "image_prompt": "Cartoon frame of Tina standing proudly beside a dusty stack of soda cases, in a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet.",
+    "setting": "home",
+    "background": "a cozy nineteen eighties living room with wood paneled walls, a boxy television set, a plaid sofa and orange shag carpet",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "JUST IN CASE",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 83,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Seventy nine days shook the entire soft drink world. And it all started with one tiny sip, from one unmarked cup, at a folding table in a shopping mall.",
+    "image_prompt": "Cartoon frame of Tina smiling with a tiny paper cup at the mall table, in a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights.",
+    "setting": "store",
+    "background": "a bright nineteen eighties shopping mall concourse with a folding table covered in small paper cups, potted palms and skylights",
+    "actors": [
+     {
+      "name": "Tina",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Tina"
+    ],
+    "card_text": "ONE TINY SIP",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 84,
+    "chapter": "New Coke's Last Surprise",
+    "popup": ""
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Why Wombats Poop Perfect Cubes",
+   "description": "Wombats are the only animals known to make cube shaped poop, and the secret is hiding inside their intestines.",
+   "tags": [
+    "wombat",
+    "wombat cube poop",
+    "animal facts",
+    "weird animals",
+    "australia animals",
+    "why do wombats poop cubes",
+    "ig nobel prize",
+    "nature explained"
+   ],
+   "characters": [
+    {
+     "name": "Ava",
+     "look": "Sunburnt Australian park ranger with a blonde ponytail in a khaki uniform and wide brim ranger hat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#8D7B4A",
+     "bottom": "#4E4A2F",
+     "hat": "cap"
+    },
+    {
+     "name": "Ben",
+     "look": "Curious young scientist with curly black hair, round glasses and a white lab coat over a teal shirt",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#00695C",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "This animal poops perfect cubes.",
+     "image_prompt": "Cartoon frame of Ava gaping at neat brown cubes stacked on a mossy rock, in a sunlit Australian eucalyptus forest with mossy boulders, fallen logs and dry grass.",
+     "setting": "forest",
+     "background": "a sunlit Australian eucalyptus forest with mossy boulders, fallen logs and dry grass",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "CUBE POOP?!",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "CUBE POOP?!"
+    },
+    {
+     "narration": "Ava, a park ranger in Australia, kept finding neat little brown cubes stacked on rocks.",
+     "image_prompt": "Cartoon frame of Ava crouching to inspect tiny cubes on a boulder, in a sunlit Australian eucalyptus forest with mossy boulders, fallen logs and dry grass.",
+     "setting": "forest",
+     "background": "a sunlit Australian eucalyptus forest with mossy boulders, fallen logs and dry grass",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "CUBES ON ROCKS",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "She brought one to Ben, a scientist, and asked who on Earth was leaving dice in the bush.",
+     "image_prompt": "Cartoon frame of Ava holding out a sample jar to a puzzled Ben, in a bright university biology lab with microscopes, measuring tools and specimen jars on white benches.",
+     "setting": "lab",
+     "background": "a bright university biology lab with microscopes, measuring tools and specimen jars on white benches",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Ben",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava",
+      "Ben"
+     ],
+     "card_text": "WHO MADE THIS?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Ben laughed. The culprit was the wombat, a chunky burrowing marsupial with stubby legs.",
+     "image_prompt": "Cartoon frame of Ben pointing at a wombat photo as Ava gasps, in a bright university biology lab with microscopes, measuring tools and specimen jars on white benches.",
+     "setting": "lab",
+     "background": "a bright university biology lab with microscopes, measuring tools and specimen jars on white benches",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ava",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben",
+      "Ava"
+     ],
+     "card_text": "THE WOMBAT",
+     "icon": "person",
+     "sfx": "bass_thud",
+     "popup": "WOMBAT!"
+    },
+    {
+     "narration": "But here's the mystery. For years, nobody knew how a round tube could make something with flat sides and corners.",
+     "image_prompt": "Cartoon frame of Ben shrugging beside a diagram of a round tube, in a bright university biology lab with microscopes, measuring tools and specimen jars on white benches.",
+     "setting": "lab",
+     "background": "a bright university biology lab with microscopes, measuring tools and specimen jars on white benches",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "ROUND TUBE, SQUARE POOP",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Then researchers studied wombat intestines and found the walls are not equally stretchy all the way around.",
+     "image_prompt": "Cartoon frame of Ben pointing at a stretchy tube model while Ava leans in, in a bright university biology lab with microscopes, measuring tools and specimen jars on white benches.",
+     "setting": "lab",
+     "background": "a bright university biology lab with microscopes, measuring tools and specimen jars on white benches",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "magnifier"
+      },
+      {
+       "name": "Ava",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben",
+      "Ava"
+     ],
+     "card_text": "STRETCHY WALLS",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Stiffer bands and stretchier bands squeeze the drying poop, shaping flat sides and sharp corners right inside the gut.",
+     "image_prompt": "Cartoon frame of Ben squeezing a clay tube into a cube as Ava stares, in a bright university biology lab with microscopes, measuring tools and specimen jars on white benches.",
+     "setting": "lab",
+     "background": "a bright university biology lab with microscopes, measuring tools and specimen jars on white benches",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Ava",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben",
+      "Ava"
+     ],
+     "card_text": "STIFF PLUS STRETCHY",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "SQUEEZED SQUARE"
+    },
+    {
+     "narration": "And cubes are handy, because they do not roll off the rocks wombats use to leave messages.",
+     "image_prompt": "Cartoon frame of Ava and Ben spotting a cube perched on a rocky ledge near a burrow, in a rolling grassy Australian hillside at golden hour with a burrow entrance under a rocky ledge.",
+     "setting": "outdoors_grass",
+     "background": "a rolling grassy Australian hillside at golden hour with a burrow entrance under a rocky ledge",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ben",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava",
+      "Ben"
+     ],
+     "card_text": "THEY DON'T ROLL",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That research won an Ig Nobel Prize, and now Ava greets every tourist with the same strange fact.",
+     "image_prompt": "Cartoon frame of Ava waving tourists over to the rocky ledge, in a rolling grassy Australian hillside at golden hour with a burrow entrance under a rocky ledge.",
+     "setting": "outdoors_grass",
+     "background": "a rolling grassy Australian hillside at golden hour with a burrow entrance under a rocky ledge",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "wave",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ben",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "trophy"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava",
+      "Ben"
+     ],
+     "card_text": "IG NOBEL, 2019",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "IG NOBEL 2019"
+    }
+   ]
+  },
+  {
+   "title": "Why Ketchup Was Once Sold as Medicine",
+   "description": "In the eighteen thirties Americans bought tomato ketchup pills as a miracle cure, until people found out what was really inside.",
+   "tags": [
+    "ketchup",
+    "ketchup history",
+    "food history",
+    "weird history",
+    "tomato pills",
+    "quack medicine",
+    "food facts",
+    "condiments"
+   ],
+   "characters": [
+    {
+     "name": "Bennett",
+     "look": "Showy eighteen thirties doctor with slicked brown hair, side whiskers and a black frock suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": true,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#212121",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Martha",
+     "look": "Practical farm wife with a brown bun, a blue calico blouse and a white apron",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "apron",
+     "top": "#3F51B5",
+     "bottom": "#795548",
+     "hat": "none"
+    },
+    {
+     "name": "Silas",
+     "look": "Fast talking traveling peddler with spiky red hair, a striped green vest and a flat cap",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#2E7D32",
+     "bottom": "#5D4037",
+     "hat": "flatcap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Ketchup was once sold as medicine.",
+     "image_prompt": "Cartoon frame of Silas holding up a bottle of ketchup like a magic potion, in an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter.",
+     "setting": "store",
+     "background": "an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter",
+     "actors": [
+      {
+       "name": "Silas",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Silas"
+     ],
+     "card_text": "MIRACLE KETCHUP",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "KETCHUP = CURE?"
+    },
+    {
+     "narration": "In eighteen thirty four, a doctor named John Cook Bennett claimed tomatoes could cure terrible stomach troubles.",
+     "image_prompt": "Cartoon frame of Bennett lecturing a crowd from the boardwalk, in a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards.",
+     "setting": "city_street",
+     "background": "a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards",
+     "actors": [
+      {
+       "name": "Bennett",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bennett"
+     ],
+     "card_text": "DR. BENNETT, 1834",
+     "icon": "person",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "He even printed recipes for tomato ketchup, and newspapers all over America eagerly repeated his claims.",
+     "image_prompt": "Cartoon frame of Bennett waving a newspaper as Martha reads over his shoulder, in a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards.",
+     "setting": "city_street",
+     "background": "a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards",
+     "actors": [
+      {
+       "name": "Bennett",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Martha",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bennett",
+      "Martha"
+     ],
+     "card_text": "READ ALL ABOUT IT",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Then it got wilder. A businessman named Archibald Miles started selling tomato pills, promising they could fix almost anything.",
+     "image_prompt": "Cartoon frame of Silas pointing at shelves of tomato pill boxes, in an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter.",
+     "setting": "store",
+     "background": "an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter",
+     "actors": [
+      {
+       "name": "Silas",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Silas"
+     ],
+     "card_text": "TOMATO PILLS",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "TOMATO PILLS"
+    },
+    {
+     "narration": "Martha, a shopper we imagine, bought a box from a peddler who swore it cured everything.",
+     "image_prompt": "Cartoon frame of Silas handing a pill box to a hopeful Martha, in an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter.",
+     "setting": "store",
+     "background": "an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter",
+     "actors": [
+      {
+       "name": "Silas",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Martha",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "right",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Silas",
+      "Martha"
+     ],
+     "card_text": "CURES ALL!",
+     "icon": "coin",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "Rival pill makers piled in, and the tomato pill war filled newspaper ads for years.",
+     "image_prompt": "Cartoon frame of Silas and Bennett shouting rival claims across the street, in a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards.",
+     "setting": "city_street",
+     "background": "a muddy eighteen thirties town street with horse posts, wooden storefronts and painted advertising boards",
+     "actors": [
+      {
+       "name": "Silas",
+       "pose": "point",
+       "expression": "angry",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Bennett",
+       "pose": "point",
+       "expression": "angry",
+       "position": "right",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Silas",
+      "Bennett"
+     ],
+     "card_text": "PILL WARS",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "PILL WARS"
+    },
+    {
+     "narration": "But when people tested the pills, many reportedly contained no tomato at all. Just strong laxatives.",
+     "image_prompt": "Cartoon frame of Martha staring in horror at a crumbled pill at her table, in a cozy eighteen thirties farmhouse kitchen with a stone fireplace, a wooden table and copper pots.",
+     "setting": "home",
+     "background": "a cozy eighteen thirties farmhouse kitchen with a stone fireplace, a wooden table and copper pots",
+     "actors": [
+      {
+       "name": "Martha",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Martha"
+     ],
+     "card_text": "NO TOMATO INSIDE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "NO TOMATO!"
+    },
+    {
+     "narration": "By around eighteen fifty, the craze collapsed, and tomato pills were mocked as quack medicine.",
+     "image_prompt": "Cartoon frame of Martha confronting a sheepish Silas at the counter, in an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter.",
+     "setting": "store",
+     "background": "an eighteen thirties general store with wooden barrels, shelves of glass medicine bottles and a long oak counter",
+     "actors": [
+      {
+       "name": "Martha",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Silas",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Martha",
+      "Silas"
+     ],
+     "card_text": "QUACK!",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "The pills vanished, but the ketchup stayed. So next time you squeeze some, remember that once upon a time,",
+     "image_prompt": "Cartoon frame of Martha happily pouring ketchup at her kitchen table, in a cozy eighteen thirties farmhouse kitchen with a stone fireplace, a wooden table and copper pots.",
+     "setting": "home",
+     "background": "a cozy eighteen thirties farmhouse kitchen with a stone fireplace, a wooden table and copper pots",
+     "actors": [
+      {
+       "name": "Martha",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Martha"
+     ],
+     "card_text": "KETCHUP STAYED",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Golf Balls Have Dimples",
+   "description": "The first golf balls were smooth, and the moment players started beating them up, they flew way farther.",
+   "tags": [
+    "golf",
+    "golf ball dimples",
+    "why golf balls have dimples",
+    "sports science",
+    "golf history",
+    "aerodynamics",
+    "sports facts",
+    "explained"
+   ],
+   "characters": [
+    {
+     "name": "Hamish",
+     "look": "Weathered old time Scottish golfer with a grey beard, a tweed vest and a flat cap",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": true,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#6D4C41",
+     "bottom": "#4E342E",
+     "hat": "flatcap"
+    },
+    {
+     "name": "Jess",
+     "look": "Upbeat sports engineer with a black bun, safety glasses and an orange hoodie",
+     "skin": "dark",
+     "hair": "bun",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "hoodie",
+     "top": "#EF6C00",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Golf balls used to be perfectly smooth.",
+     "image_prompt": "Cartoon frame of Hamish holding up a perfectly smooth golf ball, in a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon.",
+     "setting": "outdoors_grass",
+     "background": "a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon",
+     "actors": [
+      {
+       "name": "Hamish",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Hamish"
+     ],
+     "card_text": "SMOOTH BALLS",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "SMOOTH?!"
+    },
+    {
+     "narration": "Back in the eighteen hundreds, golfers in Scotland played with smooth balls made of hardened tree sap.",
+     "image_prompt": "Cartoon frame of Hamish teeing up a smooth ball on the windy links, in a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon.",
+     "setting": "outdoors_grass",
+     "background": "a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon",
+     "actors": [
+      {
+       "name": "Hamish",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Hamish"
+     ],
+     "card_text": "SCOTLAND, 1848",
+     "icon": "clock",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Hamish, a golfer we imagine, noticed something weird. His old, beat up balls flew farther.",
+     "image_prompt": "Cartoon frame of Hamish squinting at a scuffed ball in his palm, in a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon.",
+     "setting": "outdoors_grass",
+     "background": "a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon",
+     "actors": [
+      {
+       "name": "Hamish",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Hamish"
+     ],
+     "card_text": "BEAT UP = FARTHER",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So players started hammering nicks into new balls on purpose, and soon makers sold them already textured.",
+     "image_prompt": "Cartoon frame of Hamish tapping a ball with a small hammer, in a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon.",
+     "setting": "outdoors_grass",
+     "background": "a windswept Scottish golf links with rolling green dunes, tall grass and a grey sea on the horizon",
+     "actors": [
+      {
+       "name": "Hamish",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Hamish"
+     ],
+     "card_text": "HAMMER TIME",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "By the early nineteen hundreds, dimpled balls were patented, and smooth balls basically vanished from golf.",
+     "image_prompt": "Cartoon frame of Hamish cheering as Jess points down a modern fairway, in a sunny modern golf course with a smooth fairway, sand bunkers and a red flag on the green.",
+     "setting": "outdoors_grass",
+     "background": "a sunny modern golf course with a smooth fairway, sand bunkers and a red flag on the green",
+     "actors": [
+      {
+       "name": "Hamish",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left",
+       "prop": "trophy"
+      },
+      {
+       "name": "Jess",
+       "pose": "point",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Hamish",
+      "Jess"
+     ],
+     "card_text": "PATENTED, 1905",
+     "icon": "chart_up",
+     "sfx": "paper_flip",
+     "popup": "1905"
+    },
+    {
+     "narration": "Jess, an engineer, explains why. A smooth ball leaves a huge, messy pocket of air behind it.",
+     "image_prompt": "Cartoon frame of Jess pointing at swirling smoke behind a smooth ball as Hamish watches, in a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras.",
+     "setting": "lab",
+     "background": "a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras",
+     "actors": [
+      {
+       "name": "Jess",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Hamish",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jess",
+      "Hamish"
+     ],
+     "card_text": "THE AIR POCKET",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That pocket drags the ball backward like a parachute, so it drops out of the sky early.",
+     "image_prompt": "Cartoon frame of Jess holding a tiny parachute toy beside the wind tunnel as Hamish gasps, in a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras.",
+     "setting": "lab",
+     "background": "a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras",
+     "actors": [
+      {
+       "name": "Jess",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Hamish",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jess",
+      "Hamish"
+     ],
+     "card_text": "LIKE A PARACHUTE",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "DRAG!"
+    },
+    {
+     "narration": "Dimples make the air hug the ball longer, shrinking that pocket and helping backspin lift it.",
+     "image_prompt": "Cartoon frame of Jess pointing at smooth airflow around a dimpled ball while Hamish cheers, in a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras.",
+     "setting": "lab",
+     "background": "a modern sports engineering lab with a small wind tunnel, smoke streams and high speed cameras",
+     "actors": [
+      {
+       "name": "Jess",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Hamish",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jess",
+      "Hamish"
+     ],
+     "card_text": "AIR HUGS THE BALL",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Today most balls carry three hundred to five hundred dimples, which sounds crazy, since",
+     "image_prompt": "Cartoon frame of Jess holding a modern dimpled ball up to the sun, in a sunny modern golf course with a smooth fairway, sand bunkers and a red flag on the green.",
+     "setting": "outdoors_grass",
+     "background": "a sunny modern golf course with a smooth fairway, sand bunkers and a red flag on the green",
+     "actors": [
+      {
+       "name": "Jess",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jess"
+     ],
+     "card_text": "300 TO 500 DIMPLES",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "300-500 DIMPLES"
+    }
+   ]
+  },
+  {
+   "title": "The Pringles Inventor Was Buried in a Can",
+   "description": "The chemist who designed the Pringles can loved it so much that part of him is buried inside one.",
+   "tags": [
+    "pringles",
+    "pringles can",
+    "fred baur",
+    "brand history",
+    "weird facts",
+    "food history",
+    "inventors",
+    "snacks"
+   ],
+   "characters": [
+    {
+     "name": "Fred",
+     "look": "Proud mid century food chemist with short brown hair, thick glasses and a white lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#FAFAFA",
+     "bottom": "#455A64",
+     "hat": "none"
+    },
+    {
+     "name": "Larry",
+     "look": "Easygoing grown son with short grey hair and a red flannel shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": true,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#B71C1C",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "He was buried in a Pringles can.",
+     "image_prompt": "Cartoon frame of Larry gently holding a chip tube in the cemetery, in a peaceful suburban cemetery lawn with neat headstones, tall oak trees and soft afternoon light.",
+     "setting": "outdoors_grass",
+     "background": "a peaceful suburban cemetery lawn with neat headstones, tall oak trees and soft afternoon light",
+     "actors": [
+      {
+       "name": "Larry",
+       "pose": "hold",
+       "expression": "sad",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Larry"
+     ],
+     "card_text": "BURIED IN A CAN",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "BURIED IN A CAN"
+    },
+    {
+     "narration": "Fred Baur was a chemist at Procter and Gamble with a problem. Chips crushed in bags.",
+     "image_prompt": "Cartoon frame of Fred frowning at a bag of broken chips while Larry peers in, in a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes.",
+     "setting": "lab",
+     "background": "a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes",
+     "actors": [
+      {
+       "name": "Fred",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "left",
+       "prop": "food"
+      },
+      {
+       "name": "Larry",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Fred",
+      "Larry"
+     ],
+     "card_text": "CRUSHED CHIPS",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In nineteen sixty six, he reportedly worked out how to stack curved chips neatly inside a tube.",
+     "image_prompt": "Cartoon frame of Fred pointing at a neat stack of curved chips, in a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes.",
+     "setting": "lab",
+     "background": "a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes",
+     "actors": [
+      {
+       "name": "Fred",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Fred"
+     ],
+     "card_text": "THE TUBE, 1966",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "1966"
+    },
+    {
+     "narration": "The saddle shaped chips nest together, so they stay unbroken, and that tall can became iconic.",
+     "image_prompt": "Cartoon frame of Fred cheering beside a gleaming tall chip can as Larry points at it, in a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes.",
+     "setting": "lab",
+     "background": "a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes",
+     "actors": [
+      {
+       "name": "Fred",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Larry",
+       "pose": "point",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Fred",
+      "Larry"
+     ],
+     "card_text": "STACKED PERFECTLY",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Fred was so proud of his can that he made his family an unusual request.",
+     "image_prompt": "Cartoon frame of Fred pointing at the can as Larry looks baffled, in a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes.",
+     "setting": "lab",
+     "background": "a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes",
+     "actors": [
+      {
+       "name": "Fred",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Larry",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Fred",
+      "Larry"
+     ],
+     "card_text": "ONE LAST WISH",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "His son Larry thought it was a joke, until he realized his father was completely serious.",
+     "image_prompt": "Cartoon frame of Larry laughing while Fred stands firm with hands on hips, in a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes.",
+     "setting": "lab",
+     "background": "a nineteen sixties food research lab with steel counters, stacks of potato chips and cardboard tube prototypes",
+     "actors": [
+      {
+       "name": "Larry",
+       "pose": "think",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Fred",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Larry",
+      "Fred"
+     ],
+     "card_text": "NOT A JOKE",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "When Fred died in two thousand eight at eighty nine, his kids stopped at a Walgreens.",
+     "image_prompt": "Cartoon frame of Larry standing quietly in a snack aisle, in a brightly lit pharmacy store snack aisle with rows of chip tubes and candy racks.",
+     "setting": "store",
+     "background": "a brightly lit pharmacy store snack aisle with rows of chip tubes and candy racks",
+     "actors": [
+      {
+       "name": "Larry",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Larry"
+     ],
+     "card_text": "CINCINNATI, 2008",
+     "icon": "clock",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "They argued over flavors, until Larry insisted, look, we need to use the original.",
+     "image_prompt": "Cartoon frame of Larry pointing firmly at the original flavor can, in a brightly lit pharmacy store snack aisle with rows of chip tubes and candy racks.",
+     "setting": "store",
+     "background": "a brightly lit pharmacy store snack aisle with rows of chip tubes and candy racks",
+     "actors": [
+      {
+       "name": "Larry",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "Larry",
+     "characters": [
+      "Larry"
+     ],
+     "card_text": "THE ORIGINAL",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "THE ORIGINAL"
+    },
+    {
+     "narration": "Part of his ashes went into that can, buried beside an urn, so yes, it is true:",
+     "image_prompt": "Cartoon frame of Larry smiling softly at a grave under an oak tree, in a peaceful suburban cemetery lawn with neat headstones, tall oak trees and soft afternoon light.",
+     "setting": "outdoors_grass",
+     "background": "a peaceful suburban cemetery lawn with neat headstones, tall oak trees and soft afternoon light",
+     "actors": [
+      {
+       "name": "Larry",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Larry"
+     ],
+     "card_text": "REST IN CRISPS",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "TRUE STORY"
+    }
+   ]
+  },
+  {
+   "title": "Why Singapore Banned Chewing Gum",
+   "description": "In Singapore you cannot just buy a pack of gum, and it all started with sticky subway doors.",
+   "tags": [
+    "singapore",
+    "chewing gum ban",
+    "strange laws",
+    "travel facts",
+    "why singapore banned gum",
+    "weird laws",
+    "mrt",
+    "travel"
+   ],
+   "characters": [
+    {
+     "name": "Sam",
+     "look": "Excited backpacking tourist with spiky blonde hair, a yellow hoodie and a backpack",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#FBC02D",
+     "bottom": "#1565C0",
+     "hat": "cap"
+    },
+    {
+     "name": "Wei",
+     "look": "Friendly subway technician with short black hair, glasses and a navy uniform with a hardhat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "uniform",
+     "top": "#0D47A1",
+     "bottom": "#263238",
+     "hat": "hardhat"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "You cannot buy gum in Singapore.",
+     "image_prompt": "Cartoon frame of Sam staring at an empty spot on the shop shelf, in a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge.",
+     "setting": "store",
+     "background": "a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "NO GUM SOLD",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "GUM: BANNED"
+    },
+    {
+     "narration": "Sam, a tourist we imagine, landed in Singapore and asked a shop for some gum.",
+     "image_prompt": "Cartoon frame of Sam pointing hopefully at the shop counter, in a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge.",
+     "setting": "store",
+     "background": "a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "ONE PACK, PLEASE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "The shop had none, so his friend Wei, a subway technician, explained the strange backstory.",
+     "image_prompt": "Cartoon frame of Wei explaining on a leafy street as Sam listens, in a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind.",
+     "setting": "city_street",
+     "background": "a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "wrench"
+      },
+      {
+       "name": "Sam",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei",
+      "Sam"
+     ],
+     "card_text": "THE BACKSTORY",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In the late nineteen eighties, Singapore opened its shiny new subway, called the MRT.",
+     "image_prompt": "Cartoon frame of Wei proudly showing Sam the gleaming platform, in a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train.",
+     "setting": "city_street",
+     "background": "a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei",
+      "Sam"
+     ],
+     "card_text": "MRT OPENS, 1987",
+     "icon": "clock",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Then vandals started sticking chewed gum on the train door sensors, so the doors could not close.",
+     "image_prompt": "Cartoon frame of Wei pointing at a door sensor as Sam recoils, in a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train.",
+     "setting": "city_street",
+     "background": "a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "point",
+       "expression": "angry",
+       "position": "left",
+       "prop": "wrench"
+      },
+      {
+       "name": "Sam",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei",
+      "Sam"
+     ],
+     "card_text": "GUM ON SENSORS",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "GUM ON DOORS"
+    },
+    {
+     "narration": "Trains got stuck, service was disrupted, and gum was also gunking up keyholes and elevator buttons.",
+     "image_prompt": "Cartoon frame of Wei shrugging beside a train with jammed doors, in a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train.",
+     "setting": "city_street",
+     "background": "a spotless modern Singapore subway platform with glass screen doors, shiny tiles and a sleek train",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei"
+     ],
+     "card_text": "STUCK TRAINS",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So in nineteen ninety two, the government banned importing and selling chewing gum almost entirely.",
+     "image_prompt": "Cartoon frame of Wei holding a crossed out gum pack as Sam gasps, in a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind.",
+     "setting": "city_street",
+     "background": "a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Sam",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei",
+      "Sam"
+     ],
+     "card_text": "BANNED, 1992",
+     "icon": "scale",
+     "sfx": "bass_thud",
+     "popup": "BANNED 1992"
+    },
+    {
+     "narration": "In two thousand four, it eased up a little, allowing certain health gums through pharmacies.",
+     "image_prompt": "Cartoon frame of Wei pointing to a pharmacy shelf as Sam considers, in a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge.",
+     "setting": "store",
+     "background": "a tiny bright Singapore convenience store with neat shelves of snacks, drinks and a glowing fridge",
+     "actors": [
+      {
+       "name": "Wei",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Sam",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Wei",
+      "Sam"
+     ],
+     "card_text": "PHARMACY ONLY, 2004",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Sam settled for mints, because thanks to those sticky train doors, more than thirty years later,",
+     "image_prompt": "Cartoon frame of Sam holding a tin of mints as Wei laughs on the street, in a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind.",
+     "setting": "city_street",
+     "background": "a clean Singapore street with lush trees, colorful shophouses and gleaming skyscrapers behind",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "food"
+      },
+      {
+       "name": "Wei",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Wei"
+     ],
+     "card_text": "34 YEARS LATER",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  }
+ ]
+}

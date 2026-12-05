@@ -117,8 +117,8 @@
   ],
   "scenes": [
    {
-    "narration": "On a Monday morning in February two thousand three, a guard opened one of the safest vaults on Earth. Loose diamonds and jewels were scattered across the floor.",
-    "image_prompt": "Guard holding something up with a shocked look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: On a Monday morning in February two thousand three, a guard opened one of the safest vaults on Earth.",
+    "narration": "Diamonds are scattered across the floor of one of the safest vaults on Earth, and not a single alarm went off. It is a Monday morning in February two thousand three, and a guard has just opened the door.",
+    "image_prompt": "Guard holding up a coffee cup with a shocked look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Diamonds are scattered across the floor of one of the safest vaults on Earth, and not a single alarm went off.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -126,7 +126,8 @@
       "name": "Guard",
       "pose": "hold",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -137,11 +138,12 @@
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 1,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": "ROBBED!"
    },
    {
-    "narration": "More than one hundred steel boxes had been ripped wide open. There was no tunnel, no broken wall, and the alarm had never made a single sound.",
-    "image_prompt": "Guard thinking hard with a worried look and Detective pointing with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: More than one hundred steel boxes had been ripped wide open.",
+    "narration": "More than one hundred steel boxes have been ripped wide open. No tunnel. No broken wall. And the alarm? Silent the entire time.",
+    "image_prompt": "Guard thinking hard with a worried look and Detective pointing with a shocked look holding a magnifying glass in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: More than one hundred steel boxes have been ripped wide open.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -149,13 +151,15 @@
       "name": "Guard",
       "pose": "think",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Detective",
       "pose": "point",
-      "expression": "talk",
-      "position": "right"
+      "expression": "shocked",
+      "position": "right",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -167,11 +171,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 2,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": ""
    },
    {
-    "narration": "The loot was later estimated at over one hundred million dollars in diamonds, gold and jewelry. Most of it has never been found, not even today.",
-    "image_prompt": "Detective hands on hips with a shocked look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: The loot was later estimated at over one hundred million dollars in diamonds, gold and jewelry.",
+    "narration": "The loot was later estimated at over one hundred million dollars in diamonds, gold and jewelry. Most of it has never been found. Not then. Not today.",
+    "image_prompt": "Detective hands on hips with a shocked look holding a sheet of paper in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: The loot was later estimated at over one hundred million dollars in diamonds, gold and jewelry.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -179,22 +184,24 @@
       "name": "Detective",
       "pose": "hips",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "OVER ONE HUNDRED MILLION",
+    "card_text": "LOOT: $100M+",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 3,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": "$100,000,000+"
    },
    {
-    "narration": "Reporters called it the heist of the century, and the real mystery was simple. How do you rob a vault protected by ten layers of security?",
-    "image_prompt": "Detective thinking hard with a thinking look and Guard shrugging with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Reporters called it the heist of the century, and the real mystery was simple.",
+    "narration": "Reporters called it the heist of the century. So how do you rob a vault protected by ten layers of security without making a single sound?",
+    "image_prompt": "Detective thinking hard with a thinking look holding a magnifying glass and Guard shrugging with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Reporters called it the heist of the century.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -202,13 +209,15 @@
       "name": "Detective",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "magnifier"
      },
      {
       "name": "Guard",
       "pose": "shrug",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -220,11 +229,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 4,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": ""
    },
    {
-    "narration": "And how did the thieves pull off the perfect crime, then get caught within days because of a half eaten sandwich? To understand that, we need to rewind.",
-    "image_prompt": "Detective shrugging with a thinking look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: And how did the thieves pull off the perfect crime, then get caught within days because of a half eaten sandwich? To understand that, we need to rewind.",
+    "narration": "And how do you pull off the perfect crime, then get caught within days because of a half eaten sandwich? Stick around, because years later the thief himself told a story that flips everything upside down. To understand it, we need to rewind.",
+    "image_prompt": "Detective shrugging with a thinking look holding a sandwich in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: And how do you pull off the perfect crime, then get caught within days because of a half eaten sandwich? Stick around, because years later the thief himself told a story that flips everything upside down.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -232,22 +242,24 @@
       "name": "Detective",
       "pose": "shrug",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "A SANDWICH",
+    "card_text": "REWIND",
     "icon": "clock",
-    "sfx": "paper_flip",
+    "sfx": "bass_thud",
     "scene_number": 5,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": "A SANDWICH?!"
    },
    {
-    "narration": "Meet Leonardo Notarbartolo, an Italian man with a friendly smile and a very unusual career. He was a professional thief, and a very patient one.",
-    "image_prompt": "Leonardo waving with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Meet Leonardo Notarbartolo, an Italian man with a friendly smile and a very unusual career.",
+    "narration": "Meet Leonardo Notarbartolo. Friendly smile, nice suit, and a very unusual career. He was a professional thief, a very patient one. And his master plan started with something you would never expect from a burglar. He paid rent.",
+    "image_prompt": "Leonardo waving with a smug look holding a briefcase in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Meet Leonardo Notarbartolo.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -255,7 +267,8 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -264,9 +277,10 @@
     ],
     "card_text": "THE PATIENT THIEF",
     "icon": "person",
-    "sfx": "bass_thud",
+    "sfx": "paper_flip",
     "scene_number": 6,
-    "chapter": "The Vault Was Empty"
+    "chapter": "The Vault Was Empty",
+    "popup": ""
    },
    {
     "narration": "First, picture Antwerp, a city in Belgium that has been a giant of the diamond trade for centuries. People often call it the diamond capital of the world.",
@@ -278,22 +292,24 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "ANTWERP",
+    "card_text": "ANTWERP, BELGIUM",
     "icon": "globe",
     "sfx": "paper_flip",
     "scene_number": 7,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "A few busy streets there are packed with diamond dealers. They buy, sell and swap stones all day, often sealing big deals with a simple handshake.",
-    "image_prompt": "Leonardo waving with a happy look and Guard standing with a neutral look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: A few busy streets there are packed with diamond dealers.",
+    "narration": "A few busy streets there are packed with diamond dealers. They buy, sell and swap stones all day, often sealing big deals with nothing but a handshake.",
+    "image_prompt": "Leonardo waving with a happy look holding a briefcase and Guard standing with a neutral look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: A few busy streets there are packed with diamond dealers.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -301,13 +317,15 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "briefcase"
      },
      {
       "name": "Guard",
       "pose": "idle",
       "expression": "neutral",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -319,11 +337,12 @@
     "icon": "coin",
     "sfx": "none",
     "scene_number": 8,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Huge fortunes in diamonds move through those few streets every single year. For a thief, it is like a candy store protected by the world's best locks.",
-    "image_prompt": "Leonardo thinking hard with a smug look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Huge fortunes in diamonds move through those few streets every single year.",
+    "narration": "Huge fortunes in diamonds move through those few streets every single year. For a thief, that is a candy store, protected by the world's best locks.",
+    "image_prompt": "Leonardo thinking hard with a smug look holding a stack of cash in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Huge fortunes in diamonds move through those few streets every single year.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -331,7 +350,8 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
@@ -342,11 +362,12 @@
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 9,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "All those dealers need somewhere safe to keep their stones at night. So in one building, the Antwerp Diamond Centre, there was a vault deep underground.",
-    "image_prompt": "Guard pointing with a talk look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: All those dealers need somewhere safe to keep their stones at night.",
+    "narration": "All those dealers need somewhere safe to keep their stones at night. So in one building, the Antwerp Diamond Centre, there was a vault buried deep underground.",
+    "image_prompt": "Guard pointing with a talk look holding a sheet of paper in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: All those dealers need somewhere safe to keep their stones at night.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -354,7 +375,8 @@
       "name": "Guard",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -365,11 +387,12 @@
     "icon": "bank",
     "sfx": "none",
     "scene_number": 10,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Explained like you're five, the vault worked like a set of nesting dolls. To reach the treasure, you had to open one locked doll after another.",
-    "image_prompt": "Leonardo holding something up with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Explained like you're five, the vault worked like a set of nesting dolls.",
+    "narration": "Explained like you're five, the vault worked like a set of nesting dolls. To reach the treasure, you had to open one locked doll, then another, then another.",
+    "image_prompt": "Leonardo holding up a box with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Explained like you're five, the vault worked like a set of nesting dolls.",
     "setting": "home",
     "background": "a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug",
     "actors": [
@@ -377,7 +400,8 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -388,11 +412,12 @@
     "icon": "lightbulb",
     "sfx": "crayon_scribble",
     "scene_number": 11,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
     "narration": "The outer doll was guards and cameras watching the building. Inside that waited a heavy steel door with a combination dial and a giant key.",
-    "image_prompt": "Guard hands on hips with a neutral look and Leonardo thinking hard with a thinking look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The outer doll was guards and cameras watching the building.",
+    "image_prompt": "Guard hands on hips with a neutral look holding a coffee cup and Leonardo thinking hard with a thinking look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The outer doll was guards and cameras watching the building.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -400,13 +425,15 @@
       "name": "Guard",
       "pose": "hips",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Leonardo",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -414,38 +441,41 @@
      "Guard",
      "Leonardo"
     ],
-    "card_text": "STEEL DOOR",
+    "card_text": "COMBO + KEY",
     "icon": "warning",
     "sfx": "none",
     "scene_number": 12,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Inside that were invisible tripwires, including a heat and motion sensor and a light sensor. There was also a magnetic field on the door and a vibration sensor.",
-    "image_prompt": "Leonardo pointing with a talk look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Inside that were invisible tripwires, including a heat and motion sensor and a light sensor.",
+    "narration": "But that was not even the hard part. Inside that were invisible tripwires, including a heat and motion sensor, a light sensor, a magnetic field on the door and a vibration sensor.",
+    "image_prompt": "Leonardo pointing with a worried look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: But that was not even the hard part.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
      {
       "name": "Leonardo",
       "pose": "point",
-      "expression": "talk",
-      "position": "center"
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "INVISIBLE TRIPWIRES",
+    "card_text": "TRIPWIRES",
     "icon": "power",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 13,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": "INVISIBLE TRAPS"
    },
    {
-    "narration": "Finally came the smallest doll of all, almost two hundred little safe deposit boxes. Each one had its own lock, and each one held somebody's fortune.",
-    "image_prompt": "Leonardo holding something up with a happy look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Finally came the smallest doll of all, almost two hundred little safe deposit boxes.",
+    "narration": "Finally came the smallest doll of all, almost two hundred little safe deposit boxes. Each one had its own lock. Each one held somebody's fortune.",
+    "image_prompt": "Leonardo holding up a box with a happy look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Finally came the smallest doll of all, almost two hundred little safe deposit boxes.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -453,22 +483,24 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "ALMOST TWO HUNDRED BOXES",
+    "card_text": "NEARLY 200 BOXES",
     "icon": "coin",
     "sfx": "none",
     "scene_number": 14,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Here is the clever part. If you rented an office upstairs in that building, you also got your very own box down in the vault.",
-    "image_prompt": "Leonardo pointing with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Here is the clever part.",
+    "narration": "Now here is the clever part I promised you. If you rented an office upstairs in that building, you also got your very own box down in the vault.",
+    "image_prompt": "Leonardo pointing with a smug look holding a sheet of paper in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Now here is the clever part I promised you.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -476,22 +508,24 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "RENT AN OFFICE",
+    "card_text": "OFFICE FOR RENT",
     "icon": "house",
     "sfx": "none",
     "scene_number": 15,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "So Leonardo did not try to break in at all. He rented an office, presented himself as a diamond dealer, and simply walked in through the front door.",
-    "image_prompt": "Leonardo waving with a happy look and Guard waving with a happy look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: So Leonardo did not try to break in at all.",
+    "narration": "So Leonardo did not break in at all. He rented an office, presented himself as a diamond dealer, and strolled right in through the front door.",
+    "image_prompt": "Leonardo waving with a happy look holding a briefcase and Guard waving with a happy look holding a coffee cup in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: So Leonardo did not break in at all.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -499,13 +533,15 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "briefcase"
      },
      {
       "name": "Guard",
       "pose": "wave",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -513,15 +549,16 @@
      "Leonardo",
      "Guard"
     ],
-    "card_text": "FRONT DOOR",
+    "card_text": "WELCOME, TENANT",
     "icon": "person",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 16,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": "FRONT DOOR"
    },
    {
-    "narration": "Think of a fox who rents the apartment right above the henhouse. Every day, the staff said hello to the man quietly planning to rob them.",
-    "image_prompt": "Leonardo shrugging with a smug look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Think of a fox who rents the apartment right above the henhouse.",
+    "narration": "Think of a fox renting the apartment right above the henhouse. Every day, the staff said hello to the friendly man who was quietly planning to rob them.",
+    "image_prompt": "Leonardo shrugging with a smug look holding a coffee cup in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Think of a fox renting the apartment right above the henhouse.",
     "setting": "home",
     "background": "a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug",
     "actors": [
@@ -529,7 +566,8 @@
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -540,11 +578,12 @@
     "icon": "lightbulb",
     "sfx": "crayon_scribble",
     "scene_number": 17,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "For more than two years, he came and went like any normal tenant. He visited his box, chatted with staff, and studied every single lock.",
-    "image_prompt": "Leonardo thinking hard with a thinking look and Guard standing with a happy look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: For more than two years, he came and went like any normal tenant.",
+    "narration": "For more than two years, he came and went like any normal tenant. He visited his box, chatted with the staff, and studied every single lock.",
+    "image_prompt": "Leonardo thinking hard with a thinking look holding a magnifying glass and Guard standing with a happy look holding a coffee cup in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: For more than two years, he came and went like any normal tenant.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -552,13 +591,15 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "magnifier"
      },
      {
       "name": "Guard",
       "pose": "idle",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -570,11 +611,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 18,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": "2+ YEARS"
    },
    {
-    "narration": "He had a small crew of specialists, later dubbed the School of Turin. Their nicknames sounded like a cartoon gang of super villains.",
-    "image_prompt": "Leonardo pointing with a talk look and Speedy cheering with a happy look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: He had a small crew of specialists, later dubbed the School of Turin.",
+    "narration": "And he did not work alone. His small crew of specialists was later dubbed the School of Turin, and their nicknames sound like a cartoon gang of super villains.",
+    "image_prompt": "Leonardo pointing with a talk look and Speedy cheering with a happy look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: And he did not work alone.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -582,13 +624,15 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -600,11 +644,12 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 19,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "There was Speedy, an old friend of Leonardo's, plus the Genius and the Monster. And there was a mystery man known only as the King of Keys.",
-    "image_prompt": "Speedy waving with a happy look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: There was Speedy, an old friend of Leonardo's, plus the Genius and the Monster.",
+    "narration": "There was Speedy, an old friend of Leonardo's, plus the Genius and the Monster. And a mystery man known only as the King of Keys. Remember that name.",
+    "image_prompt": "Speedy waving with a happy look holding a wrench in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: There was Speedy, an old friend of Leonardo's, plus the Genius and the Monster.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -612,22 +657,24 @@
       "name": "Speedy",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Speedy"
     ],
-    "card_text": "THE KING OF KEYS",
+    "card_text": "THE CREW",
     "icon": "question",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 20,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": "KING OF KEYS"
    },
    {
-    "narration": "Each member had one job, like players on a team. But to win, they had to beat every single doll in one night without waking anyone.",
-    "image_prompt": "Leonardo hands on hips with a neutral look and Speedy thinking hard with a worried look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Each member had one job, like players on a team.",
+    "narration": "Each member had one job, like players on a team. To win, they had to beat every single doll in one night, without waking anyone. So how on Earth did they do it?",
+    "image_prompt": "Leonardo hands on hips with a neutral look holding a briefcase and Speedy thinking hard with a worried look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Each member had one job, like players on a team.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -635,13 +682,15 @@
       "name": "Leonardo",
       "pose": "hips",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "briefcase"
      },
      {
       "name": "Speedy",
       "pose": "think",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -653,11 +702,12 @@
     "icon": "clock",
     "sfx": "none",
     "scene_number": 21,
-    "chapter": "A Vault Explained Like You're Five"
+    "chapter": "A Vault Explained Like You're Five",
+    "popup": ""
    },
    {
-    "narration": "Step one was the combination. Investigators believe a tiny hidden camera was placed above the vault door, aimed right at the dial.",
-    "image_prompt": "Leonardo pointing with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Step one was the combination.",
+    "narration": "Step one, the combination. Investigators believe a tiny hidden camera was placed above the vault door, aimed right at the dial.",
+    "image_prompt": "Leonardo pointing with a smug look holding a phone in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Step one, the combination.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -665,22 +715,24 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "HIDDEN CAMERA",
+    "card_text": "STEP 1: COMBO",
     "icon": "phone",
     "sfx": "none",
     "scene_number": 22,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Every time a guard spun in the numbers, the camera quietly watched. The footage was reportedly sent to a receiver hidden inside a fire extinguisher.",
-    "image_prompt": "Guard standing with a neutral look and Leonardo thinking hard with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Every time a guard spun in the numbers, the camera quietly watched.",
+    "narration": "Every time a guard spun in the numbers, that camera was quietly watching. The footage was reportedly sent to a receiver hidden inside a fire extinguisher. Yes, a fire extinguisher.",
+    "image_prompt": "Guard standing with a neutral look holding a coffee cup and Leonardo thinking hard with a smug look holding a phone in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Every time a guard spun in the numbers, that camera was quietly watching.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -688,13 +740,15 @@
       "name": "Guard",
       "pose": "idle",
       "expression": "neutral",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Leonardo",
       "pose": "think",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -702,15 +756,16 @@
      "Guard",
      "Leonardo"
     ],
-    "card_text": "FIRE EXTINGUISHER SPY",
+    "card_text": "SPY CAM",
     "icon": "phone",
     "sfx": "none",
     "scene_number": 23,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Step two was the heat and motion sensor. Before the heist, it was reportedly coated with ordinary hair spray, like putting sunglasses on a guard dog.",
-    "image_prompt": "Leonardo holding something up with a smug look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Step two was the heat and motion sensor.",
+    "narration": "Step two, the heat and motion sensor. Before the heist, it was reportedly coated with ordinary hair spray. That is like putting sunglasses on a guard dog.",
+    "image_prompt": "Leonardo holding something up with a smug look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Step two, the heat and motion sensor.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -718,21 +773,23 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "HAIR SPRAY",
+    "card_text": "STEP 2: SENSOR",
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 24,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": "HAIR SPRAY?!"
    },
    {
-    "narration": "The spray left a thin film over the sensor's eye. Now it could no longer feel the warmth of a human body moving through the room.",
+    "narration": "The spray left a thin film over the sensor's eye. Now it could no longer feel the warmth of a human body walking right past it.",
     "image_prompt": "Speedy shrugging with a shocked look and Leonardo pointing with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: The spray left a thin film over the sensor's eye.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
@@ -741,13 +798,15 @@
       "name": "Speedy",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Leonardo",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -759,11 +818,12 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 25,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Then came the weekend of February fifteenth, right after Valentine's Day. The diamond district was quiet, and most of the dealers were at home.",
-    "image_prompt": "Speedy thinking hard with a worried look and Leonardo waving with a smug look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Then came the weekend of February fifteenth, right after Valentine's Day.",
+    "narration": "Then came the weekend of February fifteenth, right after Valentine's Day. The diamond district went quiet, and most of the dealers were at home.",
+    "image_prompt": "Speedy thinking hard with a worried look holding a box and Leonardo waving with a smug look holding a briefcase in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Then came the weekend of February fifteenth, right after Valentine's Day.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -771,13 +831,15 @@
       "name": "Speedy",
       "pose": "think",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Leonardo",
       "pose": "wave",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -789,11 +851,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 26,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "The thieves reached the vault door in the dark. Step three was the magnetic sensor, two plates that would trigger the alarm if the door pulled apart.",
-    "image_prompt": "Speedy thinking hard with a worried look and Leonardo pointing with a talk look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The thieves reached the vault door in the dark.",
+    "narration": "Here is where it gets crazy. The thieves reached the vault door in the dark. Step three was the magnetic sensor, two plates that would trigger the alarm if the door pulled apart.",
+    "image_prompt": "Speedy thinking hard with a worried look and Leonardo pointing with a talk look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Here is where it gets crazy.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -801,13 +864,15 @@
       "name": "Speedy",
       "pose": "think",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Leonardo",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -815,15 +880,16 @@
      "Speedy",
      "Leonardo"
     ],
-    "card_text": "MAGNETIC TRAP",
+    "card_text": "STEP 3: MAGNETS",
     "icon": "power",
     "sfx": "none",
     "scene_number": 27,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "The crew had loosened those plates earlier and held them with tape. Now they slid an aluminum plate across, so the magnetic field never broke.",
-    "image_prompt": "Leonardo holding something up with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The crew had loosened those plates earlier and held them with tape.",
+    "narration": "But the crew had loosened those plates earlier and held them with tape. Now they slid an aluminum plate across, so the magnetic field never broke. The alarm never even blinked.",
+    "image_prompt": "Leonardo holding up a wrench with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: But the crew had loosened those plates earlier and held them with tape.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -831,7 +897,8 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
@@ -842,11 +909,12 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 28,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Step four was the giant key, roughly a foot long. With the key and the stolen combination, the huge door swung open like they owned the place.",
-    "image_prompt": "Leonardo cheering with a happy look and Speedy cheering with a shocked look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Step four was the giant key, roughly a foot long.",
+    "narration": "Step four, the giant key, roughly a foot long. With the key and the stolen combination, the huge door swung open like they owned the place.",
+    "image_prompt": "Leonardo cheering with a happy look and Speedy cheering with a shocked look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Step four, the giant key, roughly a foot long.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -854,13 +922,15 @@
       "name": "Leonardo",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "cheer",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -868,15 +938,16 @@
      "Leonardo",
      "Speedy"
     ],
-    "card_text": "DOOR OPEN",
+    "card_text": "STEP 4: THE KEY",
     "icon": "lightbulb",
     "sfx": "bass_thud",
     "scene_number": 29,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": "DOOR OPEN"
    },
    {
-    "narration": "Behind it waited a metal day gate. That one did not need any genius at all, because they simply pried it open with a crowbar.",
-    "image_prompt": "Speedy holding something up with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Behind it waited a metal day gate.",
+    "narration": "Behind it waited a metal day gate. That one needed zero genius. They simply pried it open with a crowbar.",
+    "image_prompt": "Speedy holding up a wrench with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Behind it waited a metal day gate.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -884,22 +955,24 @@
       "name": "Speedy",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Speedy"
     ],
-    "card_text": "CROWBAR",
+    "card_text": "DAY GATE",
     "icon": "warning",
     "sfx": "none",
     "scene_number": 30,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Inside, a light sensor would trip the alarm the moment the lights came on. So the crew simply covered it with a piece of tape.",
-    "image_prompt": "Speedy pointing with a talk look and Leonardo standing with a neutral look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Inside, a light sensor would trip the alarm the moment the lights came on.",
+    "narration": "Inside, a light sensor would trip the alarm the moment the lights came on. The crew's high tech solution? A piece of tape.",
+    "image_prompt": "Speedy pointing with a talk look and Leonardo standing with a shocked look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Inside, a light sensor would trip the alarm the moment the lights came on.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -907,13 +980,15 @@
       "name": "Speedy",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Leonardo",
       "pose": "idle",
-      "expression": "neutral",
-      "position": "right"
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -921,15 +996,16 @@
      "Speedy",
      "Leonardo"
     ],
-    "card_text": "TAPE TRICK",
+    "card_text": "LIGHT SENSOR",
     "icon": "lightbulb",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 31,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": "JUST TAPE"
    },
    {
     "narration": "Last was an infrared sensor watching the room. They reportedly blocked it with a homemade shield of plastic foam that hid their body heat.",
-    "image_prompt": "Leonardo holding something up with a worried look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Last was an infrared sensor watching the room.",
+    "image_prompt": "Leonardo holding up a box with a worried look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Last was an infrared sensor watching the room.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -937,7 +1013,8 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -948,11 +1025,12 @@
     "icon": "power",
     "sfx": "none",
     "scene_number": 32,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Every doll was finally open. Now came the treasure, almost two hundred little safe deposit boxes, all locked and waiting in neat rows.",
-    "image_prompt": "Leonardo pointing with a happy look and Speedy cheering with a happy look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Every doll was finally open.",
+    "narration": "And just like that, every doll was open. In front of them stood almost two hundred little safe deposit boxes, all locked and waiting in neat rows.",
+    "image_prompt": "Leonardo pointing with a happy look and Speedy cheering with a happy look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: And just like that, every doll was open.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -960,13 +1038,15 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -978,11 +1058,12 @@
     "icon": "coin",
     "sfx": "none",
     "scene_number": 33,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "Using a custom hand cranked tool, they cracked the boxes one after another. By the end, more than one hundred boxes had been ripped open.",
-    "image_prompt": "Speedy holding something up with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Using a custom hand cranked tool, they cracked the boxes one after another.",
+    "narration": "Using a custom hand cranked tool, they cracked the boxes one after another. Pop. Pop. Pop. By the end, more than one hundred boxes had been ripped open.",
+    "image_prompt": "Speedy holding up a wrench with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: Using a custom hand cranked tool, they cracked the boxes one after another.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -990,7 +1071,8 @@
       "name": "Speedy",
       "pose": "hold",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "wrench"
      }
     ],
     "speaker": "narrator",
@@ -999,13 +1081,14 @@
     ],
     "card_text": "BOX AFTER BOX",
     "icon": "chart_up",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 34,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": "100+ BOXES"
    },
    {
     "narration": "It was slow work, hour after hour, deep underground. But the vault sat two floors below the street, so nobody passing by suspected a thing.",
-    "image_prompt": "Leonardo thinking hard with a worried look and Speedy holding something up with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: It was slow work, hour after hour, deep underground.",
+    "image_prompt": "Leonardo thinking hard with a worried look and Speedy holding up a box with a talk look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: It was slow work, hour after hour, deep underground.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -1013,13 +1096,15 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "hold",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1027,15 +1112,16 @@
      "Leonardo",
      "Speedy"
     ],
-    "card_text": "HOUR AFTER HOUR",
+    "card_text": "2 FLOORS DOWN",
     "icon": "clock",
     "sfx": "none",
     "scene_number": 35,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "They filled bags with loose diamonds, gold, jewelry and cash. There was so much loot that they reportedly left stones behind on the floor.",
-    "image_prompt": "Leonardo holding something up with a happy look and Speedy cheering with a happy look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: They filled bags with loose diamonds, gold, jewelry and cash.",
+    "narration": "They stuffed bags with loose diamonds, gold, jewelry and cash. There was so much loot that they reportedly left stones lying on the floor.",
+    "image_prompt": "Leonardo holding up a stack of cash with a happy look and Speedy cheering with a happy look holding a box in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: They stuffed bags with loose diamonds, gold, jewelry and cash.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -1043,13 +1129,15 @@
       "name": "Leonardo",
       "pose": "hold",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "money"
      },
      {
       "name": "Speedy",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1057,15 +1145,16 @@
      "Leonardo",
      "Speedy"
     ],
-    "card_text": "BAGS OF DIAMONDS",
+    "card_text": "BAGS OF LOOT",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 36,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": ""
    },
    {
-    "narration": "By morning, they were long gone, with no alarm, no witnesses and no broken door. On paper, it was the most perfect diamond heist in history.",
-    "image_prompt": "Leonardo cheering with a smug look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: By morning, they were long gone, with no alarm, no witnesses and no broken door.",
+    "narration": "By morning, they were long gone. No alarm, no witnesses, no broken door. On paper, it was the most perfect diamond heist in history. But the perfect crime had one tiny problem, and it was sitting in a trash bag.",
+    "image_prompt": "Leonardo cheering with a smug look holding a briefcase in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: By morning, they were long gone.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -1073,7 +1162,8 @@
       "name": "Leonardo",
       "pose": "cheer",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -1084,11 +1174,12 @@
     "icon": "chart_up",
     "sfx": "bass_thud",
     "scene_number": 37,
-    "chapter": "How They Actually Did It"
+    "chapter": "How They Actually Did It",
+    "popup": "PERFECT CRIME"
    },
    {
-    "narration": "But every perfect plan has one weak spot nobody likes to think about. What do you do with all the trash after the job is done?",
-    "image_prompt": "Leonardo thinking hard with a thinking look and Speedy shrugging with a worried look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: But every perfect plan has one weak spot nobody likes to think about.",
+    "narration": "Because every perfect plan has one weak spot nobody likes to think about. What do you do with all the trash after the job is done?",
+    "image_prompt": "Leonardo thinking hard with a thinking look and Speedy shrugging with a worried look holding a box in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Because every perfect plan has one weak spot nobody likes to think about.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -1096,13 +1187,15 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "shrug",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1114,11 +1207,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 38,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "The crew had bags full of evidence, from empty packaging to papers and leftover food. All of it had to disappear somewhere nobody would ever look.",
-    "image_prompt": "Speedy holding something up with a worried look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: The crew had bags full of evidence, from empty packaging to papers and leftover food.",
+    "image_prompt": "Speedy holding up a box with a worried look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: The crew had bags full of evidence, from empty packaging to papers and leftover food.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -1126,7 +1220,8 @@
       "name": "Speedy",
       "pose": "hold",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -1137,11 +1232,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 39,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
-    "narration": "So they drove out along the big motorway between Antwerp and Brussels. Then they pulled over beside a quiet patch of woods.",
-    "image_prompt": "Speedy holding something up with a worried look and Leonardo pointing with a talk look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So they drove out along the big motorway between Antwerp and Brussels.",
+    "narration": "So they drove out along the big motorway between Antwerp and Brussels, and pulled over beside a quiet patch of woods.",
+    "image_prompt": "Speedy holding up a box with a worried look and Leonardo pointing with a talk look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So they drove out along the big motorway between Antwerp and Brussels, and pulled over beside a quiet patch of woods.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
     "actors": [
@@ -1149,13 +1245,15 @@
       "name": "Speedy",
       "pose": "hold",
       "expression": "worried",
-      "position": "left"
+      "position": "left",
+      "prop": "box"
      },
      {
       "name": "Leonardo",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1167,10 +1265,11 @@
     "icon": "globe",
     "sfx": "paper_flip",
     "scene_number": 40,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
-    "narration": "In Leonardo's own later account, Speedy was meant to burn everything. Instead, Speedy reportedly panicked and dumped the bags among the trees.",
+    "narration": "In Leonardo's own later account, Speedy was meant to burn everything. Instead, Speedy reportedly panicked and dumped the bags right there among the trees.",
     "image_prompt": "Speedy shrugging with a shocked look and Leonardo hands on hips with a angry look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: In Leonardo's own later account, Speedy was meant to burn everything.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
@@ -1179,13 +1278,15 @@
       "name": "Speedy",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Leonardo",
       "pose": "hips",
       "expression": "angry",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1197,7 +1298,8 @@
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 41,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": "PANIC!"
    },
    {
     "narration": "Now meet August Van Camp, the man who owned that land. The next morning, he found a pile of garbage dumped among his trees.",
@@ -1209,7 +1311,8 @@
       "name": "Van Camp",
       "pose": "hips",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1220,11 +1323,12 @@
     "icon": "person",
     "sfx": "paper_flip",
     "scene_number": 42,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
-    "narration": "Most people would grumble and just clean it up. Van Camp looked closer and saw things that did not look like ordinary garbage at all.",
-    "image_prompt": "Van Camp thinking hard with a thinking look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: Most people would grumble and just clean it up.",
+    "narration": "Most people would grumble and just clean it up. But Van Camp looked closer, and what he saw did not look like ordinary garbage at all.",
+    "image_prompt": "Van Camp thinking hard with a thinking look holding a magnifying glass in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: Most people would grumble and just clean it up.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
     "actors": [
@@ -1232,7 +1336,8 @@
       "name": "Van Camp",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -1243,11 +1348,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 43,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "So he called the police, and detectives soon arrived at the woods. They picked through the mud, bagging every scrap like it was made of gold.",
-    "image_prompt": "Van Camp pointing with a talk look and Detective holding something up with a thinking look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So he called the police, and detectives soon arrived at the woods.",
+    "image_prompt": "Van Camp pointing with a talk look holding a phone and Detective holding up a magnifying glass with a thinking look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So he called the police, and detectives soon arrived at the woods.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
     "actors": [
@@ -1255,13 +1361,15 @@
       "name": "Van Camp",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Detective",
       "pose": "hold",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -1273,11 +1381,12 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 44,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
-    "narration": "Some of those items were linked to Leonardo Notarbartolo, the friendly tenant from the diamond building. Suddenly, the polite dealer was suspect number one.",
-    "image_prompt": "Detective pointing with a shocked look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Some of those items were linked to Leonardo Notarbartolo, the friendly tenant from the diamond building.",
+    "narration": "And then everything changed. Some of those items were linked to Leonardo Notarbartolo, the friendly tenant from the diamond building. Suddenly, the polite dealer was suspect number one.",
+    "image_prompt": "Detective pointing with a shocked look holding a sheet of paper in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: And then everything changed.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1285,22 +1394,24 @@
       "name": "Detective",
       "pose": "point",
       "expression": "shocked",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "SUSPECT NUMBER ONE",
+    "card_text": "SUSPECT #1",
     "icon": "person",
     "sfx": "bass_thud",
     "scene_number": 45,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": "SUSPECT #1"
    },
    {
-    "narration": "Then came the strangest clue of all, a half eaten salami sandwich. Forensic teams were able to pull DNA from that sandwich.",
-    "image_prompt": "Detective holding something up with a smug look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Then came the strangest clue of all, a half eaten salami sandwich.",
+    "narration": "Then came the strangest clue of all, a half eaten salami sandwich. And forensic teams were able to pull DNA from that sandwich.",
+    "image_prompt": "Detective holding up a sandwich with a smug look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Then came the strangest clue of all, a half eaten salami sandwich.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1308,22 +1419,24 @@
       "name": "Detective",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "food"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "SALAMI SANDWICH",
+    "card_text": "EXHIBIT A: SALAMI",
     "icon": "lightbulb",
     "sfx": "bass_thud",
     "scene_number": 46,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": "SALAMI DNA"
    },
    {
     "narration": "Investigators gathered other clues from that pile of garbage too. Piece by piece, the trash told the story that the perfect vault had kept hidden.",
-    "image_prompt": "Detective pointing with a talk look and Van Camp thinking hard with a thinking look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Investigators gathered other clues from that pile of garbage too.",
+    "image_prompt": "Detective pointing with a talk look holding a sheet of paper and Van Camp thinking hard with a thinking look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Investigators gathered other clues from that pile of garbage too.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1331,13 +1444,15 @@
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Van Camp",
       "pose": "think",
       "expression": "thinking",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1349,11 +1464,12 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 47,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "Just think about that for a second. A crew beat ten layers of high tech security, then got tripped up by a sandwich somebody never finished.",
-    "image_prompt": "Detective shrugging with a happy look and Van Camp cheering with a happy look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Just think about that for a second.",
+    "image_prompt": "Detective shrugging with a happy look holding a sandwich and Van Camp cheering with a happy look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Just think about that for a second.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1361,13 +1477,15 @@
       "name": "Detective",
       "pose": "shrug",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Van Camp",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1379,11 +1497,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 48,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "Five days after the heist, Leonardo walked back into the Antwerp Diamond Centre. Detectives were waiting for him, and they arrested him right there.",
-    "image_prompt": "Detective pointing with a angry look and Leonardo shrugging with a shocked look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Five days after the heist, Leonardo walked back into the Antwerp Diamond Centre.",
+    "image_prompt": "Detective pointing with a angry look and Leonardo shrugging with a shocked look holding a briefcase in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Five days after the heist, Leonardo walked back into the Antwerp Diamond Centre.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -1391,13 +1510,15 @@
       "name": "Detective",
       "pose": "point",
       "expression": "angry",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -1405,15 +1526,16 @@
      "Detective",
      "Leonardo"
     ],
-    "card_text": "ARRESTED",
+    "card_text": "DAY 5",
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 49,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": "ARRESTED"
    },
    {
-    "narration": "Why did he come back? Nobody can say for sure, but maybe he wanted to look innocent, like any normal tenant checking on his box.",
-    "image_prompt": "Leonardo thinking hard with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Why did he come back? Nobody can say for sure, but maybe he wanted to look innocent, like any normal tenant checking on his box.",
+    "narration": "Why would he come back? Nobody can say for sure. Maybe he wanted to look innocent, just a normal tenant checking on his box.",
+    "image_prompt": "Leonardo thinking hard with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Why would he come back? Nobody can say for sure.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -1421,7 +1543,8 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1432,11 +1555,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 50,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
-    "narration": "The rest of the crew did not stay hidden for long either. Speedy and two others were caught, but the King of Keys was reportedly never identified.",
-    "image_prompt": "Detective pointing with a talk look and Speedy shrugging with a sad look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: The rest of the crew did not stay hidden for long either.",
+    "narration": "The rest of the crew did not stay hidden for long either. Speedy and two others were caught. But the King of Keys? Reportedly never identified.",
+    "image_prompt": "Detective pointing with a talk look holding a sheet of paper and Speedy shrugging with a sad look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: The rest of the crew did not stay hidden for long either.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1444,13 +1568,15 @@
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Speedy",
       "pose": "shrug",
       "expression": "sad",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1462,11 +1588,12 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 51,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "So that is the twist. The vault was nearly unbeatable, but the people were not, and the weakest lock in the whole plan was a garbage bag.",
-    "image_prompt": "Van Camp holding something up with a smug look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So that is the twist.",
+    "image_prompt": "Van Camp holding up a phone with a smug look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: So that is the twist.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
     "actors": [
@@ -1474,7 +1601,8 @@
       "name": "Van Camp",
       "pose": "hold",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -1485,11 +1613,12 @@
     "icon": "lightbulb",
     "sfx": "bass_thud",
     "scene_number": 52,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": "WEAKEST LOCK"
    },
    {
-    "narration": "The crew had planned for every sensor and every camera. What they never planned for was a landowner with sharp eyes and a phone.",
-    "image_prompt": "Van Camp pointing with a happy look and Detective cheering with a happy look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: The crew had planned for every sensor and every camera.",
+    "narration": "The crew had planned for every sensor and every camera, but never for a landowner with sharp eyes and a phone. Case closed? Not even close. Because the diamonds were still gone.",
+    "image_prompt": "Van Camp pointing with a happy look holding a phone and Detective cheering with a happy look in a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks, illustrating: The crew had planned for every sensor and every camera, but never for a landowner with sharp eyes and a phone.",
     "setting": "forest",
     "background": "a quiet patch of woods beside a busy motorway, with tall bare trees, muddy ground and torn black garbage bags scattered between the trunks",
     "actors": [
@@ -1497,13 +1626,15 @@
       "name": "Van Camp",
       "pose": "point",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "phone"
      },
      {
       "name": "Detective",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1515,11 +1646,12 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 53,
-    "chapter": "The Salami Sandwich Twist"
+    "chapter": "The Salami Sandwich Twist",
+    "popup": ""
    },
    {
     "narration": "The case went to court in Belgium. In two thousand five, an appeals court sentenced Leonardo to ten years in prison as the ringleader.",
-    "image_prompt": "Leonardo standing with a sad look and Detective hands on hips with a smug look in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: The case went to court in Belgium.",
+    "image_prompt": "Leonardo standing with a sad look and Detective hands on hips with a smug look holding a sheet of paper in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: The case went to court in Belgium.",
     "setting": "courtroom",
     "background": "a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows",
     "actors": [
@@ -1527,13 +1659,15 @@
       "name": "Leonardo",
       "pose": "idle",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Detective",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -1541,11 +1675,12 @@
      "Leonardo",
      "Detective"
     ],
-    "card_text": "TEN YEARS",
+    "card_text": "VERDICT: 10 YEARS",
     "icon": "scale",
-    "sfx": "paper_flip",
+    "sfx": "bass_thud",
     "scene_number": 54,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "10 YEARS"
    },
    {
     "narration": "Speedy and two other members each received five years. On paper, justice had been served, and the case of the century looked closed.",
@@ -1557,13 +1692,15 @@
       "name": "Speedy",
       "pose": "shrug",
       "expression": "sad",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1571,15 +1708,16 @@
      "Speedy",
      "Detective"
     ],
-    "card_text": "FIVE YEARS EACH",
+    "card_text": "5 YEARS EACH",
     "icon": "scale",
     "sfx": "none",
     "scene_number": 55,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "But there was one huge problem left over. Most of the diamonds were gone, and the bulk of the loot was never recovered.",
-    "image_prompt": "Detective thinking hard with a worried look in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: But there was one huge problem left over.",
+    "image_prompt": "Detective thinking hard with a worried look holding a magnifying glass in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: But there was one huge problem left over.",
     "setting": "courtroom",
     "background": "a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows",
     "actors": [
@@ -1587,7 +1725,8 @@
       "name": "Detective",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -1596,9 +1735,10 @@
     ],
     "card_text": "LOOT MISSING",
     "icon": "chart_down",
-    "sfx": "bass_thud",
+    "sfx": "none",
     "scene_number": 56,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "So who actually lost? Mostly the dealers who rented those boxes, because many kept their stones there believing it was the safest place in town.",
@@ -1610,7 +1750,8 @@
       "name": "Guard",
       "pose": "shrug",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1621,11 +1762,12 @@
     "icon": "chart_down",
     "sfx": "none",
     "scene_number": 57,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "Experts later pointed out something awkward about the safest vault in town. The vault itself had reportedly been refused insurance because of its security flaws.",
-    "image_prompt": "Detective pointing with a shocked look and Guard thinking hard with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: Experts later pointed out something awkward about the safest vault in town.",
+    "narration": "But that was not even the worst part. Experts later pointed out something awkward about the safest vault in town. It had reportedly been refused insurance because of its security flaws.",
+    "image_prompt": "Detective pointing with a shocked look holding a sheet of paper and Guard thinking hard with a worried look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: But that was not even the worst part.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -1633,13 +1775,15 @@
       "name": "Detective",
       "pose": "point",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "paper"
      },
      {
       "name": "Guard",
       "pose": "think",
       "expression": "worried",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1651,11 +1795,12 @@
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 58,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "UNINSURED?!"
    },
    {
-    "narration": "Then, years later, Leonardo told his own story to a reporter from Wired magazine. His version flipped the whole heist completely upside down.",
-    "image_prompt": "Leonardo waving with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Then, years later, Leonardo told his own story to a reporter from Wired magazine.",
+    "narration": "Then, years later, came the twist I promised you. Leonardo told his own story to a reporter from Wired magazine, and his version flipped the whole heist upside down.",
+    "image_prompt": "Leonardo waving with a smug look holding a coffee cup in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Then, years later, came the twist I promised you.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -1663,7 +1808,8 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "coffee"
      }
     ],
     "speaker": "narrator",
@@ -1674,11 +1820,12 @@
     "icon": "phone",
     "sfx": "paper_flip",
     "scene_number": 59,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "He claimed that a diamond dealer had hired the crew. He also said the haul was only about twenty million dollars, not one hundred million.",
-    "image_prompt": "Leonardo pointing with a talk look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: He claimed that a diamond dealer had hired the crew.",
+    "narration": "He claimed that a diamond dealer had hired the crew. And he said the haul was only about twenty million dollars, not one hundred million.",
+    "image_prompt": "Leonardo pointing with a talk look holding a stack of cash in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: He claimed that a diamond dealer had hired the crew.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -1686,22 +1833,24 @@
       "name": "Leonardo",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "ONLY TWENTY MILLION",
+    "card_text": "ONLY $20 MILLION?",
     "icon": "money",
     "sfx": "cash_register",
     "scene_number": 60,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "ONLY $20M?"
    },
    {
     "narration": "In his telling, the heist was really part of an insurance scam. The dealer, he suggested, would claim far more had been stolen than was taken.",
-    "image_prompt": "Leonardo shrugging with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: In his telling, the heist was really part of an insurance scam.",
+    "image_prompt": "Leonardo shrugging with a smug look holding a briefcase in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: In his telling, the heist was really part of an insurance scam.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -1709,18 +1858,20 @@
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "INSURANCE SCAM",
+    "card_text": "INSURANCE SCAM?",
     "icon": "scale",
     "sfx": "none",
     "scene_number": 61,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "If that were true, not every victim was really a victim. It was a juicy twist, and it was perfect for headlines all over the world.",
@@ -1732,13 +1883,15 @@
       "name": "Leonardo",
       "pose": "cheer",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Speedy",
       "pose": "think",
       "expression": "shocked",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1750,11 +1903,12 @@
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 62,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "But investigators and experts did not buy it. One detective said none of the details in his story could be confirmed by the evidence.",
-    "image_prompt": "Detective hands on hips with a angry look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: But investigators and experts did not buy it.",
+    "image_prompt": "Detective hands on hips with a angry look holding a sheet of paper in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: But investigators and experts did not buy it.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1762,7 +1916,8 @@
       "name": "Detective",
       "pose": "hips",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -1771,13 +1926,14 @@
     ],
     "card_text": "NOT CONFIRMED",
     "icon": "warning",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 63,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "NOT CONFIRMED"
    },
    {
-    "narration": "And remember, he refused to name the dealer he blamed. So his story could never be checked, which is awfully convenient for a thief.",
-    "image_prompt": "Detective shrugging with a smug look and Leonardo standing with a neutral look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: And remember, he refused to name the dealer he blamed.",
+    "narration": "And remember, he refused to name the dealer he blamed. So his story could never be checked. Awfully convenient for a thief, right?",
+    "image_prompt": "Detective shrugging with a smug look holding a magnifying glass and Leonardo standing with a worried look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: And remember, he refused to name the dealer he blamed.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1785,13 +1941,15 @@
       "name": "Detective",
       "pose": "shrug",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "magnifier"
      },
      {
       "name": "Leonardo",
       "pose": "idle",
-      "expression": "neutral",
-      "position": "right"
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1803,11 +1961,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 64,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "So who won? Arguably the storytellers, because the heist inspired books, a Netflix documentary and endless arguments about what really happened in that vault.",
-    "image_prompt": "Leonardo waving with a happy look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: So who won? Arguably the storytellers, because the heist inspired books, a Netflix documentary and endless arguments about what really happened in that vault.",
+    "image_prompt": "Leonardo waving with a happy look holding a trophy in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: So who won? Arguably the storytellers, because the heist inspired books, a Netflix documentary and endless arguments about what really happened in that vault.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -1815,22 +1974,24 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "trophy"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "WHO WON",
+    "card_text": "WHO WON?",
     "icon": "chart_up",
     "sfx": "none",
     "scene_number": 65,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "And maybe someone, somewhere, who is quietly sitting on a pile of diamonds that never came back. Nobody knows who that might be.",
-    "image_prompt": "Leonardo thinking hard with a smug look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: And maybe someone, somewhere, who is quietly sitting on a pile of diamonds that never came back.",
+    "image_prompt": "Leonardo thinking hard with a smug look holding a stack of cash in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: And maybe someone, somewhere, who is quietly sitting on a pile of diamonds that never came back.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -1838,7 +1999,8 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "money"
      }
     ],
     "speaker": "narrator",
@@ -1849,11 +2011,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 66,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "What does it mean for ordinary people? First, it is a lesson about security, because every system is only as strong as the humans running it.",
-    "image_prompt": "Guard pointing with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: What does it mean for ordinary people? First, it is a lesson about security, because every system is only as strong as the humans running it.",
+    "narration": "So what does this mean for you? Lesson one is about security, because every system is only as strong as the humans running it.",
+    "image_prompt": "Guard pointing with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: So what does this mean for you? Lesson one is about security, because every system is only as strong as the humans running it.",
     "setting": "home",
     "background": "a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug",
     "actors": [
@@ -1861,22 +2024,24 @@
       "name": "Guard",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Guard"
     ],
-    "card_text": "HUMANS ARE THE LOCK",
+    "card_text": "LESSON 1",
     "icon": "lightbulb",
     "sfx": "crayon_scribble",
     "scene_number": 67,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "The vault had cameras, sensors and thick steel. But the staff trusted a familiar face, and that friendly tenant got to study everything for years.",
-    "image_prompt": "Guard waving with a happy look and Leonardo waving with a smug look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The vault had cameras, sensors and thick steel.",
+    "image_prompt": "Guard waving with a happy look holding a coffee cup and Leonardo waving with a smug look holding a briefcase in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: The vault had cameras, sensors and thick steel.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -1884,13 +2049,15 @@
       "name": "Guard",
       "pose": "wave",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "coffee"
      },
      {
       "name": "Leonardo",
       "pose": "wave",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -1902,7 +2069,8 @@
     "icon": "person",
     "sfx": "none",
     "scene_number": 68,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
     "narration": "Security experts call this the insider problem. The most dangerous person is often not the stranger outside, but the one already allowed inside.",
@@ -1914,7 +2082,8 @@
       "name": "Guard",
       "pose": "think",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -1923,13 +2092,14 @@
     ],
     "card_text": "THE INSIDER PROBLEM",
     "icon": "warning",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 69,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": "INSIDER THREAT"
    },
    {
-    "narration": "Think about your own phone or email account. Many break ins never crack the fancy code, they simply trick a real person into opening the door.",
-    "image_prompt": "Guard holding something up with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Think about your own phone or email account.",
+    "narration": "Think about your own phone or email account. Many break ins never crack the fancy code. They simply trick a real person into opening the door.",
+    "image_prompt": "Guard holding up a phone with a talk look in a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug, illustrating: Think about your own phone or email account.",
     "setting": "home",
     "background": "a cozy living room with a toy safe, a row of colorful nesting dolls and wooden building blocks on a striped rug",
     "actors": [
@@ -1937,7 +2107,8 @@
       "name": "Guard",
       "pose": "hold",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "phone"
      }
     ],
     "speaker": "narrator",
@@ -1948,11 +2119,12 @@
     "icon": "phone",
     "sfx": "none",
     "scene_number": 70,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "Second, it shows how evidence really works in real life. Thieves worry about cameras and fingerprints, but small boring details often bring them down.",
-    "image_prompt": "Detective pointing with a talk look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Second, it shows how evidence really works in real life.",
+    "narration": "Lesson two is how evidence really works. Thieves worry about cameras and fingerprints, but small, boring details often bring them down.",
+    "image_prompt": "Detective pointing with a talk look holding a magnifying glass in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Lesson two is how evidence really works.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1960,22 +2132,24 @@
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "SMALL DETAILS",
+    "card_text": "LESSON 2",
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 71,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "A receipt, a parking ticket, a sandwich. Investigators love trash, because people get careless right at the end, when they think it is over.",
-    "image_prompt": "Detective holding something up with a smug look and Van Camp cheering with a happy look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: A receipt, a parking ticket, a sandwich.",
+    "narration": "A receipt. A parking ticket. A sandwich. We love trash, because people get careless right at the end, when they think it is over.",
+    "image_prompt": "Detective holding up a sandwich with a smug look and Van Camp cheering with a happy look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: A receipt.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -1983,16 +2157,18 @@
       "name": "Detective",
       "pose": "hold",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "food"
      },
      {
       "name": "Van Camp",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Detective",
     "characters": [
      "Detective",
      "Van Camp"
@@ -2001,11 +2177,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 72,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "Third, it reminds us that a great story is not always the truth. The most famous version of this heist came from the thief himself.",
-    "image_prompt": "Leonardo shrugging with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Third, it reminds us that a great story is not always the truth.",
+    "narration": "Lesson three, a great story is not always the truth. The most famous version of this heist came from the thief himself.",
+    "image_prompt": "Leonardo shrugging with a smug look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: Lesson three, a great story is not always the truth.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -2013,22 +2190,24 @@
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Leonardo"
     ],
-    "card_text": "STORY VERSUS TRUTH",
+    "card_text": "LESSON 3",
     "icon": "scale",
     "sfx": "none",
     "scene_number": 73,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "That is why careful investigators separate what can be proven from what someone simply says. That matters most when the story is irresistible.",
-    "image_prompt": "Detective pointing with a talk look in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: That is why careful investigators separate what can be proven from what someone simply says.",
+    "narration": "That is why careful investigators separate what can be proven from what someone simply says. But the strangest part? This story still does not have an ending.",
+    "image_prompt": "Detective pointing with a talk look holding a sheet of paper in a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows, illustrating: That is why careful investigators separate what can be proven from what someone simply says.",
     "setting": "courtroom",
     "background": "a wood-paneled Belgian courtroom with a raised judge's bench, rows of wooden benches and tall arched windows",
     "actors": [
@@ -2036,7 +2215,8 @@
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -2047,11 +2227,12 @@
     "icon": "scale",
     "sfx": "none",
     "scene_number": 74,
-    "chapter": "Who Won and Who Lost"
+    "chapter": "Who Won and Who Lost",
+    "popup": ""
    },
    {
-    "narration": "So where did Leonardo end up? In two thousand nine he was released on parole, but the story was not finished with him yet.",
-    "image_prompt": "Leonardo waving with a happy look in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: So where did Leonardo end up? In two thousand nine he was released on parole, but the story was not finished with him yet.",
+    "narration": "So where did Leonardo end up? In two thousand nine, he was released on parole. But the story was not finished with him yet.",
+    "image_prompt": "Leonardo waving with a happy look holding a briefcase in a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers, illustrating: So where did Leonardo end up? In two thousand nine, he was released on parole.",
     "setting": "city_street",
     "background": "a narrow old European street of grey stone buildings with glittering diamond shop windows, security cameras on poles and metal barriers",
     "actors": [
@@ -2059,7 +2240,8 @@
       "name": "Leonardo",
       "pose": "wave",
       "expression": "happy",
-      "position": "center"
+      "position": "center",
+      "prop": "briefcase"
      }
     ],
     "speaker": "narrator",
@@ -2070,11 +2252,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 75,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
-    "narration": "He was supposed to help pay back the victims, and officials said he did not. So a European arrest warrant was issued in two thousand eleven.",
-    "image_prompt": "Detective pointing with a angry look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: He was supposed to help pay back the victims, and officials said he did not.",
+    "narration": "He was supposed to help pay back the victims, and officials said he did not. So in two thousand eleven, a European arrest warrant was issued.",
+    "image_prompt": "Detective pointing with a angry look holding a sheet of paper in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: He was supposed to help pay back the victims, and officials said he did not.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -2082,22 +2265,24 @@
       "name": "Detective",
       "pose": "point",
       "expression": "angry",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
     "characters": [
      "Detective"
     ],
-    "card_text": "ARREST WARRANT",
+    "card_text": "WANTED",
     "icon": "warning",
-    "sfx": "none",
+    "sfx": "bass_thud",
     "scene_number": 76,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": "WANTED"
    },
    {
-    "narration": "In two thousand thirteen, he was arrested during a layover at Charles de Gaulle Airport in Paris. Then he was sent back to prison.",
-    "image_prompt": "Leonardo shrugging with a shocked look and Detective hands on hips with a smug look in a busy modern airport terminal with glass walls, departure boards, rolling suitcases and long polished floors, illustrating: In two thousand thirteen, he was arrested during a layover at Charles de Gaulle Airport in Paris.",
+    "narration": "In two thousand thirteen, he was arrested during a layover at Charles de Gaulle Airport in Paris. Then he was sent straight back to prison.",
+    "image_prompt": "Leonardo shrugging with a shocked look holding a briefcase and Detective hands on hips with a smug look in a busy modern airport terminal with glass walls, departure boards, rolling suitcases and long polished floors, illustrating: In two thousand thirteen, he was arrested during a layover at Charles de Gaulle Airport in Paris.",
     "setting": "city_street",
     "background": "a busy modern airport terminal with glass walls, departure boards, rolling suitcases and long polished floors",
     "actors": [
@@ -2105,13 +2290,15 @@
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "shocked",
-      "position": "left"
+      "position": "left",
+      "prop": "briefcase"
      },
      {
       "name": "Detective",
       "pose": "hips",
       "expression": "smug",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2119,11 +2306,12 @@
      "Leonardo",
      "Detective"
     ],
-    "card_text": "CAUGHT AGAIN",
+    "card_text": "PARIS, 2013",
     "icon": "warning",
     "sfx": "bass_thud",
     "scene_number": 77,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": "CAUGHT AGAIN"
    },
    {
     "narration": "He served the rest of his sentence until two thousand seventeen. By then, the heist of the century was nearly fifteen years old.",
@@ -2135,7 +2323,8 @@
       "name": "Leonardo",
       "pose": "idle",
       "expression": "sad",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2146,11 +2335,12 @@
     "icon": "clock",
     "sfx": "paper_flip",
     "scene_number": 78,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
-    "narration": "And the diamonds? They are still missing, because most loose diamonds carry no name and can be recut, which makes them easy to hide.",
-    "image_prompt": "Detective shrugging with a worried look in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: And the diamonds? They are still missing, because most loose diamonds carry no name and can be recut, which makes them easy to hide.",
+    "narration": "And the diamonds? Still missing. Most loose diamonds carry no name and can be recut, which makes them easy to hide.",
+    "image_prompt": "Detective shrugging with a worried look holding a magnifying glass in a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light, illustrating: And the diamonds? Still missing.",
     "setting": "office",
     "background": "a dim underground bank vault two floors below the street, walls lined with rows of small numbered steel safe deposit boxes under cold fluorescent light",
     "actors": [
@@ -2158,7 +2348,8 @@
       "name": "Detective",
       "pose": "shrug",
       "expression": "worried",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -2169,11 +2360,12 @@
     "icon": "question",
     "sfx": "bass_thud",
     "scene_number": 79,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": "STILL MISSING"
    },
    {
     "narration": "Over the years, investigators chased rumors and tips. Yet the bulk of the stolen loot has never surfaced, as far as anyone has publicly reported.",
-    "image_prompt": "Detective thinking hard with a thinking look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Over the years, investigators chased rumors and tips.",
+    "image_prompt": "Detective thinking hard with a thinking look holding a sheet of paper in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Over the years, investigators chased rumors and tips.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -2181,7 +2373,8 @@
       "name": "Detective",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "paper"
      }
     ],
     "speaker": "narrator",
@@ -2192,11 +2385,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 80,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
-    "narration": "Somewhere out there, millions in stones may be sitting in a box, a wall or a garden. Or maybe they were sold long ago, piece by piece.",
-    "image_prompt": "Leonardo thinking hard with a smug look in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: Somewhere out there, millions in stones may be sitting in a box, a wall or a garden.",
+    "narration": "So picture this. Somewhere out there, millions in stones may be sitting in a box, a wall or a garden. Or maybe they were sold long ago, piece by piece.",
+    "image_prompt": "Leonardo thinking hard with a smug look holding a box in a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window, illustrating: So picture this.",
     "setting": "night_city",
     "background": "a dark rainy European city at night with wet cobblestones, glowing streetlamps and a tall grey office building with one lit window",
     "actors": [
@@ -2204,7 +2398,8 @@
       "name": "Leonardo",
       "pose": "think",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "box"
      }
     ],
     "speaker": "narrator",
@@ -2215,11 +2410,12 @@
     "icon": "money",
     "sfx": "none",
     "scene_number": 81,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
     "narration": "Today, vaults use more layers, smarter cameras and stricter checks on who gets inside. But the human problem has never fully gone away.",
-    "image_prompt": "Guard pointing with a talk look in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Today, vaults use more layers, smarter cameras and stricter checks on who gets inside.",
+    "image_prompt": "Guard pointing with a talk look holding a laptop in a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights, illustrating: Today, vaults use more layers, smarter cameras and stricter checks on who gets inside.",
     "setting": "office",
     "background": "a narrow concrete corridor ending in a huge round steel vault door with a large combination dial, a keyhole and small blinking sensor lights",
     "actors": [
@@ -2227,10 +2423,11 @@
       "name": "Guard",
       "pose": "point",
       "expression": "talk",
-      "position": "center"
+      "position": "center",
+      "prop": "laptop"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Guard",
     "characters": [
      "Guard"
     ],
@@ -2238,7 +2435,8 @@
     "icon": "chip",
     "sfx": "none",
     "scene_number": 82,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
     "narration": "Every lock is opened by a person, and people can be fooled, bribed or simply careless. That is the oldest weakness in the book.",
@@ -2250,13 +2448,15 @@
       "name": "Guard",
       "pose": "think",
       "expression": "thinking",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2268,7 +2468,8 @@
     "icon": "lightbulb",
     "sfx": "none",
     "scene_number": 83,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
     "narration": "So here is the lesson. The crew beat ten layers of security with patience and planning, then lost it all to one lazy shortcut.",
@@ -2280,7 +2481,8 @@
       "name": "Van Camp",
       "pose": "point",
       "expression": "smug",
-      "position": "center"
+      "position": "center",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2291,7 +2493,8 @@
     "icon": "lightbulb",
     "sfx": "bass_thud",
     "scene_number": 84,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": "1 LAZY SHORTCUT"
    },
    {
     "narration": "Big plans rarely fail at the hardest step. They fail at the boring step at the very end, when everyone thinks the job is done.",
@@ -2303,13 +2506,15 @@
       "name": "Van Camp",
       "pose": "hips",
       "expression": "happy",
-      "position": "left"
+      "position": "left",
+      "prop": "none"
      },
      {
       "name": "Detective",
       "pose": "cheer",
       "expression": "happy",
-      "position": "right"
+      "position": "right",
+      "prop": "none"
      }
     ],
     "speaker": "narrator",
@@ -2321,11 +2526,12 @@
     "icon": "warning",
     "sfx": "none",
     "scene_number": 85,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
-    "narration": "Now it is your turn to play detective. Where do you think the missing diamonds are, still hidden, quietly sold, or somewhere nobody would ever look?",
-    "image_prompt": "Detective thinking hard with a thinking look in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Now it is your turn to play detective.",
+    "narration": "Now it is your turn to play detective. Where are the missing diamonds? Still hidden, quietly sold, or somewhere nobody would ever look?",
+    "image_prompt": "Detective thinking hard with a thinking look holding a magnifying glass in a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp, illustrating: Now it is your turn to play detective.",
     "setting": "office",
     "background": "a cluttered police evidence room with metal shelves, sealed evidence bags, a corkboard of photos and string, and a bright overhead lamp",
     "actors": [
@@ -2333,7 +2539,8 @@
       "name": "Detective",
       "pose": "think",
       "expression": "thinking",
-      "position": "center"
+      "position": "center",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -2344,11 +2551,12 @@
     "icon": "question",
     "sfx": "none",
     "scene_number": 86,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": ""
    },
    {
     "narration": "And do you believe Leonardo's insurance scam story, or was it one last con from a master thief? Tell us what you think in the comments.",
-    "image_prompt": "Leonardo shrugging with a smug look and Detective pointing with a talk look in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: And do you believe Leonardo's insurance scam story, or was it one last con from a master thief? Tell us what you think in the comments.",
+    "image_prompt": "Leonardo shrugging with a smug look holding a stack of cash and Detective pointing with a talk look holding a magnifying glass in a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops, illustrating: And do you believe Leonardo's insurance scam story, or was it one last con from a master thief? Tell us what you think in the comments.",
     "setting": "office",
     "background": "a small sparsely furnished rented office with a bare desk, a jeweler's loupe, a single lamp and a window over grey rooftops",
     "actors": [
@@ -2356,13 +2564,15 @@
       "name": "Leonardo",
       "pose": "shrug",
       "expression": "smug",
-      "position": "left"
+      "position": "left",
+      "prop": "money"
      },
      {
       "name": "Detective",
       "pose": "point",
       "expression": "talk",
-      "position": "right"
+      "position": "right",
+      "prop": "magnifier"
      }
     ],
     "speaker": "narrator",
@@ -2374,7 +2584,8 @@
     "icon": "question",
     "sfx": "bass_thud",
     "scene_number": 87,
-    "chapter": "The Diamonds Still Missing"
+    "chapter": "The Diamonds Still Missing",
+    "popup": "YOU DECIDE"
    }
   ]
  },
@@ -2444,7 +2655,8 @@
        "name": "Tia",
        "pose": "point",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2453,11 +2665,12 @@
      ],
      "card_text": "PAINTED SECRET",
      "icon": "question",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "PAINTED CLUE"
     },
     {
-     "narration": "Egyptian crews hauled giant stone statues across the desert, and the sand fought them every step.",
-     "image_prompt": "Neb holding something up with a worried look and Tia hands on hips with a neutral look in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Egyptian crews hauled giant stone statues across the desert, and the sand fought them every step.",
+     "narration": "Picture hauling a giant stone statue across the desert, with the sand fighting you every step.",
+     "image_prompt": "Neb holding something up with a worried look and Tia hands on hips with a neutral look holding a sheet of paper in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Picture hauling a giant stone statue across the desert, with the sand fighting you every step.",
      "setting": "desert",
      "background": "a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids",
      "actors": [
@@ -2465,13 +2678,15 @@
        "name": "Neb",
        "pose": "hold",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Tia",
        "pose": "hips",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2481,11 +2696,12 @@
      ],
      "card_text": "DESERT DRAG",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Dragging a heavy sledge over dry sand piles up a stubborn ridge right in front of it.",
-     "image_prompt": "Neb thinking hard with a angry look in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Dragging a heavy sledge over dry sand piles up a stubborn ridge right in front of it.",
+     "narration": "Drag a heavy sledge over dry sand and a stubborn ridge piles up right in front of it.",
+     "image_prompt": "Neb thinking hard with a angry look in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Drag a heavy sledge over dry sand and a stubborn ridge piles up right in front of it.",
      "setting": "desert",
      "background": "a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids",
      "actors": [
@@ -2493,7 +2709,8 @@
        "name": "Neb",
        "pose": "think",
        "expression": "angry",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2502,11 +2719,12 @@
      ],
      "card_text": "SAND PILES UP",
      "icon": "chart_down",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Neb and his crew strained on the ropes while Tia counted how many more men they needed.",
-     "image_prompt": "Neb holding something up with a worried look and Tia thinking hard with a thinking look in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Neb and his crew strained on the ropes while Tia counted how many more men they needed.",
+     "narration": "Neb and his crew strain on the ropes while Tia counts how many more men they need.",
+     "image_prompt": "Neb holding something up with a worried look and Tia thinking hard with a thinking look holding a sheet of paper in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Neb and his crew strain on the ropes while Tia counts how many more men they need.",
      "setting": "desert",
      "background": "a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids",
      "actors": [
@@ -2514,13 +2732,15 @@
        "name": "Neb",
        "pose": "hold",
        "expression": "worried",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Tia",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2530,7 +2750,8 @@
      ],
      "card_text": "MORE MEN",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "But a tomb painting from nearly four thousand years ago shows something odd beside one giant statue.",
@@ -2542,13 +2763,15 @@
        "name": "Tia",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Neb",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2558,7 +2781,8 @@
      ],
      "card_text": "SOMETHING ODD",
      "icon": "question",
-     "sfx": "paper_flip"
+     "sfx": "bass_thud",
+     "popup": "4,000 YEARS OLD"
     },
     {
      "narration": "One worker stands on the sledge, pouring water onto the sand, and many experts called it ceremony.",
@@ -2570,13 +2794,15 @@
        "name": "Neb",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Tia",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2586,11 +2812,12 @@
      ],
      "card_text": "WATER POURER",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "Then in twenty fourteen, physicists in Amsterdam tested little sledges on dry and damp sand.",
-     "image_prompt": "Bram pointing with a talk look in a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens, illustrating: Then in twenty fourteen, physicists in Amsterdam tested little sledges on dry and damp sand.",
+     "image_prompt": "Bram pointing with a talk look holding a laptop in a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens, illustrating: Then in twenty fourteen, physicists in Amsterdam tested little sledges on dry and damp sand.",
      "setting": "lab",
      "background": "a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens",
      "actors": [
@@ -2598,7 +2825,8 @@
        "name": "Bram",
        "pose": "point",
        "expression": "talk",
-       "position": "center"
+       "position": "center",
+       "prop": "laptop"
       }
      ],
      "speaker": "narrator",
@@ -2607,11 +2835,12 @@
      ],
      "card_text": "LAB TEST",
      "icon": "chart_up",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": ""
     },
     {
-     "narration": "The right amount of water makes the grains stick together, cutting the pulling force roughly in half.",
-     "image_prompt": "Bram cheering with a happy look and Neb cheering with a shocked look in a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens, illustrating: The right amount of water makes the grains stick together, cutting the pulling force roughly in half.",
+     "narration": "The right amount of water makes the grains stick together, cutting the pulling force roughly in half!",
+     "image_prompt": "Bram cheering with a happy look holding a laptop and Neb cheering with a shocked look in a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens, illustrating: The right amount of water makes the grains stick together, cutting the pulling force roughly in half!.",
      "setting": "lab",
      "background": "a bright modern physics lab with a long tray of sand, a small wooden sled model, a pulling gauge and computer screens",
      "actors": [
@@ -2619,13 +2848,15 @@
        "name": "Bram",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "laptop"
       },
       {
        "name": "Neb",
        "pose": "cheer",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2635,11 +2866,12 @@
      ],
      "card_text": "HALF THE FORCE",
      "icon": "chart_down",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "-50% FORCE"
     },
     {
-     "narration": "Too much water just makes mud, so it took careful balance, and for thousands of years,",
-     "image_prompt": "Neb waving with a happy look and Tia hands on hips with a smug look in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Too much water just makes mud, so it took careful balance, and for thousands of years,.",
+     "narration": "Too much water makes mud, so it took careful balance, and for thousands of years,",
+     "image_prompt": "Neb waving with a happy look and Tia hands on hips with a smug look holding a sheet of paper in a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids, illustrating: Too much water makes mud, so it took careful balance, and for thousands of years,.",
      "setting": "desert",
      "background": "a vast golden desert under a blazing sun with a long track of smooth sand and distant half-built stone pyramids",
      "actors": [
@@ -2647,13 +2879,15 @@
        "name": "Neb",
        "pose": "wave",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Tia",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2663,7 +2897,8 @@
      ],
      "card_text": "JUST ENOUGH WATER",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -2724,7 +2959,7 @@
    "scenes": [
     {
      "narration": "The Mona Lisa got famous by vanishing.",
-     "image_prompt": "Guard holding something up with a shocked look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: The Mona Lisa got famous by vanishing.",
+     "image_prompt": "Guard holding up a sheet of paper with a shocked look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: The Mona Lisa got famous by vanishing.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
      "actors": [
@@ -2732,7 +2967,8 @@
        "name": "Guard",
        "pose": "hold",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2741,11 +2977,12 @@
      ],
      "card_text": "SHE VANISHED",
      "icon": "question",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "STOLEN!"
     },
     {
-     "narration": "In nineteen eleven, it was a respected painting, but nowhere near the most famous on Earth.",
-     "image_prompt": "Guard standing with a neutral look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: In nineteen eleven, it was a respected painting, but nowhere near the most famous on Earth.",
+     "narration": "In nineteen eleven, she was a respected painting, but nowhere near the most famous on Earth.",
+     "image_prompt": "Guard standing with a neutral look holding a coffee cup in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: In nineteen eleven, she was a respected painting, but nowhere near the most famous on Earth.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
      "actors": [
@@ -2753,7 +2990,8 @@
        "name": "Guard",
        "pose": "idle",
        "expression": "neutral",
-       "position": "center"
+       "position": "center",
+       "prop": "coffee"
       }
      ],
      "speaker": "narrator",
@@ -2762,11 +3000,12 @@
      ],
      "card_text": "NOT FAMOUS YET",
      "icon": "chart_down",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "1911"
     },
     {
-     "narration": "Vincenzo Peruggia had worked at the Louvre, and he knew the museum closed on Mondays.",
-     "image_prompt": "Vincenzo thinking hard with a smug look and Guard standing with a neutral look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: Vincenzo Peruggia had worked at the Louvre, and he knew the museum closed on Mondays.",
+     "narration": "Then came Vincenzo Peruggia. He had worked at the Louvre, and he knew the museum closed on Mondays.",
+     "image_prompt": "Vincenzo thinking hard with a smug look and Guard standing with a neutral look holding a coffee cup in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: Then came Vincenzo Peruggia.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
      "actors": [
@@ -2774,13 +3013,15 @@
        "name": "Vincenzo",
        "pose": "think",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Guard",
        "pose": "idle",
        "expression": "neutral",
-       "position": "right"
+       "position": "right",
+       "prop": "coffee"
       }
      ],
      "speaker": "narrator",
@@ -2790,7 +3031,8 @@
      ],
      "card_text": "CLOSED MONDAYS",
      "icon": "clock",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "On Monday, August twenty first, he slipped through the gallery wearing a white worker's smock.",
@@ -2802,7 +3044,8 @@
        "name": "Vincenzo",
        "pose": "hold",
        "expression": "smug",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2811,11 +3054,12 @@
      ],
      "card_text": "WHITE SMOCK",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "He lifted it off the wall, ditched the frame in a stairwell, and walked out.",
-     "image_prompt": "Vincenzo holding something up with a happy look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: He lifted it off the wall, ditched the frame in a stairwell, and walked out.",
+     "narration": "He lifted her right off the wall, ditched the frame in a stairwell, and simply walked out.",
+     "image_prompt": "Vincenzo holding up a sheet of paper with a happy look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: He lifted her right off the wall, ditched the frame in a stairwell, and simply walked out.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
      "actors": [
@@ -2823,7 +3067,8 @@
        "name": "Vincenzo",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
@@ -2832,11 +3077,12 @@
      ],
      "card_text": "WALKED OUT",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "GONE"
     },
     {
-     "narration": "Nobody raised the alarm until the next day, and then newspapers around the world went wild.",
-     "image_prompt": "Guard pointing with a shocked look and Vincenzo shrugging with a smug look in a busy Paris street in the early nineteen hundreds with newspaper kiosks, gas lamps and cobblestones, illustrating: Nobody raised the alarm until the next day, and then newspapers around the world went wild.",
+     "narration": "Nobody raised the alarm until the next day, and then newspapers around the world went absolutely wild.",
+     "image_prompt": "Guard pointing with a shocked look holding a sheet of paper and Vincenzo shrugging with a smug look in a busy Paris street in the early nineteen hundreds with newspaper kiosks, gas lamps and cobblestones, illustrating: Nobody raised the alarm until the next day, and then newspapers around the world went absolutely wild.",
      "setting": "city_street",
      "background": "a busy Paris street in the early nineteen hundreds with newspaper kiosks, gas lamps and cobblestones",
      "actors": [
@@ -2844,13 +3090,15 @@
        "name": "Guard",
        "pose": "point",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Vincenzo",
        "pose": "shrug",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2860,10 +3108,11 @@
      ],
      "card_text": "WORLD GOES WILD",
      "icon": "globe",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Crowds lined up at the Louvre just to stare at the empty spot where she had hung.",
+     "narration": "Crowds lined up at the Louvre just to stare at the empty spot where she had hung. Imagine lining up for a blank wall.",
      "image_prompt": "Guard shrugging with a sad look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: Crowds lined up at the Louvre just to stare at the empty spot where she had hung.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
@@ -2872,7 +3121,8 @@
        "name": "Guard",
        "pose": "shrug",
        "expression": "sad",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2881,11 +3131,12 @@
      ],
      "card_text": "EMPTY WALL",
      "icon": "person",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Over two years later, he offered it to a Florence art dealer, who quietly called the police.",
-     "image_prompt": "Vincenzo holding something up with a happy look and Dealer thinking hard with a shocked look in a cluttered Florence art dealer's shop with gilded frames, old paintings stacked on easels and a wooden counter, illustrating: Over two years later, he offered it to a Florence art dealer, who quietly called the police.",
+     "narration": "Over two years later, he offered her to a Florence art dealer, who quietly called the police.",
+     "image_prompt": "Vincenzo holding up a sheet of paper with a happy look and Dealer thinking hard with a shocked look holding a phone in a cluttered Florence art dealer's shop with gilded frames, old paintings stacked on easels and a wooden counter, illustrating: Over two years later, he offered her to a Florence art dealer, who quietly called the police.",
      "setting": "store",
      "background": "a cluttered Florence art dealer's shop with gilded frames, old paintings stacked on easels and a wooden counter",
      "actors": [
@@ -2893,13 +3144,15 @@
        "name": "Vincenzo",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Dealer",
        "pose": "think",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "phone"
       }
      ],
      "speaker": "narrator",
@@ -2909,11 +3162,12 @@
      ],
      "card_text": "CAUGHT IN FLORENCE",
      "icon": "money",
-     "sfx": "paper_flip"
+     "sfx": "bass_thud",
+     "popup": "BUSTED"
     },
     {
-     "narration": "She returned a global superstar, and that is the strange truth about how",
-     "image_prompt": "Guard cheering with a happy look and Dealer waving with a happy look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: She returned a global superstar, and that is the strange truth about how.",
+     "narration": "She came home a global superstar, and that is the strange truth about how",
+     "image_prompt": "Guard cheering with a happy look holding a trophy and Dealer waving with a happy look in a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall, illustrating: She came home a global superstar, and that is the strange truth about how.",
      "setting": "castle",
      "background": "a grand museum gallery with tall gilded walls, ornate frames, polished parquet floors and four empty iron hooks on one wall",
      "actors": [
@@ -2921,13 +3175,15 @@
        "name": "Guard",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "trophy"
       },
       {
        "name": "Dealer",
        "pose": "wave",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -2937,7 +3193,8 @@
      ],
      "card_text": "GLOBAL SUPERSTAR",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -2993,7 +3250,8 @@
        "name": "Lena",
        "pose": "point",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3002,10 +3260,11 @@
      ],
      "card_text": "SELF HEALING",
      "icon": "lightbulb",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "SELF-HEALING"
     },
     {
-     "narration": "Rome's Pantheon dome has stood for nearly two thousand years, and there is no steel inside it.",
+     "narration": "Rome's Pantheon dome has stood for nearly two thousand years, and there is no steel inside it. None.",
      "image_prompt": "Lena pointing with a talk look and Marcus hands on hips with a smug look in a sunny ancient Roman square in front of a huge domed temple with tall stone columns and a bronze door, illustrating: Rome's Pantheon dome has stood for nearly two thousand years, and there is no steel inside it.",
      "setting": "city_street",
      "background": "a sunny ancient Roman square in front of a huge domed temple with tall stone columns and a bronze door",
@@ -3014,13 +3273,15 @@
        "name": "Lena",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Marcus",
        "pose": "hips",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3030,11 +3291,12 @@
      ],
      "card_text": "NO STEEL",
      "icon": "house",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Modern concrete often starts cracking within decades, so scientists wondered what the Romans knew.",
-     "image_prompt": "Lena thinking hard with a thinking look in a sunny ancient Roman square in front of a huge domed temple with tall stone columns and a bronze door, illustrating: Modern concrete often starts cracking within decades, so scientists wondered what the Romans knew.",
+     "narration": "Modern concrete often starts cracking within decades. So what did the Romans know that we do not?",
+     "image_prompt": "Lena thinking hard with a thinking look holding a laptop in a sunny ancient Roman square in front of a huge domed temple with tall stone columns and a bronze door, illustrating: Modern concrete often starts cracking within decades.",
      "setting": "city_street",
      "background": "a sunny ancient Roman square in front of a huge domed temple with tall stone columns and a bronze door",
      "actors": [
@@ -3042,7 +3304,8 @@
        "name": "Lena",
        "pose": "think",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "laptop"
       }
      ],
      "speaker": "narrator",
@@ -3051,11 +3314,12 @@
      ],
      "card_text": "WHAT DID THEY KNOW",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "For years, the favorite answer was volcanic ash, which Roman builders mixed into their concrete.",
-     "image_prompt": "Marcus holding something up with a happy look in an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks, illustrating: For years, the favorite answer was volcanic ash, which Roman builders mixed into their concrete.",
+     "narration": "For years, the favorite answer was volcanic ash, which Roman builders mixed right into their concrete.",
+     "image_prompt": "Marcus holding up a box with a happy look in an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks, illustrating: For years, the favorite answer was volcanic ash, which Roman builders mixed right into their concrete.",
      "setting": "outdoors_grass",
      "background": "an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks",
      "actors": [
@@ -3063,7 +3327,8 @@
        "name": "Marcus",
        "pose": "hold",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3072,11 +3337,12 @@
      ],
      "card_text": "VOLCANIC ASH",
      "icon": "factory",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": ""
     },
     {
      "narration": "But scientists kept finding tiny white lumps of lime in ancient samples, long blamed on sloppy mixing.",
-     "image_prompt": "Lena holding something up with a thinking look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: But scientists kept finding tiny white lumps of lime in ancient samples, long blamed on sloppy mixing.",
+     "image_prompt": "Lena holding up a magnifying glass with a thinking look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: But scientists kept finding tiny white lumps of lime in ancient samples, long blamed on sloppy mixing.",
      "setting": "lab",
      "background": "a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks",
      "actors": [
@@ -3084,7 +3350,8 @@
        "name": "Lena",
        "pose": "hold",
        "expression": "thinking",
-       "position": "center"
+       "position": "center",
+       "prop": "magnifier"
       }
      ],
      "speaker": "narrator",
@@ -3093,11 +3360,12 @@
      ],
      "card_text": "WHITE LUMPS",
      "icon": "question",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "In twenty twenty three, a team at the Massachusetts Institute of Technology argued those lumps were deliberate.",
-     "image_prompt": "Lena pointing with a shocked look and Marcus shrugging with a smug look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: In twenty twenty three, a team at the Massachusetts Institute of Technology argued those lumps were deliberate.",
+     "narration": "Then in twenty twenty three, a team at the Massachusetts Institute of Technology argued those lumps were deliberate.",
+     "image_prompt": "Lena pointing with a shocked look holding a sheet of paper and Marcus shrugging with a smug look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: Then in twenty twenty three, a team at the Massachusetts Institute of Technology argued those lumps were deliberate.",
      "setting": "lab",
      "background": "a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks",
      "actors": [
@@ -3105,13 +3373,15 @@
        "name": "Lena",
        "pose": "point",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Marcus",
        "pose": "shrug",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3121,11 +3391,12 @@
      ],
      "card_text": "NOT AN ACCIDENT",
      "icon": "chip",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "NOT A MISTAKE"
     },
     {
      "narration": "Builders like Marcus may have added quicklime while mixing hot, a process called hot mixing.",
-     "image_prompt": "Marcus pointing with a talk look and Lena thinking hard with a thinking look in an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks, illustrating: Builders like Marcus may have added quicklime while mixing hot, a process called hot mixing.",
+     "image_prompt": "Marcus pointing with a talk look holding a wrench and Lena thinking hard with a thinking look in an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks, illustrating: Builders like Marcus may have added quicklime while mixing hot, a process called hot mixing.",
      "setting": "outdoors_grass",
      "background": "an ancient Roman building site on a grassy hill with wooden scaffolding, steaming mixing pits and stacked stone blocks",
      "actors": [
@@ -3133,13 +3404,15 @@
        "name": "Marcus",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "wrench"
       },
       {
        "name": "Lena",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3149,11 +3422,12 @@
      ],
      "card_text": "HOT MIXING",
      "icon": "power",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "When a crack lets water in, the lime dissolves and refills the gap with fresh crystals.",
-     "image_prompt": "Lena pointing with a talk look and Marcus thinking hard with a happy look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: When a crack lets water in, the lime dissolves and refills the gap with fresh crystals.",
+     "narration": "So when a crack lets water in, the lime dissolves and refills the gap with fresh crystals.",
+     "image_prompt": "Lena pointing with a talk look holding a laptop and Marcus thinking hard with a happy look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: So when a crack lets water in, the lime dissolves and refills the gap with fresh crystals.",
      "setting": "lab",
      "background": "a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks",
      "actors": [
@@ -3161,13 +3435,15 @@
        "name": "Lena",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "laptop"
       },
       {
        "name": "Marcus",
        "pose": "think",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3177,11 +3453,12 @@
      ],
      "card_text": "CRACK REFILLS",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "In lab tests, cracks sealed within two weeks, so those sloppy lumps were the secret, because",
-     "image_prompt": "Lena cheering with a happy look and Marcus cheering with a smug look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: In lab tests, cracks sealed within two weeks, so those sloppy lumps were the secret, because.",
+     "narration": "In lab tests, cracks sealed within two weeks. Those sloppy lumps were the secret all along, because",
+     "image_prompt": "Lena cheering with a happy look holding a laptop and Marcus cheering with a smug look in a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks, illustrating: In lab tests, cracks sealed within two weeks.",
      "setting": "lab",
      "background": "a modern materials lab with microscopes, chunks of grey concrete on a steel table and glowing monitors showing white specks",
      "actors": [
@@ -3189,13 +3466,15 @@
        "name": "Lena",
        "pose": "cheer",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "laptop"
       },
       {
        "name": "Marcus",
        "pose": "cheer",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3205,7 +3484,8 @@
      ],
      "card_text": "TWO WEEKS",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "2 WEEKS"
     }
    ]
   },
@@ -3274,7 +3554,8 @@
        "name": "Colette",
        "pose": "point",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3283,11 +3564,12 @@
      ],
      "card_text": "LIFTED A TANK",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "4 MEN, 1 TANK"
     },
     {
      "narration": "In World War Two, America secretly formed a unit of about eleven hundred artists and sound experts.",
-     "image_prompt": "Eddie waving with a happy look and Sal waving with a happy look in a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck, illustrating: In World War Two, America secretly formed a unit of about eleven hundred artists and sound experts.",
+     "image_prompt": "Eddie waving with a happy look holding a sheet of paper and Sal waving with a happy look in a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck, illustrating: In World War Two, America secretly formed a unit of about eleven hundred artists and sound experts.",
      "setting": "forest",
      "background": "a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck",
      "actors": [
@@ -3295,13 +3577,15 @@
        "name": "Eddie",
        "pose": "wave",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Sal",
        "pose": "wave",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3311,11 +3595,12 @@
      ],
      "card_text": "THE GHOST ARMY",
      "icon": "person",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": ""
     },
     {
-     "narration": "Their weapons were inflatable rubber tanks, trucks and artillery, pumped up overnight in fields.",
-     "image_prompt": "Eddie holding something up with a smug look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: Their weapons were inflatable rubber tanks, trucks and artillery, pumped up overnight in fields.",
+     "narration": "Their weapons? Inflatable rubber tanks, trucks and artillery, pumped up overnight in open fields.",
+     "image_prompt": "Eddie holding up a box with a smug look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: Their weapons? Inflatable rubber tanks, trucks and artillery, pumped up overnight in open fields.",
      "setting": "outdoors_grass",
      "background": "a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence",
      "actors": [
@@ -3323,7 +3608,8 @@
        "name": "Eddie",
        "pose": "hold",
        "expression": "smug",
-       "position": "center"
+       "position": "center",
+       "prop": "box"
       }
      ],
      "speaker": "narrator",
@@ -3332,11 +3618,12 @@
      ],
      "card_text": "INFLATABLE TANKS",
      "icon": "factory",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "Eddie painted fake insignia while Sal blasted recorded tank and troop sounds from giant speakers.",
-     "image_prompt": "Eddie holding something up with a happy look and Sal pointing with a talk look in a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck, illustrating: Eddie painted fake insignia while Sal blasted recorded tank and troop sounds from giant speakers.",
+     "image_prompt": "Eddie holding up a sheet of paper with a happy look and Sal pointing with a talk look in a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck, illustrating: Eddie painted fake insignia while Sal blasted recorded tank and troop sounds from giant speakers.",
      "setting": "forest",
      "background": "a dark forest clearing at night with army trucks, coiled hoses, air compressors and huge loudspeakers on a truck",
      "actors": [
@@ -3344,13 +3631,15 @@
        "name": "Eddie",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Sal",
        "pose": "point",
        "expression": "talk",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3360,7 +3649,8 @@
      ],
      "card_text": "FAKE SOUNDS",
      "icon": "power",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "Those speakers could reportedly be heard fifteen miles away, making empty fields sound like armored divisions.",
@@ -3372,7 +3662,8 @@
        "name": "Sal",
        "pose": "cheer",
        "expression": "happy",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3381,11 +3672,12 @@
      ],
      "card_text": "FIFTEEN MILES",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "15 MILES"
     },
     {
      "narration": "Fake radio chatter and soldiers posing as officers in local cafes helped complete the illusion.",
-     "image_prompt": "Eddie pointing with a smug look and Colette thinking hard with a thinking look in a small French village street with a cafe terrace, striped awnings and stone houses, illustrating: Fake radio chatter and soldiers posing as officers in local cafes helped complete the illusion.",
+     "image_prompt": "Eddie pointing with a smug look holding a coffee cup and Colette thinking hard with a thinking look in a small French village street with a cafe terrace, striped awnings and stone houses, illustrating: Fake radio chatter and soldiers posing as officers in local cafes helped complete the illusion.",
      "setting": "city_street",
      "background": "a small French village street with a cafe terrace, striped awnings and stone houses",
      "actors": [
@@ -3393,13 +3685,15 @@
        "name": "Eddie",
        "pose": "point",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "coffee"
       },
       {
        "name": "Colette",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3409,11 +3703,12 @@
      ],
      "card_text": "CAFE RUMORS",
      "icon": "phone",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "The goal was to pull German attention away from where the real troops were actually moving.",
-     "image_prompt": "Eddie pointing with a talk look and Sal thinking hard with a thinking look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: The goal was to pull German attention away from where the real troops were actually moving.",
+     "image_prompt": "Eddie pointing with a talk look holding a sheet of paper and Sal thinking hard with a thinking look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: The goal was to pull German attention away from where the real troops were actually moving.",
      "setting": "outdoors_grass",
      "background": "a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence",
      "actors": [
@@ -3421,13 +3716,15 @@
        "name": "Eddie",
        "pose": "point",
        "expression": "talk",
-       "position": "left"
+       "position": "left",
+       "prop": "paper"
       },
       {
        "name": "Sal",
        "pose": "think",
        "expression": "thinking",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3437,7 +3734,8 @@
      ],
      "card_text": "WRONG WAY",
      "icon": "globe",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "They staged more than twenty deceptions, and the unit stayed classified until nineteen ninety six.",
@@ -3449,13 +3747,15 @@
        "name": "Sal",
        "pose": "shrug",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Eddie",
        "pose": "hips",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3465,11 +3765,12 @@
      ],
      "card_text": "TOP SECRET",
      "icon": "clock",
-     "sfx": "paper_flip"
+     "sfx": "bass_thud",
+     "popup": "TOP SECRET"
     },
     {
      "narration": "Members included designer Bill Blass and painter Ellsworth Kelly, and reportedly, stunned French locals once saw how",
-     "image_prompt": "Eddie holding something up with a happy look and Colette shrugging with a shocked look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: Members included designer Bill Blass and painter Ellsworth Kelly, and reportedly, stunned French locals once saw how.",
+     "image_prompt": "Eddie holding up a box with a happy look and Colette shrugging with a shocked look in a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence, illustrating: Members included designer Bill Blass and painter Ellsworth Kelly, and reportedly, stunned French locals once saw how.",
      "setting": "outdoors_grass",
      "background": "a misty green French farm field at dawn with hedgerows, a muddy track and a wooden fence",
      "actors": [
@@ -3477,13 +3778,15 @@
        "name": "Eddie",
        "pose": "hold",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "box"
       },
       {
        "name": "Colette",
        "pose": "shrug",
        "expression": "shocked",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3493,7 +3796,8 @@
      ],
      "card_text": "ARTISTS AT WAR",
      "icon": "lightbulb",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   },
@@ -3549,7 +3853,8 @@
        "name": "Jack",
        "pose": "point",
        "expression": "shocked",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3558,7 +3863,8 @@
      ],
      "card_text": "WAR ON EMUS",
      "icon": "warning",
-     "sfx": "bass_thud"
+     "sfx": "bass_thud",
+     "popup": "WAR ON EMUS"
     },
     {
      "narration": "In nineteen thirty two, about twenty thousand emus stormed the wheat farms of Western Australia.",
@@ -3570,7 +3876,8 @@
        "name": "Jack",
        "pose": "hips",
        "expression": "angry",
-       "position": "center"
+       "position": "center",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3579,11 +3886,12 @@
      ],
      "card_text": "TWENTY THOUSAND EMUS",
      "icon": "chart_up",
-     "sfx": "paper_flip"
+     "sfx": "paper_flip",
+     "popup": "20,000 EMUS"
     },
     {
-     "narration": "Many farmers there were veterans of the First World War, and their crops were being trampled.",
-     "image_prompt": "Jack shrugging with a sad look in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: Many farmers there were veterans of the First World War, and their crops were being trampled.",
+     "narration": "Many farmers there were veterans of the First World War, and now their crops were being trampled.",
+     "image_prompt": "Jack shrugging with a sad look holding a sandwich in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: Many farmers there were veterans of the First World War, and now their crops were being trampled.",
      "setting": "outdoors_grass",
      "background": "a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky",
      "actors": [
@@ -3591,7 +3899,8 @@
        "name": "Jack",
        "pose": "shrug",
        "expression": "sad",
-       "position": "center"
+       "position": "center",
+       "prop": "food"
       }
      ],
      "speaker": "narrator",
@@ -3600,11 +3909,12 @@
      ],
      "card_text": "CROPS TRAMPLED",
      "icon": "chart_down",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "So the army sent Major Meredith, a few soldiers, two Lewis guns and ten thousand rounds.",
-     "image_prompt": "Meredith pointing with a smug look and Jack cheering with a happy look in a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan, illustrating: So the army sent Major Meredith, a few soldiers, two Lewis guns and ten thousand rounds.",
+     "image_prompt": "Meredith pointing with a smug look holding a briefcase and Jack cheering with a happy look in a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan, illustrating: So the army sent Major Meredith, a few soldiers, two Lewis guns and ten thousand rounds.",
      "setting": "office",
      "background": "a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan",
      "actors": [
@@ -3612,13 +3922,15 @@
        "name": "Meredith",
        "pose": "point",
        "expression": "smug",
-       "position": "left"
+       "position": "left",
+       "prop": "briefcase"
       },
       {
        "name": "Jack",
        "pose": "cheer",
        "expression": "happy",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3628,11 +3940,12 @@
      ],
      "card_text": "SEND THE ARMY",
      "icon": "power",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "Jack cheered at first, but the emus scattered into small groups the moment shooting started.",
-     "image_prompt": "Jack cheering with a shocked look and Meredith hands on hips with a worried look in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: Jack cheered at first, but the emus scattered into small groups the moment shooting started.",
+     "narration": "Jack cheered at first, but the moment shooting started, the emus scattered into small groups.",
+     "image_prompt": "Jack cheering with a shocked look and Meredith hands on hips with a worried look in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: Jack cheered at first, but the moment shooting started, the emus scattered into small groups.",
      "setting": "outdoors_grass",
      "background": "a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky",
      "actors": [
@@ -3640,13 +3953,15 @@
        "name": "Jack",
        "pose": "cheer",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Meredith",
        "pose": "hips",
        "expression": "worried",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3656,11 +3971,12 @@
      ],
      "card_text": "EMUS SCATTER",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     },
     {
-     "narration": "One gun jammed early on, and a gun mounted on a truck could not keep up.",
-     "image_prompt": "Meredith shrugging with a angry look and Jack thinking hard with a worried look in a bumpy red dirt track through scrubland with an old flatbed army truck and dust clouds, illustrating: One gun jammed early on, and a gun mounted on a truck could not keep up.",
+     "narration": "Then one gun jammed early on, and a gun mounted on a truck could not keep up.",
+     "image_prompt": "Meredith shrugging with a angry look holding a wrench and Jack thinking hard with a worried look in a bumpy red dirt track through scrubland with an old flatbed army truck and dust clouds, illustrating: Then one gun jammed early on, and a gun mounted on a truck could not keep up.",
      "setting": "desert",
      "background": "a bumpy red dirt track through scrubland with an old flatbed army truck and dust clouds",
      "actors": [
@@ -3668,13 +3984,15 @@
        "name": "Meredith",
        "pose": "shrug",
        "expression": "angry",
-       "position": "left"
+       "position": "left",
+       "prop": "wrench"
       },
       {
        "name": "Jack",
        "pose": "think",
        "expression": "worried",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3684,11 +4002,12 @@
      ],
      "card_text": "GUN JAMMED",
      "icon": "warning",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "JAMMED!"
     },
     {
      "narration": "Meredith later claimed nine hundred eighty six kills, using nearly ten thousand rounds of ammunition.",
-     "image_prompt": "Meredith holding something up with a neutral look in a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan, illustrating: Meredith later claimed nine hundred eighty six kills, using nearly ten thousand rounds of ammunition.",
+     "image_prompt": "Meredith holding up a sheet of paper with a neutral look in a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan, illustrating: Meredith later claimed nine hundred eighty six kills, using nearly ten thousand rounds of ammunition.",
      "setting": "office",
      "background": "a dusty nineteen thirties army office with a wooden desk, a typewriter, a map of Western Australia and a ceiling fan",
      "actors": [
@@ -3696,16 +4015,18 @@
        "name": "Meredith",
        "pose": "hold",
        "expression": "neutral",
-       "position": "center"
+       "position": "center",
+       "prop": "paper"
       }
      ],
      "speaker": "narrator",
      "characters": [
       "Meredith"
      ],
-     "card_text": "NEARLY TEN THOUSAND ROUNDS",
+     "card_text": "986 KILLS?",
      "icon": "chart_down",
-     "sfx": "bass_thud"
+     "sfx": "none",
+     "popup": ""
     },
     {
      "narration": "He even compared the birds to tanks, saying they could face machine guns almost unharmed.",
@@ -3717,13 +4038,15 @@
        "name": "Meredith",
        "pose": "think",
        "expression": "shocked",
-       "position": "left"
+       "position": "left",
+       "prop": "none"
       },
       {
        "name": "Jack",
        "pose": "shrug",
        "expression": "smug",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3733,11 +4056,12 @@
      ],
      "card_text": "BIRDS LIKE TANKS",
      "icon": "scale",
-     "sfx": "none"
+     "sfx": "bass_thud",
+     "popup": "LIKE TANKS"
     },
     {
      "narration": "The army pulled out, the emus kept roaming, and people still laugh at the time",
-     "image_prompt": "Jack waving with a happy look and Meredith standing with a sad look in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: The army pulled out, the emus kept roaming, and people still laugh at the time.",
+     "image_prompt": "Jack waving with a happy look holding a trophy and Meredith standing with a sad look in a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky, illustrating: The army pulled out, the emus kept roaming, and people still laugh at the time.",
      "setting": "outdoors_grass",
      "background": "a dry golden wheat farm in Western Australia with a wire fence, a dusty track and a wide open blue sky",
      "actors": [
@@ -3745,13 +4069,15 @@
        "name": "Jack",
        "pose": "wave",
        "expression": "happy",
-       "position": "left"
+       "position": "left",
+       "prop": "trophy"
       },
       {
        "name": "Meredith",
        "pose": "idle",
        "expression": "sad",
-       "position": "right"
+       "position": "right",
+       "prop": "none"
       }
      ],
      "speaker": "narrator",
@@ -3761,7 +4087,8 @@
      ],
      "card_text": "EMUS WIN",
      "icon": "chart_up",
-     "sfx": "none"
+     "sfx": "none",
+     "popup": ""
     }
    ]
   }
