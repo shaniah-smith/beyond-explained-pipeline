@@ -1097,6 +1097,10 @@ def check_credentials(cfg: Config) -> int:
     ok = True
     try:
         client = gemini_client()
+        names = sorted(m.name.replace("models/", "") for m in client.models.list())
+        log.info("Models this key can use: %s", ", ".join(n for n in names if "gemini" in n or "imagen" in n))
+        for wanted in (cfg.image_model, cfg.fallback_image_model):
+            log.info("Image model %s available: %s", wanted, wanted in names)
         resp = client.models.generate_content(model=cfg.text_model, contents="Reply with the single word OK.")
         log.info("Gemini key works (%s replied: %s)", cfg.text_model, (resp.text or "").strip()[:20])
     except Exception as exc:  # noqa: BLE001
