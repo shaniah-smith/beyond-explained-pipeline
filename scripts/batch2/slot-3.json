@@ -1,0 +1,4212 @@
+{
+  "topic": "The Rise and Fall of Nokia",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "The Rise and Fall of Nokia",
+    "alt_titles": [
+      "How Nokia Went From King of Phones to Nobody",
+      "Nokia Started as a Paper Mill. Then It Ruled the World",
+      "The Real Reason Nokia Lost to the iPhone",
+      "Nokia Explained Like You're 5"
+    ],
+    "description": "In two thousand seven, Nokia sold about four in ten phones on the planet. Six years later it sold its phone business. The real story starts in a Finnish paper mill, runs through rubber boots and Snake, and ends somewhere almost nobody expects.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "nokia",
+      "rise and fall of nokia",
+      "why nokia failed",
+      "nokia vs iphone",
+      "nokia history",
+      "jorma ollila",
+      "stephen elop",
+      "burning platform memo",
+      "symbian",
+      "nokia 3310",
+      "snake game",
+      "windows phone",
+      "microsoft nokia",
+      "business history",
+      "company collapse",
+      "finland",
+      "innovators dilemma",
+      "business explained",
+      "animated explainer",
+      "business story"
+    ],
+    "thumbnail_prompt": "A confident executive in a navy suit sitting on a throne made of chunky old phones, looking shocked as a single glowing touchscreen phone cracks the throne in half, snowy Finnish skyline behind him.",
+    "thumbnail_text": "THE KING FELL",
+    "thumbnail_icon": "phone",
+    "characters": [
+      {
+        "name": "Ollila",
+        "look": "Real former Nokia chief executive Jorma Ollila shown as a sharp executive with short dark hair and glasses in a navy suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#0D2C6B",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Elop",
+        "look": "Real former Nokia chief executive Stephen Elop shown as a tall bald executive in a charcoal suit and light blue shirt",
+        "skin": "light",
+        "hair": "bald",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#455A64",
+        "bottom": "#1B1B1B",
+        "hat": "none"
+      },
+      {
+        "name": "Fredrik",
+        "look": "Real Nokia founder Fredrik Idestam shown as an eighteen-sixties mining engineer with a full brown beard, a brown vest and a flat cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": true,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#6D4C41",
+        "bottom": "#3E2723",
+        "hat": "flatcap"
+      },
+      {
+        "name": "Aino",
+        "look": "Composite Nokia phone engineer with a blonde bun and glasses in a white lab coat over a teal shirt",
+        "skin": "fair",
+        "hair": "bun",
+        "hair_color": "blonde",
+        "beard": false,
+        "glasses": true,
+        "outfit": "labcoat",
+        "top": "#F5F5F5",
+        "bottom": "#00796B",
+        "hat": "none"
+      },
+      {
+        "name": "Leo",
+        "look": "Composite phone fan who grows up with Nokia, spiky brown hair in an orange hoodie and jeans",
+        "skin": "light",
+        "hair": "spiky",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#F57C00",
+        "bottom": "#1E3A5F",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The King of Phones",
+      "Paper Mills and Rubber Boots",
+      "The Gamble on Mobile",
+      "Snake, Ringtones and World Domination",
+      "The Phone Nokia Never Built",
+      "The Burning Platform",
+      "What Nokia Became"
+    ],
+    "scenes": [
+      {
+        "narration": "In two thousand seven, a business magazine put Nokia on its cover and asked if anyone could ever catch the cell phone king. Six years later, Nokia sold its phone business.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smug, hands on hips with a phone, with the idea 'the cell phone king' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "THE CELL PHONE KING",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "The King of Phones",
+        "popup": "PHONE KING"
+      },
+      {
+        "narration": "At its peak, roughly four out of every ten mobile phones sold on Earth were Nokias. Your parents probably had one. Maybe you did too.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks talking, pointing with a phone, with the idea 'four in ten phones' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "FOUR IN TEN PHONES",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 2,
+        "chapter": "The King of Phones",
+        "popup": "4 IN 10"
+      },
+      {
+        "narration": "Meet Leo, a made up kid who grows up with these phones. He got his first Nokia at twelve, and it survived stairs, puddles and one very angry little sister.",
+        "image_prompt": "Cartoon frame in a nineties teen bedroom: Leo looks smiling, holding something up with a phone, with the idea 'leo's first phone' front and center.",
+        "setting": "home",
+        "background": "a cozy late-nineties teenage bedroom with band posters, a desk lamp, a beanbag and a phone charger on the nightstand",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "LEO'S FIRST PHONE",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "The King of Phones",
+        "popup": ""
+      },
+      {
+        "narration": "Phones like his were so tough that people still joke they were indestructible. And the battery lasted for days, not hours.",
+        "image_prompt": "Cartoon frame in a nineties teen bedroom: Leo looks smiling, arms up cheering with a phone, with the idea 'basically indestructible' front and center.",
+        "setting": "home",
+        "background": "a cozy late-nineties teenage bedroom with band posters, a desk lamp, a beanbag and a phone charger on the nightstand",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "BASICALLY INDESTRUCTIBLE",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 4,
+        "chapter": "The King of Phones",
+        "popup": ""
+      },
+      {
+        "narration": "So how does a company that tough, that rich and that loved end up selling its phones for a sliver of what it was once worth?",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Leo looks thinking hard, hand on chin with a phone, with the idea 'how did it fall' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "HOW DID IT FALL",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "The King of Phones",
+        "popup": ""
+      },
+      {
+        "narration": "And here is the part that makes it truly strange. Nokia did not start as a tech company at all. It started with trees.",
+        "image_prompt": "Cartoon frame in a riverside pulp mill: Fredrik looks shocked, holding something up with a paper, with the idea 'it started with trees' front and center.",
+        "setting": "factory",
+        "background": "a nineteenth-century wooden pulp mill beside rushing white rapids in a snowy Finnish town, with a water wheel and stacks of pine logs",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "IT STARTED WITH TREES",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 6,
+        "chapter": "The King of Phones",
+        "popup": "TREES?!"
+      },
+      {
+        "narration": "Rewind to eighteen sixty five, in Finland, which was then part of the Russian Empire. A mining engineer named Fredrik Idestam opened a wood pulp mill beside a set of rushing rapids.",
+        "image_prompt": "Cartoon frame in a riverside pulp mill: Fredrik looks smiling, pointing, with the idea 'a mill by the rapids' front and center.",
+        "setting": "factory",
+        "background": "a nineteenth-century wooden pulp mill beside rushing white rapids in a snowy Finnish town, with a water wheel and stacks of pine logs",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "A MILL BY THE RAPIDS",
+        "icon": "factory",
+        "sfx": "paper_flip",
+        "scene_number": 7,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": "1865"
+      },
+      {
+        "narration": "Think of pulp as mushy wood soup. Grind up logs, mix them with water, and you can press that mush into paper.",
+        "image_prompt": "Cartoon frame in a riverside pulp mill: Fredrik looks talking, holding something up with a paper, with the idea 'mushy wood soup' front and center.",
+        "setting": "factory",
+        "background": "a nineteenth-century wooden pulp mill beside rushing white rapids in a snowy Finnish town, with a water wheel and stacks of pine logs",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "MUSHY WOOD SOUP",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "A few years later, Idestam opened a second mill on the Nokianvirta river, next to a little town called Nokia. Soon, the company took the town's name.",
+        "image_prompt": "Cartoon frame in a riverside pulp mill: Fredrik looks smiling, waving, with the idea 'a town called nokia' front and center.",
+        "setting": "factory",
+        "background": "a nineteenth-century wooden pulp mill beside rushing white rapids in a snowy Finnish town, with a water wheel and stacks of pine logs",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "A TOWN CALLED NOKIA",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 9,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "And the town's name itself is usually linked to an old Finnish word for a small dark furry animal, most likely a sable. So yes, Nokia may be named after a weasel cousin.",
+        "image_prompt": "Cartoon frame in a frozen Finnish lake: Fredrik looks smiling, shrugging, with the idea 'named after a sable' front and center.",
+        "setting": "snow",
+        "background": "a frozen Finnish lake at sunset surrounded by snowy pine forest and a small red wooden cabin",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "shrug",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "NAMED AFTER A SABLE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "For the next century, Nokia was a grab bag. First paper. Then electricity. Then a big merger in nineteen sixty seven brought in rubber and cable companies too.",
+        "image_prompt": "Cartoon frame in a rubber boot factory: Fredrik looks thinking hard, hand on chin, with the idea 'the big merger' front and center.",
+        "setting": "factory",
+        "background": "a busy mid-century Finnish factory floor with rows of black rubber boots, coiled cables, car tires and humming conveyor belts",
+        "actors": [
+          {
+            "name": "Fredrik",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fredrik"
+        ],
+        "card_text": "THE BIG MERGER",
+        "icon": "factory",
+        "sfx": "paper_flip",
+        "scene_number": 11,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": "1967"
+      },
+      {
+        "narration": "Rubber boots. Car tires. Toilet paper. Power cables. Later, even television sets. If a Finnish factory could make it, Nokia seemed to make it.",
+        "image_prompt": "Cartoon frame in a rubber boot factory: Aino looks shocked, holding something up with a box, with the idea 'boots, tires, tvs' front and center.",
+        "setting": "factory",
+        "background": "a busy mid-century Finnish factory floor with rows of black rubber boots, coiled cables, car tires and humming conveyor belts",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "BOOTS, TIRES, TVS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "Meet Aino, a made up Nokia engineer. She joined in the nineteen eighties, when electronics were still a small, odd side project inside this boot and cable giant.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smiling, waving with a laptop, with the idea 'meet aino' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "MEET AINO",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "But Finland had a secret advantage. In nineteen eighty one, the Nordic countries launched one of the world's first mobile phone networks that worked across borders.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing, with the idea 'a network across borders' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A NETWORK ACROSS BORDERS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 14,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "Explained like you're five, a mobile network is like a chain of walkie talkie towers. As you move, your call gets passed from one tower to the next, like a relay baton.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks smiling, pointing with a paper while Leo looks thinking hard, hand on chin, with the idea 'a relay of towers' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "A RELAY OF TOWERS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 15,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "Nokia jumped in. In nineteen eighty two, it helped launch a car phone called the Mobira Senator. It weighed nearly ten kilograms, about as much as a big bag of potatoes.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks worried, holding something up with a box, with the idea 'a ten kilo phone' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A TEN KILO PHONE",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 16,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": "10 KG PHONE"
+      },
+      {
+        "narration": "Then in nineteen eighty seven came the Mobira Cityman, a brick you could actually carry with one hand. It cost a small fortune, but it was truly portable.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Aino looks smiling, holding something up with a phone, with the idea 'a phone in one hand' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A PHONE IN ONE HAND",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": ""
+      },
+      {
+        "narration": "That same year, a famous photo showed Soviet leader Mikhail Gorbachev making a call on a Cityman during a visit to Helsinki. People nicknamed the phone the Gorba.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Aino looks smiling, arms up cheering with a phone while Leo looks shocked, standing, with the idea 'the gorba' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "THE GORBA",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 18,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": "THE GORBA"
+      },
+      {
+        "narration": "But that's not even the strangest part. Just as mobile phones were finally taking off, Nokia itself came close to falling apart.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks worried, hand on chin with a paper, with the idea 'nokia almost died' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "NOKIA ALMOST DIED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 19,
+        "chapter": "Paper Mills and Rubber Boots",
+        "popup": "ALMOST DEAD"
+      },
+      {
+        "narration": "In the nineteen eighties, Nokia had gone on a buying spree, snapping up television and computer businesses across Europe. Many of them lost money.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks worried, holding something up with cash, with the idea 'a costly shopping spree' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "A COSTLY SHOPPING SPREE",
+        "icon": "chart_down",
+        "sfx": "cash_register",
+        "scene_number": 20,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen eighty eight, chief executive Kari Kairamo, the man behind that expansion, died suddenly. The company was left shaken and divided.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks sad, standing, with the idea 'a company in shock' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "A COMPANY IN SHOCK",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 21,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "Then in nineteen ninety one, the Soviet Union collapsed. It had been one of Finland's biggest trading partners, and Finland plunged into a deep recession.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Leo looks worried, standing while Aino looks worried, shrugging, with the idea 'finland's recession' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Aino",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Aino"
+        ],
+        "card_text": "FINLAND'S RECESSION",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 22,
+        "chapter": "The Gamble on Mobile",
+        "popup": "1991"
+      },
+      {
+        "narration": "Nokia's shares tumbled. And according to several reports, Nokia even offered its mobile phone unit to Swedish rival Ericsson. Ericsson said no.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks sad, holding something up with a paper, with the idea 'ericsson said no' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "ERICSSON SAID NO",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 23,
+        "chapter": "The Gamble on Mobile",
+        "popup": "NO THANKS"
+      },
+      {
+        "narration": "Pause on that for a second. One of the biggest phone makers in history was once offered to a competitor, and the competitor passed.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks shocked, shrugging, with the idea 'the pass' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "THE PASS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen ninety two, Nokia named a new boss, Jorma Ollila, a former banker who had been running the struggling mobile phone division.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smiling, waving with a briefcase, with the idea 'a new boss' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "A NEW BOSS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 25,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "Ollila's bet was bold. Sell almost everything else, the boots, the cables, the TVs, and go all in on telecom.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smug, pointing, with the idea 'all in on telecom' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "ALL IN ON TELECOM",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "Imagine a farmer selling every crop but one, because he is sure that single crop is about to take over the world. That was Nokia.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing while Leo looks shocked, shrugging, with the idea 'one crop only' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "ONE CROP ONLY",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "And Nokia had a head start, thanks to a new digital standard called GSM. In nineteen ninety one, the world's first GSM call was made in Finland, on a network Nokia helped build.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smiling, arms up cheering with a phone, with the idea 'first gsm call' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "FIRST GSM CALL",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 28,
+        "chapter": "The Gamble on Mobile",
+        "popup": "FIRST GSM CALL"
+      },
+      {
+        "narration": "GSM meant one kind of phone could work across many countries. Suddenly, a company from a country of five million people was designing for the whole planet.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks smiling, pointing while Leo looks thinking hard, hand on chin, with the idea 'designing for the world' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "DESIGNING FOR THE WORLD",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "We are not just making phones for Finland anymore. We are making them for everyone.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks talking, pointing with a phone, with the idea 'phones for everyone' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "Aino",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "PHONES FOR EVERYONE",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 30,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen ninety two, Nokia launched the ten eleven, one of the first mass produced GSM phones. Aino's quiet lab suddenly became the busiest room in the building.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smiling, holding something up with a phone, with the idea 'the ten eleven' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "THE TEN ELEVEN",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "scene_number": 31,
+        "chapter": "The Gamble on Mobile",
+        "popup": ""
+      },
+      {
+        "narration": "Then Nokia did something its rivals barely thought about. It made phones that normal people actually wanted to hold.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks smiling, holding something up with a phone, with the idea 'phones people wanted' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "PHONES PEOPLE WANTED",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "Back then, many phones were black bricks built for businessmen. Nokia added friendly shapes, simple menus and, later, colorful covers you could swap like sneakers.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks smiling, arms up cheering with a phone while Aino looks talking, pointing, with the idea 'swappable covers' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Aino"
+        ],
+        "card_text": "SWAPPABLE COVERS",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen ninety four came the Nokia twenty one ten, with a little tune that would soon be heard on every bus and in every classroom. You probably know it.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Leo looks smiling, holding something up with a phone, with the idea 'the nokia tune' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE NOKIA TUNE",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 34,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "THE NOKIA TUNE"
+      },
+      {
+        "narration": "That ringtone was not even new. It came from a guitar piece written by Spanish composer Francisco Tarrega back in nineteen oh two.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing with a paper, with the idea 'a borrowed tune' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A BORROWED TUNE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 35,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "Then, in nineteen ninety seven, a Nokia engineer named Taneli Armanto put a simple game on the Nokia sixty one ten. You steer a line that keeps growing. It was called Snake.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smiling, holding something up with a phone, with the idea 'snake' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "SNAKE",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 36,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "SNAKE"
+      },
+      {
+        "narration": "One more round. Just one more round. Okay, maybe ten more.",
+        "image_prompt": "Cartoon frame in a nineties teen bedroom: Leo looks talking, holding something up with a phone, with the idea 'just one more round' front and center.",
+        "setting": "home",
+        "background": "a cozy late-nineties teenage bedroom with band posters, a desk lamp, a beanbag and a phone charger on the nightstand",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "Leo",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "JUST ONE MORE ROUND",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "Snake turned a phone into a toy. Leo's whole school was suddenly comparing high scores at lunch, and every kid wanted a Nokia.",
+        "image_prompt": "Cartoon frame in a nineties teen bedroom: Leo looks smiling, arms up cheering with a phone, with the idea 'every kid wanted one' front and center.",
+        "setting": "home",
+        "background": "a cozy late-nineties teenage bedroom with band posters, a desk lamp, a beanbag and a phone charger on the nightstand",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "EVERY KID WANTED ONE",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 38,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "By nineteen ninety eight, Nokia had passed Motorola to become the biggest mobile phone maker in the world. The rubber boot company was now number one.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smiling, arms up cheering with a trophy, with the idea 'number one' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "NUMBER ONE",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 39,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "NUMBER ONE"
+      },
+      {
+        "narration": "Then came the monster hits. The thirty two ten sold around one hundred sixty million units. The thirty three ten sold more than one hundred twenty million.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks shocked, holding something up with a phone, with the idea 'monster hits' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "MONSTER HITS",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 40,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "160 MILLION"
+      },
+      {
+        "narration": "And the plain little Nokia eleven hundred, launched in two thousand three, sold more than two hundred fifty million. It is often called the best selling phone ever made.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks smiling, pointing with a phone while Aino looks smug, hands on hips, with the idea 'best seller ever' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Aino",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Aino"
+        ],
+        "card_text": "BEST SELLER EVER",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "250 MILLION"
+      },
+      {
+        "narration": "Here is how the money machine worked. Nokia built phones in enormous numbers, and bought parts so cheaply that rivals struggled to keep up.",
+        "image_prompt": "Cartoon frame in a rubber boot factory: Ollila looks talking, pointing with a box, with the idea 'the money machine' front and center.",
+        "setting": "factory",
+        "background": "a busy mid-century Finnish factory floor with rows of black rubber boots, coiled cables, car tires and humming conveyor belts",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "THE MONEY MACHINE",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 42,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "Think of a pizza place that makes a million pizzas a day. It gets cheaper cheese, cheaper boxes, and can still charge less than everyone else.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks smiling, holding something up with food while Leo looks smiling, arms up cheering, with the idea 'the pizza math' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "food"
+          },
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "THE PIZZA MATH",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 43,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand, at the height of the tech boom, Nokia's stock market value briefly reached around a quarter of a trillion dollars, making it one of the most valuable companies in Europe.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smug, hands on hips with cash, with the idea 'a quarter trillion' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "A QUARTER TRILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 44,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "$250 BILLION"
+      },
+      {
+        "narration": "For little Finland, that was enormous. By some estimates, Nokia alone made up about four percent of the whole country's economy.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Leo looks shocked, pointing, with the idea 'four percent of finland' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "FOUR PERCENT OF FINLAND",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 45,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "4% OF FINLAND"
+      },
+      {
+        "narration": "Ollila became a business superstar. Aino got stock options. Leo upgraded to a phone with a color screen. Everyone seemed to be winning.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smiling, waving while Aino looks smiling, arms up cheering with cash while Leo looks smiling, holding something up with a phone, with the idea 'everyone is winning' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Aino",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          },
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila",
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "EVERYONE IS WINNING",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 46,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "And Nokia was not just riding the future. It was building it. In nineteen ninety six, it released the Nokia nine thousand Communicator.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smug, holding something up with a phone, with the idea 'the communicator' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "THE COMMUNICATOR",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "scene_number": 47,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "It folded open like a tiny laptop, with a keyboard, email and even a web browser. More than ten years before the iPhone.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks smiling, pointing with a laptop, with the idea 'a smartphone too early' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A SMARTPHONE TOO EARLY",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 48,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": "1996 SMARTPHONE"
+      },
+      {
+        "narration": "So Nokia had the money, the factories, the fans and a head start on smartphones. But that is exactly where the trouble began.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks thinking hard, hand on chin, with the idea 'where trouble began' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "WHERE TROUBLE BEGAN",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "Snake, Ringtones and World Domination",
+        "popup": ""
+      },
+      {
+        "narration": "Nokia's smartphones ran on software called Symbian. Nokia had backed it for years, and in two thousand eight it bought full control of it.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks calm, holding something up with a laptop, with the idea 'symbian' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "SYMBIAN",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Explained like you're five, the operating system is the brain of the phone. It decides how apps run, how menus work and how fast everything feels.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing while Leo looks thinking hard, hand on chin, with the idea 'the phone's brain' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "THE PHONE'S BRAIN",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 51,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Symbian was built for small screens and physical buttons. Programmers often complained that it was clunky and slow to build apps for.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks worried, hand on chin with a laptop, with the idea 'clunky to build for' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "CLUNKY TO BUILD FOR",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Every new feature takes months. It's like adding a fifth floor to a house built for one.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks angry, shrugging with a laptop, with the idea 'a fifth floor' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "Aino",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A FIFTH FLOOR",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "And here is a twist most people never hear. Former employees later told the Wall Street Journal that around two thousand four, Nokia had built a touchscreen phone prototype with internet access.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks shocked, holding something up with a phone, with the idea 'a secret touchscreen' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A SECRET TOUCHSCREEN",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 54,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": "TOUCHSCREEN?!"
+      },
+      {
+        "narration": "According to those accounts, managers worried it was too expensive and too risky. The project never reached stores.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks worried, hand on chin with a paper, with the idea 'too risky' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "TOO RISKY",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "We had it. We actually had it.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks sad, standing with a phone, with the idea 'we had it' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "Aino",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "WE HAD IT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 56,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Then, in January two thousand seven, Apple unveiled the iPhone. One big glass screen, almost no buttons and a real web browser.",
+        "image_prompt": "Cartoon frame in a glowing city of phone billboards: Leo looks shocked, pointing, with the idea 'the iphone arrives' front and center.",
+        "setting": "night_city",
+        "background": "a glowing city skyline at night covered in giant smartphone billboards and bright app icons",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE IPHONE ARRIVES",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 57,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": "IPHONE"
+      },
+      {
+        "narration": "Plenty of people in the industry shrugged. It had no keyboard, the battery was weak, and it did not even work on the fastest networks of the time.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks smug, shrugging, with the idea 'many shrugged' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "MANY SHRUGGED",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 58,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "And Nokia was still crushing it. In late two thousand seven, that famous magazine cover asked if anyone could catch the cell phone king.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smug, hands on hips with a trophy, with the idea 'still the king' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "STILL THE KING",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 59,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "But the iPhone was not really a phone competing with phones. It was a pocket computer that happened to make calls.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks worried, pointing while Leo looks shocked, standing with a phone, with the idea 'a pocket computer' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "A POCKET COMPUTER",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 60,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "The real fight became apps. In two thousand eight, Apple opened its App Store. That same year, the first Android phone arrived, backed by Google.",
+        "image_prompt": "Cartoon frame in a glowing city of phone billboards: Leo looks smiling, holding something up with a phone, with the idea 'the app wars' front and center.",
+        "setting": "night_city",
+        "background": "a glowing city skyline at night covered in giant smartphone billboards and bright app icons",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE APP WARS",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": "APP STORE"
+      },
+      {
+        "narration": "Picture two shopping malls. One has a thousand stores and keeps adding more. The other has a few dozen, and opening a new one takes forever. Which mall would you visit?",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing while Leo looks thinking hard, hand on chin, with the idea 'two shopping malls' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "TWO SHOPPING MALLS",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 62,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Leo made his choice. In two thousand nine, he walked into a phone shop and walked out with a touchscreen phone. It was not a Nokia.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks smug, holding something up with a phone, with the idea 'not a nokia' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "NOT A NOKIA",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 63,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": "NOT A NOKIA"
+      },
+      {
+        "narration": "Nokia still sold mountains of cheap phones, so the overall sales charts looked fine for a while. But the most profitable top of the market was slipping away.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks worried, holding something up with a paper, with the idea 'losing the top' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "LOSING THE TOP",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 64,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Researchers who later studied Nokia found something worrying. Many managers were afraid to deliver bad news upward, so the people at the top often heard what they wanted to hear.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Ollila looks calm, standing while Aino looks worried, shrugging, with the idea 'fear of bad news' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Aino",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila",
+          "Aino"
+        ],
+        "card_text": "FEAR OF BAD NEWS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "Aino's team saw the danger clearly. But their warnings faded on the way up the chain, like a game of telephone, until they reached the top as a whisper.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks worried, pointing with a laptop, with the idea 'a game of telephone' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "A GAME OF TELEPHONE",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 66,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "By two thousand ten, Nokia's board decided it needed a shock. For the first time ever, it hired a chief executive who was not Finnish.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Elop looks calm, waving with a briefcase, with the idea 'the first outsider' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "wave",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "THE FIRST OUTSIDER",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The Phone Nokia Never Built",
+        "popup": ""
+      },
+      {
+        "narration": "His name was Stephen Elop, a Canadian who had run Microsoft's giant office software business.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Elop looks calm, hands on hips with a briefcase, with the idea 'stephen elop' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "hips",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "STEPHEN ELOP",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 68,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "A few months later, in February two thousand eleven, Elop sent employees a memo that leaked to the world. It became known as the burning platform memo.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Elop looks talking, holding something up with a paper, with the idea 'the burning platform memo' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "THE BURNING PLATFORM MEMO",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 69,
+        "chapter": "The Burning Platform",
+        "popup": "BURNING PLATFORM"
+      },
+      {
+        "narration": "In it, he told the story of a man on a burning oil platform in the North Sea. Stay, and he burns. Jump into the icy water, and he might survive.",
+        "image_prompt": "Cartoon frame in a burning oil platform at sea: Elop looks worried, pointing, with the idea 'stay or jump' front and center.",
+        "setting": "factory",
+        "background": "a burning steel oil platform in the stormy North Sea at night, flames against black clouds above icy grey waves",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "STAY OR JUMP",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 70,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "Elop's message was blunt. Nokia was the man on the platform, and doing nothing meant going down in flames.",
+        "image_prompt": "Cartoon frame in a burning oil platform at sea: Elop looks angry, pointing with a paper, with the idea 'nokia is on fire' front and center.",
+        "setting": "factory",
+        "background": "a burning steel oil platform in the stormy North Sea at night, flames against black clouds above icy grey waves",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "NOKIA IS ON FIRE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 71,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "Days later came the jump. Nokia announced it would move away from Symbian and bet its smartphones on Microsoft's Windows Phone software.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Elop looks smiling, arms up cheering with a phone, with the idea 'the big jump' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "THE BIG JUMP",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "The Burning Platform",
+        "popup": "THE BIG JUMP"
+      },
+      {
+        "narration": "Investors hated it. Nokia's shares fell about fourteen percent that day.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Elop looks worried, shrugging, with the idea 'shares sink' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "SHARES SINK",
+        "icon": "chart_down",
+        "sfx": "cash_register",
+        "scene_number": 73,
+        "chapter": "The Burning Platform",
+        "popup": "-14%"
+      },
+      {
+        "narration": "Reports said some employees in Finland left work early that day in protest. To many Finns, it felt like their national champion had handed its future to an American company.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Aino looks angry, standing while Leo looks worried, shrugging with a phone, with the idea 'walkout' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "WALKOUT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 74,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "Why Windows? Elop argued that Nokia could not beat Apple and Google alone, and that there was still room for a third big phone ecosystem.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Elop looks talking, pointing with a laptop, with the idea 'room for a third' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "ROOM FOR A THIRD",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "The problem? Windows Phone was brand new and nearly empty. Many popular apps arrived months late, or never showed up at all.",
+        "image_prompt": "Cartoon frame in a phone design lab: Aino looks worried, shrugging with a phone, with the idea 'where are the apps' front and center.",
+        "setting": "lab",
+        "background": "a bright phone design lab full of circuit boards, prototype handsets, soldering irons and test screens",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "WHERE ARE THE APPS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 76,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "Nokia's Lumia phones looked great, with bold colors and sharp cameras. Reviewers often liked them. Shoppers mostly walked right past.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks calm, standing with a phone while Elop looks smiling, holding something up with a phone, with the idea 'lumia' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Elop",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Elop"
+        ],
+        "card_text": "LUMIA",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 77,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "Meanwhile, its old Symbian phones stopped selling. Who buys a phone when the company has already announced it is moving on? Business people call this the Osborne effect.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Elop looks worried, hand on chin with a box, with the idea 'the osborne effect' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "THE OSBORNE EFFECT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand twelve, Samsung passed Nokia as the world's biggest phone maker, ending a reign of about fourteen years.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Elop looks sad, standing, with the idea 'fourteen year reign ends' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "FOURTEEN YEAR REIGN ENDS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 79,
+        "chapter": "The Burning Platform",
+        "popup": "14 YEARS"
+      },
+      {
+        "narration": "Then, in September two thousand thirteen, came the news Leo could hardly believe. Microsoft would buy Nokia's phone business in a deal worth about five point four billion euros.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Elop looks calm, holding something up with a briefcase while Leo looks shocked, standing with a phone, with the idea 'sold to microsoft' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "briefcase"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop",
+          "Leo"
+        ],
+        "card_text": "SOLD TO MICROSOFT",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 80,
+        "chapter": "The Burning Platform",
+        "popup": "SOLD"
+      },
+      {
+        "narration": "Remember that quarter of a trillion dollar peak? The phones that once ruled the world went for a small slice of that.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Leo looks sad, shrugging with a phone, with the idea 'a small slice' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "A SMALL SLICE",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 81,
+        "chapter": "The Burning Platform",
+        "popup": ""
+      },
+      {
+        "narration": "And it did not save the phones. In two thousand fifteen, Microsoft wrote off about seven point six billion dollars tied to the deal and cut thousands of jobs.",
+        "image_prompt": "Cartoon frame in a dim boardroom at night: Elop looks worried, standing with a paper, with the idea 'a huge write off' front and center.",
+        "setting": "office",
+        "background": "a dim corporate boardroom at night with a long table, falling stock charts on a big screen and city lights outside",
+        "actors": [
+          {
+            "name": "Elop",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Elop"
+        ],
+        "card_text": "A HUGE WRITE OFF",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "The Burning Platform",
+        "popup": "$7.6B WRITE-OFF"
+      },
+      {
+        "narration": "But here is the ending most people miss. Nokia did not die.",
+        "image_prompt": "Cartoon frame in a glass Finnish headquarters: Ollila looks smug, hands on hips, with the idea 'nokia did not die' front and center.",
+        "setting": "office",
+        "background": "a sleek glass headquarters office beside a frozen bay in Espoo, Finland, with blue accents, a long white table and a wall of phone displays",
+        "actors": [
+          {
+            "name": "Ollila",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ollila"
+        ],
+        "card_text": "NOKIA DID NOT DIE",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "scene_number": 83,
+        "chapter": "What Nokia Became",
+        "popup": "NOT DEAD"
+      },
+      {
+        "narration": "It kept its networks business, the equipment behind phone towers, and in two thousand sixteen it bought rival Alcatel-Lucent. Today it builds gear for five G networks.",
+        "image_prompt": "Cartoon frame in a glowing city of phone billboards: Aino looks smiling, pointing with a laptop, with the idea 'the gear behind the towers' front and center.",
+        "setting": "night_city",
+        "background": "a glowing city skyline at night covered in giant smartphone billboards and bright app icons",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "THE GEAR BEHIND THE TOWERS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      },
+      {
+        "narration": "The Nokia phone name came back too, licensed to a Finnish company called HMD. In two thousand seventeen, it even relaunched a modern version of the thirty three ten.",
+        "image_prompt": "Cartoon frame in a crowded phone shop: Leo looks smiling, arms up cheering with a phone, with the idea 'the comeback phone' front and center.",
+        "setting": "store",
+        "background": "a crowded two-thousands phone shop with walls of colorful handsets, glowing display stands and price tags",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE COMEBACK PHONE",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 85,
+        "chapter": "What Nokia Became",
+        "popup": "3310 RETURNS"
+      },
+      {
+        "narration": "Finland adapted too. Many laid off Nokia workers started their own companies, some with seed money from a Nokia program built to help them.",
+        "image_prompt": "Cartoon frame in a snowy Helsinki street: Aino looks smiling, waving with a briefcase, with the idea 'new startups' front and center.",
+        "setting": "snow",
+        "background": "a busy snowy Helsinki street with green trams, glowing shop windows and slush on the cobblestones",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "NEW STARTUPS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 86,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      },
+      {
+        "narration": "So what really happened? Nokia did not fall because it was lazy or stupid. It fell because it was so good at the old game that it was slow to see the new one.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks talking, pointing while Leo looks thinking hard, hand on chin, with the idea 'too good at the old game' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "TOO GOOD AT THE OLD GAME",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      },
+      {
+        "narration": "Its hardware was brilliant. But the future was software and apps, and Nokia kept trying to solve a new problem with its old strengths.",
+        "image_prompt": "Cartoon frame in a doodle-covered classroom: Aino looks thinking hard, holding something up with a phone, with the idea 'old strengths, new problem' front and center.",
+        "setting": "classroom",
+        "background": "a friendly classroom with a big chalkboard covered in simple doodles of towers, phones and arrows",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino"
+        ],
+        "card_text": "OLD STRENGTHS, NEW PROBLEM",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 88,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      },
+      {
+        "narration": "Aino still keeps her old Communicator in a kitchen drawer. And Leo still has his first Nokia. Yes, it still turns on.",
+        "image_prompt": "Cartoon frame in a frozen Finnish lake: Aino looks smiling, standing with a phone while Leo looks smiling, arms up cheering with a phone, with the idea 'it still turns on' front and center.",
+        "setting": "snow",
+        "background": "a frozen Finnish lake at sunset surrounded by snowy pine forest and a small red wooden cabin",
+        "actors": [
+          {
+            "name": "Aino",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Aino",
+          "Leo"
+        ],
+        "card_text": "IT STILL TURNS ON",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      },
+      {
+        "narration": "So now it is your turn. Which giant company today do you think could be the next Nokia? Tell us in the comments.",
+        "image_prompt": "Cartoon frame in a glowing city of phone billboards: Leo looks talking, pointing with a phone while Aino looks thinking hard, hand on chin, with the idea 'your turn' front and center.",
+        "setting": "night_city",
+        "background": "a glowing city skyline at night covered in giant smartphone billboards and bright app icons",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Aino",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Aino"
+        ],
+        "card_text": "YOUR TURN",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "What Nokia Became",
+        "popup": ""
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "How IKEA Makes Money Selling Cheap Furniture",
+      "description": "IKEA sells some of the cheapest furniture on Earth and still makes billions. The secret starts with a table that would not fit in a car.",
+      "tags": [
+        "ikea",
+        "flat pack",
+        "how ikea makes money",
+        "ingvar kamprad",
+        "gillis lundgren",
+        "ikea effect",
+        "business explained",
+        "money facts"
+      ],
+      "characters": [
+        {
+          "name": "Sofia",
+          "look": "Composite weekend shopper with a brown ponytail, a mustard hoodie and jeans",
+          "skin": "tan",
+          "hair": "ponytail",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#F9A825",
+          "bottom": "#1E3A5F",
+          "hat": "none"
+        },
+        {
+          "name": "Gillis",
+          "look": "Real IKEA designer Gillis Lundgren shown as a nineteen-fifties draftsman with short blond hair in a blue vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#1565C0",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Ingvar",
+          "look": "Real IKEA founder Ingvar Kamprad shown with short grey hair and glasses in a simple grey suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#757575",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "How does IKEA get rich selling furniture this cheap? It starts with a flat box.",
+          "image_prompt": "Cartoon frame in a giant furniture store showroom: Sofia looks shocked, holding something up with a box, with the idea 'the secret box' front and center.",
+          "setting": "store",
+          "background": "a huge blue and yellow furniture warehouse store with a winding one-way showroom path, model living rooms and arrows painted on the floor",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia"
+          ],
+          "card_text": "THE SECRET BOX",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "THIS CHEAP?!"
+        },
+        {
+          "narration": "Sofia, a made up shopper, came for one lamp. Two hours later, she is still in the maze.",
+          "image_prompt": "Cartoon frame in a giant furniture store showroom: Sofia looks worried, hand on chin, with the idea 'lost in the maze' front and center.",
+          "setting": "store",
+          "background": "a huge blue and yellow furniture warehouse store with a winding one-way showroom path, model living rooms and arrows painted on the floor",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia"
+          ],
+          "card_text": "LOST IN THE MAZE",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That winding path is on purpose, tempting you at every turn.",
+          "image_prompt": "Cartoon frame in a giant furniture store showroom: Sofia looks smiling, holding something up with a box, with the idea 'the path is the plan' front and center.",
+          "setting": "store",
+          "background": "a huge blue and yellow furniture warehouse store with a winding one-way showroom path, model living rooms and arrows painted on the floor",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia"
+          ],
+          "card_text": "THE PATH IS THE PLAN",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen fifty six, designer Gillis Lundgren pulled the legs off a table to fit it in a car.",
+          "image_prompt": "Cartoon frame in a nineteen-fifties Swedish design studio: Gillis looks thinking hard, holding something up with a wrench, with the idea 'legs off' front and center.",
+          "setting": "office",
+          "background": "a small nineteen-fifties Swedish furniture studio with a wooden table, pencil sketches pinned to the wall and a tiny car parked outside the window",
+          "actors": [
+            {
+              "name": "Gillis",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gillis"
+          ],
+          "card_text": "LEGS OFF",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "1956"
+        },
+        {
+          "narration": "Founder Ingvar Kamprad loved it. Flat boxes stack tight, so trucks carry furniture instead of air.",
+          "image_prompt": "Cartoon frame in a nineteen-fifties Swedish design studio: Ingvar looks smiling, arms up cheering while Gillis looks talking, pointing with a box, with the idea 'no more shipping air' front and center.",
+          "setting": "office",
+          "background": "a small nineteen-fifties Swedish furniture studio with a wooden table, pencil sketches pinned to the wall and a tiny car parked outside the window",
+          "actors": [
+            {
+              "name": "Ingvar",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Gillis",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ingvar",
+            "Gillis"
+          ],
+          "card_text": "NO MORE SHIPPING AIR",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Then you haul it home and build it yourself. That is labor IKEA never pays for.",
+          "image_prompt": "Cartoon frame in a towering flat-pack warehouse aisle: Sofia looks worried, holding something up with a box, with the idea 'you are the worker' front and center.",
+          "setting": "factory",
+          "background": "a towering self-serve warehouse aisle stacked high with flat brown cardboard boxes and yellow shelf labels",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia"
+          ],
+          "card_text": "YOU ARE THE WORKER",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "FREE LABOR"
+        },
+        {
+          "narration": "And strangely, you love it more. Researchers call that the IKEA effect.",
+          "image_prompt": "Cartoon frame in a small apartment living room: Sofia looks smiling, arms up cheering with a wrench, with the idea 'the ikea effect' front and center.",
+          "setting": "home",
+          "background": "a bright small apartment living room with a half-built bookshelf, scattered screws and an instruction sheet on the floor",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia"
+          ],
+          "card_text": "THE IKEA EFFECT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "IKEA EFFECT"
+        },
+        {
+          "narration": "Add giant volume and a three percent franchise fee to the brand owner, and pennies become billions.",
+          "image_prompt": "Cartoon frame in a giant furniture store showroom: Ingvar looks smug, hands on hips with cash, with the idea 'pennies to billions' front and center.",
+          "setting": "store",
+          "background": "a huge blue and yellow furniture warehouse store with a winding one-way showroom path, model living rooms and arrows painted on the floor",
+          "actors": [
+            {
+              "name": "Ingvar",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ingvar"
+          ],
+          "card_text": "PENNIES TO BILLIONS",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "BILLIONS"
+        },
+        {
+          "narration": "Sofia leaves with a lamp, a rug and three plants. The furniture is cheap. The trip is not.",
+          "image_prompt": "Cartoon frame in a giant furniture store showroom: Sofia looks smiling, waving with a box while Ingvar looks smug, standing, with the idea 'the trip is not cheap' front and center.",
+          "setting": "store",
+          "background": "a huge blue and yellow furniture warehouse store with a winding one-way showroom path, model living rooms and arrows painted on the floor",
+          "actors": [
+            {
+              "name": "Sofia",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Ingvar",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sofia",
+            "Ingvar"
+          ],
+          "card_text": "THE TRIP IS NOT CHEAP",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Gas Prices End in Nine Tenths of a Cent",
+      "description": "Nobody pays with a tenth of a penny, so why is it on every gas sign in America? Blame a habit from the nineteen thirties and your own brain.",
+      "tags": [
+        "gas prices",
+        "nine tenths of a cent",
+        "gas station",
+        "pricing psychology",
+        "left digit effect",
+        "charm pricing",
+        "money facts",
+        "business explained"
+      ],
+      "characters": [
+        {
+          "name": "Dev",
+          "look": "Composite commuter with short black hair in a green hoodie and jeans",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#2E7D32",
+          "bottom": "#1E3A5F",
+          "hat": "none"
+        },
+        {
+          "name": "Marge",
+          "look": "Composite gas station owner with grey curly hair, an orange work vest and a cap",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#EF6C00",
+          "bottom": "#5D4037",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Why does every gas price end in nine tenths of a cent? Nobody pays in tenths of a penny.",
+          "image_prompt": "Cartoon frame in a roadside gas station at dusk: Dev looks shocked, pointing, with the idea 'nine tenths of a cent' front and center.",
+          "setting": "city_street",
+          "background": "a roadside gas station at dusk with glowing pumps, a tall lit price sign and a small snack shop",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "NINE TENTHS OF A CENT",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "9/10 OF A CENT"
+        },
+        {
+          "narration": "Dev, a made up driver, squints. Three oh nine, and nine tenths? Who does that?",
+          "image_prompt": "Cartoon frame in a roadside gas station at dusk: Dev looks thinking hard, hand on chin, with the idea 'who does that' front and center.",
+          "setting": "city_street",
+          "background": "a roadside gas station at dusk with glowing pumps, a tall lit price sign and a small snack shop",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "WHO DOES THAT",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It usually traces back to the twenties and thirties, when gas cost about twenty cents a gallon.",
+          "image_prompt": "Cartoon frame in a nineteen-thirties country gas station: Marge looks calm, standing, with the idea 'twenty cent gas' front and center.",
+          "setting": "desert",
+          "background": "a dusty nineteen-thirties country gas station with tall round-topped glass pumps beside an empty dirt road",
+          "actors": [
+            {
+              "name": "Marge",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marge"
+          ],
+          "card_text": "TWENTY CENT GAS",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": "1930s"
+        },
+        {
+          "narration": "Back then, a tenth of a cent mattered, and stations fought over tiny fractions.",
+          "image_prompt": "Cartoon frame in a nineteen-thirties country gas station: Marge looks talking, pointing with cash, with the idea 'fractions mattered' front and center.",
+          "setting": "desert",
+          "background": "a dusty nineteen-thirties country gas station with tall round-topped glass pumps beside an empty dirt road",
+          "actors": [
+            {
+              "name": "Marge",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marge"
+          ],
+          "card_text": "FRACTIONS MATTERED",
+          "icon": "coin",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Then came a bonus. We read the left digit first, so three oh nine point nine feels cheaper than three ten.",
+          "image_prompt": "Cartoon frame in a cramped gas station back office: Marge looks smug, hands on hips with a paper, with the idea 'left digit first' front and center.",
+          "setting": "office",
+          "background": "a cramped gas station back office with a cash drawer, a price chart and a flickering fluorescent light",
+          "actors": [
+            {
+              "name": "Marge",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marge"
+          ],
+          "card_text": "LEFT DIGIT FIRST",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "LEFT DIGIT"
+        },
+        {
+          "narration": "Same trick as a price ending in ninety nine cents.",
+          "image_prompt": "Cartoon frame in a roadside gas station at dusk: Dev looks calm, shrugging with cash while Marge looks smug, pointing, with the idea 'ninety nine cent trick' front and center.",
+          "setting": "city_street",
+          "background": "a roadside gas station at dusk with glowing pumps, a tall lit price sign and a small snack shop",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Marge",
+              "pose": "point",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev",
+            "Marge"
+          ],
+          "card_text": "NINETY NINE CENT TRICK",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Once every station did it, nobody wanted to show the higher looking number.",
+          "image_prompt": "Cartoon frame in a roadside gas station at dusk: Marge looks worried, hand on chin while Dev looks calm, standing, with the idea 'nobody blinks' front and center.",
+          "setting": "city_street",
+          "background": "a roadside gas station at dusk with glowing pumps, a tall lit price sign and a small snack shop",
+          "actors": [
+            {
+              "name": "Marge",
+              "pose": "think",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Dev",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marge",
+            "Dev"
+          ],
+          "card_text": "NOBODY BLINKS",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "NO ONE STOPS"
+        },
+        {
+          "narration": "It is under a cent a gallon. But across America, that adds up to roughly three million dollars a day.",
+          "image_prompt": "Cartoon frame in a cramped gas station back office: Marge looks smiling, arms up cheering with cash, with the idea 'millions a day' front and center.",
+          "setting": "office",
+          "background": "a cramped gas station back office with a cash drawer, a price chart and a flickering fluorescent light",
+          "actors": [
+            {
+              "name": "Marge",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marge"
+          ],
+          "card_text": "MILLIONS A DAY",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "~$3M A DAY"
+        },
+        {
+          "narration": "So every fill up, you pay for a nineteen thirties habit, nine tenths at a time.",
+          "image_prompt": "Cartoon frame in a roadside gas station at dusk: Dev looks smiling, waving with a phone, with the idea 'a ninety year habit' front and center.",
+          "setting": "city_street",
+          "background": "a roadside gas station at dusk with glowing pumps, a tall lit price sign and a small snack shop",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "A NINETY YEAR HABIT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Casinos Have No Clocks",
+      "description": "Try to find a clock or a window in an old school casino. You probably will not, and that is not an accident.",
+      "tags": [
+        "casino",
+        "why casinos have no clocks",
+        "casino design",
+        "las vegas",
+        "casino chips",
+        "psychology",
+        "business explained",
+        "money facts"
+      ],
+      "characters": [
+        {
+          "name": "Ray",
+          "look": "Composite tourist with spiky brown hair in a loud red shirt and khaki shorts",
+          "skin": "light",
+          "hair": "spiky",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#C62828",
+          "bottom": "#BCAAA4",
+          "hat": "none"
+        },
+        {
+          "name": "Nina",
+          "look": "Composite casino designer with a black bun, glasses and a purple suit",
+          "skin": "medium",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#6A1B9A",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Walk into many big casinos and try to spot a clock. Or a window. Good luck.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Ray looks shocked, hand on chin, with the idea 'where is the clock' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "think",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "WHERE IS THE CLOCK",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "NO CLOCKS"
+        },
+        {
+          "narration": "Ray, a made up tourist, sat down at noon for one quick game. It still feels like noon.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Ray looks smiling, holding something up with cash, with the idea 'forever noon' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "FOREVER NOON",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That is the point. No clocks, no windows, no sunset reminding you that hours are slipping away.",
+          "image_prompt": "Cartoon frame in a casino design studio: Nina looks talking, pointing with a paper, with the idea 'no sunset' front and center.",
+          "setting": "office",
+          "background": "a design studio with casino floor plans spread across a big table, carpet swatches and a scale model of a gaming floor",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "NO SUNSET",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "NO SUNSET"
+        },
+        {
+          "narration": "Classic designs add low ceilings and maze-like paths, so the exit is never simple.",
+          "image_prompt": "Cartoon frame in a casino design studio: Nina looks smug, hands on hips while Ray looks worried, shrugging, with the idea 'the maze' front and center.",
+          "setting": "office",
+          "background": "a design studio with casino floor plans spread across a big table, carpet swatches and a scale model of a gaming floor",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ray",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina",
+            "Ray"
+          ],
+          "card_text": "THE MAZE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Even money changes shape. Cash becomes colorful chips, which feel more like toys than rent.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Ray looks thinking hard, holding something up with cash, with the idea 'chips not cash' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "CHIPS NOT CASH",
+          "icon": "coin",
+          "sfx": "cash_register",
+          "popup": "CHIPS"
+        },
+        {
+          "narration": "Lights and sounds cheer every tiny win, and every path curves back toward the tables.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Ray looks smiling, arms up cheering while Nina looks smug, standing, with the idea 'every path loops back' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Nina",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray",
+            "Nina"
+          ],
+          "card_text": "EVERY PATH LOOPS BACK",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But some newer resorts flipped it, with skylights and gardens, betting comfortable guests stay longer too.",
+          "image_prompt": "Cartoon frame in a sunny resort atrium with skylights: Nina looks smiling, waving, with the idea 'the opposite bet' front and center.",
+          "setting": "forest",
+          "background": "a bright modern casino resort atrium with a glass skylight, hanging gardens and tall potted trees",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "THE OPPOSITE BET",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "THE FLIP"
+        },
+        {
+          "narration": "And now everyone carries a clock in their pocket. Ray checks his phone. It is nine at night.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Ray looks shocked, holding something up with a phone, with the idea 'nine at night' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "NINE AT NIGHT",
+          "icon": "phone",
+          "sfx": "bass_thud",
+          "popup": "9 PM?!"
+        },
+        {
+          "narration": "Either way, the longer you forget about time, the longer you, and your money, stay.",
+          "image_prompt": "Cartoon frame in a glittering windowless casino floor: Nina looks smug, pointing while Ray looks sad, shrugging with cash, with the idea 'time is money' front and center.",
+          "setting": "night_city",
+          "background": "a glittering casino gaming floor with rows of flashing slot machines, green card tables, a low patterned ceiling and no windows anywhere",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ray",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "right",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina",
+            "Ray"
+          ],
+          "card_text": "TIME IS MONEY",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Nintendo Started as a Playing Card Company",
+      "description": "Before Mario, Nintendo sold hand painted playing cards for decades. Then a toy built for fun changed everything.",
+      "tags": [
+        "nintendo",
+        "nintendo history",
+        "hanafuda",
+        "fusajiro yamauchi",
+        "hiroshi yamauchi",
+        "gunpei yokoi",
+        "ultra hand",
+        "business explained"
+      ],
+      "characters": [
+        {
+          "name": "Fusajiro",
+          "look": "Real Nintendo founder Fusajiro Yamauchi shown as an eighteen-eighties Kyoto craftsman in a dark blue work vest",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#283593",
+          "bottom": "#3E2723",
+          "hat": "none"
+        },
+        {
+          "name": "Hiroshi",
+          "look": "Real Nintendo president Hiroshi Yamauchi shown as a young executive with slicked black hair in a charcoal suit",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#37474F",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Gunpei",
+          "look": "Real Nintendo engineer Gunpei Yokoi shown as a cheerful tinkerer with short black hair in a white lab coat",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#ECEFF1",
+          "bottom": "#455A64",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Before Mario, before Zelda, Nintendo sold playing cards. For decades.",
+          "image_prompt": "Cartoon frame in an old Kyoto card workshop: Fusajiro looks shocked, holding something up with a paper, with the idea 'nintendo sold cards' front and center.",
+          "setting": "home",
+          "background": "a small wooden workshop in eighteen-eighties Kyoto with paper screens, low tables, brushes and stacks of hand painted flower cards",
+          "actors": [
+            {
+              "name": "Fusajiro",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fusajiro"
+          ],
+          "card_text": "NINTENDO SOLD CARDS",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "CARDS?!"
+        },
+        {
+          "narration": "In eighteen eighty nine, Kyoto craftsman Fusajiro Yamauchi began making hanafuda, small cards painted with flowers.",
+          "image_prompt": "Cartoon frame in an old Kyoto card workshop: Fusajiro looks smiling, holding something up with a paper, with the idea 'flower cards' front and center.",
+          "setting": "home",
+          "background": "a small wooden workshop in eighteen-eighties Kyoto with paper screens, low tables, brushes and stacks of hand painted flower cards",
+          "actors": [
+            {
+              "name": "Fusajiro",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fusajiro"
+          ],
+          "card_text": "FLOWER CARDS",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": "1889"
+        },
+        {
+          "narration": "Made by hand from mulberry bark paper, they sold well, especially to gamblers.",
+          "image_prompt": "Cartoon frame in an old Kyoto card workshop: Fusajiro looks smug, pointing with cash, with the idea 'made by hand' front and center.",
+          "setting": "home",
+          "background": "a small wooden workshop in eighteen-eighties Kyoto with paper screens, low tables, brushes and stacks of hand painted flower cards",
+          "actors": [
+            {
+              "name": "Fusajiro",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fusajiro"
+          ],
+          "card_text": "MADE BY HAND",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen forty nine, his great grandson Hiroshi took over, in his early twenties.",
+          "image_prompt": "Cartoon frame in a nineteen-fifties Kyoto office: Hiroshi looks smug, hands on hips, with the idea 'a young boss' front and center.",
+          "setting": "office",
+          "background": "a nineteen-fifties Japanese company office with wooden desks, card display boxes and a calendar on the wall",
+          "actors": [
+            {
+              "name": "Hiroshi",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Hiroshi"
+          ],
+          "card_text": "A YOUNG BOSS",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "His first big win? A nineteen fifty nine deal to put Disney characters on the cards.",
+          "image_prompt": "Cartoon frame in a nineteen-fifties Kyoto office: Hiroshi looks smiling, arms up cheering with a paper, with the idea 'the disney deal' front and center.",
+          "setting": "office",
+          "background": "a nineteen-fifties Japanese company office with wooden desks, card display boxes and a calendar on the wall",
+          "actors": [
+            {
+              "name": "Hiroshi",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Hiroshi"
+          ],
+          "card_text": "THE DISNEY DEAL",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "DISNEY DEAL"
+        },
+        {
+          "narration": "But cards were a shrinking business. Hiroshi tried a taxi company, instant rice and more. Most of it flopped.",
+          "image_prompt": "Cartoon frame in a nineteen-fifties Kyoto office: Hiroshi looks worried, shrugging with food, with the idea 'side hustles flop' front and center.",
+          "setting": "office",
+          "background": "a nineteen-fifties Japanese company office with wooden desks, card display boxes and a calendar on the wall",
+          "actors": [
+            {
+              "name": "Hiroshi",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Hiroshi"
+          ],
+          "card_text": "SIDE HUSTLES FLOP",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Then he noticed a maintenance engineer, Gunpei Yokoi, who had built an extending grabber arm just for fun.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties card factory: Gunpei looks smiling, holding something up with a wrench while Hiroshi looks thinking hard, hand on chin, with the idea 'a toy built for fun' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties toy and card factory floor with printing machines, conveyor belts and boxes of cards",
+          "actors": [
+            {
+              "name": "Gunpei",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Hiroshi",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gunpei",
+            "Hiroshi"
+          ],
+          "card_text": "A TOY BUILT FOR FUN",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Hiroshi made it a product. The Ultra Hand sold over a million, and Nintendo pivoted to toys, then video games.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties card factory: Hiroshi looks talking, pointing while Gunpei looks smiling, arms up cheering with a box, with the idea 'over a million sold' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties toy and card factory floor with printing machines, conveyor belts and boxes of cards",
+          "actors": [
+            {
+              "name": "Hiroshi",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Gunpei",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Hiroshi",
+            "Gunpei"
+          ],
+          "card_text": "OVER A MILLION SOLD",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "1,000,000+"
+        },
+        {
+          "narration": "And the best part? More than a century later, Nintendo still sells hanafuda cards today.",
+          "image_prompt": "Cartoon frame in an old Kyoto card workshop: Fusajiro looks smiling, waving with a paper while Hiroshi looks smug, standing, with the idea 'still selling cards' front and center.",
+          "setting": "home",
+          "background": "a small wooden workshop in eighteen-eighties Kyoto with paper screens, low tables, brushes and stacks of hand painted flower cards",
+          "actors": [
+            {
+              "name": "Fusajiro",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Hiroshi",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fusajiro",
+            "Hiroshi"
+          ],
+          "card_text": "STILL SELLING CARDS",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "STILL TODAY"
+        }
+      ]
+    },
+    {
+      "title": "Why Airlines Overbook Flights",
+      "description": "Airlines sell more tickets than they have seats, on purpose. Here is the math behind it, and the economist who made getting bumped less painful.",
+      "tags": [
+        "overbooking",
+        "airlines",
+        "why airlines overbook",
+        "bumped from flight",
+        "julian simon",
+        "air travel",
+        "business explained",
+        "money facts"
+      ],
+      "characters": [
+        {
+          "name": "Jade",
+          "look": "Composite airline gate agent with a long black ponytail in a navy uniform",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Omar",
+          "look": "Composite traveler with curly black hair, a beard and an olive hoodie",
+          "skin": "brown",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#558B2F",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Julian",
+          "look": "Real economist Julian Simon shown as a nineteen-sixties professor with short brown hair and glasses in a tweed vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#8D6E63",
+          "bottom": "#3E2723",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Airlines often sell more tickets than seats. On purpose. And usually, it works.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Jade looks smug, holding something up with a paper, with the idea 'more tickets than seats' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "MORE TICKETS THAN SEATS",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "OVERBOOKED"
+        },
+        {
+          "narration": "Jade, a made up gate agent, has one hundred eighty seats, and more tickets sold.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Jade looks talking, pointing with a paper, with the idea 'one eighty seats' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "ONE EIGHTY SEATS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Why? Because some people never show up. Missed connections, changed plans, traffic.",
+          "image_prompt": "Cartoon frame in a traffic jam near the airport: Omar looks worried, shrugging with a phone, with the idea 'the no shows' front and center.",
+          "setting": "city_street",
+          "background": "a jammed city highway at dawn with taxis, brake lights and a distant airport control tower",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "THE NO SHOWS",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "An empty seat after takeoff is money gone forever, like a pastry unsold at closing time.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Jade looks worried, hand on chin, with the idea 'empty seat equals lost money' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "EMPTY SEAT EQUALS LOST MONEY",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "LOST MONEY"
+        },
+        {
+          "narration": "So airlines use years of data to predict no shows, and sell just enough extra tickets.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Jade looks talking, pointing with a laptop, with the idea 'predicting no shows' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "PREDICTING NO SHOWS",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But some days, everyone shows up. Omar, a made up traveler, hears his name called.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Omar looks shocked, standing while Jade looks worried, holding something up with a paper, with the idea 'everyone showed up' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Jade"
+          ],
+          "card_text": "EVERYONE SHOWED UP",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "UH OH"
+        },
+        {
+          "narration": "Bumping used to be messy. Then economist Julian Simon suggested asking for volunteers, and raising the reward until someone says yes.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties economist's office: Julian looks smiling, pointing with a paper, with the idea 'ask for volunteers' front and center.",
+          "setting": "office",
+          "background": "a nineteen-sixties university office crowded with books, chalk equations and a desk piled with papers",
+          "actors": [
+            {
+              "name": "Julian",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Julian"
+          ],
+          "card_text": "ASK FOR VOLUNTEERS",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "VOLUNTEERS?"
+        },
+        {
+          "narration": "In America, passengers bumped against their will are usually owed cash, up to four times the one way fare.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Jade looks talking, holding something up with cash while Omar looks thinking hard, hand on chin, with the idea 'up to four times the fare' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Omar",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade",
+            "Omar"
+          ],
+          "card_text": "UP TO FOUR TIMES THE FARE",
+          "icon": "scale",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "So Omar volunteers, takes the reward and a later flight, and Jade's plane leaves full.",
+          "image_prompt": "Cartoon frame in a busy airport departure gate: Omar looks smiling, arms up cheering with cash while Jade looks smiling, waving, with the idea 'zero empty seats' front and center.",
+          "setting": "office",
+          "background": "a busy airport departure gate with rows of seats, a boarding desk, a flight status screen and a plane visible through tall windows",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Jade",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Jade"
+          ],
+          "card_text": "ZERO EMPTY SEATS",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "FULL FLIGHT"
+        }
+      ]
+    },
+    {
+      "title": "How LEGO Almost Went Bankrupt",
+      "description": "In the early two thousands, the world's favorite toy brick company came close to running out of cash. Here is how LEGO fell apart, and how it came back.",
+      "tags": [
+        "lego",
+        "lego history",
+        "how lego almost went bankrupt",
+        "jorgen vig knudstorp",
+        "ole kirk christiansen",
+        "toy company",
+        "business comeback",
+        "business explained"
+      ],
+      "characters": [
+        {
+          "name": "Ole",
+          "look": "Real LEGO founder Ole Kirk Christiansen shown as a nineteen-thirties Danish carpenter in a brown vest and flat cap",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#795548",
+          "bottom": "#424242",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Jorgen",
+          "look": "Real former LEGO chief executive Jorgen Vig Knudstorp shown with short brown hair and glasses in a dark blue suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#0D47A1",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Emma",
+          "look": "Composite young LEGO fan with curly red hair in a yellow shirt",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#FDD835",
+          "bottom": "#1976D2",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In two thousand three, LEGO was losing so much money it nearly ran out of cash.",
+          "image_prompt": "Cartoon frame in a tense Billund boardroom: Jorgen looks shocked, hand on chin with a paper, with the idea 'lego nearly broke' front and center.",
+          "setting": "office",
+          "background": "a tense corporate boardroom in Billund with falling sales charts on the wall and colorful plastic bricks scattered on the table",
+          "actors": [
+            {
+              "name": "Jorgen",
+              "pose": "think",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jorgen"
+          ],
+          "card_text": "LEGO NEARLY BROKE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "NEARLY BROKE"
+        },
+        {
+          "narration": "Yes, LEGO, started in nineteen thirty two by Danish carpenter Ole Kirk Christiansen, making wooden toys.",
+          "image_prompt": "Cartoon frame in an old Danish carpentry workshop: Ole looks smiling, holding something up with a wrench, with the idea 'a wooden toy shop' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-thirties Danish carpentry workshop full of wooden toy ducks, sawdust, hand tools and a workbench by a window",
+          "actors": [
+            {
+              "name": "Ole",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ole"
+          ],
+          "card_text": "A WOODEN TOY SHOP",
+          "icon": "house",
+          "sfx": "paper_flip",
+          "popup": "1932"
+        },
+        {
+          "narration": "The name means play well in Danish. Its famous brick was patented in nineteen fifty eight.",
+          "image_prompt": "Cartoon frame in an old Danish carpentry workshop: Ole looks smiling, arms up cheering with a box, with the idea 'play well' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-thirties Danish carpentry workshop full of wooden toy ducks, sawdust, hand tools and a workbench by a window",
+          "actors": [
+            {
+              "name": "Ole",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ole"
+          ],
+          "card_text": "PLAY WELL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "What went wrong? LEGO chased everything. Theme parks, clothing, video games, even TV shows.",
+          "image_prompt": "Cartoon frame in a tense Billund boardroom: Jorgen looks worried, shrugging, with the idea 'chasing everything' front and center.",
+          "setting": "office",
+          "background": "a tense corporate boardroom in Billund with falling sales charts on the wall and colorful plastic bricks scattered on the table",
+          "actors": [
+            {
+              "name": "Jorgen",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jorgen"
+          ],
+          "card_text": "CHASING EVERYTHING",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Designers kept inventing new pieces, and thousands of unique parts made every set costly.",
+          "image_prompt": "Cartoon frame in a tense Billund boardroom: Jorgen looks angry, holding something up with a box, with the idea 'too many pieces' front and center.",
+          "setting": "office",
+          "background": "a tense corporate boardroom in Billund with falling sales charts on the wall and colorful plastic bricks scattered on the table",
+          "actors": [
+            {
+              "name": "Jorgen",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jorgen"
+          ],
+          "card_text": "TOO MANY PIECES",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Kids drifted to video games, and LEGO was losing over a billion Danish kroner a year.",
+          "image_prompt": "Cartoon frame in a brick-covered bedroom floor: Emma looks sad, standing with a phone, with the idea 'losing billions of kroner' front and center.",
+          "setting": "home",
+          "background": "a cozy kids' bedroom floor covered in colorful plastic bricks, a half-built spaceship and an open instruction booklet",
+          "actors": [
+            {
+              "name": "Emma",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Emma"
+          ],
+          "card_text": "LOSING BILLIONS OF KRONER",
+          "icon": "chart_down",
+          "sfx": "cash_register",
+          "popup": "-1 BILLION KR"
+        },
+        {
+          "narration": "Enter Jorgen Vig Knudstorp, chief executive at just thirty five. His plan? Back to the brick.",
+          "image_prompt": "Cartoon frame in a tense Billund boardroom: Jorgen looks talking, pointing with a box, with the idea 'back to the brick' front and center.",
+          "setting": "office",
+          "background": "a tense corporate boardroom in Billund with falling sales charts on the wall and colorful plastic bricks scattered on the table",
+          "actors": [
+            {
+              "name": "Jorgen",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jorgen"
+          ],
+          "card_text": "BACK TO THE BRICK",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "BACK TO BRICK"
+        },
+        {
+          "narration": "He sold control of the theme parks, cut unique pieces nearly in half, and listened to adult fans.",
+          "image_prompt": "Cartoon frame in a tense Billund boardroom: Jorgen looks smug, hands on hips with a paper while Emma looks smiling, arms up cheering with a box, with the idea 'cut the clutter' front and center.",
+          "setting": "office",
+          "background": "a tense corporate boardroom in Billund with falling sales charts on the wall and colorful plastic bricks scattered on the table",
+          "actors": [
+            {
+              "name": "Jorgen",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Emma",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jorgen",
+            "Emma"
+          ],
+          "card_text": "CUT THE CLUTTER",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It worked. Within a decade, LEGO went from nearly broke to one of the world's biggest toy companies.",
+          "image_prompt": "Cartoon frame in a brick-covered bedroom floor: Emma looks smiling, arms up cheering with a box while Jorgen looks smiling, waving, with the idea 'the comeback' front and center.",
+          "setting": "home",
+          "background": "a cozy kids' bedroom floor covered in colorful plastic bricks, a half-built spaceship and an open instruction booklet",
+          "actors": [
+            {
+              "name": "Emma",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Jorgen",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Emma",
+            "Jorgen"
+          ],
+          "card_text": "THE COMEBACK",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "COMEBACK"
+        }
+      ]
+    }
+  ]
+}

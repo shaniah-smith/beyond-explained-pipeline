@@ -1,0 +1,4427 @@
+{
+  "topic": "What really happened in the Stanford Prison Experiment, and the later criticism and revelations about how it was run",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "What Really Happened in the Stanford Prison Experiment",
+    "alt_titles": [
+      "The Stanford Prison Experiment Explained Like You're 5",
+      "The Famous Prison Study That Was Never What It Seemed",
+      "The Prisoner Who Faked His Breakdown",
+      "Everything You Learned About the Stanford Prison Experiment Is Wrong"
+    ],
+    "description": "In 1971 a Stanford professor turned a basement into a prison, and six days later it was shut down. For decades it was taught as proof that anyone can turn evil, until the tapes, the guards and one famous prisoner told a very different story.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "stanford prison experiment",
+      "philip zimbardo",
+      "psychology",
+      "social psychology",
+      "history of psychology",
+      "psychology myths",
+      "debunked",
+      "lucifer effect",
+      "christina maslach",
+      "thibault le texier",
+      "bbc prison study",
+      "research ethics",
+      "famous experiments",
+      "weird history",
+      "true story",
+      "explained like im 5",
+      "animated story",
+      "science history",
+      "how the brain works",
+      "prison experiment explained"
+    ],
+    "thumbnail_prompt": "A young guard in khaki and mirrored sunglasses looms over a barred basement cell where a prisoner in a numbered smock screams, harsh fluorescent light and deep shadows.",
+    "thumbnail_text": "IT WAS FAKE?!",
+    "thumbnail_icon": "warning",
+    "characters": [
+      {
+        "name": "Zimbardo",
+        "look": "Thirty eight year old Stanford psychology professor with thick curly black hair and a dark goatee in a brown corduroy suit",
+        "skin": "light",
+        "hair": "curly",
+        "hair_color": "black",
+        "beard": true,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#6D4C41",
+        "bottom": "#3E2723",
+        "hat": "none"
+      },
+      {
+        "name": "Korpi",
+        "look": "Young college student playing Prisoner 8612, shaggy brown hair, in a beige numbered prison smock with a stocking cap",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#D7CCC8",
+        "bottom": "#8D6E63",
+        "hat": "none"
+      },
+      {
+        "name": "Eshelman",
+        "look": "Young college student playing a guard, short brown hair, khaki guard uniform, mirrored sunglasses and a wooden baton",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": true,
+        "outfit": "uniform",
+        "top": "#C2A36B",
+        "bottom": "#8D6E3F",
+        "hat": "none"
+      },
+      {
+        "name": "Maslach",
+        "look": "Young psychologist with long straight black hair in a cream blouse and blue skirt suit",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#FFF3E0",
+        "bottom": "#1E3A8A",
+        "hat": "none"
+      },
+      {
+        "name": "Le Texier",
+        "look": "Modern French researcher with short brown hair, light stubble and glasses in a navy sweater over a white shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": true,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#1A237E",
+        "bottom": "#546E7A",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "Volunteers Wanted",
+      "Arrested at Dawn",
+      "The Prison Turns Dark",
+      "The Woman Who Said Stop",
+      "How It Became a Legend",
+      "Cracks in the Story",
+      "What It Really Teaches Us"
+    ],
+    "scenes": [
+      {
+        "narration": "A young man in a numbered smock is screaming that he is burning up inside. Decades later, he would say he was faking the entire thing.",
+        "image_prompt": "A young prisoner in a beige smock clutches the bars of a cramped cell, shouting, under a single swinging bulb.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "STANFORD, 1971",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 1,
+        "popup": "PRISONER 8612"
+      },
+      {
+        "narration": "This is the Stanford Prison Experiment, maybe the most famous psychology study ever run. You have probably heard the lesson it supposedly taught.",
+        "image_prompt": "Zimbardo stands in the basement prison hallway gesturing at the barred cell doors behind him.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "THE FAMOUS STUDY",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 2,
+        "popup": ""
+      },
+      {
+        "narration": "Put ordinary people in a uniform, give them power, and they will turn cruel all on their own. Evil, the story goes, is just a matter of the situation.",
+        "image_prompt": "A guard in mirrored sunglasses looms with hands on hips over a slumped prisoner in the hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "SITUATION = EVIL?",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 3,
+        "popup": ""
+      },
+      {
+        "narration": "But the real story is far messier, and some of the people inside it say the most famous parts were never what they seemed.",
+        "image_prompt": "Zimbardo frowns thoughtfully as the hallway lights flicker around him.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "NOT SO SIMPLE",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 4,
+        "popup": "THE REAL STORY"
+      },
+      {
+        "narration": "Let's rewind. August, nineteen seventy one. Palo Alto, California. A local newspaper runs a small ad looking for male college students.",
+        "image_prompt": "Korpi in a plain t-shirt reads a newspaper on a sunny Stanford bench, circling a small classified ad.",
+        "setting": "outdoors_grass",
+        "background": "the sunny Stanford campus with sandstone arches, red tile roofs, tall palm trees and a wide green quad",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "PALO ALTO, 1971",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 5,
+        "popup": ""
+      },
+      {
+        "narration": "The pay is fifteen dollars a day, for a psychological study of prison life that is supposed to last one to two weeks.",
+        "image_prompt": "Korpi grins and points at the ad while holding a few dollar bills.",
+        "setting": "outdoors_grass",
+        "background": "the sunny Stanford campus with sandstone arches, red tile roofs, tall palm trees and a wide green quad",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "15 DOLLARS A DAY",
+        "icon": "money",
+        "sfx": "cash_register",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 6,
+        "popup": "$15 A DAY"
+      },
+      {
+        "narration": "The man behind it is Philip Zimbardo, a thirty eight year old psychology professor at Stanford, fascinated by how situations shape behavior.",
+        "image_prompt": "Zimbardo stands confidently in his cluttered office with a briefcase, bookshelves behind him.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "PROF. ZIMBARDO, 38",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 7,
+        "popup": ""
+      },
+      {
+        "narration": "The project is funded by the United States Office of Naval Research, which wants to understand conflict between guards and prisoners.",
+        "image_prompt": "Zimbardo holds up a grant letter beside a reel to reel tape recorder.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "NAVY FUNDING",
+        "icon": "bank",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 8,
+        "popup": ""
+      },
+      {
+        "narration": "More than seventy young men answer the ad. The team interviews them and runs personality tests, looking for the most normal, healthy volunteers they can find.",
+        "image_prompt": "Zimbardo studies Korpi through a magnifying glass across his desk during an interview.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "magnifier"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Korpi"
+        ],
+        "card_text": "70+ APPLICANTS",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 9,
+        "popup": ""
+      },
+      {
+        "narration": "They pick twenty four. Then, with the flip of a coin, half are assigned to be guards and half to be prisoners.",
+        "image_prompt": "Zimbardo flips a big shiny coin into the air, a guard cap on one side and a prisoner number on the other.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "HEADS OR TAILS",
+        "icon": "coin",
+        "sfx": "bass_thud",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 10,
+        "popup": "COIN FLIP"
+      },
+      {
+        "narration": "In the basement of the psychology building, Jordan Hall, the team builds a fake jail. Small lab rooms become cells, their doors swapped for steel bars. A hidden camera and an intercom let the researchers watch and listen.",
+        "image_prompt": "Zimbardo points as a barred door is fitted onto a small lab room in the basement hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "JORDAN HALL",
+        "icon": "house",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 11,
+        "popup": ""
+      },
+      {
+        "narration": "A narrow hallway becomes the prison yard. A tiny closet, barely big enough to stand in, becomes solitary confinement. They call it the Hole.",
+        "image_prompt": "Zimbardo peers into a tiny dark closet barely wider than his shoulders.",
+        "setting": "lab",
+        "background": "a tiny pitch dark storage closet with a bare wooden floor, cramped plaster walls and a thin sliver of light under the door",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "SOLITARY",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 12,
+        "popup": "THE HOLE"
+      },
+      {
+        "narration": "Zimbardo casts himself as the prison superintendent. An undergraduate named David Jaffe becomes the warden. Remember that detail. It matters later.",
+        "image_prompt": "Zimbardo straightens his jacket proudly in front of a door labeled with a blank brass plate.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "SUPERINTENDENT",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 13,
+        "popup": ""
+      },
+      {
+        "narration": "But nothing about day one feels like a classroom experiment, because the first prisoners are arrested by real police.",
+        "image_prompt": "Korpi freezes on his front lawn as a black and white police car rolls up to the curb.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies Palo Alto suburban street with palm trees, low ranch houses, parked station wagons and a black and white police car at the curb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "REAL POLICE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "Volunteers Wanted",
+        "scene_number": 14,
+        "popup": "REAL COPS"
+      },
+      {
+        "narration": "One morning in mid August, real Palo Alto police officers pull up at the volunteers' homes, charge them with crimes like burglary, and handcuff them while neighbors watch.",
+        "image_prompt": "Korpi stands handcuffed beside a police car on a sunny suburban street as curtains twitch in nearby windows.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies Palo Alto suburban street with palm trees, low ranch houses, parked station wagons and a black and white police car at the curb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "CHARGED: BURGLARY",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 15,
+        "popup": ""
+      },
+      {
+        "narration": "They are driven to the station, fingerprinted, and booked. Then they are blindfolded and delivered to the basement at Stanford.",
+        "image_prompt": "Korpi stands against a height chart wall holding a booking card, a blindfold dangling around his neck.",
+        "setting": "office",
+        "background": "a nineteen seventies police station booking room with a fingerprint counter, metal filing cabinets, a height chart wall and buzzing fluorescent lights",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "BOOKED",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 16,
+        "popup": ""
+      },
+      {
+        "narration": "Inside, the prisoners are stripped, sprayed with delousing powder, and handed a plain smock with a number on it, and no underwear. A chain is locked around one ankle.",
+        "image_prompt": "Korpi stands awkwardly in a numbered beige smock with a small chain around his ankle in the hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "SMOCK + CHAIN",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 17,
+        "popup": ""
+      },
+      {
+        "narration": "They get nylon stocking caps to imitate shaved heads. From now on, the guards call them only by their numbers, never their names.",
+        "image_prompt": "Korpi sits on a cot in a stocking cap, the number on his smock glowing bigger than his face.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "NUMBERS ONLY",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 18,
+        "popup": "NAMES ERASED"
+      },
+      {
+        "narration": "The guards get khaki uniforms, wooden batons, and mirrored sunglasses so nobody can see their eyes. That idea came from the prison movie Cool Hand Luke.",
+        "image_prompt": "Eshelman stands tall in khaki with mirrored sunglasses reflecting the barred doors, baton on his belt.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "KHAKI. BATONS.",
+        "icon": "power",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 19,
+        "popup": "MIRRORED SHADES"
+      },
+      {
+        "narration": "Before it starts, Zimbardo briefs the guards. No hitting. But in his own recorded words, they can create fear, boredom, and a sense of powerlessness in the prisoners.",
+        "image_prompt": "Zimbardo lectures from a sheet of notes as Eshelman listens with his arms folded.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Eshelman",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Eshelman"
+        ],
+        "card_text": "THE BRIEFING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 20,
+        "popup": ""
+      },
+      {
+        "narration": "Hold on to that briefing. Years later, it would become one of the biggest pieces of evidence against the study.",
+        "image_prompt": "Zimbardo pauses beside the spinning reel to reel tape recorder.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "REMEMBER THIS",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 21,
+        "popup": ""
+      },
+      {
+        "narration": "Day one is awkward. The guards barely know how to act, and the prisoners mostly joke around. It feels like a strange game of pretend. Some guards are clearly uncomfortable giving orders at all.",
+        "image_prompt": "Korpi laughs through the bars while Eshelman awkwardly adjusts his sunglasses.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "shrug",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Eshelman",
+            "pose": "idle",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi",
+          "Eshelman"
+        ],
+        "card_text": "DAY ONE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 22,
+        "popup": ""
+      },
+      {
+        "narration": "The guards do start counts, though. They wake prisoners at two thirty in the morning to line up and recite their numbers, over and over.",
+        "image_prompt": "In the dim night hallway, Eshelman points as a sleepy Korpi stands in line reciting his number.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "2:30 A.M. COUNT",
+        "icon": "clock",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 23,
+        "popup": ""
+      },
+      {
+        "narration": "Then, on the morning of day two, the prisoners rebel.",
+        "image_prompt": "Korpi throws his fists in the air inside the cell, stocking cap torn off.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "cheer",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "DAY TWO",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 24,
+        "popup": "REBELLION"
+      },
+      {
+        "narration": "They rip off their caps and numbers, shove their beds against the cell doors, and shout insults at the guards through the bars.",
+        "image_prompt": "Korpi shoves a cot against the barred door while Eshelman stares in shock from the hallway.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi",
+          "Eshelman"
+        ],
+        "card_text": "BARRICADE",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "Arrested at Dawn",
+        "scene_number": 25,
+        "popup": ""
+      },
+      {
+        "narration": "The guards call in reinforcements and blast the prisoners with fire extinguishers, a freezing spray of carbon dioxide, to drive them back from the doors.",
+        "image_prompt": "Eshelman blasts a cloud of white spray from a fire extinguisher through the cell bars.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "FIRE EXTINGUISHERS",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 26,
+        "popup": "COLD SPRAY"
+      },
+      {
+        "narration": "They break into the cells, strip the prisoners naked, drag out their beds, and throw the ringleaders into the Hole.",
+        "image_prompt": "Eshelman points at the empty floor where the cots used to be as a stunned Korpi wraps himself in a blanket.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "BEDS GONE",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 27,
+        "popup": ""
+      },
+      {
+        "narration": "Then they invent something sneakier. A privilege cell. Well behaved prisoners get beds, clean clothes and real food. The rest do not.",
+        "image_prompt": "Eshelman dangles a plate of hot food in front of a cell with one comfy bed.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "PRIVILEGE CELL",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 28,
+        "popup": "PRIVILEGE CELL"
+      },
+      {
+        "narration": "The point is to break the prisoners' unity, by making them suspicious of each other. And for a while, it works.",
+        "image_prompt": "Korpi glances suspiciously over his shoulder down the hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "DIVIDE + RULE",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 29,
+        "popup": ""
+      },
+      {
+        "narration": "Toilet trips become a privilege. At night, prisoners are forced to use buckets in their cells, and the basement starts to smell.",
+        "image_prompt": "Korpi sits miserably in the dark cell beside a metal bucket.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "LIGHTS OUT",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 30,
+        "popup": ""
+      },
+      {
+        "narration": "Push ups become punishment. So do pointless chores, like cleaning toilet bowls with bare hands, or picking burrs out of blankets.",
+        "image_prompt": "Eshelman points at the floor as Korpi holds a tangled blanket full of burrs.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "PUSH UPS",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 31,
+        "popup": ""
+      },
+      {
+        "narration": "And one guard stands out. He is a student named Dave Eshelman, and the prisoners give him a nickname. John Wayne.",
+        "image_prompt": "Eshelman leans against the wall twirling his baton, mirrored sunglasses gleaming.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "NIGHT SHIFT GUARD",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 32,
+        "popup": "JOHN WAYNE"
+      },
+      {
+        "narration": "He speaks in a slow, cold Southern drawl. He invents humiliating games, and he seems to get more creative every single shift.",
+        "image_prompt": "Eshelman leans in and drawls orders at a nervous Korpi in the yellow night light.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "SOUTHERN DRAWL",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 33,
+        "popup": ""
+      },
+      {
+        "narration": "To Zimbardo, Eshelman looks like proof of his idea, a polite college kid transformed by a uniform and a pair of sunglasses.",
+        "image_prompt": "Zimbardo excitedly holds up a notepad watching a monitor of the hallway.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "PROOF?",
+        "icon": "chart_up",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 34,
+        "popup": ""
+      },
+      {
+        "narration": "But less than two days in, something happens that shakes even the researchers.",
+        "image_prompt": "Zimbardo freezes in the hallway as a shout echoes from one of the cells.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "36 HOURS IN",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 35,
+        "popup": ""
+      },
+      {
+        "narration": "Prisoner eighty six twelve, a student named Douglas Korpi, begins yelling, crying, and cursing that he cannot take it anymore.",
+        "image_prompt": "Korpi grips the bars, red faced and shouting, his smock number front and center.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "PRISONER 8612",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 36,
+        "popup": ""
+      },
+      {
+        "narration": "He screams that he is burning up inside and wants out. On tape, he sounds like a young man completely falling apart.",
+        "image_prompt": "Korpi slumps against the cell wall, head in hands.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "I WANT OUT",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 37,
+        "popup": ""
+      },
+      {
+        "narration": "At first, the staff suspect he might be faking to get released. But after more outbursts, and about thirty six hours inside, they let him go.",
+        "image_prompt": "Zimbardo eyes Korpi skeptically across the office desk.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Korpi"
+        ],
+        "card_text": "FAKING?",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 38,
+        "popup": ""
+      },
+      {
+        "narration": "Zimbardo would present that moment as proof of how fast the prison crushed a normal mind. Hold on to that one, too.",
+        "image_prompt": "Zimbardo points at a big projected slide of a prisoner gripping bars.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "THE KEY MOMENT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 39,
+        "popup": ""
+      },
+      {
+        "narration": "Then a rumor spreads. The staff hear that Korpi plans to return with friends and break everyone out.",
+        "image_prompt": "Zimbardo grips a phone receiver, eyes wide, in his office.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "ESCAPE RUMOR",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 40,
+        "popup": "ESCAPE PLOT?"
+      },
+      {
+        "narration": "Zimbardo actually asks the real Palo Alto police if he can move his prisoners into their jail. They say no.",
+        "image_prompt": "Zimbardo pleads at the police booking counter, the officer's empty chair turned away.",
+        "setting": "office",
+        "background": "a nineteen seventies police station booking room with a fingerprint counter, metal filing cabinets, a height chart wall and buzzing fluorescent lights",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "REQUEST DENIED",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 41,
+        "popup": "REQUEST DENIED"
+      },
+      {
+        "narration": "So the staff haul the prisoners up to a fifth floor storage room, and Zimbardo sits alone in the empty basement, waiting for the attack. It never comes.",
+        "image_prompt": "Zimbardo sits on a stacked chair in a dusty storage room, staring at the door.",
+        "setting": "office",
+        "background": "a dusty fifth floor storage room with stacked chairs, cardboard boxes and a high window letting in grey light",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "WAITING ALONE",
+        "icon": "clock",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 42,
+        "popup": ""
+      },
+      {
+        "narration": "Later, he admitted something revealing. In that moment, he was thinking less like a scientist and more like a worried prison boss.",
+        "image_prompt": "Zimbardo shrugs sheepishly at his desk, a superintendent badge on his lapel.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "PRISON BOSS MODE",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 43,
+        "popup": ""
+      },
+      {
+        "narration": "There is even a parole board, led by Carlo Prescott, a former San Quentin prisoner who was helping the team make the prison feel real.",
+        "image_prompt": "Zimbardo points at a long table set up like a hearing as a nervous prisoner waits.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Korpi"
+        ],
+        "card_text": "PAROLE BOARD",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 44,
+        "popup": ""
+      },
+      {
+        "narration": "Prisoners are asked if they would give up their pay to be released. Most say yes. Then they shuffle quietly back to their cells, as if they had no choice.",
+        "image_prompt": "A prisoner turns and shuffles back toward the door with his head down.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "GIVE UP THE PAY?",
+        "icon": "money",
+        "sfx": "cash_register",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 45,
+        "popup": ""
+      },
+      {
+        "narration": "Then prisoner four sixteen, a late replacement, goes on a hunger strike. The guards lock him in the Hole and tell the others they can free him by giving up their blankets.",
+        "image_prompt": "Eshelman points at the dark closet door while a prisoner clutches a folded blanket.",
+        "setting": "lab",
+        "background": "a tiny pitch dark storage closet with a bare wooden floor, cramped plaster walls and a thin sliver of light under the door",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "HUNGER STRIKE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 46,
+        "popup": ""
+      },
+      {
+        "narration": "Most of them choose to keep their blankets. Four sixteen stays in the dark closet. Turning prisoners against each other has worked again.",
+        "image_prompt": "A prisoner hugs his blanket tightly on his cot, avoiding eye contact with the camera.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "BLANKETS WIN",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "The Prison Turns Dark",
+        "scene_number": 47,
+        "popup": "BLANKETS WIN"
+      },
+      {
+        "narration": "By day five, the guards' behavior is at its worst, especially on the night shift, when they think nobody is watching.",
+        "image_prompt": "Eshelman stalks the dim yellow hallway at night, baton tapping his palm.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "NIGHT SHIFT",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 48,
+        "popup": ""
+      },
+      {
+        "narration": "Then a new visitor arrives. Christina Maslach, a recent Stanford PhD who had just started teaching at Berkeley, and who was dating Zimbardo.",
+        "image_prompt": "Maslach walks across the sunny Stanford quad carrying a briefcase, waving.",
+        "setting": "outdoors_grass",
+        "background": "the sunny Stanford campus with sandstone arches, red tile roofs, tall palm trees and a wide green quad",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach"
+        ],
+        "card_text": "CHRISTINA MASLACH",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 49,
+        "popup": ""
+      },
+      {
+        "narration": "That night, she sees a line of prisoners shuffling to the toilet with paper bags over their heads, their legs chained together.",
+        "image_prompt": "Maslach stands frozen in the dim hallway as Eshelman barks orders at a shuffling line of hooded prisoners.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "angry",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach",
+          "Eshelman"
+        ],
+        "card_text": "BAGS ON HEADS",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 50,
+        "popup": "BAGS ON HEADS"
+      },
+      {
+        "narration": "The guards are shouting at them. Maslach feels sick. And when Zimbardo seems unbothered, she confronts him outside.",
+        "image_prompt": "Maslach covers her mouth in horror while Zimbardo shrugs casually beside her.",
+        "setting": "lab",
+        "background": "the basement prison hallway late at night, lights dimmed to a sickly yellow, long shadows stretching across the barred cell doors",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach",
+          "Zimbardo"
+        ],
+        "card_text": "SHE FEELS SICK",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 51,
+        "popup": ""
+      },
+      {
+        "narration": "She tells him that what he is doing to those boys is terrible. Zimbardo would later say she made him see what he had become.",
+        "image_prompt": "Under a glowing lamp post on the night quad, Maslach jabs a finger at a stunned Zimbardo.",
+        "setting": "night_city",
+        "background": "the Stanford quad at night, old lamp posts glowing on sandstone arches, dark palm silhouettes and a starry sky",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach",
+          "Zimbardo"
+        ],
+        "card_text": "THIS IS WRONG",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 52,
+        "popup": ""
+      },
+      {
+        "narration": "According to Zimbardo, around fifty outsiders had seen the prison by then, including parents, a priest, and colleagues. She was the only one who objected.",
+        "image_prompt": "Maslach stands alone with hands on hips, a crowd of faint grey silhouettes behind her.",
+        "setting": "night_city",
+        "background": "the Stanford quad at night, old lamp posts glowing on sandstone arches, dark palm silhouettes and a starry sky",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach"
+        ],
+        "card_text": "ONE OF 50",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 53,
+        "popup": "1 OUT OF 50"
+      },
+      {
+        "narration": "The next morning, Friday, August twentieth, nineteen seventy one, Zimbardo shuts it all down. A study planned for two weeks lasted just six days.",
+        "image_prompt": "Zimbardo sits at his desk with a tired face, crossing out a calendar after only six days.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "DAY SIX: OVER",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 54,
+        "popup": "SHUT DOWN"
+      },
+      {
+        "narration": "Christina Maslach married Philip Zimbardo the following year, and went on to become one of the world's leading researchers on job burnout.",
+        "image_prompt": "Maslach and Zimbardo walk happily together under the sandstone arches.",
+        "setting": "outdoors_grass",
+        "background": "the sunny Stanford campus with sandstone arches, red tile roofs, tall palm trees and a wide green quad",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach",
+          "Zimbardo"
+        ],
+        "card_text": "MARRIED, 1972",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 55,
+        "popup": ""
+      },
+      {
+        "narration": "And then something remarkable happened. A six day study with no control group became one of the most famous experiments in history.",
+        "image_prompt": "Zimbardo points proudly at a lecture hall screen as applause lines burst around him.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "6 DAYS. NO CONTROL.",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "chapter": "The Woman Who Said Stop",
+        "scene_number": 56,
+        "popup": ""
+      },
+      {
+        "narration": "Just weeks later, in September nineteen seventy one, inmates at Attica prison in New York rioted, and dozens of people died. Prisons were suddenly front page news.",
+        "image_prompt": "Zimbardo reads a newspaper in front of towering grey prison walls under a smoky sky.",
+        "setting": "outdoors_grass",
+        "background": "towering grey stone prison walls with guard towers under a smoky September sky",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "ATTICA, 1971",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "chapter": "How It Became a Legend",
+        "scene_number": 57,
+        "popup": "ATTICA RIOT"
+      },
+      {
+        "narration": "That October, Zimbardo testified before Congress about prison reform, using his study to argue that prisons themselves were the problem.",
+        "image_prompt": "Zimbardo speaks into a microphone at a long table facing a raised congressional dais.",
+        "setting": "courtroom",
+        "background": "a nineteen seventies congressional hearing room with wood paneled walls, a raised curved dais, microphones on long tables and flags in the corner",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "TESTIFYING",
+        "icon": "bank",
+        "sfx": "none",
+        "chapter": "How It Became a Legend",
+        "scene_number": 58,
+        "popup": ""
+      },
+      {
+        "narration": "He showed slides and footage on television and in lectures. Soon the study appeared in almost every intro psychology textbook in America. Generations of students learned it as settled fact.",
+        "image_prompt": "Zimbardo cheers in front of a projection screen as stacks of textbooks rise beside him.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "IN EVERY TEXTBOOK",
+        "icon": "chart_up",
+        "sfx": "none",
+        "chapter": "How It Became a Legend",
+        "scene_number": 59,
+        "popup": ""
+      },
+      {
+        "narration": "Then, in two thousand four, photos leaked from Abu Ghraib, a United States military prison in Iraq, showing guards humiliating prisoners.",
+        "image_prompt": "Zimbardo stares grimly at a blurred photo projected in a stark military courtroom.",
+        "setting": "courtroom",
+        "background": "a stark military courtroom with a long wooden judges' table, flags and plain beige walls",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "ABU GHRAIB, 2004",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "chapter": "How It Became a Legend",
+        "scene_number": 60,
+        "popup": ""
+      },
+      {
+        "narration": "Zimbardo saw his basement all over again. He served as an expert witness for one of the accused guards, arguing the situation drove the abuse.",
+        "image_prompt": "Zimbardo testifies from the witness stand, pointing emphatically, briefcase at his feet.",
+        "setting": "courtroom",
+        "background": "a stark military courtroom with a long wooden judges' table, flags and plain beige walls",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "EXPERT WITNESS",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "chapter": "How It Became a Legend",
+        "scene_number": 61,
+        "popup": "ABU GHRAIB"
+      },
+      {
+        "narration": "In two thousand seven he published a bestselling book, The Lucifer Effect. In twenty fifteen, Hollywood turned the experiment into a movie.",
+        "image_prompt": "Zimbardo holds up a thick red book in front of a television showing a movie poster.",
+        "setting": "home",
+        "background": "a modern living room with a big flat screen television, a grey sofa, a bookshelf of paperbacks and a bowl of popcorn",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "THE LUCIFER EFFECT",
+        "icon": "chart_up",
+        "sfx": "none",
+        "chapter": "How It Became a Legend",
+        "scene_number": 62,
+        "popup": ""
+      },
+      {
+        "narration": "The message spread everywhere. Good people can become monsters, and the situation is to blame. It sounded scientific, and almost nobody questioned it. Even in the twenty tens, a review found most intro textbooks barely mentioned the criticism.",
+        "image_prompt": "Zimbardo stands with hands on hips beneath a giant projected slogan graphic.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "EVIL = SITUATION",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "How It Became a Legend",
+        "scene_number": 63,
+        "popup": ""
+      },
+      {
+        "narration": "But critics had raised doubts from the very beginning. And when researchers finally dug into the archives, they found recordings that changed everything.",
+        "image_prompt": "Le Texier lifts the lid of a grey archive box, light spilling out onto his shocked face.",
+        "setting": "office",
+        "background": "a quiet modern university archive with grey document boxes on tall shelves, a reading table, headphones and an open laptop",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "THE ARCHIVES",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "chapter": "How It Became a Legend",
+        "scene_number": 64,
+        "popup": "THE TAPES"
+      },
+      {
+        "narration": "Start with the ad itself. It said prison life. In two thousand seven, researchers ran a copy of that ad, alongside a second one that left those words out.",
+        "image_prompt": "Korpi compares two nearly identical newspaper ads side by side on a campus bench.",
+        "setting": "outdoors_grass",
+        "background": "the sunny Stanford campus with sandstone arches, red tile roofs, tall palm trees and a wide green quad",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "PRISON LIFE",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "chapter": "Cracks in the Story",
+        "scene_number": 65,
+        "popup": ""
+      },
+      {
+        "narration": "People who answered the prison version scored higher on aggression, authoritarianism and narcissism, and lower on empathy. The ad itself may have attracted certain personalities.",
+        "image_prompt": "Le Texier points at a projected bar chart where one set of bars towers over the other.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "WHO SIGNS UP?",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "chapter": "Cracks in the Story",
+        "scene_number": 66,
+        "popup": "WHO SIGNED UP?"
+      },
+      {
+        "narration": "Then there is the question of whether everyone knew what was expected. As early as the nineteen seventies, critics argued the volunteers could easily guess the point of the study. In one test, students who only read a description of the setup predicted the guards would turn hostile.",
+        "image_prompt": "Le Texier taps his chin in front of a chalkboard covered in question marks.",
+        "setting": "classroom",
+        "background": "a large university lecture hall with tiered wooden seats, a pull down projection screen and a long chalkboard",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "DID THEY GUESS?",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 67,
+        "popup": ""
+      },
+      {
+        "narration": "In the twenty tens, a French researcher named Thibault Le Texier dug through the Stanford archives, reading notes and listening to hours of recordings.",
+        "image_prompt": "Le Texier examines old typed notes with a magnifying glass at the archive reading table, headphones around his neck.",
+        "setting": "office",
+        "background": "a quiet modern university archive with grey document boxes on tall shelves, a reading table, headphones and an open laptop",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "THIBAULT LE TEXIER",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 68,
+        "popup": ""
+      },
+      {
+        "narration": "His book came out in twenty eighteen, followed by an article in a top psychology journal in twenty nineteen. The title? Debunking the Stanford Prison Experiment.",
+        "image_prompt": "Le Texier points at a journal article on his laptop with a bold headline graphic.",
+        "setting": "office",
+        "background": "a quiet modern university archive with grey document boxes on tall shelves, a reading table, headphones and an open laptop",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "STORY OF A LIE",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "chapter": "Cracks in the Story",
+        "scene_number": 69,
+        "popup": "DEBUNKED?"
+      },
+      {
+        "narration": "Remember the warden, David Jaffe? On one recording, he presses a reluctant guard to act tougher, telling him the study depends on guards being tough.",
+        "image_prompt": "A reel to reel recorder spins on the desk while a guard shifts uncomfortably beside Zimbardo.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Eshelman",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Eshelman"
+        ],
+        "card_text": "THE WARDEN'S TAPE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "Cracks in the Story",
+        "scene_number": 70,
+        "popup": "COACHED"
+      },
+      {
+        "narration": "And that briefing where Zimbardo talked about creating fear and powerlessness? Critics say the guards were not discovering cruelty. They were following a script.",
+        "image_prompt": "Le Texier points at a transcript as Zimbardo frowns at his old briefing notes.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier",
+          "Zimbardo"
+        ],
+        "card_text": "A SCRIPT?",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 71,
+        "popup": "A SCRIPT?"
+      },
+      {
+        "narration": "Le Texier also found that many of the harshest rules and punishments were planned by the staff before the experiment even started.",
+        "image_prompt": "Le Texier holds up a yellowed list of typed rules dated before the study.",
+        "setting": "office",
+        "background": "a quiet modern university archive with grey document boxes on tall shelves, a reading table, headphones and an open laptop",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "RULES PLANNED EARLY",
+        "icon": "clock",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 72,
+        "popup": ""
+      },
+      {
+        "narration": "And Carlo Prescott, the former San Quentin inmate, later wrote that many of the cruel ideas came from things he had described about his own time in prison.",
+        "image_prompt": "Le Texier reads a newspaper opinion column in a quiet office.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "CARLO PRESCOTT",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 73,
+        "popup": ""
+      },
+      {
+        "narration": "Then there is John Wayne himself. Dave Eshelman later said his cruelty was a deliberate act, a character he built to give the researchers something to study.",
+        "image_prompt": "Eshelman takes off his mirrored sunglasses and winks at the camera in the hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "JOHN WAYNE SPEAKS",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "chapter": "Cracks in the Story",
+        "scene_number": 74,
+        "popup": "IT WAS AN ACT"
+      },
+      {
+        "narration": "He even said he borrowed his Southern accent from a cruel prison boss in Cool Hand Luke, the same movie that inspired the sunglasses.",
+        "image_prompt": "Eshelman points at an old prison movie playing on a big television.",
+        "setting": "home",
+        "background": "a modern living room with a big flat screen television, a grey sofa, a bookshelf of paperbacks and a bowl of popcorn",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman"
+        ],
+        "card_text": "COOL HAND LUKE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 75,
+        "popup": ""
+      },
+      {
+        "narration": "But the biggest twist of all belongs to prisoner eighty six twelve.",
+        "image_prompt": "Korpi sits calmly on his cot with a small knowing smile.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "8612 AGAIN",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "chapter": "Cracks in the Story",
+        "scene_number": 76,
+        "popup": ""
+      },
+      {
+        "narration": "In twenty seventeen, journalist Ben Blum tracked down Douglas Korpi. Korpi said his famous breakdown was faked.",
+        "image_prompt": "An older Korpi shrugs with a coffee cup at a sunny cafe table.",
+        "setting": "store",
+        "background": "a quiet California coffee shop with wooden tables, hanging plants and big windows onto a sunny street",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "2017 INTERVIEW",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "chapter": "Cracks in the Story",
+        "scene_number": 77,
+        "popup": "IT WAS FAKED"
+      },
+      {
+        "narration": "He said he wanted to leave to study for his graduate school exams, and when the staff would not let him, he acted crazy to get out.",
+        "image_prompt": "Korpi holds up a thick exam prep book across the cafe table.",
+        "setting": "store",
+        "background": "a quiet California coffee shop with wooden tables, hanging plants and big windows onto a sunny street",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "STUDY FOR EXAMS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 78,
+        "popup": ""
+      },
+      {
+        "narration": "He said anyone with clinical training would have known he was faking. Zimbardo pushed back, pointing out Korpi had described it differently in earlier interviews.",
+        "image_prompt": "Korpi and Zimbardo face off from opposite sides of the frame, Zimbardo scowling.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "angry",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi",
+          "Zimbardo"
+        ],
+        "card_text": "DISPUTED",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 79,
+        "popup": ""
+      },
+      {
+        "narration": "And here is a number the legend usually skips. By Zimbardo's own estimate, only about a third of the guards became truly cruel. Others were fair, and some even did prisoners small favors.",
+        "image_prompt": "Zimbardo holds a chart showing a small slice of guards, as a guard stands quietly in the hallway.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Zimbardo"
+        ],
+        "card_text": "ONLY ONE THIRD",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "chapter": "Cracks in the Story",
+        "scene_number": 80,
+        "popup": "ONLY 1 IN 3"
+      },
+      {
+        "narration": "So if the situation alone turns people evil, why did it not turn most of the guards?",
+        "image_prompt": "Zimbardo shrugs in the empty hallway with a giant question mark above him.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "WHY NOT ALL?",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "Cracks in the Story",
+        "scene_number": 81,
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand two, psychologists Alex Haslam and Stephen Reicher ran a new prison study for the BBC, with an independent ethics committee watching.",
+        "image_prompt": "Le Texier points at a monitor showing a mock prison TV studio with mesh cells.",
+        "setting": "factory",
+        "background": "a modern television studio built as a mock prison, with mesh cell fronts, stark white walls, metal stairs and ceiling cameras",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "BBC STUDY, 2002",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 82,
+        "popup": "THE REMATCH"
+      },
+      {
+        "narration": "Without anyone pushing them to be tough, the guards hesitated to use their power. The prisoners organized, challenged the guards, and the whole system eventually collapsed.",
+        "image_prompt": "A hesitant guard shrugs as a cheerful prisoner rallies in the mock prison studio.",
+        "setting": "factory",
+        "background": "a modern television studio built as a mock prison, with mesh cell fronts, stark white walls, metal stairs and ceiling cameras",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Korpi"
+        ],
+        "card_text": "SYSTEM COLLAPSED",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 83,
+        "popup": ""
+      },
+      {
+        "narration": "Their conclusion? People do not automatically slide into cruelty. They are more likely to act cruelly when leaders convince them it serves a cause they believe in.",
+        "image_prompt": "Le Texier holds a report in a bright modern classroom.",
+        "setting": "classroom",
+        "background": "a bright modern psychology classroom with a big screen, round tables, colorful brain posters and afternoon light",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "LEADERS MATTER",
+        "icon": "person",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 84,
+        "popup": ""
+      },
+      {
+        "narration": "Zimbardo defended his study until the end, arguing that no guard was ever told exactly how to abuse anyone. He called the new criticisms misleading. He died in twenty twenty four, at ninety one.",
+        "image_prompt": "An older Zimbardo with grey streaks stands firm with hands on hips in his office.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with wooden bookshelves, stacks of psychology journals, a reel to reel tape recorder and a window over palm trees",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo"
+        ],
+        "card_text": "HE NEVER BACKED DOWN",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 85,
+        "popup": ""
+      },
+      {
+        "narration": "So what really happened in that basement? Young men were pushed, coached, and sometimes performing, inside a study run by a professor playing prison boss.",
+        "image_prompt": "Guard, professor and prisoner stand side by side in the dim hallway like actors on a stage.",
+        "setting": "lab",
+        "background": "a dim university basement hallway turned into a makeshift prison, steel barred doors on cramped lab rooms, harsh fluorescent tubes, scuffed beige walls and a bare concrete floor",
+        "actors": [
+          {
+            "name": "Eshelman",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Zimbardo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eshelman",
+          "Zimbardo",
+          "Korpi"
+        ],
+        "card_text": "PUSHED. COACHED.",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 86,
+        "popup": ""
+      },
+      {
+        "narration": "But real people still suffered. The rules were humiliating, and some participants said the experience stuck with them for years.",
+        "image_prompt": "A prisoner sits alone on a cot, shadows long across the cell floor.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "REAL HARM",
+        "icon": "warning",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 87,
+        "popup": ""
+      },
+      {
+        "narration": "And the study did change things. Today, it is a textbook example of why research needs independent ethics review, and why volunteers must be free to quit at any time.",
+        "image_prompt": "Maslach points at a classroom screen showing an ethics checklist.",
+        "setting": "classroom",
+        "background": "a bright modern psychology classroom with a big screen, round tables, colorful brain posters and afternoon light",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach"
+        ],
+        "card_text": "ETHICS REVIEW",
+        "icon": "scale",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 88,
+        "popup": "RIGHT TO QUIT"
+      },
+      {
+        "narration": "The real lesson might be even scarier than the legend. Cruelty is often not an accident of the situation. Somebody usually encourages it.",
+        "image_prompt": "Le Texier looks gravely at the camera in the bright classroom.",
+        "setting": "classroom",
+        "background": "a bright modern psychology classroom with a big screen, round tables, colorful brain posters and afternoon light",
+        "actors": [
+          {
+            "name": "Le Texier",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Le Texier"
+        ],
+        "card_text": "SCARIER LESSON",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 89,
+        "popup": "SOMEONE PUSHES"
+      },
+      {
+        "narration": "Remember Korpi screaming that he was burning up inside? The most famous scene in psychology may have been a young man trying to get home to study.",
+        "image_prompt": "Korpi in his smock peeks over an exam book in the cell with a sly smile.",
+        "setting": "lab",
+        "background": "a cramped former lab room converted into a prison cell with three narrow cots, a steel barred door and bare cinderblock walls under a single hanging bulb",
+        "actors": [
+          {
+            "name": "Korpi",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Korpi"
+        ],
+        "card_text": "BURNING UP INSIDE?",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 90,
+        "popup": ""
+      },
+      {
+        "narration": "Now it is your turn. Did you learn about this experiment in school, and were you told any of the criticism? Tell us in the comments below.",
+        "image_prompt": "Maslach waves and Le Texier points at the viewer in the bright classroom.",
+        "setting": "classroom",
+        "background": "a bright modern psychology classroom with a big screen, round tables, colorful brain posters and afternoon light",
+        "actors": [
+          {
+            "name": "Maslach",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Le Texier",
+            "pose": "point",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maslach",
+          "Le Texier"
+        ],
+        "card_text": "YOUR TURN",
+        "icon": "question",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 91,
+        "popup": ""
+      },
+      {
+        "narration": "And if you know another famous study that turned out to be shakier than it sounded, share it. Sometimes the real story is the best part.",
+        "image_prompt": "Zimbardo shrugs and Korpi waves goodbye together in front of the classroom screen.",
+        "setting": "classroom",
+        "background": "a bright modern psychology classroom with a big screen, round tables, colorful brain posters and afternoon light",
+        "actors": [
+          {
+            "name": "Zimbardo",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Korpi",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Zimbardo",
+          "Korpi"
+        ],
+        "card_text": "SHARE IT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "chapter": "What It Really Teaches Us",
+        "scene_number": 92,
+        "popup": ""
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why Walking Through a Door Makes You Forget",
+      "description": "Walking through a doorway really can make you forget why you came in, and scientists think they know why.",
+      "tags": [
+        "doorway effect",
+        "why do i forget when i walk into a room",
+        "memory",
+        "psychology",
+        "brain facts",
+        "event boundaries",
+        "forgetfulness",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Ava",
+          "look": "Composite busy young woman with a brown ponytail in a coral hoodie and jeans",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#FF7043",
+          "bottom": "#3949AB",
+          "hat": "none"
+        },
+        {
+          "name": "Marcus",
+          "look": "Composite laid back roommate with short black hair in a mint green shirt",
+          "skin": "dark",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#66BB6A",
+          "bottom": "#455A64",
+          "hat": "none"
+        },
+        {
+          "name": "Professor Radvansky",
+          "look": "Friendly memory researcher with short grey hair and glasses in a white lab coat over navy",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#ECEFF1",
+          "bottom": "#283593",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Doorways are secretly erasing your memory.",
+          "image_prompt": "Ava freezes just inside a kitchen doorway, eyes wide, a question mark hanging over her head.",
+          "setting": "kitchen",
+          "background": "a small sunny apartment kitchen with white cabinets, a cluttered counter, a fruit bowl and an open doorway into a hallway",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "DOOR = DELETE",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "MEMORY WIPE"
+        },
+        {
+          "narration": "Ava walked into the kitchen to grab something, stopped dead, and had no idea what it was.",
+          "image_prompt": "Ava stands in the middle of the kitchen tapping her chin, staring blankly at the cabinets.",
+          "setting": "kitchen",
+          "background": "a small sunny apartment kitchen with white cabinets, a cluttered counter, a fruit bowl and an open doorway into a hallway",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "WHY AM I HERE?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Back on the couch, it hit her instantly. Scissors. She came for the scissors.",
+          "image_prompt": "Ava leaps up from the couch pointing triumphantly while Marcus sips coffee and smirks.",
+          "setting": "home",
+          "background": "a bright apartment living room with a mustard yellow couch, a coffee table stacked with mail, a leafy plant and a tall window",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Marcus",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava",
+            "Marcus"
+          ],
+          "card_text": "SCISSORS!",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "SCISSORS!"
+        },
+        {
+          "narration": "Psychologist Gabriel Radvansky at Notre Dame studied exactly this.",
+          "image_prompt": "Professor Radvansky stands in his lab pointing at a screen showing a virtual building.",
+          "setting": "lab",
+          "background": "a university psychology lab with computer monitors showing a 3D virtual building, swivel chairs and a whiteboard covered in floor plans",
+          "actors": [
+            {
+              "name": "Professor Radvansky",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Professor Radvansky"
+          ],
+          "card_text": "NOTRE DAME",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "In twenty eleven, his volunteers carried objects through a virtual building, sometimes through a doorway, sometimes the same distance across one room.",
+          "image_prompt": "Ava sits at a monitor steering a little avatar carrying a box through a doorway as the professor takes notes.",
+          "setting": "lab",
+          "background": "a university psychology lab with computer monitors showing a 3D virtual building, swivel chairs and a whiteboard covered in floor plans",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Professor Radvansky",
+              "pose": "idle",
+              "expression": "talk",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava",
+            "Professor Radvansky"
+          ],
+          "card_text": "VIRTUAL ROOMS",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Walking through a doorway made them noticeably more likely to forget what they were carrying. Real rooms showed the same thing.",
+          "image_prompt": "The professor holds up a results chart with a tall bar as Ava shrugs over an empty box.",
+          "setting": "lab",
+          "background": "a university psychology lab with computer monitors showing a 3D virtual building, swivel chairs and a whiteboard covered in floor plans",
+          "actors": [
+            {
+              "name": "Professor Radvansky",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Ava",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Professor Radvansky",
+            "Ava"
+          ],
+          "card_text": "MORE FORGETTING",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "DOOR = FORGET"
+        },
+        {
+          "narration": "His idea is that your brain stores life in chapters. A doorway signals a new scene, so the old one gets filed away.",
+          "image_prompt": "Professor Radvansky points at a whiteboard drawing of a doorway splitting two comic panels.",
+          "setting": "lab",
+          "background": "a university psychology lab with computer monitors showing a 3D virtual building, swivel chairs and a whiteboard covered in floor plans",
+          "actors": [
+            {
+              "name": "Professor Radvansky",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Professor Radvansky"
+          ],
+          "card_text": "LIFE IN CHAPTERS",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "NEW SCENE"
+        },
+        {
+          "narration": "Later studies found it hits hardest when your mind is already juggling something else.",
+          "image_prompt": "Ava walks through the kitchen doorway glued to her phone, looking frazzled.",
+          "setting": "kitchen",
+          "background": "a small sunny apartment kitchen with white cabinets, a cluttered counter, a fruit bowl and an open doorway into a hallway",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "BUSY MIND",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So if you blank, walk back to where the thought started, because",
+          "image_prompt": "Ava steps back into the living room doorway with a knowing grin as Marcus gives a thumbs up.",
+          "setting": "home",
+          "background": "a bright apartment living room with a mustard yellow couch, a coffee table stacked with mail, a leafy plant and a tall window",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Marcus",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava",
+            "Marcus"
+          ],
+          "card_text": "GO BACK",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Time Speeds Up as You Get Older",
+      "description": "Years really do seem to fly faster as you age, and the reason has a lot to do with memory.",
+      "tags": [
+        "time perception",
+        "why does time go faster as you get older",
+        "psychology",
+        "memory",
+        "holiday paradox",
+        "brain facts",
+        "aging",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Lily",
+          "look": "Composite ten year old girl with curly black hair in a bright orange shirt and denim shorts",
+          "skin": "brown",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#FB8C00",
+          "bottom": "#1565C0",
+          "hat": "none"
+        },
+        {
+          "name": "Grandpa Joe",
+          "look": "Composite seventy year old grandfather with white hair, a white beard and glasses in a red cardigan vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "white",
+          "beard": true,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#C62828",
+          "bottom": "#5D4037",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Dr. Hana",
+          "look": "Composite cheerful time perception researcher with a black bun in a lilac lab coat",
+          "skin": "tan",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#CE93D8",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Every year of your life feels shorter than the last one.",
+          "image_prompt": "Grandpa Joe stares at a calendar whose pages are flying off in a whirlwind on the porch.",
+          "setting": "home",
+          "background": "a cozy front porch with a wooden swing, potted geraniums, a lemonade pitcher on a little table and a quiet tree lined street",
+          "actors": [
+            {
+              "name": "Grandpa Joe",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grandpa Joe"
+          ],
+          "card_text": "YEARS SHRINK?",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "FASTER EVERY YEAR"
+        },
+        {
+          "narration": "Ten year old Lily swears summer break lasts forever. Her grandpa Joe says the whole year zips by like a weekend.",
+          "image_prompt": "Lily cheers on the porch swing while Grandpa Joe frowns at his watch.",
+          "setting": "home",
+          "background": "a cozy front porch with a wooden swing, potted geraniums, a lemonade pitcher on a little table and a quiet tree lined street",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Grandpa Joe",
+              "pose": "think",
+              "expression": "worried",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily",
+            "Grandpa Joe"
+          ],
+          "card_text": "FOREVER VS ZOOM",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "One old idea is simple math. To Lily, one year is a tenth of her whole life. To Joe at seventy, it's barely one seventieth.",
+          "image_prompt": "Dr. Hana points at a chart with a big pie slice for Lily and a tiny sliver for Grandpa Joe.",
+          "setting": "home",
+          "background": "a cozy front porch with a wooden swing, potted geraniums, a lemonade pitcher on a little table and a quiet tree lined street",
+          "actors": [
+            {
+              "name": "Dr. Hana",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Lily",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            },
+            {
+              "name": "Grandpa Joe",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Hana",
+            "Lily",
+            "Grandpa Joe"
+          ],
+          "card_text": "1/10 VS 1/70",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "SIMPLE MATH"
+        },
+        {
+          "narration": "Researchers think memory matters even more.",
+          "image_prompt": "Dr. Hana taps her temple thoughtfully on the porch steps.",
+          "setting": "home",
+          "background": "a cozy front porch with a wooden swing, potted geraniums, a lemonade pitcher on a little table and a quiet tree lined street",
+          "actors": [
+            {
+              "name": "Dr. Hana",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Hana"
+          ],
+          "card_text": "MEMORY",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "When life is new, your brain saves tons of details. First bike, first sleepover, first snow.",
+          "image_prompt": "Lily throws her arms up in delight as snowflakes fall around a lopsided snowman.",
+          "setting": "snow",
+          "background": "a snowy backyard with a half built snowman, frosted pine trees and soft flakes drifting from a white sky",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "FIRSTS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FIRST SNOW!"
+        },
+        {
+          "narration": "Later, when you look back, all those memories make that time feel long.",
+          "image_prompt": "Lily waves from a bike path as Dr. Hana points at a sky full of glowing memory bubbles.",
+          "setting": "outdoors_grass",
+          "background": "a sunny summer park with a winding bike path, a big oak tree, a pond and bright blue sky",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Dr. Hana",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily",
+            "Dr. Hana"
+          ],
+          "card_text": "PACKED MEMORIES",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Adults repeat the same commute, the same desk, the same dinners. Fewer new memories get saved, so the months blur together and seem to vanish.",
+          "image_prompt": "A younger looking Grandpa Joe slumps at an identical cubicle while blurry calendar pages swirl past.",
+          "setting": "office",
+          "background": "a beige office cubicle with a grey computer, a wall calendar, a sad desk plant and a coffee ring stained desk",
+          "actors": [
+            {
+              "name": "Grandpa Joe",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grandpa Joe"
+          ],
+          "card_text": "SAME OLD DAY",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "COPY. PASTE."
+        },
+        {
+          "narration": "It's called the holiday paradox. A new trip flies by, then feels huge when you look back.",
+          "image_prompt": "Grandpa Joe and Lily celebrate on a bright beach under a striped umbrella.",
+          "setting": "beach",
+          "background": "a bright tropical beach with turquoise water, a striped umbrella, palm trees and white sand",
+          "actors": [
+            {
+              "name": "Grandpa Joe",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Lily",
+              "pose": "point",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grandpa Joe",
+            "Lily"
+          ],
+          "card_text": "HOLIDAY PARADOX",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "So want a longer year? Try new things, go new places, because otherwise",
+          "image_prompt": "Dr. Hana grins with hands on hips as Grandpa Joe waves from a brand new kayak by the pond.",
+          "setting": "outdoors_grass",
+          "background": "a sunny summer park with a winding bike path, a big oak tree, a pond and bright blue sky",
+          "actors": [
+            {
+              "name": "Dr. Hana",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Grandpa Joe",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Hana",
+            "Grandpa Joe"
+          ],
+          "card_text": "TRY NEW THINGS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Your Stomach Growls",
+      "description": "Your stomach growls loudest when it's empty, and it's actually your gut doing a cleanup job.",
+      "tags": [
+        "stomach growling",
+        "why does my stomach growl",
+        "borborygmi",
+        "digestion",
+        "human body",
+        "hunger",
+        "gut health",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Noah",
+          "look": "Composite nervous teenage boy with spiky brown hair in a blue hoodie",
+          "skin": "fair",
+          "hair": "spiky",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#1E88E5",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Ms. Grant",
+          "look": "Composite strict math teacher with a red bun and glasses in a mustard cardigan suit",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#F9A825",
+          "bottom": "#4E342E",
+          "hat": "none"
+        },
+        {
+          "name": "Dr. Lin",
+          "look": "Composite friendly gut doctor with short black hair in teal scrubs",
+          "skin": "tan",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "scrubs",
+          "top": "#26A69A",
+          "bottom": "#00695C",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your stomach growls loudest when it's completely empty.",
+          "image_prompt": "Noah clutches his belly at his exam desk as a huge rumble line shakes the room.",
+          "setting": "classroom",
+          "background": "a silent high school classroom during an exam, rows of wooden desks with test papers, a wall clock and a green chalkboard",
+          "actors": [
+            {
+              "name": "Noah",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Noah"
+          ],
+          "card_text": "GRRROWL",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "GRRROWL"
+        },
+        {
+          "narration": "Noah's class went silent for a big test. Then his stomach rumbled so loudly that everyone turned around.",
+          "image_prompt": "Ms. Grant glares over her glasses as Noah shrinks behind his test paper.",
+          "setting": "classroom",
+          "background": "a silent high school classroom during an exam, rows of wooden desks with test papers, a wall clock and a green chalkboard",
+          "actors": [
+            {
+              "name": "Noah",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Ms. Grant",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Noah",
+            "Ms. Grant"
+          ],
+          "card_text": "SILENT TEST",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That noise has a name. Borborygmi. It's an old Greek word that basically sounds like the rumble itself.",
+          "image_prompt": "Dr. Lin points proudly at a poster with a giant rumbling cartoon belly.",
+          "setting": "hospital",
+          "background": "a bright friendly clinic office with a giant cartoon poster of the digestive system, an exam table and a sunny window",
+          "actors": [
+            {
+              "name": "Dr. Lin",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Lin"
+          ],
+          "card_text": "BORBORYGMI",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "BORBORYGMI"
+        },
+        {
+          "narration": "Doctor Lin says your gut is a long muscular tube that squeezes food, liquid and gas along all day.",
+          "image_prompt": "Dr. Lin squeezes a long balloon tube to show a wave moving through it as Noah watches.",
+          "setting": "hospital",
+          "background": "a bright friendly clinic office with a giant cartoon poster of the digestive system, an exam table and a sunny window",
+          "actors": [
+            {
+              "name": "Dr. Lin",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Noah",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Lin",
+            "Noah"
+          ],
+          "card_text": "SQUEEZE TUBE",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Squeezing gas and liquid makes gurgles. When you're full, the food muffles the sound like a pillow.",
+          "image_prompt": "Noah happily holds a lunch tray piled with pasta in the cafeteria.",
+          "setting": "kitchen",
+          "background": "a busy school cafeteria kitchen with steaming trays of pasta, stacked lunch trays and a long serving counter",
+          "actors": [
+            {
+              "name": "Noah",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Noah"
+          ],
+          "card_text": "FOOD = MUFFLER",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But a few hours after your last meal, something sneakier happens.",
+          "image_prompt": "Dr. Lin raises an eyebrow next to a wall clock spinning forward.",
+          "setting": "hospital",
+          "background": "a bright friendly clinic office with a giant cartoon poster of the digestive system, an exam table and a sunny window",
+          "actors": [
+            {
+              "name": "Dr. Lin",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Lin"
+          ],
+          "card_text": "HOURS LATER",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "A hormone called motilin triggers a cleaning wave that sweeps from your stomach down through your intestines, pushing out leftover crumbs.",
+          "image_prompt": "Dr. Lin points at the poster where a cartoon broom wave sweeps crumbs down the gut as Noah gapes.",
+          "setting": "hospital",
+          "background": "a bright friendly clinic office with a giant cartoon poster of the digestive system, an exam table and a sunny window",
+          "actors": [
+            {
+              "name": "Dr. Lin",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Noah",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Lin",
+            "Noah"
+          ],
+          "card_text": "CLEANING WAVE",
+          "icon": "power",
+          "sfx": "none",
+          "popup": "CLEANUP CREW"
+        },
+        {
+          "narration": "With nothing inside to soften it, that wave echoes through an empty, gassy tube. That's the growl.",
+          "image_prompt": "Noah hugs his stomach at his desk as sound waves bounce around inside a cartoon x-ray of his belly.",
+          "setting": "classroom",
+          "background": "a silent high school classroom during an exam, rows of wooden desks with test papers, a wall clock and a green chalkboard",
+          "actors": [
+            {
+              "name": "Noah",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Noah"
+          ],
+          "card_text": "EMPTY = LOUD",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "ECHO!"
+        },
+        {
+          "narration": "It even repeats about every ninety minutes to two hours until you eat again, which is why",
+          "image_prompt": "Noah cheers with a sandwich in the cafeteria as Dr. Lin waves goodbye.",
+          "setting": "kitchen",
+          "background": "a busy school cafeteria kitchen with steaming trays of pasta, stacked lunch trays and a long serving counter",
+          "actors": [
+            {
+              "name": "Noah",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Dr. Lin",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Noah",
+            "Dr. Lin"
+          ],
+          "card_text": "EVERY 90 MIN",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why You Get Goosebumps",
+      "description": "Goosebumps are a leftover from our furry ancestors, but scientists found they still do a surprising job.",
+      "tags": [
+        "goosebumps",
+        "why do we get goosebumps",
+        "arrector pili",
+        "human body",
+        "evolution",
+        "chills",
+        "vestigial reflex",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Chloe",
+          "look": "Composite sporty girl with long blonde hair in a turquoise swim hoodie",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00ACC1",
+          "bottom": "#00838F",
+          "hat": "none"
+        },
+        {
+          "name": "Ben",
+          "look": "Composite goofy best friend with curly brown hair in a yellow shirt",
+          "skin": "brown",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#FDD835",
+          "bottom": "#5D4037",
+          "hat": "none"
+        },
+        {
+          "name": "Dr. Rosa",
+          "look": "Composite skin biologist with short black hair and glasses in a white lab coat over red",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#FAFAFA",
+          "bottom": "#C62828",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Goosebumps are your body trying to puff up fur you don't have anymore.",
+          "image_prompt": "Chloe stares at her bumpy arms in shock beside a windy pool.",
+          "setting": "outdoors_grass",
+          "background": "an outdoor swimming pool on a breezy grey afternoon with lounge chairs, a diving board and trees bending in the wind",
+          "actors": [
+            {
+              "name": "Chloe",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Chloe"
+          ],
+          "card_text": "PHANTOM FUR",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "PHANTOM FUR"
+        },
+        {
+          "narration": "Chloe stepped out of a warm pool into a chilly breeze, and her arms instantly erupted in tiny bumps.",
+          "image_prompt": "Chloe shivers by the pool, arms covered in goosebumps, as Ben points and laughs.",
+          "setting": "outdoors_grass",
+          "background": "an outdoor swimming pool on a breezy grey afternoon with lounge chairs, a diving board and trees bending in the wind",
+          "actors": [
+            {
+              "name": "Chloe",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Chloe",
+            "Ben"
+          ],
+          "card_text": "BRRR",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Every hair has its own tiny muscle. When you're cold or scared, your nerves tell them all to tighten.",
+          "image_prompt": "Dr. Rosa points a magnifier at a giant screen diagram of a hair with a little muscle attached.",
+          "setting": "lab",
+          "background": "a skin biology lab with a giant magnified diagram of a hair follicle on a screen, microscopes and glowing petri dishes",
+          "actors": [
+            {
+              "name": "Dr. Rosa",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Rosa"
+          ],
+          "card_text": "TINY MUSCLES",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "That yanks each hair upright and pushes up a little bump of skin around it.",
+          "image_prompt": "On screen, a cartoon hair snaps upright and a skin bump pops up while Chloe gasps.",
+          "setting": "lab",
+          "background": "a skin biology lab with a giant magnified diagram of a hair follicle on a screen, microscopes and glowing petri dishes",
+          "actors": [
+            {
+              "name": "Dr. Rosa",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Chloe",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Rosa",
+            "Chloe"
+          ],
+          "card_text": "HAIR STANDS UP",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "POP!"
+        },
+        {
+          "narration": "For furry ancestors, puffed fur trapped warm air and made them look bigger to scare off enemies.",
+          "image_prompt": "Ben poses proudly in a misty forest beside a giant puffed up cartoon ape silhouette.",
+          "setting": "forest",
+          "background": "a misty ancient forest with mossy logs, ferns and tall trees, early morning fog",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "FLUFF = WARMTH",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Picture an angry cat's tail. Humans lost most of the fur, but kept the reflex.",
+          "image_prompt": "Ben points at a puffed up cartoon cat on a log while Chloe shrugs at her smooth arms.",
+          "setting": "forest",
+          "background": "a misty ancient forest with mossy logs, ferns and tall trees, early morning fog",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Chloe",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben",
+            "Chloe"
+          ],
+          "card_text": "REFLEX STAYS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "ANGRY CAT MODE"
+        },
+        {
+          "narration": "But it's not totally useless. In twenty twenty, Harvard scientists found in mice that the same nerves help wake up stem cells that grow new hair.",
+          "image_prompt": "Dr. Rosa cheers holding a research paper while a cartoon mouse grows a fluffy coat on screen.",
+          "setting": "lab",
+          "background": "a skin biology lab with a giant magnified diagram of a hair follicle on a screen, microscopes and glowing petri dishes",
+          "actors": [
+            {
+              "name": "Dr. Rosa",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Chloe",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Rosa",
+            "Chloe"
+          ],
+          "card_text": "STEM CELLS",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "NOT USELESS"
+        },
+        {
+          "narration": "And music can trigger them too, which some researchers link to a rush of dopamine.",
+          "image_prompt": "Chloe and Ben listen to a record in a cozy bedroom, both getting goosebumps at the chorus.",
+          "setting": "home",
+          "background": "a dim cozy bedroom with fairy lights, a beanbag chair, a record player and posters of guitars",
+          "actors": [
+            {
+              "name": "Chloe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Ben",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Chloe",
+            "Ben"
+          ],
+          "card_text": "MUSIC CHILLS",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So the next time a song gives you chills, remember",
+          "image_prompt": "Chloe grins and shows her bumpy arm to Ben as music notes float around the room.",
+          "setting": "home",
+          "background": "a dim cozy bedroom with fairy lights, a beanbag chair, a record player and posters of guitars",
+          "actors": [
+            {
+              "name": "Chloe",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Chloe",
+            "Ben"
+          ],
+          "card_text": "REMEMBER THIS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Songs Get Stuck in Your Head",
+      "description": "Earworms follow a pattern, and scientists have figured out which songs stick and how to get rid of them.",
+      "tags": [
+        "earworm",
+        "why do songs get stuck in your head",
+        "involuntary musical imagery",
+        "music psychology",
+        "brain facts",
+        "catchy songs",
+        "psychology",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Jake",
+          "look": "Composite tired college guy with short blonde hair in a grey hoodie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#9E9E9E",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Dr. Amara",
+          "look": "Composite music psychologist with long black hair and glasses in a purple lab coat",
+          "skin": "dark",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#7E57C2",
+          "bottom": "#311B92",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Some songs are scientifically built to get stuck in your head.",
+          "image_prompt": "Jake sits bolt upright in bed clutching his head as music notes spin around him.",
+          "setting": "home",
+          "background": "a dark bedroom at midnight with a glowing alarm clock, rumpled blue sheets and moonlight through the blinds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "ON REPEAT",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "ON REPEAT"
+        },
+        {
+          "narration": "Jake heard one chorus on the bus this morning. Now it's midnight, and it's still playing on repeat.",
+          "image_prompt": "Jake bobs his head at the bus stop, phone in hand, music notes drifting from a passing bus.",
+          "setting": "city_street",
+          "background": "a busy city street at a bus stop on a bright morning, a red city bus pulling up, tall buildings and a coffee cart",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "ONE CHORUS",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Scientists call it involuntary musical imagery. You call it an earworm. Most people get one weekly.",
+          "image_prompt": "Jake glares at the ceiling in bed while a cartoon worm with headphones dances on his pillow.",
+          "setting": "home",
+          "background": "a dark bedroom at midnight with a glowing alarm clock, rumpled blue sheets and moonlight through the blinds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "think",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "EARWORM",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": "EARWORM"
+        },
+        {
+          "narration": "In twenty sixteen, researchers at Durham University asked about three thousand people which songs got stuck the most.",
+          "image_prompt": "Dr. Amara points at a monitor full of survey bars in her music lab.",
+          "setting": "lab",
+          "background": "a music psychology lab with headphones on hooks, a keyboard synthesizer, sound wave graphs on monitors and foam panels",
+          "actors": [
+            {
+              "name": "Dr. Amara",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Amara"
+          ],
+          "card_text": "3,000 PEOPLE",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Winners included Bad Romance by Lady Gaga, and Can't Get You Out of My Head by Kylie Minogue.",
+          "image_prompt": "Dr. Amara holds up a ranked list as Jake gasps and grabs his ears.",
+          "setting": "lab",
+          "background": "a music psychology lab with headphones on hooks, a keyboard synthesizer, sound wave graphs on monitors and foam panels",
+          "actors": [
+            {
+              "name": "Dr. Amara",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Jake",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Amara",
+            "Jake"
+          ],
+          "card_text": "TOP EARWORMS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "TOP STICKERS"
+        },
+        {
+          "narration": "The sticky ones tended to be upbeat, with a simple, familiar melody shape plus one surprising jump or repeat.",
+          "image_prompt": "Dr. Amara points at a sound wave graph with one big spike while Jake rubs his chin.",
+          "setting": "lab",
+          "background": "a music psychology lab with headphones on hooks, a keyboard synthesizer, sound wave graphs on monitors and foam panels",
+          "actors": [
+            {
+              "name": "Dr. Amara",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Jake",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Amara",
+            "Jake"
+          ],
+          "card_text": "STICKY RECIPE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Usually only a short loop gets stuck, and some scientists think your brain keeps replaying it because it feels unfinished.",
+          "image_prompt": "Jake shrugs in bed as a tiny looping track of notes circles his head like a race car.",
+          "setting": "home",
+          "background": "a dark bedroom at midnight with a glowing alarm clock, rumpled blue sheets and moonlight through the blinds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "LOOP LOOP LOOP",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "STUCK LOOP"
+        },
+        {
+          "narration": "Fixes? Chewing gum helped in one study, solving puzzles in another. Or just play the whole song.",
+          "image_prompt": "Dr. Amara offers a pack of gum while Jake works on a crossword puzzle.",
+          "setting": "lab",
+          "background": "a music psychology lab with headphones on hooks, a keyboard synthesizer, sound wave graphs on monitors and foam panels",
+          "actors": [
+            {
+              "name": "Dr. Amara",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Jake",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Amara",
+            "Jake"
+          ],
+          "card_text": "GUM. PUZZLES.",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But be careful, because by now, you might be humming one, and",
+          "image_prompt": "Jake waves nervously at the bus stop as Dr. Amara points knowingly at the notes around his head.",
+          "setting": "city_street",
+          "background": "a busy city street at a bus stop on a bright morning, a red city bus pulling up, tall buildings and a coffee cart",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "wave",
+              "expression": "worried",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Dr. Amara",
+              "pose": "point",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake",
+            "Dr. Amara"
+          ],
+          "card_text": "TOO LATE?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why You Jerk Awake When Falling Asleep",
+      "description": "That sudden falling jolt as you drift off is called a hypnic jerk, and most people get them.",
+      "tags": [
+        "hypnic jerk",
+        "why do i jerk awake when falling asleep",
+        "sleep start",
+        "sleep science",
+        "falling dream",
+        "human body",
+        "brain facts",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Emma",
+          "look": "Composite young woman with long red hair in a pale pink pajama shirt",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#F8BBD0",
+          "bottom": "#AD1457",
+          "hat": "none"
+        },
+        {
+          "name": "Liam",
+          "look": "Composite sleepy husband with short brown hair and a beard in a navy t-shirt",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#283593",
+          "bottom": "#90A4AE",
+          "hat": "none"
+        },
+        {
+          "name": "Dr. Mendes",
+          "look": "Composite calm sleep doctor with a grey ponytail and glasses in light blue scrubs",
+          "skin": "tan",
+          "hair": "ponytail",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "scrubs",
+          "top": "#81D4FA",
+          "bottom": "#0277BD",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "That falling feeling right as you drift off has a name.",
+          "image_prompt": "Emma bolts upright in bed, eyes wide, pillow flying.",
+          "setting": "home",
+          "background": "a calm moonlit bedroom with a big bed, fluffy white pillows, a nightstand lamp and a coffee mug on the side table",
+          "actors": [
+            {
+              "name": "Emma",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Emma"
+          ],
+          "card_text": "WHOA!",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "JOLT!"
+        },
+        {
+          "narration": "Emma was drifting off when she felt herself tumble off a cliff, and her whole body jolted.",
+          "image_prompt": "Emma in pajamas tumbles off a dreamy purple cliff edge under swirling stars.",
+          "setting": "desert",
+          "background": "a dreamy purple dusk cliff edge over a canyon, swirling stars and floating rocks",
+          "actors": [
+            {
+              "name": "Emma",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Emma"
+          ],
+          "card_text": "FALLING",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Her husband Liam got kicked. It's called a hypnic jerk, and up to seventy percent of people get them.",
+          "image_prompt": "Liam rubs his shin grumpily in bed while Emma shrugs apologetically.",
+          "setting": "home",
+          "background": "a calm moonlit bedroom with a big bed, fluffy white pillows, a nightstand lamp and a coffee mug on the side table",
+          "actors": [
+            {
+              "name": "Liam",
+              "pose": "idle",
+              "expression": "angry",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Emma",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Liam",
+            "Emma"
+          ],
+          "card_text": "HYPNIC JERK",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": "HYPNIC JERK"
+        },
+        {
+          "narration": "It's a sudden muscle twitch right on the edge of sleep, sometimes with a flash, a bang, or a falling feeling.",
+          "image_prompt": "Dr. Mendes points at a brainwave monitor where a calm line suddenly spikes.",
+          "setting": "hospital",
+          "background": "a quiet sleep clinic room with a bed wired to monitors, a brainwave screen and soft blue lighting",
+          "actors": [
+            {
+              "name": "Dr. Mendes",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Mendes"
+          ],
+          "card_text": "EDGE OF SLEEP",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Nobody knows the cause for sure. One idea is that the handoff from awake to asleep isn't perfectly smooth.",
+          "image_prompt": "Dr. Mendes ponders beside a cartoon switch flipping between a sun and a moon as Emma listens.",
+          "setting": "hospital",
+          "background": "a quiet sleep clinic room with a bed wired to monitors, a brainwave screen and soft blue lighting",
+          "actors": [
+            {
+              "name": "Dr. Mendes",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Emma",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Mendes",
+            "Emma"
+          ],
+          "card_text": "BUMPY HANDOFF",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A stray burst of signals fires your muscles, and your drowsy brain invents a story to explain it.",
+          "image_prompt": "A tiny lightning bolt zaps through a cartoon brain on screen as Emma points in surprise.",
+          "setting": "hospital",
+          "background": "a quiet sleep clinic room with a bed wired to monitors, a brainwave screen and soft blue lighting",
+          "actors": [
+            {
+              "name": "Dr. Mendes",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Emma",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Mendes",
+            "Emma"
+          ],
+          "card_text": "STRAY SIGNAL",
+          "icon": "chip",
+          "sfx": "bass_thud",
+          "popup": "BRAIN INVENTS"
+        },
+        {
+          "narration": "Another theory blames tree sleeping primate ancestors, but that's hard to prove.",
+          "image_prompt": "Dr. Mendes shrugs in a moonlit jungle canopy as a cartoon monkey dozes on a branch.",
+          "setting": "forest",
+          "background": "a jungle canopy at night with thick branches, hanging vines and a big glowing moon",
+          "actors": [
+            {
+              "name": "Dr. Mendes",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Mendes"
+          ],
+          "card_text": "TREE THEORY?",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": "UNPROVEN"
+        },
+        {
+          "narration": "We do know caffeine, stress, and exhaustion make them more common, and they're usually harmless.",
+          "image_prompt": "Dr. Mendes points at a coffee mug on Emma's nightstand as Emma looks guilty.",
+          "setting": "home",
+          "background": "a calm moonlit bedroom with a big bed, fluffy white pillows, a nightstand lamp and a coffee mug on the side table",
+          "actors": [
+            {
+              "name": "Dr. Mendes",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Emma",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dr. Mendes",
+            "Emma"
+          ],
+          "card_text": "CAFFEINE. STRESS.",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So if you jolt awake tonight, don't panic, because",
+          "image_prompt": "Emma waves goodnight with a sleepy smile as Liam snuggles back under the covers.",
+          "setting": "home",
+          "background": "a calm moonlit bedroom with a big bed, fluffy white pillows, a nightstand lamp and a coffee mug on the side table",
+          "actors": [
+            {
+              "name": "Emma",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Liam",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Emma",
+            "Liam"
+          ],
+          "card_text": "DON'T PANIC",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

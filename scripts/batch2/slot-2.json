@@ -1,0 +1,4208 @@
+{
+  "topic": "How D.B. Cooper Vanished With $200,000",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How D.B. Cooper Vanished With $200,000",
+    "alt_titles": [
+      "The Hijacker Who Jumped Into a Storm and Vanished",
+      "The D.B. Cooper Mystery Explained Like You're Five",
+      "How a Boy Found the Hijacker's Missing Money",
+      "The Only Unsolved Hijacking in American History"
+    ],
+    "description": "On the night before Thanksgiving in nineteen seventy one, a quiet man in a dark suit hijacked a passenger jet, collected two hundred thousand dollars and four parachutes, then jumped into a freezing storm and vanished. Nine years later, an eight year old boy found some of the money buried in the sand.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "db cooper",
+      "d.b. cooper",
+      "dan cooper",
+      "unsolved mysteries",
+      "hijacking",
+      "true crime",
+      "famous crimes",
+      "flight 305",
+      "fbi cold case",
+      "boeing 727",
+      "history explained",
+      "explained like youre five",
+      "animated explainer",
+      "tina mucklow",
+      "tena bar money",
+      "cooper vane",
+      "famous heists",
+      "unsolved cases",
+      "crime story",
+      "pacific northwest history"
+    ],
+    "thumbnail_prompt": "A calm man in a dark suit, sunglasses and black tie standing on the open rear stairway of a jet airliner at night, twenty dollar bills swirling out into a freezing storm above a dark pine forest.",
+    "thumbnail_text": "HE JUMPED",
+    "thumbnail_icon": "question",
+    "characters": [
+      {
+        "name": "Cooper",
+        "look": "The unidentified hijacker known as Dan Cooper, drawn from witness descriptions as a calm man in his mid forties with short dark hair, dark sunglasses, a dark suit, white shirt and black clip on tie",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#263238",
+        "bottom": "#1C1C1C",
+        "hat": "none"
+      },
+      {
+        "name": "Tina",
+        "look": "Real-life flight attendant Tina Mucklow drawn as a composed young woman with long brown hair in a sky blue nineteen seventies airline uniform",
+        "skin": "fair",
+        "hair": "long",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#4FA3D9",
+        "bottom": "#1F3A5F",
+        "hat": "none"
+      },
+      {
+        "name": "Scott",
+        "look": "Real-life captain William Scott drawn as a steady pilot with short grey hair, a navy pilot uniform with gold stripes and a pilot cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#0D2149",
+        "bottom": "#0D2149",
+        "hat": "cap"
+      },
+      {
+        "name": "Himmelsbach",
+        "look": "Real-life FBI agent Ralph Himmelsbach drawn as a determined man with short brown hair, a tan trench style suit and a skinny tie",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#A1887F",
+        "bottom": "#4E342E",
+        "hat": "none"
+      },
+      {
+        "name": "Brian",
+        "look": "Real-life Brian Ingram, who found the money as an eight year old, drawn as a cheerful kid with blonde hair, a red striped shirt and a red cap",
+        "skin": "fair",
+        "hair": "spiky",
+        "hair_color": "blonde",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#E53935",
+        "bottom": "#1565C0",
+        "hat": "cap"
+      },
+      {
+        "name": "Analyst",
+        "look": "Composite forensic scientist with a black ponytail, glasses and a white lab coat over a teal shirt",
+        "skin": "brown",
+        "hair": "ponytail",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "labcoat",
+        "top": "#26A69A",
+        "bottom": "#37474F",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Man in Seat Eighteen C",
+      "A Very Polite Hijacker",
+      "The Exchange in Seattle",
+      "Into the Storm",
+      "The Biggest Manhunt",
+      "The Money in the Sand",
+      "Clues and Suspects",
+      "How Cooper Changed Flying"
+    ],
+    "scenes": [
+      {
+        "narration": "A calm man in a dark suit is sitting near the back of a passenger jet with a briefcase on his lap. Inside that briefcase, he says, is a bomb.",
+        "image_prompt": "Cooper standing with a smug look holding a briefcase in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: A calm man in a dark suit is sitting near the back of a passenger jet with a briefcase on his lap.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "A BOMB ON BOARD",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": "BOMB?!"
+      },
+      {
+        "narration": "Within a few hours he will have two hundred thousand dollars in cash, four parachutes, and a jet flying wherever he tells it to go.",
+        "image_prompt": "Cooper pointing with a talk look and Tina holding up a sheet of paper with a shocked look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Within a few hours he will have two hundred thousand dollars in cash, four parachutes, and a jet flying wherever he tells it to go.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Tina",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "THE DEMANDS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 2,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": "$200,000"
+      },
+      {
+        "narration": "And then, somewhere over the dark forests of Washington state, he will step out of that plane into a freezing storm and disappear forever.",
+        "image_prompt": "Cooper waving with a smug look holding a stack of cash in a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail, illustrating: And then, somewhere over the dark forests of Washington state, he will step out of that plane into a freezing storm and disappear forever.",
+        "setting": "forest",
+        "background": "a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "GONE",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 3,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": ""
+      },
+      {
+        "narration": "The FBI hunted him for forty five years. Agents looked at more than eight hundred suspects. And to this day, nobody can say for sure who he was.",
+        "image_prompt": "Himmelsbach thinking hard with a worried look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: The FBI hunted him for forty five years.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "45 YEAR HUNT",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 4,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": "800+ SUSPECTS"
+      },
+      {
+        "narration": "It is often called the only unsolved hijacking in American commercial aviation history. So how did one quiet man pull it off, and where on Earth did he go?",
+        "image_prompt": "Himmelsbach pointing with a talk look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: It is often called the only unsolved hijacking in American commercial aviation history.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "UNSOLVED",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": ""
+      },
+      {
+        "narration": "Stick around, because years later, an eight year old boy dug up part of the money on a sandy riverbank, and that discovery made the mystery even stranger.",
+        "image_prompt": "Cooper thinking hard with a smug look holding a briefcase in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Stick around, because years later, an eight year old boy dug up part of the money on a sandy riverbank, and that discovery made the mystery even stranger.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "BURIED MONEY",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 6,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": "FOUND?!"
+      },
+      {
+        "narration": "To understand it, we need to go back to the afternoon before Thanksgiving, nineteen seventy one, at the airport in Portland, Oregon.",
+        "image_prompt": "Cooper standing with a neutral look holding a briefcase in a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows, illustrating: To understand it, we need to go back to the afternoon before Thanksgiving, nineteen seventy one, at the airport in Portland, Oregon.",
+        "setting": "store",
+        "background": "a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "PORTLAND, 1971",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 7,
+        "chapter": "The Man in Seat Eighteen C",
+        "popup": "NOV 24, 1971"
+      },
+      {
+        "narration": "A man walks up to the Northwest Orient counter and pays cash for a one way ticket to Seattle. It costs about twenty dollars. The name he gives is Dan Cooper.",
+        "image_prompt": "Cooper holding up a stack of cash with a neutral look in a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows, illustrating: A man walks up to the Northwest Orient counter and pays cash for a one way ticket to Seattle.",
+        "setting": "store",
+        "background": "a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "DAN COOPER",
+        "icon": "person",
+        "sfx": "cash_register",
+        "scene_number": 8,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Remember that name, because it was almost certainly fake. Witnesses later described him as a calm man in his mid forties, in a dark suit, a white shirt and a black clip on tie.",
+        "image_prompt": "Cooper standing with a smug look holding a briefcase in a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows, illustrating: Remember that name, because it was almost certainly fake.",
+        "setting": "store",
+        "background": "a nineteen seventies airport ticket counter with an airline sign, a flip board of departures, luggage scales and big rain streaked windows",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "THE SUSPECT",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 9,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Flight three oh five is a Boeing seven twenty seven. Cooper takes seat eighteen C near the back, lights a cigarette, and orders a bourbon and soda.",
+        "image_prompt": "Cooper standing with a neutral look holding a coffee cup in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Flight three oh five is a Boeing seven twenty seven.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "SEAT 18C",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Shortly after takeoff, he hands a folded note to a flight attendant. She figures it is a lonely businessman passing her his phone number, so she tucks it into her purse.",
+        "image_prompt": "Cooper holding up a sheet of paper with a smug look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Shortly after takeoff, he hands a folded note to a flight attendant.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "A NOTE",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "scene_number": 11,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Then Cooper leans over and quietly tells her something like, miss, you had better look at that note. I have a bomb.",
+        "image_prompt": "Cooper pointing with a talk look holding a sheet of paper in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Then Cooper leans over and quietly tells her something like, miss, you had better look at that note.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "READ THE NOTE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 12,
+        "chapter": "A Very Polite Hijacker",
+        "popup": "I HAVE A BOMB"
+      },
+      {
+        "narration": "He cracks the briefcase open just enough for her to see. Red cylinders, a tangle of wires and a battery. Whether it was a real bomb, nobody would ever find out.",
+        "image_prompt": "Cooper holding up a briefcase with a smug look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: He cracks the briefcase open just enough for her to see.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "WIRES AND BATTERY",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "From then on, another flight attendant, twenty two year old Tina Mucklow, sits right beside him and carries his messages to the cockpit.",
+        "image_prompt": "Cooper standing with a neutral look holding a briefcase and Tina thinking hard with a worried look holding a sheet of paper in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: From then on, another flight attendant, twenty two year old Tina Mucklow, sits right beside him and carries his messages to the cockpit.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "briefcase"
+          },
+          {
+            "name": "Tina",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "TINA MUCKLOW",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 14,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "His demands are precise. Two hundred thousand dollars in twenty dollar bills. Four parachutes, two main chutes and two reserves. And a fuel truck waiting in Seattle.",
+        "image_prompt": "Cooper pointing with a talk look holding a sheet of paper and Tina holding up a sheet of paper with a shocked look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: His demands are precise.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Tina",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "THE LIST",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 15,
+        "chapter": "A Very Polite Hijacker",
+        "popup": "4 PARACHUTES"
+      },
+      {
+        "narration": "Up front, Captain William Scott gets the message and radios the airline. The answer comes back fast. Cooperate, and give him whatever he wants.",
+        "image_prompt": "Scott thinking hard with a worried look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: Up front, Captain William Scott gets the message and radios the airline.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "GIVE HIM IT ALL",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Here is what makes Cooper so strange. He is not wild or angry. Tina later described him as calm, even polite. He gazed out the window and seemed to recognize the land around Seattle.",
+        "image_prompt": "Tina shrugging with a thinking look and Cooper standing with a smug look holding a coffee cup in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Here is what makes Cooper so strange.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "right",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina",
+          "Cooper"
+        ],
+        "card_text": "STRANGELY CALM",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "When she asked whether he had something against the airline, he reportedly said no, he did not have a grudge against the airline. He just had a grudge.",
+        "image_prompt": "Cooper shrugging with a smug look and Tina thinking hard with a worried look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: When she asked whether he had something against the airline, he reportedly said no, he did not have a grudge against the airline.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Tina",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "A GRUDGE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 18,
+        "chapter": "A Very Polite Hijacker",
+        "popup": "JUST A GRUDGE"
+      },
+      {
+        "narration": "The other passengers have no idea. They are told there is a minor mechanical problem, while the jet circles above Puget Sound for about two hours.",
+        "image_prompt": "Tina standing with a neutral look holding a coffee cup in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: The other passengers have no idea.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina"
+        ],
+        "card_text": "CIRCLING",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "Down on the ground, the FBI scrambles to gather ten thousand twenty dollar bills. And before the cash is handed over, agents photograph every single serial number.",
+        "image_prompt": "Cooper thinking hard with a thinking look holding a briefcase in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Down on the ground, the FBI scrambles to gather ten thousand twenty dollar bills.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "SERIALS RECORDED",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 20,
+        "chapter": "A Very Polite Hijacker",
+        "popup": "10,000 BILLS"
+      },
+      {
+        "narration": "Think about the parachutes. By asking for four, Cooper hinted he might force someone to jump with him. Investigators suspected that was so nobody would dare hand him sabotaged gear.",
+        "image_prompt": "Cooper thinking hard with a smug look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Think about the parachutes.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "NO FAKE CHUTES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 21,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "But the money and the parachutes were only the beginning. The real trick in his plan had to do with one unusual door at the back of this particular plane.",
+        "image_prompt": "Cooper pointing with a smug look holding a briefcase in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: But the money and the parachutes were only the beginning.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "THE SECRET DOOR",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 22,
+        "chapter": "A Very Polite Hijacker",
+        "popup": ""
+      },
+      {
+        "narration": "At about twenty to six in the evening, the jet finally lands in Seattle. Cooper has the plane parked in a brightly lit, remote corner of the airport.",
+        "image_prompt": "Scott pointing with a talk look in a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner, illustrating: At about twenty to six in the evening, the jet finally lands in Seattle.",
+        "setting": "night_city",
+        "background": "a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "SEATTLE LANDING",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 23,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Tina walks down the stairs alone and comes back carrying the cash in a bank bag. Ten thousand bills weigh roughly twenty one pounds.",
+        "image_prompt": "Tina holding up a stack of cash with a worried look in a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner, illustrating: Tina walks down the stairs alone and comes back carrying the cash in a bank bag.",
+        "setting": "night_city",
+        "background": "a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina"
+        ],
+        "card_text": "21 POUNDS OF CASH",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 24,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Then come the parachutes. And Cooper keeps his word. He lets all thirty six passengers walk off the plane, along with two of the flight attendants.",
+        "image_prompt": "Cooper cheering with a smug look holding a stack of cash and Tina standing with a shocked look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Then come the parachutes.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "cheer",
+            "expression": "smug",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Tina",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "PASSENGERS FREED",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 25,
+        "chapter": "The Exchange in Seattle",
+        "popup": "36 FREED"
+      },
+      {
+        "narration": "But he keeps Tina, the two pilots and the flight engineer on board. Four crew, alone with a stranger and his briefcase.",
+        "image_prompt": "Cooper pointing with a talk look holding a briefcase and Tina standing with a worried look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: But he keeps Tina, the two pilots and the flight engineer on board.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "briefcase"
+          },
+          {
+            "name": "Tina",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "FOUR CREW LEFT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "While the fuel truck pumps, Cooper lays out his flight plan, and it is incredibly specific. First, he wants to go to Mexico City.",
+        "image_prompt": "Cooper pointing with a talk look holding a sheet of paper in a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner, illustrating: While the fuel truck pumps, Cooper lays out his flight plan, and it is incredibly specific.",
+        "setting": "night_city",
+        "background": "a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "MEXICO CITY",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Fly below ten thousand feet. Keep the landing gear down. Set the wing flaps to fifteen degrees. And leave the cabin unpressurized.",
+        "image_prompt": "Scott shrugging with a shocked look holding a sheet of paper in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: Fly below ten thousand feet.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "LOW AND SLOW",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 28,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Those settings keep the jet low and slow. The crew starts to realize this man knows a lot about how a seven twenty seven flies. Maybe too much.",
+        "image_prompt": "Scott thinking hard with a worried look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: Those settings keep the jet low and slow.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "HE KNOWS PLANES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "And then the strangest demand. He wants to take off with the rear stairway down. The airline says that is unsafe, so Cooper agrees to lower it himself once they are airborne.",
+        "image_prompt": "Cooper hands on hips with a smug look in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: And then the strangest demand.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "THE REAR STAIRS",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 30,
+        "chapter": "The Exchange in Seattle",
+        "popup": "STAIRS DOWN?"
+      },
+      {
+        "narration": "Here is the key. The seven twenty seven has a stairway built into its tail. It folds down from the belly of the plane, just behind and below the engines.",
+        "image_prompt": "Cooper pointing with a talk look in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: Here is the key.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "TAIL STAIRWAY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 31,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Explained like you are five, it is like a slide built into the back of a school bus. And unlike the regular doors, you can open it while the bus is still moving.",
+        "image_prompt": "Cooper cheering with a happy look in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: Explained like you are five, it is like a slide built into the back of a school bus.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "SLIDE ON A BUS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "During the stop, he reportedly tried to hand Tina a bundle of cash as a tip. She politely turned it down.",
+        "image_prompt": "Cooper holding up a stack of cash with a smug look and Tina shrugging with a worried look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: During the stop, he reportedly tried to hand Tina a bundle of cash as a tip.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Tina",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "A TIP?",
+        "icon": "coin",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "The Exchange in Seattle",
+        "popup": "A TIP?!"
+      },
+      {
+        "narration": "At about seven forty, the jet roars back into the sky, heading south into a black, rainy night. And the next half hour is still the biggest puzzle of the case.",
+        "image_prompt": "Scott standing with a worried look in a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner, illustrating: At about seven forty, the jet roars back into the sky, heading south into a black, rainy night.",
+        "setting": "night_city",
+        "background": "a rain soaked airport runway at night lit by orange floodlights, a fuel truck parked beside a three engine jet airliner",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "BACK IN THE AIR",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 34,
+        "chapter": "The Exchange in Seattle",
+        "popup": ""
+      },
+      {
+        "narration": "Soon after takeoff, Cooper tells Tina to go to the cockpit, close the curtain, and stay there. She is the last person known to have seen him.",
+        "image_prompt": "Cooper pointing with a talk look and Tina standing with a worried look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: Soon after takeoff, Cooper tells Tina to go to the cockpit, close the curtain, and stay there.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Tina",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper",
+          "Tina"
+        ],
+        "card_text": "LAST SIGHTING",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 35,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "As she walks away, she sees him tying something around his waist. Many investigators think it was the money bag, strapped tight to his body.",
+        "image_prompt": "Cooper holding up a stack of cash with a neutral look in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: As she walks away, she sees him tying something around his waist.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "STRAPPED ON",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 36,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "Now the crew is shut in up front with no way to see the cabin. All they can do is watch their instruments, and wait.",
+        "image_prompt": "Scott thinking hard with a worried look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: Now the crew is shut in up front with no way to see the cabin.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "BLIND COCKPIT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "At about eight o'clock, a warning light blinks on. The rear stairway has been opened. The crew calls back on the intercom to ask if he needs anything.",
+        "image_prompt": "Scott pointing with a shocked look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: At about eight o'clock, a warning light blinks on.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "WARNING LIGHT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 38,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "Cooper answers with one word. No. And that is the last thing anyone ever hears from him.",
+        "image_prompt": "Scott shrugging with a worried look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: Cooper answers with one word.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "ONE WORD",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 39,
+        "chapter": "Into the Storm",
+        "popup": "LAST WORD"
+      },
+      {
+        "narration": "About thirteen minutes later, the crew feels a sudden bump. The tail jolts upward, as if weight has just come off the end of the stairs.",
+        "image_prompt": "Cooper waving with a smug look holding a stack of cash in a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail, illustrating: About thirteen minutes later, the crew feels a sudden bump.",
+        "setting": "forest",
+        "background": "a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "THE JUMP",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 40,
+        "chapter": "Into the Storm",
+        "popup": "8:13 PM"
+      },
+      {
+        "narration": "Investigators believe that is the moment Cooper stepped off the stairs, into the dark, roughly ten thousand feet above the forests of southwest Washington.",
+        "image_prompt": "Cooper cheering with a happy look holding a stack of cash in a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail, illustrating: Investigators believe that is the moment Cooper stepped off the stairs, into the dark, roughly ten thousand feet above the forests of southwest Washington.",
+        "setting": "forest",
+        "background": "a stormy night sky over a dark evergreen forest, freezing rain slanting down and a jet airliner flying low with a stairway hanging open under its tail",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "INTO THE DARK",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "Now picture what he was jumping into. It is night. It is raining hard. The air is freezing, and he is wearing a business suit and loafers.",
+        "image_prompt": "Cooper standing with a worried look in a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns, illustrating: Now picture what he was jumping into.",
+        "setting": "forest",
+        "background": "a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "SUIT AND LOAFERS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 42,
+        "chapter": "Into the Storm",
+        "popup": "IN LOAFERS?!"
+      },
+      {
+        "narration": "Below him are miles of thick forest, rivers and steep hills. If he landed alive, he was soaked, freezing, and alone in the dark with a bag of cash.",
+        "image_prompt": "Cooper thinking hard with a worried look holding a stack of cash in a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns, illustrating: Below him are miles of thick forest, rivers and steep hills.",
+        "setting": "forest",
+        "background": "a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "DEEP WOODS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 43,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "The crew keeps flying, not sure whether he is still on board. A little after ten that night, the jet lands in Reno, Nevada, and armed officers surround it.",
+        "image_prompt": "Scott standing with a neutral look in a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield, illustrating: The crew keeps flying, not sure whether he is still on board.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies jet cockpit packed with round dials, switches and two control yokes, rain streaking the dark windshield",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "RENO, NEVADA",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 44,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "They creep inside. The cabin is empty. Cooper is gone, and so is the money.",
+        "image_prompt": "Tina standing with a shocked look and Scott hands on hips with a shocked look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: They creep inside.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Scott",
+            "pose": "hips",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina",
+          "Scott"
+        ],
+        "card_text": "EMPTY CABIN",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 45,
+        "chapter": "Into the Storm",
+        "popup": "EMPTY"
+      },
+      {
+        "narration": "He left behind only a few clues. A black clip on tie with a pearl tie clip. Several cigarette butts. And two of the four parachutes.",
+        "image_prompt": "Tina holding up a sheet of paper with a thinking look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: He left behind only a few clues.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina"
+        ],
+        "card_text": "THE CLUES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 46,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "But the parachutes held a detail that changed how many people saw the whole case. Because the man everyone called a mastermind may have made a serious mistake.",
+        "image_prompt": "Tina thinking hard with a thinking look and Scott shrugging with a worried look in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: But the parachutes held a detail that changed how many people saw the whole case.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Tina",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Scott",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tina",
+          "Scott"
+        ],
+        "card_text": "A BIG MISTAKE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 47,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "One of the reserve chutes he was given was a dummy, a training chute sewn shut so it could never open. And Cooper apparently took that one with him.",
+        "image_prompt": "Himmelsbach holding up a sheet of paper with a shocked look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: One of the reserve chutes he was given was a dummy, a training chute sewn shut so it could never open.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "DUMMY CHUTE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 48,
+        "chapter": "Into the Storm",
+        "popup": "DUMMY CHUTE"
+      },
+      {
+        "narration": "Some experts argue a skilled skydiver would have spotted that right away. To them, Cooper looked less like a pro, and more like a desperate gambler.",
+        "image_prompt": "Himmelsbach pointing with a talk look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Some experts argue a skilled skydiver would have spotted that right away.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "NOT AN EXPERT?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "Into the Storm",
+        "popup": ""
+      },
+      {
+        "narration": "In the weeks and months that follow, one of the biggest searches in the history of the Pacific Northwest gets underway. Agents, deputies and hundreds of soldiers march through the woods.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a magnifying glass in a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs, illustrating: In the weeks and months that follow, one of the biggest searches in the history of the Pacific Northwest gets underway.",
+        "setting": "forest",
+        "background": "a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "MANHUNT",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "Aircraft sweep overhead. Searchers comb fields and forests near the Lewis River, the area where investigators believed he most likely jumped.",
+        "image_prompt": "Himmelsbach thinking hard with a worried look holding a magnifying glass in a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs, illustrating: Aircraft sweep overhead.",
+        "setting": "forest",
+        "background": "a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "SEARCH ZONE",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 51,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "They find no parachute. No body. Not a single twenty dollar bill.",
+        "image_prompt": "Himmelsbach shrugging with a sad look in a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs, illustrating: They find no parachute.",
+        "setting": "forest",
+        "background": "a misty evergreen forest on a grey morning, search tape tied to tree trunks and a muddy trail winding between tall firs",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "NOTHING",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 52,
+        "chapter": "The Biggest Manhunt",
+        "popup": "NOTHING"
+      },
+      {
+        "narration": "Leading much of the hunt from Portland is FBI agent Ralph Himmelsbach. He would end up chasing Cooper for years, right up until his retirement.",
+        "image_prompt": "Himmelsbach holding up a sheet of paper with a neutral look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Leading much of the hunt from Portland is FBI agent Ralph Himmelsbach.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "AGENT HIMMELSBACH",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "And almost overnight, the hijacker got a famous new name, thanks to a mix up. Police had questioned a Portland man named D. B. Cooper, who was quickly cleared.",
+        "image_prompt": "Himmelsbach shrugging with a shocked look holding a sheet of paper in a busy nineteen seventies newsroom with typewriters, stacks of newspapers, a teletype machine and a big wall clock, illustrating: And almost overnight, the hijacker got a famous new name, thanks to a mix up.",
+        "setting": "office",
+        "background": "a busy nineteen seventies newsroom with typewriters, stacks of newspapers, a teletype machine and a big wall clock",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "A MIX UP",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "scene_number": 54,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "But that name got into a news report, other outlets repeated it, and it stuck. The hijacker never called himself D. B. Cooper. That was an innocent man in Portland.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a sheet of paper in a busy nineteen seventies newsroom with typewriters, stacks of newspapers, a teletype machine and a big wall clock, illustrating: But that name got into a news report, other outlets repeated it, and it stuck.",
+        "setting": "office",
+        "background": "a busy nineteen seventies newsroom with typewriters, stacks of newspapers, a teletype machine and a big wall clock",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "WRONG NAME",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Biggest Manhunt",
+        "popup": "WRONG NAME"
+      },
+      {
+        "narration": "Meanwhile, lists of the ransom serial numbers went out to banks and businesses. If even one bill showed up, the trail could heat up again.",
+        "image_prompt": "Himmelsbach standing with a neutral look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Meanwhile, lists of the ransom serial numbers went out to banks and businesses.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "WATCH THE BILLS",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 56,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "Months go by. Then years. Not one bill turns up anywhere, which is very odd for a man who supposedly got away rich.",
+        "image_prompt": "Himmelsbach thinking hard with a worried look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Months go by.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "NO BILLS",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "Himmelsbach had little patience for people who treated Cooper like a folk hero. To him, Cooper was a crook who most likely died the night he jumped.",
+        "image_prompt": "Himmelsbach hands on hips with a angry look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Himmelsbach had little patience for people who treated Cooper like a folk hero.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "A CROOK, NOT A HERO",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 58,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "For more than eight years, the case stayed frozen. Then a family outing on a riverbank cracked it wide open again.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a coffee cup in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: For more than eight years, the case stayed frozen.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "THEN, 1980",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 59,
+        "chapter": "The Biggest Manhunt",
+        "popup": ""
+      },
+      {
+        "narration": "February nineteen eighty. Eight year old Brian Ingram is on a family trip along the Columbia River, at a sandy spot called Tena Bar, downstream from Vancouver, Washington.",
+        "image_prompt": "Brian waving with a happy look in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: February nineteen eighty.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Brian",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Brian"
+        ],
+        "card_text": "TENA BAR",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "scene_number": 60,
+        "chapter": "The Money in the Sand",
+        "popup": "FEB 1980"
+      },
+      {
+        "narration": "He is smoothing out the sand to make a spot for a campfire, when his hands hit something buried just below the surface.",
+        "image_prompt": "Brian thinking hard with a thinking look in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: He is smoothing out the sand to make a spot for a campfire, when his hands hit something buried just below the surface.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Brian",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Brian"
+        ],
+        "card_text": "SOMETHING BURIED",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "Bundles of old, rotting twenty dollar bills, still held together by rubber bands.",
+        "image_prompt": "Brian cheering with a shocked look holding a stack of cash in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: Bundles of old, rotting twenty dollar bills, still held together by rubber bands.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Brian",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Brian"
+        ],
+        "card_text": "BURIED CASH",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 62,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "The FBI checks the serial numbers. They match. About fifty eight hundred dollars of Cooper's ransom, sitting in the sand for years.",
+        "image_prompt": "Himmelsbach holding up a stack of cash with a shocked look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: The FBI checks the serial numbers.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "IT MATCHES",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "scene_number": 63,
+        "chapter": "The Money in the Sand",
+        "popup": "$5,800"
+      },
+      {
+        "narration": "It was the first confirmed trace of Cooper's loot since the night he vanished. And it raised far more questions than it answered.",
+        "image_prompt": "Himmelsbach thinking hard with a thinking look holding a stack of cash and Brian standing with a happy look in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: It was the first confirmed trace of Cooper's loot since the night he vanished.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Brian",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach",
+          "Brian"
+        ],
+        "card_text": "MORE QUESTIONS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 64,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "Because Tena Bar is a long way from where investigators thought he landed. So how did the money get there? Did it wash downriver? Did someone bury it?",
+        "image_prompt": "Himmelsbach pointing with a talk look and Brian shrugging with a thinking look in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: Because Tena Bar is a long way from where investigators thought he landed.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Brian",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach",
+          "Brian"
+        ],
+        "card_text": "HOW DID IT GET HERE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "And why only part of it? Nearly all of the two hundred thousand dollars is still missing, and no other ransom money has ever been confirmed found.",
+        "image_prompt": "Brian shrugging with a thinking look holding a stack of cash in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: And why only part of it? Nearly all of the two hundred thousand dollars is still missing, and no other ransom money has ever been confirmed found.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Brian",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Brian"
+        ],
+        "card_text": "STILL MISSING",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 66,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "One theory says the bundles washed in from a smaller river. Another points to dredging in the nineteen seventies that dumped sand on that shore. None explains everything.",
+        "image_prompt": "Himmelsbach shrugging with a worried look holding a sheet of paper in a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water, illustrating: One theory says the bundles washed in from a smaller river.",
+        "setting": "beach",
+        "background": "a wide sandy riverbank on the Columbia River on a cloudy day, driftwood logs, wet sand and green hills across the water",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "THEORIES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "Brian was allowed to keep some of the bills. Years later, in two thousand eight, he sold some of them at auction for thousands of dollars.",
+        "image_prompt": "Brian waving with a happy look holding a trophy in a cozy nineteen eighties living room with wood paneling, a boxy television, a plaid couch and framed family photos, illustrating: Brian was allowed to keep some of the bills.",
+        "setting": "home",
+        "background": "a cozy nineteen eighties living room with wood paneling, a boxy television, a plaid couch and framed family photos",
+        "actors": [
+          {
+            "name": "Brian",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Brian"
+        ],
+        "card_text": "SOLD AT AUCTION",
+        "icon": "coin",
+        "sfx": "cash_register",
+        "scene_number": 68,
+        "chapter": "The Money in the Sand",
+        "popup": "SOLD!"
+      },
+      {
+        "narration": "But that was not the only clue to come back from the past. Decades later, scientists took a much closer look at something Cooper left on the plane.",
+        "image_prompt": "Himmelsbach pointing with a smug look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: But that was not the only clue to come back from the past.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "A CLOSER LOOK",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 69,
+        "chapter": "The Money in the Sand",
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand seven, the FBI announced it had pulled a partial DNA profile from the clip on tie. But there was no match, and the tie could have been touched by others.",
+        "image_prompt": "Analyst thinking hard with a thinking look holding a magnifying glass in a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table, illustrating: In two thousand seven, the FBI announced it had pulled a partial DNA profile from the clip on tie.",
+        "setting": "lab",
+        "background": "a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table",
+        "actors": [
+          {
+            "name": "Analyst",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Analyst"
+        ],
+        "card_text": "PARTIAL DNA",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 70,
+        "chapter": "Clues and Suspects",
+        "popup": "PARTIAL DNA"
+      },
+      {
+        "narration": "Then, in the twenty tens, a team of independent researchers studied that tie with an electron microscope, and reported more than one hundred thousand tiny particles on it.",
+        "image_prompt": "Analyst pointing with a talk look holding a magnifying glass in a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table, illustrating: Then, in the twenty tens, a team of independent researchers studied that tie with an electron microscope, and reported more than one hundred thousand tiny particles on it.",
+        "setting": "lab",
+        "background": "a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table",
+        "actors": [
+          {
+            "name": "Analyst",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Analyst"
+        ],
+        "card_text": "100,000 PARTICLES",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "Among them were specks of pure titanium, a metal that was rarely used back then outside specialized industries like aerospace.",
+        "image_prompt": "Analyst cheering with a shocked look holding a laptop in a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table, illustrating: Among them were specks of pure titanium, a metal that was rarely used back then outside specialized industries like aerospace.",
+        "setting": "lab",
+        "background": "a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table",
+        "actors": [
+          {
+            "name": "Analyst",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Analyst"
+        ],
+        "card_text": "PURE TITANIUM",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 72,
+        "chapter": "Clues and Suspects",
+        "popup": "TITANIUM!"
+      },
+      {
+        "narration": "That sparked a new idea. Maybe Cooper was not a soldier or a skydiver. Maybe he worked in the aircraft industry, which could explain why he knew the seven twenty seven so well.",
+        "image_prompt": "Analyst thinking hard with a thinking look holding a laptop in a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table, illustrating: That sparked a new idea.",
+        "setting": "lab",
+        "background": "a modern forensics lab with microscopes, glowing computer screens and a black clip on tie sealed in a clear evidence bag on a white table",
+        "actors": [
+          {
+            "name": "Analyst",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Analyst"
+        ],
+        "card_text": "AN AIRCRAFT WORKER?",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "Over the decades, the FBI looked at hundreds and hundreds of suspects. But a few names keep coming back.",
+        "image_prompt": "Himmelsbach holding up a sheet of paper with a thinking look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Over the decades, the FBI looked at hundreds and hundreds of suspects.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "THE SUSPECTS",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "scene_number": 74,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "First, Richard McCoy. Less than five months after Cooper, he hijacked a United Airlines jet, demanded five hundred thousand dollars, and parachuted out of the rear stairs.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: First, Richard McCoy.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "RICHARD McCOY",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "Clues and Suspects",
+        "popup": "COPYCAT?"
+      },
+      {
+        "narration": "McCoy was caught within days. But he did not match the descriptions from the crew who saw Cooper, and investigators largely ruled him out.",
+        "image_prompt": "Himmelsbach shrugging with a thinking look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: McCoy was caught within days.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "RULED OUT",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 76,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "Then there is Kenneth Christiansen, a former army paratrooper who had worked for Northwest Orient. Years after he died, his own brother came to suspect he was Cooper.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: Then there is Kenneth Christiansen, a former army paratrooper who had worked for Northwest Orient.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "KENNETH CHRISTIANSEN",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 77,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "He reportedly bought a house with cash not long after the hijacking. But no witness ever positively identified him, and the FBI never named him.",
+        "image_prompt": "Himmelsbach shrugging with a thinking look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: He reportedly bought a house with cash not long after the hijacking.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "CASH FOR A HOUSE",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "And there is Robert Rackstraw, a Vietnam veteran with parachute training, pushed hard by amateur investigators. The FBI had looked at him and moved on, and he denied it.",
+        "image_prompt": "Himmelsbach thinking hard with a worried look holding a sheet of paper in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: And there is Robert Rackstraw, a Vietnam veteran with parachute training, pushed hard by amateur investigators.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "ROBERT RACKSTRAW",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 79,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "In twenty sixteen, after forty five years, the FBI stopped actively investigating. It said it would still look at real physical evidence, like a parachute or the money.",
+        "image_prompt": "Himmelsbach hands on hips with a sad look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: In twenty sixteen, after forty five years, the FBI stopped actively investigating.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "hips",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "CASE SHELVED",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 80,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "But even though Cooper was never caught, he still changed something you deal with every single time you fly.",
+        "image_prompt": "Himmelsbach pointing with a talk look in a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files, illustrating: But even though Cooper was never caught, he still changed something you deal with every single time you fly.",
+        "setting": "office",
+        "background": "a nineteen seventies FBI field office with metal desks, rotary phones, a wall map of Washington state covered in pins and stacks of files",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "HE CHANGED FLYING",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 81,
+        "chapter": "Clues and Suspects",
+        "popup": ""
+      },
+      {
+        "narration": "Cooper inspired copycats. In nineteen seventy two alone, several hijackers demanded cash and parachutes. Most were caught quickly.",
+        "image_prompt": "Scott hands on hips with a angry look in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: Cooper inspired copycats.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "COPYCATS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "How Cooper Changed Flying",
+        "popup": ""
+      },
+      {
+        "narration": "So the seven twenty seven got a simple fix, later nicknamed the Cooper vane. It is a small flap that keeps the rear stairs from being lowered in flight.",
+        "image_prompt": "Scott pointing with a talk look holding a wrench in the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail, illustrating: So the seven twenty seven got a simple fix, later nicknamed the Cooper vane.",
+        "setting": "office",
+        "background": "the back of a nineteen seventies jet cabin beside a closed rear door, a fold down jump seat and a hatch to a stairway built into the tail",
+        "actors": [
+          {
+            "name": "Scott",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Scott"
+        ],
+        "card_text": "THE COOPER VANE",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 83,
+        "chapter": "How Cooper Changed Flying",
+        "popup": "COOPER VANE"
+      },
+      {
+        "narration": "Hijackings of all kinds were surging in those years. And by early nineteen seventy three, American airports began screening every passenger and every carry on bag.",
+        "image_prompt": "Himmelsbach pointing with a talk look holding a briefcase in a nineteen seventies airport security checkpoint with a walk through metal detector, a conveyor belt x ray machine and a queue rope, illustrating: Hijackings of all kinds were surging in those years.",
+        "setting": "store",
+        "background": "a nineteen seventies airport security checkpoint with a walk through metal detector, a conveyor belt x ray machine and a queue rope",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "SCREENING BEGINS",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 84,
+        "chapter": "How Cooper Changed Flying",
+        "popup": "1973"
+      },
+      {
+        "narration": "So the next time you put your bag through an airport x ray machine, remember that hijackers like Cooper are part of the reason that line exists.",
+        "image_prompt": "Himmelsbach shrugging with a smug look holding a briefcase in a nineteen seventies airport security checkpoint with a walk through metal detector, a conveyor belt x ray machine and a queue rope, illustrating: So the next time you put your bag through an airport x ray machine, remember that hijackers like Cooper are part of the reason that line exists.",
+        "setting": "store",
+        "background": "a nineteen seventies airport security checkpoint with a walk through metal detector, a conveyor belt x ray machine and a queue rope",
+        "actors": [
+          {
+            "name": "Himmelsbach",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Himmelsbach"
+        ],
+        "card_text": "THANKS, COOPER",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 85,
+        "chapter": "How Cooper Changed Flying",
+        "popup": ""
+      },
+      {
+        "narration": "So what really happened to the man in seat eighteen C? Many investigators believe he died that night, lost in the storm, somewhere in that rugged forest.",
+        "image_prompt": "Cooper standing with a sad look in a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns, illustrating: So what really happened to the man in seat eighteen C? Many investigators believe he died that night, lost in the storm, somewhere in that rugged forest.",
+        "setting": "forest",
+        "background": "a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "DID HE DIE?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 86,
+        "chapter": "How Cooper Changed Flying",
+        "popup": ""
+      },
+      {
+        "narration": "But no body and no parachute have ever been confirmed found. And if he did survive, he pulled off the perfect crime, and then apparently never spent the money.",
+        "image_prompt": "Cooper waving with a smug look holding a stack of cash in a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns, illustrating: But no body and no parachute have ever been confirmed found.",
+        "setting": "forest",
+        "background": "a dark dense evergreen forest in southwest Washington under freezing rain, tall fir trees, mud and tangled ferns",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "OR DID HE?",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "How Cooper Changed Flying",
+        "popup": "OR DID HE?"
+      },
+      {
+        "narration": "More than fifty years later, he is still just a name on a plane ticket, and that name was probably fake. So what do you think? Did Dan Cooper die in the woods, or walk away rich? Tell us in the comments.",
+        "image_prompt": "Cooper standing with a smug look holding a briefcase in the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights, illustrating: More than fifty years later, he is still just a name on a plane ticket, and that name was probably fake.",
+        "setting": "office",
+        "background": "the narrow cabin of a nineteen seventies passenger jet, rows of orange and brown seats, small oval windows and dim overhead lights",
+        "actors": [
+          {
+            "name": "Cooper",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Cooper"
+        ],
+        "card_text": "YOU DECIDE",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 88,
+        "chapter": "How Cooper Changed Flying",
+        "popup": "YOU DECIDE"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The Con Man Who Sold the Eiffel Tower",
+      "description": "In nineteen twenty five, a con man posing as a government official convinced a scrap dealer to buy the Eiffel Tower. Then he tried it again.",
+      "tags": [
+        "eiffel tower",
+        "victor lustig",
+        "con man",
+        "famous scams",
+        "paris history",
+        "weird history",
+        "history explained",
+        "famous crimes"
+      ],
+      "characters": [
+        {
+          "name": "Lustig",
+          "look": "Real-life con man Victor Lustig drawn as a slim, smooth talking man with slicked black hair and a sharp grey suit",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#546E7A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Poisson",
+          "look": "Real-life Paris scrap metal dealer Andre Poisson drawn as a stocky balding man with a brown vest and eager eyes",
+          "skin": "light",
+          "hair": "bald",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#8D6E63",
+          "bottom": "#4E342E",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A con man once sold the Eiffel Tower.",
+          "image_prompt": "Lustig waving with a smug look holding a stack of cash in a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance, illustrating: A con man once sold the Eiffel Tower.",
+          "setting": "city_street",
+          "background": "a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig"
+          ],
+          "card_text": "TOWER FOR SALE",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "SOLD!"
+        },
+        {
+          "narration": "Paris, nineteen twenty five. The tower was rusting, and it had originally been meant to stand only twenty years.",
+          "image_prompt": "Lustig thinking hard with a thinking look holding a sheet of paper in a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance, illustrating: Paris, nineteen twenty five.",
+          "setting": "city_street",
+          "background": "a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig"
+          ],
+          "card_text": "RUSTY TOWER",
+          "icon": "chart_down",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Victor Lustig read a newspaper story about those repair costs, and spotted an opportunity.",
+          "image_prompt": "Lustig holding up a sheet of paper with a smug look in a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance, illustrating: Victor Lustig read a newspaper story about those repair costs, and spotted an opportunity.",
+          "setting": "city_street",
+          "background": "a sunny nineteen twenties Paris boulevard with cafe awnings, iron street lamps and the rusty brown Eiffel Tower rising in the distance",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig"
+          ],
+          "card_text": "AN IDEA",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Posing as a government official, he gathered scrap dealers in a fancy hotel and said the tower would be torn down.",
+          "image_prompt": "Lustig pointing with a talk look holding a briefcase and Poisson standing with a shocked look in an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower, illustrating: Posing as a government official, he gathered scrap dealers in a fancy hotel and said the tower would be torn down.",
+          "setting": "office",
+          "background": "an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "briefcase"
+            },
+            {
+              "name": "Poisson",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig",
+            "Poisson"
+          ],
+          "card_text": "SCRAP DEALERS",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Keep it quiet, he warned, or the public would be outraged.",
+          "image_prompt": "Lustig hands on hips with a smug look and Poisson thinking hard with a worried look in an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower, illustrating: Keep it quiet, he warned, or the public would be outraged.",
+          "setting": "office",
+          "background": "an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Poisson",
+              "pose": "think",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig",
+            "Poisson"
+          ],
+          "card_text": "KEEP IT QUIET",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Dealer Andre Poisson wanted the deal so badly, he even slipped Lustig a bribe.",
+          "image_prompt": "Poisson holding up a stack of cash with a happy look and Lustig shrugging with a smug look in an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower, illustrating: Dealer Andre Poisson wanted the deal so badly, he even slipped Lustig a bribe.",
+          "setting": "office",
+          "background": "an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower",
+          "actors": [
+            {
+              "name": "Poisson",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Lustig",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Poisson",
+            "Lustig"
+          ],
+          "card_text": "A BRIBE TOO",
+          "icon": "coin",
+          "sfx": "cash_register",
+          "popup": "PLUS A BRIBE"
+        },
+        {
+          "narration": "Lustig fled to Vienna with the money, and by most accounts, the humiliated Poisson never went to the police.",
+          "image_prompt": "Lustig waving with a happy look holding a briefcase in a smoky nineteen twenties railway platform with a steam train, wooden luggage carts and a big station clock, illustrating: Lustig fled to Vienna with the money, and by most accounts, the humiliated Poisson never went to the police.",
+          "setting": "city_street",
+          "background": "a smoky nineteen twenties railway platform with a steam train, wooden luggage carts and a big station clock",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig"
+          ],
+          "card_text": "OFF TO VIENNA",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "About a month later, Lustig returned to try the same trick. This time, the dealer called the police.",
+          "image_prompt": "Lustig pointing with a talk look holding a sheet of paper and Poisson hands on hips with a angry look holding a phone in an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower, illustrating: About a month later, Lustig returned to try the same trick.",
+          "setting": "office",
+          "background": "an elegant nineteen twenties hotel suite with gold mirrors, velvet chairs, a marble fireplace and tall windows facing the Eiffel Tower",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Poisson",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "right",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig",
+            "Poisson"
+          ],
+          "card_text": "ROUND TWO",
+          "icon": "phone",
+          "sfx": "bass_thud",
+          "popup": "ROUND TWO"
+        },
+        {
+          "narration": "Lustig escaped again, later ending up in Alcatraz for counterfeiting, but he is still remembered because",
+          "image_prompt": "Lustig shrugging with a smug look holding a stack of cash in a smoky nineteen twenties railway platform with a steam train, wooden luggage carts and a big station clock, illustrating: Lustig escaped again, later ending up in Alcatraz for counterfeiting, but he is still remembered because.",
+          "setting": "city_street",
+          "background": "a smoky nineteen twenties railway platform with a steam train, wooden luggage carts and a big station clock",
+          "actors": [
+            {
+              "name": "Lustig",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lustig"
+          ],
+          "card_text": "THE GREAT CON",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Vikings Never Wore Horned Helmets",
+      "description": "The horned Viking helmet is one of history's most famous looks, and it was mostly invented for an opera in the eighteen seventies.",
+      "tags": [
+        "vikings",
+        "viking helmets",
+        "horned helmets",
+        "history myths",
+        "norse history",
+        "wagner",
+        "history explained",
+        "ancient mysteries"
+      ],
+      "characters": [
+        {
+          "name": "Bjorn",
+          "look": "Composite Viking warrior with long red hair, a big beard, a brown tunic and a plain round iron helmet",
+          "skin": "light",
+          "hair": "long",
+          "hair_color": "red",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#795548",
+          "bottom": "#5D4037",
+          "hat": "helmet"
+        },
+        {
+          "name": "Ingrid",
+          "look": "Composite museum archaeologist with a blonde bun, glasses and a green cardigan",
+          "skin": "fair",
+          "hair": "bun",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#43A047",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Doepler",
+          "look": "Real-life costume designer Carl Emil Doepler drawn as a dapper older man with grey hair, a grey beard and a black suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#212121",
+          "bottom": "#424242",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Vikings almost certainly never wore horns on their helmets.",
+          "image_prompt": "Bjorn hands on hips with a smug look in a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs, illustrating: Vikings almost certainly never wore horns on their helmets.",
+          "setting": "beach",
+          "background": "a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs",
+          "actors": [
+            {
+              "name": "Bjorn",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Bjorn"
+          ],
+          "card_text": "NO HORNS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "NO HORNS"
+        },
+        {
+          "narration": "Picture a Viking and you probably see two horns on his helmet.",
+          "image_prompt": "Bjorn cheering with a happy look in a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs, illustrating: Picture a Viking and you probably see two horns on his helmet.",
+          "setting": "beach",
+          "background": "a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs",
+          "actors": [
+            {
+              "name": "Bjorn",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Bjorn"
+          ],
+          "card_text": "THE CLASSIC LOOK",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But only one nearly complete Viking Age helmet has ever been found, in Norway in nineteen forty three.",
+          "image_prompt": "Ingrid holding up a magnifying glass with a shocked look in a grassy Scandinavian hillside archaeological dig with string grid lines, small shovels and brushes in the soil, illustrating: But only one nearly complete Viking Age helmet has ever been found, in Norway in nineteen forty three.",
+          "setting": "outdoors_grass",
+          "background": "a grassy Scandinavian hillside archaeological dig with string grid lines, small shovels and brushes in the soil",
+          "actors": [
+            {
+              "name": "Ingrid",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ingrid"
+          ],
+          "card_text": "JUST ONE HELMET",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": "JUST ONE"
+        },
+        {
+          "narration": "It is called the Gjermundbu helmet. A rounded iron cap with an eye guard, and not a single horn.",
+          "image_prompt": "Ingrid pointing with a talk look holding a sheet of paper and Bjorn standing with a neutral look in a quiet museum gallery with glass display cases holding an old rounded iron helmet, swords and shields under soft spotlights, illustrating: It is called the Gjermundbu helmet.",
+          "setting": "office",
+          "background": "a quiet museum gallery with glass display cases holding an old rounded iron helmet, swords and shields under soft spotlights",
+          "actors": [
+            {
+              "name": "Ingrid",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Bjorn",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ingrid",
+            "Bjorn"
+          ],
+          "card_text": "PLAIN IRON CAP",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In a crowded fight, many historians note, horns would just give enemies something to grab.",
+          "image_prompt": "Bjorn shrugging with a worried look in a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs, illustrating: In a crowded fight, many historians note, horns would just give enemies something to grab.",
+          "setting": "beach",
+          "background": "a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs",
+          "actors": [
+            {
+              "name": "Bjorn",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Bjorn"
+          ],
+          "card_text": "EASY TO GRAB",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Horned helmets did exist in Scandinavia, but in the Bronze Age, roughly seventeen hundred years before the Vikings.",
+          "image_prompt": "Ingrid thinking hard with a thinking look holding a box in a quiet museum gallery with glass display cases holding an old rounded iron helmet, swords and shields under soft spotlights, illustrating: Horned helmets did exist in Scandinavia, but in the Bronze Age, roughly seventeen hundred years before the Vikings.",
+          "setting": "office",
+          "background": "a quiet museum gallery with glass display cases holding an old rounded iron helmet, swords and shields under soft spotlights",
+          "actors": [
+            {
+              "name": "Ingrid",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ingrid"
+          ],
+          "card_text": "WRONG ERA",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "WRONG ERA"
+        },
+        {
+          "narration": "So where did the horns come from? Romantic painters, and in eighteen seventy six, Carl Emil Doepler's costumes for Wagner's opera cycle, The Ring.",
+          "image_prompt": "Doepler pointing with a talk look holding a sheet of paper in a grand nineteenth century opera stage with red velvet curtains, painted castle scenery and bright footlights, illustrating: So where did the horns come from? Romantic painters, and in eighteen seventy six, Carl Emil Doepler's costumes for Wagner's opera cycle, The Ring.",
+          "setting": "castle",
+          "background": "a grand nineteenth century opera stage with red velvet curtains, painted castle scenery and bright footlights",
+          "actors": [
+            {
+              "name": "Doepler",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doepler"
+          ],
+          "card_text": "OPERA COSTUMES",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "His horned helmets were a hit, and the look spread into paintings, cartoons and sports logos.",
+          "image_prompt": "Doepler cheering with a smug look holding a trophy and Bjorn shrugging with a shocked look in a grand nineteenth century opera stage with red velvet curtains, painted castle scenery and bright footlights, illustrating: His horned helmets were a hit, and the look spread into paintings, cartoons and sports logos.",
+          "setting": "castle",
+          "background": "a grand nineteenth century opera stage with red velvet curtains, painted castle scenery and bright footlights",
+          "actors": [
+            {
+              "name": "Doepler",
+              "pose": "cheer",
+              "expression": "smug",
+              "position": "left",
+              "prop": "trophy"
+            },
+            {
+              "name": "Bjorn",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doepler",
+            "Bjorn"
+          ],
+          "card_text": "IT WENT VIRAL",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Real Viking helmets were plain and practical, and the truth is that",
+          "image_prompt": "Bjorn waving with a happy look and Ingrid hands on hips with a smug look holding a magnifying glass in a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs, illustrating: Real Viking helmets were plain and practical, and the truth is that.",
+          "setting": "beach",
+          "background": "a rocky Norwegian fjord shore at dawn with a wooden longship pulled onto the pebbles and steep green cliffs",
+          "actors": [
+            {
+              "name": "Bjorn",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ingrid",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Bjorn",
+            "Ingrid"
+          ],
+          "card_text": "PLAIN AND PRACTICAL",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The Dancing Plague of 1518",
+      "description": "In fifteen eighteen, a woman in Strasbourg started dancing in the street and could not stop, and soon dozens, maybe hundreds, joined her.",
+      "tags": [
+        "dancing plague",
+        "dancing plague of 1518",
+        "strasbourg",
+        "weird history",
+        "medieval history",
+        "mass hysteria",
+        "history explained",
+        "unsolved mysteries"
+      ],
+      "characters": [
+        {
+          "name": "Troffea",
+          "look": "Real-life Strasbourg woman Frau Troffea drawn as a tired looking woman with a brown bun, a plain blue dress and an apron",
+          "skin": "fair",
+          "hair": "bun",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "apron",
+          "top": "#3949AB",
+          "bottom": "#5D4037",
+          "hat": "none"
+        },
+        {
+          "name": "Doctor",
+          "look": "Composite sixteenth century town physician with grey hair, a long dark red robe and a stern face",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "labcoat",
+          "top": "#8E2430",
+          "bottom": "#3E2723",
+          "hat": "flatcap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In fifteen eighteen, crowds of people started dancing and could not stop.",
+          "image_prompt": "Troffea cheering with a worried look in a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance, illustrating: In fifteen eighteen, crowds of people started dancing and could not stop.",
+          "setting": "city_street",
+          "background": "a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance",
+          "actors": [
+            {
+              "name": "Troffea",
+              "pose": "cheer",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Troffea"
+          ],
+          "card_text": "DANCING PLAGUE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "CAN'T STOP"
+        },
+        {
+          "narration": "It began in July in Strasbourg, now in France, when Frau Troffea stepped into the street and started to dance.",
+          "image_prompt": "Troffea waving with a sad look in a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance, illustrating: It began in July in Strasbourg, now in France, when Frau Troffea stepped into the street and started to dance.",
+          "setting": "city_street",
+          "background": "a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance",
+          "actors": [
+            {
+              "name": "Troffea",
+              "pose": "wave",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Troffea"
+          ],
+          "card_text": "STRASBOURG, 1518",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "No music. No celebration. By most accounts, she kept going for days.",
+          "image_prompt": "Troffea cheering with a sad look and Doctor thinking hard with a thinking look holding a sheet of paper in a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance, illustrating: No music.",
+          "setting": "city_street",
+          "background": "a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance",
+          "actors": [
+            {
+              "name": "Troffea",
+              "pose": "cheer",
+              "expression": "sad",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Doctor",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Troffea",
+            "Doctor"
+          ],
+          "card_text": "NO MUSIC",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Within a week, dozens had joined her. By August, some accounts claim four hundred.",
+          "image_prompt": "Troffea waving with a worried look and Doctor standing with a shocked look holding a sheet of paper in a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance, illustrating: Within a week, dozens had joined her.",
+          "setting": "city_street",
+          "background": "a narrow medieval street in Strasbourg with crooked timber framed houses, cobblestones and a tall cathedral spire in the distance",
+          "actors": [
+            {
+              "name": "Troffea",
+              "pose": "wave",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Doctor",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Troffea",
+            "Doctor"
+          ],
+          "card_text": "IT SPREADS",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "400 DANCERS?"
+        },
+        {
+          "narration": "Local doctors blamed overheated blood, and the cure they prescribed was more dancing.",
+          "image_prompt": "Doctor pointing with a talk look holding a sheet of paper in a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls, illustrating: Local doctors blamed overheated blood, and the cure they prescribed was more dancing.",
+          "setting": "castle",
+          "background": "a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls",
+          "actors": [
+            {
+              "name": "Doctor",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doctor"
+          ],
+          "card_text": "MORE DANCING",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "MORE DANCING?!"
+        },
+        {
+          "narration": "So the city opened halls, built a stage and even hired musicians to keep everyone dancing.",
+          "image_prompt": "Doctor hands on hips with a smug look and Troffea cheering with a worried look in a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls, illustrating: So the city opened halls, built a stage and even hired musicians to keep everyone dancing.",
+          "setting": "castle",
+          "background": "a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls",
+          "actors": [
+            {
+              "name": "Doctor",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Troffea",
+              "pose": "cheer",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doctor",
+            "Troffea"
+          ],
+          "card_text": "HIRE A BAND",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It only made things worse. Some dancers collapsed, and some may have died, though the numbers are disputed.",
+          "image_prompt": "Troffea standing with a sad look and Doctor shrugging with a worried look holding a sheet of paper in a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls, illustrating: It only made things worse.",
+          "setting": "castle",
+          "background": "a crowded medieval guild hall with a wooden stage, long tables pushed aside and torches on stone walls",
+          "actors": [
+            {
+              "name": "Troffea",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Doctor",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Troffea",
+            "Doctor"
+          ],
+          "card_text": "IT GOT WORSE",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Finally, the dancers were taken to a shrine of Saint Vitus, and the outbreak faded.",
+          "image_prompt": "Doctor pointing with a neutral look holding a sheet of paper and Troffea standing with a sad look in a small stone shrine tucked into a wooded hillside, with candles at the entrance and a winding forest path, illustrating: Finally, the dancers were taken to a shrine of Saint Vitus, and the outbreak faded.",
+          "setting": "forest",
+          "background": "a small stone shrine tucked into a wooded hillside, with candles at the entrance and a winding forest path",
+          "actors": [
+            {
+              "name": "Doctor",
+              "pose": "point",
+              "expression": "neutral",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Troffea",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doctor",
+            "Troffea"
+          ],
+          "card_text": "SAINT VITUS",
+          "icon": "house",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Historians suspect mass panic in a city worn down by famine and disease, but it is still strange that",
+          "image_prompt": "Doctor thinking hard with a thinking look holding a magnifying glass in a small stone shrine tucked into a wooded hillside, with candles at the entrance and a winding forest path, illustrating: Historians suspect mass panic in a city worn down by famine and disease, but it is still strange that.",
+          "setting": "forest",
+          "background": "a small stone shrine tucked into a wooded hillside, with candles at the entrance and a winding forest path",
+          "actors": [
+            {
+              "name": "Doctor",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Doctor"
+          ],
+          "card_text": "MASS PANIC?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Napoleon Wasn't Actually Short",
+      "description": "Napoleon was about average height for his time. His tiny reputation came from a unit mix up, a nickname and British cartoons.",
+      "tags": [
+        "napoleon",
+        "napoleon bonaparte",
+        "napoleon height",
+        "history myths",
+        "french history",
+        "james gillray",
+        "history explained",
+        "propaganda"
+      ],
+      "characters": [
+        {
+          "name": "Napoleon",
+          "look": "Real-life French emperor Napoleon Bonaparte drawn as a confident man with short brown hair, a dark blue military coat and white trousers",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#ECEFF1",
+          "hat": "none"
+        },
+        {
+          "name": "Gillray",
+          "look": "Real-life British cartoonist James Gillray drawn as a wiry man with messy grey hair, round glasses and an ink stained vest",
+          "skin": "light",
+          "hair": "spiky",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#6D4C41",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Grenadier",
+          "look": "Composite very tall Imperial Guard soldier with black hair, a blue uniform with red trim and a tall helmet",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#283593",
+          "bottom": "#ECEFF1",
+          "hat": "helmet"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Napoleon was not actually short.",
+          "image_prompt": "Napoleon hands on hips with a smug look in a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers, illustrating: Napoleon was not actually short.",
+          "setting": "castle",
+          "background": "a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers",
+          "actors": [
+            {
+              "name": "Napoleon",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Napoleon"
+          ],
+          "card_text": "NOT SHORT",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "MYTH!"
+        },
+        {
+          "narration": "After he died in eighteen twenty one, he was measured at five feet two. Sounds tiny, right?",
+          "image_prompt": "Napoleon shrugging with a worried look holding a sheet of paper in a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers, illustrating: After he died in eighteen twenty one, he was measured at five feet two.",
+          "setting": "castle",
+          "background": "a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers",
+          "actors": [
+            {
+              "name": "Napoleon",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Napoleon"
+          ],
+          "card_text": "FIVE FOOT TWO?",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "But those were French inches, which were longer. Converted, he was about five foot six or seven.",
+          "image_prompt": "Napoleon pointing with a talk look holding a sheet of paper in a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers, illustrating: But those were French inches, which were longer.",
+          "setting": "castle",
+          "background": "a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers",
+          "actors": [
+            {
+              "name": "Napoleon",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Napoleon"
+          ],
+          "card_text": "FRENCH INCHES",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "ABOUT 5 FT 7"
+        },
+        {
+          "narration": "The average Frenchman then was about five foot five, so Napoleon was average or a bit taller.",
+          "image_prompt": "Napoleon cheering with a happy look in a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind, illustrating: The average Frenchman then was about five foot five, so Napoleon was average or a bit taller.",
+          "setting": "outdoors_grass",
+          "background": "a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind",
+          "actors": [
+            {
+              "name": "Napoleon",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Napoleon"
+          ],
+          "card_text": "TOTALLY AVERAGE",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So why the tiny reputation? Blame British cartoonists like James Gillray, who drew him as a tantrum throwing little man.",
+          "image_prompt": "Gillray holding up a sheet of paper with a smug look in a cluttered London print shop in the early eighteen hundreds with ink pots, drying cartoon prints on strings and a wooden press, illustrating: So why the tiny reputation? Blame British cartoonists like James Gillray, who drew him as a tantrum throwing little man.",
+          "setting": "office",
+          "background": "a cluttered London print shop in the early eighteen hundreds with ink pots, drying cartoon prints on strings and a wooden press",
+          "actors": [
+            {
+              "name": "Gillray",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gillray"
+          ],
+          "card_text": "BLAME THE CARTOONS",
+          "icon": "person",
+          "sfx": "crayon_scribble",
+          "popup": "LITTLE BONEY"
+        },
+        {
+          "narration": "Britain was at war with him, and mocking his size was cheap propaganda.",
+          "image_prompt": "Gillray pointing with a happy look holding a sheet of paper and Napoleon hands on hips with a angry look in a cluttered London print shop in the early eighteen hundreds with ink pots, drying cartoon prints on strings and a wooden press, illustrating: Britain was at war with him, and mocking his size was cheap propaganda.",
+          "setting": "office",
+          "background": "a cluttered London print shop in the early eighteen hundreds with ink pots, drying cartoon prints on strings and a wooden press",
+          "actors": [
+            {
+              "name": "Gillray",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Napoleon",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gillray",
+            "Napoleon"
+          ],
+          "card_text": "PROPAGANDA",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "His troops called him the little corporal, but that was affection, not a measurement.",
+          "image_prompt": "Grenadier waving with a happy look and Napoleon shrugging with a smug look in a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind, illustrating: His troops called him the little corporal, but that was affection, not a measurement.",
+          "setting": "outdoors_grass",
+          "background": "a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind",
+          "actors": [
+            {
+              "name": "Grenadier",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Napoleon",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grenadier",
+            "Napoleon"
+          ],
+          "card_text": "LITTLE CORPORAL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "And his Imperial Guard soldiers were picked partly for height, so beside them he looked smaller.",
+          "image_prompt": "Grenadier hands on hips with a smug look and Napoleon thinking hard with a worried look in a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind, illustrating: And his Imperial Guard soldiers were picked partly for height, so beside them he looked smaller.",
+          "setting": "outdoors_grass",
+          "background": "a grassy French army camp in the early eighteen hundreds with white canvas tents, cannons and blue flags in the wind",
+          "actors": [
+            {
+              "name": "Grenadier",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Napoleon",
+              "pose": "think",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grenadier",
+            "Napoleon"
+          ],
+          "card_text": "TALL GUARDS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Two centuries of jokes grew from a unit mix up and a few cartoons, and the truth is that",
+          "image_prompt": "Napoleon waving with a smug look holding a trophy in a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers, illustrating: Two centuries of jokes grew from a unit mix up and a few cartoons, and the truth is that.",
+          "setting": "castle",
+          "background": "a grand French palace hall with gold columns, red carpets, a tall mirror and crystal chandeliers",
+          "actors": [
+            {
+              "name": "Napoleon",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "trophy"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Napoleon"
+          ],
+          "card_text": "MYTH BUSTED",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The Great Boston Molasses Flood",
+      "description": "In nineteen nineteen, a giant tank burst in Boston and sent a wave of molasses through the streets, killing twenty one people.",
+      "tags": [
+        "boston molasses flood",
+        "great molasses flood",
+        "boston history",
+        "weird history",
+        "disasters",
+        "north end",
+        "history explained",
+        "industrial disaster"
+      ],
+      "characters": [
+        {
+          "name": "Martin",
+          "look": "Composite Boston dock worker with short brown hair, a flat cap and a grey work vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#607D8B",
+          "bottom": "#3E2723",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Officer",
+          "look": "Composite Boston police officer with black hair, a dark blue uniform and cap",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#0D1B3E",
+          "hat": "cap"
+        },
+        {
+          "name": "Ogden",
+          "look": "Real-life court auditor Hugh Ogden drawn as a serious man with grey hair, round glasses and a black suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#212121",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen nineteen, a wave of molasses killed twenty one people in Boston.",
+          "image_prompt": "Martin standing with a shocked look in a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams, illustrating: In nineteen nineteen, a wave of molasses killed twenty one people in Boston.",
+          "setting": "city_street",
+          "background": "a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams",
+          "actors": [
+            {
+              "name": "Martin",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Martin"
+          ],
+          "card_text": "MOLASSES WAVE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "21 KILLED"
+        },
+        {
+          "narration": "On January fifteenth, a giant tank by the harbor held over two million gallons of molasses.",
+          "image_prompt": "Martin pointing with a talk look holding a coffee cup in a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank, illustrating: On January fifteenth, a giant tank by the harbor held over two million gallons of molasses.",
+          "setting": "city_street",
+          "background": "a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank",
+          "actors": [
+            {
+              "name": "Martin",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Martin"
+          ],
+          "card_text": "GIANT TANK",
+          "icon": "factory",
+          "sfx": "paper_flip",
+          "popup": "2.3M GALLONS"
+        },
+        {
+          "narration": "Just after noon, people heard a rumble, then a rattle like machine guns as rivets popped.",
+          "image_prompt": "Martin thinking hard with a worried look holding a coffee cup and Officer standing with a shocked look in a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank, illustrating: Just after noon, people heard a rumble, then a rattle like machine guns as rivets popped.",
+          "setting": "city_street",
+          "background": "a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank",
+          "actors": [
+            {
+              "name": "Martin",
+              "pose": "think",
+              "expression": "worried",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Officer",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Martin",
+            "Officer"
+          ],
+          "card_text": "RIVETS POP",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The tank burst, and a brown wave reportedly up to twenty five feet high roared through the streets.",
+          "image_prompt": "Martin cheering with a shocked look and Officer pointing with a shocked look in a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams, illustrating: The tank burst, and a brown wave reportedly up to twenty five feet high roared through the streets.",
+          "setting": "city_street",
+          "background": "a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams",
+          "actors": [
+            {
+              "name": "Martin",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Officer",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Martin",
+            "Officer"
+          ],
+          "card_text": "25 FOOT WAVE",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "25 FT WAVE"
+        },
+        {
+          "narration": "It smashed buildings, buckled an elevated railway and swept up people, horses and wagons.",
+          "image_prompt": "Officer hands on hips with a worried look in a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams, illustrating: It smashed buildings, buckled an elevated railway and swept up people, horses and wagons.",
+          "setting": "city_street",
+          "background": "a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams",
+          "actors": [
+            {
+              "name": "Officer",
+              "pose": "hips",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Officer"
+          ],
+          "card_text": "CITY SMASHED",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "As evening cooled, the molasses thickened like glue, trapping victims and slowing rescuers.",
+          "image_prompt": "Officer holding up a wrench with a sad look and Martin standing with a worried look in a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams, illustrating: As evening cooled, the molasses thickened like glue, trapping victims and slowing rescuers.",
+          "setting": "city_street",
+          "background": "a wrecked Boston street covered in thick shiny brown molasses, broken wooden buildings and twisted iron railway beams",
+          "actors": [
+            {
+              "name": "Officer",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Martin",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Officer",
+            "Martin"
+          ],
+          "card_text": "STUCK LIKE GLUE",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "About one hundred fifty were hurt, and the tank's owner blamed anarchists with a bomb.",
+          "image_prompt": "Ogden thinking hard with a thinking look holding a sheet of paper in a wood panelled nineteen twenties courtroom with a high judge's bench, stacks of legal papers and tall windows, illustrating: About one hundred fifty were hurt, and the tank's owner blamed anarchists with a bomb.",
+          "setting": "courtroom",
+          "background": "a wood panelled nineteen twenties courtroom with a high judge's bench, stacks of legal papers and tall windows",
+          "actors": [
+            {
+              "name": "Ogden",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ogden"
+          ],
+          "card_text": "BLAMING A BOMB",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But a court auditor later ruled the tank was poorly built and had leaked from the start, and the company paid.",
+          "image_prompt": "Ogden pointing with a angry look holding a sheet of paper and Martin cheering with a happy look in a wood panelled nineteen twenties courtroom with a high judge's bench, stacks of legal papers and tall windows, illustrating: But a court auditor later ruled the tank was poorly built and had leaked from the start, and the company paid.",
+          "setting": "courtroom",
+          "background": "a wood panelled nineteen twenties courtroom with a high judge's bench, stacks of legal papers and tall windows",
+          "actors": [
+            {
+              "name": "Ogden",
+              "pose": "point",
+              "expression": "angry",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Martin",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ogden",
+            "Martin"
+          ],
+          "card_text": "COMPANY LIABLE",
+          "icon": "scale",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Some locals swore the neighborhood smelled sweet for decades, all because",
+          "image_prompt": "Martin shrugging with a smug look holding a plate of food in a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank, illustrating: Some locals swore the neighborhood smelled sweet for decades, all because.",
+          "setting": "city_street",
+          "background": "a busy Boston waterfront street in nineteen nineteen with brick warehouses, an elevated railway on iron supports and a huge round steel storage tank",
+          "actors": [
+            {
+              "name": "Martin",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Martin"
+          ],
+          "card_text": "SWEET SMELL",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "When a Pope Put a Corpse on Trial",
+      "description": "In eight hundred ninety seven, Pope Stephen the Sixth dug up his predecessor's body, dressed it in robes and put it on trial.",
+      "tags": [
+        "cadaver synod",
+        "pope formosus",
+        "pope stephen vi",
+        "weird history",
+        "medieval history",
+        "papal history",
+        "history explained",
+        "strange trials"
+      ],
+      "characters": [
+        {
+          "name": "Stephen",
+          "look": "Real-life Pope Stephen the Sixth drawn as an angry middle-aged man with dark hair, white and gold papal robes",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#F5F5F5",
+          "bottom": "#C9A227",
+          "hat": "none"
+        },
+        {
+          "name": "Formosus",
+          "look": "Real-life Pope Formosus drawn as a pale, very still old man with white hair in dusty red and gold papal robes, slumped on a throne",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "white",
+          "beard": true,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#B71C1C",
+          "bottom": "#C9A227",
+          "hat": "none"
+        },
+        {
+          "name": "Deacon",
+          "look": "Composite nervous young deacon with curly brown hair and a plain black robe",
+          "skin": "tan",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#212121",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A pope once put a dead body on trial.",
+          "image_prompt": "Stephen pointing with a angry look and Formosus standing with a sad look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: A pope once put a dead body on trial.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Stephen",
+              "pose": "point",
+              "expression": "angry",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Formosus",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Stephen",
+            "Formosus"
+          ],
+          "card_text": "CORPSE ON TRIAL",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "ON TRIAL"
+        },
+        {
+          "narration": "The year was eight hundred ninety seven. The defendant, Pope Formosus, had been dead about nine months.",
+          "image_prompt": "Deacon thinking hard with a worried look holding a sheet of paper in a moonlit medieval Roman churchyard with old stone tombs, a freshly opened grave and cypress trees, illustrating: The year was eight hundred ninety seven.",
+          "setting": "outdoors_grass",
+          "background": "a moonlit medieval Roman churchyard with old stone tombs, a freshly opened grave and cypress trees",
+          "actors": [
+            {
+              "name": "Deacon",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Deacon"
+          ],
+          "card_text": "THE DEFENDANT",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Pope Stephen the Sixth had the corpse dug up, dressed in papal robes and propped on a throne.",
+          "image_prompt": "Stephen hands on hips with a smug look and Formosus standing with a sad look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: Pope Stephen the Sixth had the corpse dug up, dressed in papal robes and propped on a throne.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Stephen",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Formosus",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Stephen",
+            "Formosus"
+          ],
+          "card_text": "DUG UP",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "EXHUMED"
+        },
+        {
+          "narration": "A young deacon stood beside it to answer for the defendant, who obviously could not speak.",
+          "image_prompt": "Deacon shrugging with a worried look holding a sheet of paper and Formosus standing with a neutral look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: A young deacon stood beside it to answer for the defendant, who obviously could not speak.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Deacon",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Formosus",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Deacon",
+            "Formosus"
+          ],
+          "card_text": "THE LAWYER",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Stephen hurled accusations, saying Formosus had broken church law and had no right to become pope at all.",
+          "image_prompt": "Stephen pointing with a angry look holding a sheet of paper and Deacon standing with a shocked look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: Stephen hurled accusations, saying Formosus had broken church law and had no right to become pope at all.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Stephen",
+              "pose": "point",
+              "expression": "angry",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Deacon",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Stephen",
+            "Deacon"
+          ],
+          "card_text": "ACCUSED",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The verdict was guilty. Everything he did as pope was declared void, even his ordinations.",
+          "image_prompt": "Stephen cheering with a smug look holding a sheet of paper and Formosus standing with a sad look and Deacon thinking hard with a sad look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: The verdict was guilty.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Stephen",
+              "pose": "cheer",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Formosus",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            },
+            {
+              "name": "Deacon",
+              "pose": "think",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Stephen",
+            "Formosus",
+            "Deacon"
+          ],
+          "card_text": "GUILTY",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "GUILTY"
+        },
+        {
+          "narration": "They cut off the three fingers he used for blessings and threw his body into the Tiber.",
+          "image_prompt": "Deacon standing with a shocked look in the muddy banks of the Tiber River in medieval Rome at dawn, with reeds, a stone bridge and distant church towers, illustrating: They cut off the three fingers he used for blessings and threw his body into the Tiber.",
+          "setting": "beach",
+          "background": "the muddy banks of the Tiber River in medieval Rome at dawn, with reeds, a stone bridge and distant church towers",
+          "actors": [
+            {
+              "name": "Deacon",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Deacon"
+          ],
+          "card_text": "INTO THE RIVER",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Romans were horrified. Within months, Stephen was imprisoned and strangled.",
+          "image_prompt": "Stephen shrugging with a worried look and Deacon pointing with a talk look in a moonlit medieval Roman churchyard with old stone tombs, a freshly opened grave and cypress trees, illustrating: Romans were horrified.",
+          "setting": "outdoors_grass",
+          "background": "a moonlit medieval Roman churchyard with old stone tombs, a freshly opened grave and cypress trees",
+          "actors": [
+            {
+              "name": "Stephen",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Deacon",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Stephen",
+            "Deacon"
+          ],
+          "card_text": "PAYBACK",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Later popes reversed the verdict and the body was reportedly reburied, but it is still true that",
+          "image_prompt": "Deacon holding up a sheet of paper with a neutral look in a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows, illustrating: Later popes reversed the verdict and the body was reportedly reburied, but it is still true that.",
+          "setting": "castle",
+          "background": "a vast dim medieval basilica in Rome with stone columns, flickering candles, a golden throne and stained glass windows",
+          "actors": [
+            {
+              "name": "Deacon",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Deacon"
+          ],
+          "card_text": "VERDICT REVERSED",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

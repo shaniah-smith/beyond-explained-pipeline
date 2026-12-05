@@ -1,0 +1,4225 @@
+{
+  "topic": "How Monopoly's Real Inventor Was Erased",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How Monopoly's Real Inventor Was Erased",
+    "alt_titles": [
+      "The Woman Who Invented Monopoly Got Five Hundred Dollars",
+      "Monopoly Was Stolen From Lizzie Magie",
+      "Monopoly's Secret History Explained",
+      "The Typo That Exposed Monopoly's Real Origin"
+    ],
+    "description": "In 1904 Lizzie Magie patented the Landlord's Game to show how landlords get rich while everyone else goes broke. Thirty years later, a Depression era salesman sold a copy to Parker Brothers as his own invention, became a millionaire, and Lizzie got $500. Here is how she was erased, and the professor who found her again.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "monopoly",
+      "lizzie magie",
+      "landlords game",
+      "monopoly history",
+      "who invented monopoly",
+      "charles darrow",
+      "parker brothers",
+      "board game history",
+      "anti monopoly",
+      "ralph anspach",
+      "henry george",
+      "atlantic city",
+      "marvin gardens",
+      "women inventors",
+      "hidden history",
+      "explained",
+      "animated explainer",
+      "the monopolists",
+      "brand history",
+      "storytime"
+    ],
+    "thumbnail_prompt": "A smug cartoon salesman in a flat cap hugging a giant pile of game money on a Monopoly style board, while a furious Victorian woman in glasses holds up an old patent document behind him",
+    "thumbnail_text": "SHE INVENTED IT",
+    "thumbnail_icon": "money",
+    "characters": [
+      {
+        "name": "Lizzie",
+        "look": "Inventor and writer Lizzie Magie, with a brown bun, wire glasses, a high collared plum blouse and a long dark skirt",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#6A1B9A",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Charles",
+        "look": "Depression era salesman Charles Darrow, with neat brown hair, a thin face and a rumpled tan suit with a flat cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#A1887F",
+        "bottom": "#4E342E",
+        "hat": "flatcap"
+      },
+      {
+        "name": "Ralph",
+        "look": "San Francisco economics professor Ralph Anspach, with curly grey hair, thick glasses and a mustard sweater over a shirt",
+        "skin": "fair",
+        "hair": "curly",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#FFB300",
+        "bottom": "#5D4037",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Man on the Box",
+      "A Girl Raised on Big Ideas",
+      "The Landlord's Game",
+      "A Game Nobody Owned",
+      "Charles Darrow's Million Dollar Story",
+      "Five Hundred Dollars and Silence",
+      "The Professor Who Dug Her Up",
+      "Passing Go, Finally"
+    ],
+    "scenes": [
+      {
+        "narration": "The man credited with inventing Monopoly became a millionaire. The woman who actually invented it got five hundred dollars, and then she got erased.",
+        "image_prompt": "Cartoon frame of Charles grinning with a fistful of cash while Lizzie glares holding a single small bill, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles",
+          "Lizzie"
+        ],
+        "card_text": "$500 VS MILLIONS",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "$500 VS MILLIONS",
+        "scene_number": 1,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "For decades, the official story went like this. During the Great Depression, an out of work salesman dreamed up a board game at his kitchen table and struck it rich.",
+        "image_prompt": "Cartoon frame of Charles sketching a game board at a worn kitchen table by lamplight, in a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard.",
+        "setting": "kitchen",
+        "background": "a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "THE LEGEND",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 2,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "It's a perfect rags to riches tale. There's just one problem. A version of the game had been around for about thirty years before he ever saw it.",
+        "image_prompt": "Cartoon frame of Charles holding a game box as a giant calendar flips backward behind him, in a bright modern toy store aisle with tall shelves of colorful board game boxes.",
+        "setting": "store",
+        "background": "a bright modern toy store aisle with tall shelves of colorful board game boxes",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "ONE PROBLEM",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "30 YEARS EARLIER",
+        "scene_number": 3,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "And it was invented by a woman who wanted it to teach the exact opposite of the lesson it teaches today.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a hand drawn game board on her writing desk, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE OPPOSITE LESSON",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 4,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "Her name was Lizzie Magie. She patented her game in nineteen oh four, and she believed landlords getting rich off everyone else was a problem worth fixing.",
+        "image_prompt": "Cartoon frame of Lizzie proudly holding up a patent document in a marble hall, in a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps.",
+        "setting": "office",
+        "background": "a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "LIZZIE MAGIE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 5,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "Then the game slipped out of her hands. Strangers copied it, changed it, renamed it, and passed it around like a family recipe.",
+        "image_prompt": "Cartoon frame of Lizzie watching worriedly as hand drawn boards multiply across a table, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "COPIED EVERYWHERE",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 6,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "By the time a big toy company was selling it everywhere, her name had all but vanished. So how does the inventor of the world's most famous board game get erased? And who finally found her again?",
+        "image_prompt": "Cartoon frame of Lizzie fading into the background while Ralph peers at her through a magnifier among towers of game boxes, in a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games.",
+        "setting": "factory",
+        "background": "a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Ralph",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie",
+          "Ralph"
+        ],
+        "card_text": "WHO ERASED HER?",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "ERASED?",
+        "scene_number": 7,
+        "chapter": "The Man on the Box"
+      },
+      {
+        "narration": "Lizzie Magie was born in eighteen sixty six in Macomb, Illinois, just a year after the Civil War ended. She grew up in a house full of newspapers, arguments and very big ideas.",
+        "image_prompt": "Cartoon frame of a young Lizzie waving on a muddy small town street outside a newspaper office, in a small eighteen seventies Illinois town street with wooden storefronts, a newspaper office sign and muddy wagon tracks.",
+        "setting": "city_street",
+        "background": "a small eighteen seventies Illinois town street with wooden storefronts, a newspaper office sign and muddy wagon tracks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "MACOMB, ILLINOIS",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "popup": "1866",
+        "scene_number": 8,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "Her father, James Magie, ran a newspaper and hated injustice. He was an abolitionist, and he's said to have traveled with Abraham Lincoln during Lincoln's famous debates.",
+        "image_prompt": "Cartoon frame of Lizzie pointing proudly at the newspaper office sign, in a small eighteen seventies Illinois town street with wooden storefronts, a newspaper office sign and muddy wagon tracks.",
+        "setting": "city_street",
+        "background": "a small eighteen seventies Illinois town street with wooden storefronts, a newspaper office sign and muddy wagon tracks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "A NEWSPAPER FAMILY",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 9,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "Around the dinner table, the Magie house argued about politics and fairness the way other families talked about the weather.",
+        "image_prompt": "Cartoon frame of Lizzie arguing passionately over a teacup in a lamplit parlor, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "talk",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "DINNER DEBATES",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 10,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "One day her father handed her a book that would shape her entire life. It was called Progress and Poverty, by a writer named Henry George.",
+        "image_prompt": "Cartoon frame of Lizzie clutching a thick book with wide eyes, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE BOOK",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "PROGRESS & POVERTY",
+        "scene_number": 11,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "The book had been a surprise bestseller. It asked a question that bugged a lot of people. Why, in an age of amazing new inventions, were so many people still poor?",
+        "image_prompt": "Cartoon frame of Lizzie reading by an oil lamp with a thought bubble of factories and poor families, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "WHY STILL POOR?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 12,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "George's answer was land. Think of it like a playground where one kid owns the swings, and everyone else has to pay him just to play.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a little sketch of a playground with a toll sign on the swings, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "WHO OWNS THE SWINGS",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 13,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "And the busier the playground gets, the more he can charge, even though he didn't build anything. He just got there first.",
+        "image_prompt": "Cartoon frame of Lizzie frowning at a sketch where the swing toll keeps rising, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "HE GOT THERE FIRST",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "GOT THERE FIRST",
+        "scene_number": 14,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "George's fix was a single big tax on the value of land itself, so whole communities, not just owners, would share the rewards of growing towns.",
+        "image_prompt": "Cartoon frame of Lizzie raising a notebook triumphantly with a balance scale drawn on it, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE SINGLE TAX",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 15,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "His ideas were wildly popular. When Henry George ran for mayor of New York City in eighteen eighty six, he came in second, ahead of a young Theodore Roosevelt.",
+        "image_prompt": "Cartoon frame of Lizzie waving a newspaper with an election headline beside a printing press, in a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks.",
+        "setting": "factory",
+        "background": "a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "GEORGE FOR MAYOR",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 16,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "Lizzie grew into someone who didn't fit the rules of her time. In Washington, she worked as a stenographer and typist, taking down letters for offices.",
+        "image_prompt": "Cartoon frame of Lizzie seated at a clacking typewriter in a row of busy desks, in a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets.",
+        "setting": "office",
+        "background": "a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "WASHINGTON",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "",
+        "scene_number": 17,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "She also wrote poems and stories, performed on stage as an actress, and in eighteen ninety three, she patented a gadget to improve typewriters, at a time when very few women held patents at all.",
+        "image_prompt": "Cartoon frame of Lizzie holding up a small typewriter gadget with a grin, in a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets.",
+        "setting": "office",
+        "background": "a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "FIRST PATENT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 18,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "She earned about ten dollars a week, far less than many men doing similar work. That kind of unfairness stuck with her.",
+        "image_prompt": "Cartoon frame of Lizzie glaring at a thin pay envelope at her desk, in a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets.",
+        "setting": "office",
+        "background": "a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "TEN DOLLARS A WEEK",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 19,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "But a typewriter gadget wasn't her big idea. Her big idea would end up on kitchen tables in nearly every country on Earth.",
+        "image_prompt": "Cartoon frame of Lizzie gazing out a tall window with a knowing smile, in a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets.",
+        "setting": "office",
+        "background": "a busy eighteen nineties Washington office with rows of clacking typewriters, tall windows and wooden filing cabinets",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE BIG IDEA",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 20,
+        "chapter": "A Girl Raised on Big Ideas"
+      },
+      {
+        "narration": "In nineteen oh three, in her mid thirties, Lizzie sat down to turn Henry George's ideas into something anyone could understand. Not a lecture. A game.",
+        "image_prompt": "Cartoon frame of Lizzie sketching on a big sheet of paper at her writing desk, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "NOT A LECTURE",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "scene_number": 21,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "She drew a square track around the edge of a board, with spaces you could buy, rent out and trade. Sound familiar?",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a square board with spaces around the edge, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "SOUND FAMILIAR?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 22,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "There were railroads you could own. There were utilities, like water and lighting. And there was rent to pay whenever you landed on someone else's land.",
+        "image_prompt": "Cartoon frame of Lizzie holding up little hand drawn railroad and lightbulb cards, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "RAILROADS AND RENT",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 23,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "One corner sent you to jail. Another said labor upon Mother Earth produces wages, and every time you passed it, you collected your pay.",
+        "image_prompt": "Cartoon frame of Lizzie tapping the jail corner of her board while holding a few bills, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "MOTHER EARTH WAGES",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "GO TO JAIL",
+        "scene_number": 24,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "There was even a public park, and a poorhouse, where you ended up if your money ran out.",
+        "image_prompt": "Cartoon frame of Lizzie pointing sadly at a tiny poorhouse drawn on the board, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE POORHOUSE",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 25,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "One space was a private estate called Lord Blueblood's Estate. Its sign said no trespassing, and landing there sent you straight to jail.",
+        "image_prompt": "Cartoon frame of Lizzie pointing through a magnifier at a fancy estate square with a no trespassing sign, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "NO TRESPASSING",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 26,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "On January fifth, nineteen oh four, she received a United States patent for it. She called it the Landlord's Game.",
+        "image_prompt": "Cartoon frame of Lizzie cheering as a clerk stamps her patent in a marble hall, in a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps.",
+        "setting": "office",
+        "background": "a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE LANDLORD'S GAME",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "JAN 5, 1904",
+        "scene_number": 27,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "But here's the clever twist most people never hear about. Lizzie came up with two different sets of rules for the very same board.",
+        "image_prompt": "Cartoon frame of Lizzie holding up two booklets, one in each hand, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "TWO RULEBOOKS",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "TWO RULEBOOKS",
+        "scene_number": 28,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "In one, everyone was rewarded whenever someone created wealth. In the other, the goal was to grab land, build monopolies and crush your opponents.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a split board, one half sunny and one half stormy, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "SHARE OR CRUSH",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 29,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "She wanted players to feel the difference. To watch one person pile up property while everyone else slid toward the poorhouse.",
+        "image_prompt": "Cartoon frame of Lizzie watching a tower of paper money grow on one side of the table, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "FEEL THE DIFFERENCE",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 30,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "Her hope was that people would finish the monopoly version, look around the table, and think, wait, this isn't fair.",
+        "image_prompt": "Cartoon frame of Lizzie raising an eyebrow at an uneven pile of game money, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THIS ISN'T FAIR",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 31,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "She wrote that if children could clearly see the injustice of the land system, they would grow up and fix it.",
+        "image_prompt": "Cartoon frame of Lizzie writing an article by oil lamp with a quill pen, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "TEACH THE KIDS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 32,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "And Lizzie was not shy about getting attention for her ideas. In fact, a few years later, she did something so bold that newspapers around the country picked it up.",
+        "image_prompt": "Cartoon frame of Lizzie standing confidently beside a clanking printing press, in a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks.",
+        "setting": "factory",
+        "background": "a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "SOMETHING BOLD",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 33,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "She bought a newspaper ad offering herself for sale, as a young woman, to the highest bidder.",
+        "image_prompt": "Cartoon frame of Lizzie holding up a fresh newspaper with a bold advertisement, in a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks.",
+        "setting": "factory",
+        "background": "a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "WOMAN FOR SALE",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "WOMAN FOR SALE",
+        "scene_number": 34,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "It was satire. She was in her forties, and she wanted to show how few ways women had to earn real money, other than marrying it.",
+        "image_prompt": "Cartoon frame of Lizzie jabbing a finger at the newspaper ad, in a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks.",
+        "setting": "factory",
+        "background": "a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "IT WAS SATIRE",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 35,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "The stunt worked. Reporters ran the story far and wide. Lizzie Magie was not someone who stayed quiet, which makes what happened to her name even stranger.",
+        "image_prompt": "Cartoon frame of Lizzie waving a stack of newspapers with her story on the front page, in a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks.",
+        "setting": "factory",
+        "background": "a crowded early nineteen hundreds newspaper print shop with clanking presses, hanging proofs and ink stained desks",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE STUNT WORKED",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 36,
+        "chapter": "The Landlord's Game"
+      },
+      {
+        "narration": "Around the same time, the Landlord's Game was published by a small company Lizzie helped start. Sales were modest. But something else began to happen.",
+        "image_prompt": "Cartoon frame of Lizzie holding a small boxed game set at her desk, in a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk.",
+        "setting": "home",
+        "background": "a cozy Victorian parlor with flowered wallpaper, an oil lamp, stacks of books and a small writing desk",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "PUBLISHED",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "popup": "",
+        "scene_number": 37,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "People started making their own copies. Back then, a game board was just a drawing. Anyone with cardboard, a pencil and some patience could copy it.",
+        "image_prompt": "Cartoon frame of Lizzie staring at a pile of hand drawn copies of her board, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "HOMEMADE COPIES",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 38,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "It spread to college campuses. At the Wharton School in Philadelphia, an economics professor named Scott Nearing used it to teach his students.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a chalkboard covered in economics notes and a game board, in an early nineteen hundreds university lecture hall with wooden benches, a chalkboard full of economics notes and tall arched windows.",
+        "setting": "classroom",
+        "background": "an early nineteen hundreds university lecture hall with wooden benches, a chalkboard full of economics notes and tall arched windows",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "WHARTON SCHOOL",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 39,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Students drew their own boards, took them home over the holidays, and taught their families. Every copy was a little different.",
+        "image_prompt": "Cartoon frame of Lizzie holding up several mismatched hand drawn boards in a lecture hall, in an early nineteen hundreds university lecture hall with wooden benches, a chalkboard full of economics notes and tall arched windows.",
+        "setting": "classroom",
+        "background": "an early nineteen hundreds university lecture hall with wooden benches, a chalkboard full of economics notes and tall arched windows",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "EVERY COPY DIFFERENT",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 40,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "It turned up in Arden, Delaware, a tiny village founded on Henry George's ideas, where neighbors played it for fun.",
+        "image_prompt": "Cartoon frame of Lizzie waving on a leafy village green beside handmade cottages, in a leafy village green with small handmade cottages, a craft workshop and a hand painted community sign.",
+        "setting": "outdoors_grass",
+        "background": "a leafy village green with small handmade cottages, a craft workshop and a hand painted community sign",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "ARDEN, DELAWARE",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 41,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Along the way, people started calling it by a new name. Not the Landlord's Game. Just, monopoly.",
+        "image_prompt": "Cartoon frame of Lizzie gasping at a hand painted board labeled with a new name, in a leafy village green with small handmade cottages, a craft workshop and a hand painted community sign.",
+        "setting": "outdoors_grass",
+        "background": "a leafy village green with small handmade cottages, a craft workshop and a hand painted community sign",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "A NEW NAME",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "MONOPOLY",
+        "scene_number": 42,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Players tweaked the rules as they went. Some changed the prices. Some added auctions. Some renamed the properties after streets in their own towns.",
+        "image_prompt": "Cartoon frame of Lizzie squinting at a board covered in crossed out and rewritten names, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "HOUSE RULES",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 43,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "In the late nineteen twenties, a teacher named Ruth Hoskins brought the game to Atlantic City, New Jersey.",
+        "image_prompt": "Cartoon frame of Lizzie pointing down the Atlantic City boardwalk with a game box under her arm, in the Atlantic City boardwalk in the late nineteen twenties with grand hotels, striped awnings and the ocean beyond.",
+        "setting": "beach",
+        "background": "the Atlantic City boardwalk in the late nineteen twenties with grand hotels, striped awnings and the ocean beyond",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "ATLANTIC CITY",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "popup": "ATLANTIC CITY",
+        "scene_number": 44,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Her Quaker friends loved it, and they did something that would change the game forever. They named the properties after their own streets.",
+        "image_prompt": "Cartoon frame of Lizzie holding a board where street names are being painted in, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "LOCAL STREETS",
+        "icon": "house",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 45,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Boardwalk. Park Place. Atlantic Avenue. Marven Gardens, a neighborhood just outside town. Suddenly, the board looked a lot like the one you know.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at real street signs along the boardwalk, in the Atlantic City boardwalk in the late nineteen twenties with grand hotels, striped awnings and the ocean beyond.",
+        "setting": "beach",
+        "background": "the Atlantic City boardwalk in the late nineteen twenties with grand hotels, striped awnings and the ocean beyond",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "BOARDWALK, PARK PLACE",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 46,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "They also swapped the auctions for fixed prices printed right on the board, which made the game easier to teach.",
+        "image_prompt": "Cartoon frame of Lizzie holding a price card over a board with prices printed on every space, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "FIXED PRICES",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 47,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Then a friend of the group, a hotel manager named Charles Todd, made a copy. And in one spot, he made a tiny spelling mistake.",
+        "image_prompt": "Cartoon frame of Lizzie inspecting a board through a magnifier at a plain wooden table, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "A TINY MISTAKE",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 48,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "He spelled it Marvin, with an i, instead of Marven, with an e. Remember that typo. It's about to become evidence.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at one misspelled square through her magnifier, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE TYPO",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "MARVIN NOT MARVEN",
+        "scene_number": 49,
+        "chapter": "A Game Nobody Owned"
+      },
+      {
+        "narration": "Around nineteen thirty two, Charles Todd taught the game to a friend from Germantown, in Philadelphia. His name was Charles Darrow.",
+        "image_prompt": "Cartoon frame of Charles studying the hand drawn board at a plain wooden table, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "ENTER DARROW",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "1932",
+        "scene_number": 50,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "Darrow had worked as a salesman, but the Great Depression hit hard, and like millions of Americans, he was struggling to find steady work.",
+        "image_prompt": "Cartoon frame of Charles standing glumly with an empty briefcase near a breadline, in a gray Depression era Philadelphia street with shuttered shops, a breadline and newspaper stands.",
+        "setting": "city_street",
+        "background": "a gray Depression era Philadelphia street with shuttered shops, a breadline and newspaper stands",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "HARD TIMES",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 51,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "He loved the game. Todd later recalled that Darrow asked him to write out the rules so he could have his own copy.",
+        "image_prompt": "Cartoon frame of Charles eagerly holding out a blank sheet of paper, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "WRITE THE RULES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 52,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "And he wasn't the only one with a version. In Indiana, a man named Dan Layman had already turned the folk game into a product of his own, called Finance.",
+        "image_prompt": "Cartoon frame of Charles peering nervously at a rival game box on a store counter, in a festive nineteen thirties department store toy floor with glass counters, Christmas garlands and stacked game boxes.",
+        "setting": "store",
+        "background": "a festive nineteen thirties department store toy floor with glass counters, Christmas garlands and stacked game boxes",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "FINANCE",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 53,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "Then Darrow started making sets himself. He drew boards on round pieces of oilcloth and added little pictures, like a train and a light bulb.",
+        "image_prompt": "Cartoon frame of Charles painting a little train onto a round oilcloth board, in a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard.",
+        "setting": "kitchen",
+        "background": "a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "OILCLOTH BOARDS",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "scene_number": 54,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "His family helped color them in. He sold sets to friends, then to stores in Philadelphia, including the big Wanamaker's department store.",
+        "image_prompt": "Cartoon frame of Charles proudly setting game boxes on a festive department store counter, in a festive nineteen thirties department store toy floor with glass counters, Christmas garlands and stacked game boxes.",
+        "setting": "store",
+        "background": "a festive nineteen thirties department store toy floor with glass counters, Christmas garlands and stacked game boxes",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "WANAMAKER'S",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "WANAMAKER'S",
+        "scene_number": 55,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "At first, Parker Brothers reportedly turned him down. But his sales kept climbing, and in nineteen thirty five, the company changed its mind.",
+        "image_prompt": "Cartoon frame of Charles striding confidently into a wood paneled boardroom, in a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window.",
+        "setting": "office",
+        "background": "a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "PARKER BROTHERS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 56,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "Parker Brothers bought the game from Darrow, and Darrow presented himself, to the company and to the world, as its inventor.",
+        "image_prompt": "Cartoon frame of Charles shaking hands across a long table while holding a check, in a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window.",
+        "setting": "office",
+        "background": "a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "THE INVENTOR?",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 57,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "But his version kept Charles Todd's typo. Marvin Gardens, with an i, is still on the board to this day.",
+        "image_prompt": "Cartoon frame of Charles sweating as a giant board square with the misspelled name glows behind him, in a bright modern toy store aisle with tall shelves of colorful board game boxes.",
+        "setting": "store",
+        "background": "a bright modern toy store aisle with tall shelves of colorful board game boxes",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "THE TYPO SURVIVED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "THE TYPO",
+        "scene_number": 58,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "The timing was perfect. Monopoly hit stores in the middle of the Depression, when people who had lost real money loved playing with fake money.",
+        "image_prompt": "Cartoon frame of Charles tossing paper money into the air over a game table, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "FAKE MONEY FUN",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 59,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "It became a hit almost overnight. Parker Brothers, which had been having a hard time, suddenly had a best seller on its hands.",
+        "image_prompt": "Cartoon frame of Charles pointing at conveyor belts piled high with game boxes, in a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games.",
+        "setting": "factory",
+        "background": "a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "INSTANT HIT",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 60,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "And Darrow became a legend. Stories painted him as a broke man who dreamed up a game at his kitchen table and struck it rich.",
+        "image_prompt": "Cartoon frame of Charles posing with a trophy at his old kitchen table, in a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard.",
+        "setting": "kitchen",
+        "background": "a cramped Depression era Philadelphia row house kitchen with a worn table, paint pots, round oilcloth boards and stacks of cardboard",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "A LEGEND IS BORN",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 61,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "He's often called the first person to become a millionaire from designing a game. He retired young, traveled the world and grew orchids on his country estate.",
+        "image_prompt": "Cartoon frame of Charles cheering in front of a greenhouse full of orchids, in a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse.",
+        "setting": "outdoors_grass",
+        "background": "a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "MILLIONAIRE",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "MILLIONAIRE",
+        "scene_number": 62,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "For decades, the official story celebrated Charles Darrow as Monopoly's inventor. But there was one detail Parker Brothers couldn't ignore.",
+        "image_prompt": "Cartoon frame of Charles glancing nervously at a filing cabinet in the boardroom, in a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window.",
+        "setting": "office",
+        "background": "a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "ONE DETAIL",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 63,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "Somewhere in the government's files sat a patent from nineteen oh four. And the woman who filed it was still very much alive.",
+        "image_prompt": "Cartoon frame of an older Lizzie standing tall in the marble patent hall holding her patent, in a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps.",
+        "setting": "office",
+        "background": "a grand government patent office hall with marble columns, tall shelves of model inventions and brass lamps",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "SHE WAS ALIVE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "SHE WAS ALIVE",
+        "scene_number": 64,
+        "chapter": "Charles Darrow's Million Dollar Story"
+      },
+      {
+        "narration": "Parker Brothers learned that Lizzie's patent covered a game strikingly similar to Monopoly. If anyone had a claim, it was her.",
+        "image_prompt": "Cartoon frame of Charles staring at a patent document while Lizzie holds the original, in a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window.",
+        "setting": "office",
+        "background": "a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles",
+          "Lizzie"
+        ],
+        "card_text": "THE PATENT",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "THE PATENT",
+        "scene_number": 65,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "So, in nineteen thirty five, the company bought her patent for five hundred dollars. No royalties. Nothing more for any copy sold.",
+        "image_prompt": "Cartoon frame of Lizzie holding a single check across a long boardroom table, in a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window.",
+        "setting": "office",
+        "background": "a wood paneled nineteen thirties toy company boardroom with a long table, framed game boxes and a tall window",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "FIVE HUNDRED DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$500",
+        "scene_number": 66,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "Think of it like selling your recipe to a restaurant for the price of a nice dinner, then watching it become the most famous dish on the planet.",
+        "image_prompt": "Cartoon frame of Lizzie holding a small plate while a giant crowd cheers for a famous dish behind her, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "ONE DINNER'S WORTH",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 67,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "The company also agreed to publish a version of the Landlord's Game and a couple of her other games. Lizzie hoped her ideas would finally spread.",
+        "image_prompt": "Cartoon frame of Lizzie happily unboxing a fresh copy of her game in her living room, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "A GLIMMER OF HOPE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 68,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "They didn't. Her games barely sold, while Monopoly sold by the hundreds of thousands, and then by the millions.",
+        "image_prompt": "Cartoon frame of Lizzie holding one dusty box while Charles celebrates beside towers of Monopoly boxes, in a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games.",
+        "setting": "factory",
+        "background": "a busy nineteen thirties game factory with printing presses, conveyor belts and towers of boxed board games",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Charles",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie",
+          "Charles"
+        ],
+        "card_text": "BARELY SOLD",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 69,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "And here's the bitter part. Monopoly taught only one lesson. Win by bankrupting everyone else. The fairer version she cared about was gone.",
+        "image_prompt": "Cartoon frame of Lizzie frowning at a game table where one player owns everything, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "ONLY ONE LESSON",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 70,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "In nineteen thirty six, Lizzie talked to newspapers in Washington. She was photographed holding her old game board, and she was clearly frustrated.",
+        "image_prompt": "Cartoon frame of an older Lizzie holding up her original board for a newspaper photographer, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "SHE SPOKE UP",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "",
+        "scene_number": 71,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "She made it clear the game had been hers decades earlier. But the story of the broke salesman with a brilliant idea was simply more popular.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at her old patent while a newspaper with Charles on the front page lies on the table, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "NOBODY LISTENED",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 72,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "She kept inventing games and writing for years, but she never became famous for any of it. To most people, she was just an older woman with an old patent and a story nobody wanted to hear.",
+        "image_prompt": "Cartoon frame of Lizzie writing at a small desk beside her rocking chair, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "STILL CREATING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 73,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "Lizzie Magie died in nineteen forty eight, at the age of eighty one. She had married later in life, and by then she went by Elizabeth Magie Phillips.",
+        "image_prompt": "Cartoon frame of an empty rocking chair beside a shelf of old game boards as Lizzie fades softly, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "1948",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "1948",
+        "scene_number": 74,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "According to the journalist who later pieced her story together, neither her obituary nor her headstone mentioned the game at all.",
+        "image_prompt": "Cartoon frame of Lizzie holding an obituary page with no mention of games, in a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio.",
+        "setting": "home",
+        "background": "a modest nineteen thirties Virginia living room with a rocking chair, old game boards on a shelf and a radio",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "NOT A WORD",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 75,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "Charles Darrow, meanwhile, lived until nineteen sixty seven, still remembered by most people as the man who invented Monopoly.",
+        "image_prompt": "Cartoon frame of an older Charles waving from his country estate with a trophy, in a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse.",
+        "setting": "outdoors_grass",
+        "background": "a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "STILL THE LEGEND",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 76,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "It looked like the case was closed forever. But history had one more player waiting to take a turn.",
+        "image_prompt": "Cartoon frame of Charles glancing over his shoulder as a long shadow falls across the lawn, in a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse.",
+        "setting": "outdoors_grass",
+        "background": "a peaceful Pennsylvania country estate with rolling lawns, a greenhouse full of orchids and a white farmhouse",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles"
+        ],
+        "card_text": "ONE MORE TURN",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "ONE MORE TURN",
+        "scene_number": 77,
+        "chapter": "Five Hundred Dollars and Silence"
+      },
+      {
+        "narration": "In the early nineteen seventies, an economics professor at San Francisco State University named Ralph Anspach was watching his kids play Monopoly.",
+        "image_prompt": "Cartoon frame of Ralph sipping coffee and frowning at a game of Monopoly on his desk, in a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "ENTER RALPH",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "1973",
+        "scene_number": 78,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "He felt the game was teaching the wrong lesson. So he made his own, called Anti-Monopoly, where players try to break up monopolies instead.",
+        "image_prompt": "Cartoon frame of Ralph holding up a homemade game box with a big grin, in a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "ANTI-MONOPOLY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 79,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "It sold well. Then, in nineteen seventy four, General Mills, which owned Parker Brothers at the time, sued him. They said only they could use the word monopoly.",
+        "image_prompt": "Cartoon frame of Ralph staring at a thick legal summons in a wood paneled courtroom, in a wood paneled federal courtroom with a raised judge's bench, flags and tall windows.",
+        "setting": "courtroom",
+        "background": "a wood paneled federal courtroom with a raised judge's bench, flags and tall windows",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "SUED!",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "SUED",
+        "scene_number": 80,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "To defend himself, Anspach started digging into where Monopoly really came from. If Darrow never truly invented it, the whole case looked different.",
+        "image_prompt": "Cartoon frame of Ralph scanning tall shelves of old files with a magnifier, in a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps.",
+        "setting": "office",
+        "background": "a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "START DIGGING",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 81,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "He searched libraries and patent records. He tracked down old players from Atlantic City, Arden and the college campuses.",
+        "image_prompt": "Cartoon frame of Ralph on the phone surrounded by open file boxes and maps, in a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps.",
+        "setting": "office",
+        "background": "a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "TRACKING CLUES",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 82,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "And there it was. A patent from nineteen oh four, filed by a woman named Lizzie Magie, for a board game with railroads, rent and a jail.",
+        "image_prompt": "Cartoon frame of Ralph holding up a yellowed patent while a faded portrait of Lizzie seems to smile beside him, in a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps.",
+        "setting": "office",
+        "background": "a dusty library archive with tall shelves of old patent files, card catalogs and green desk lamps",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph",
+          "Lizzie"
+        ],
+        "card_text": "FOUND HER",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "FOUND HER",
+        "scene_number": 83,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "Old players told him about homemade boards from years before Darrow ever sold a set. Some still had them. Monopoly had been a folk game, passed from hand to hand.",
+        "image_prompt": "Cartoon frame of Ralph examining a worn hand drawn board on a plain wooden table, in a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains.",
+        "setting": "home",
+        "background": "a simple Atlantic City living room with a plain wooden table, a hand drawn game board on oilcloth and lace curtains",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "A FOLK GAME",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 84,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "The legal fight dragged on for roughly a decade. In the end, the courts sided with Anspach, and he kept the right to sell Anti-Monopoly. Along the way, Lizzie's forgotten patent became a key piece of his evidence.",
+        "image_prompt": "Cartoon frame of Ralph cheering in a courtroom with a ruling in his hand, in a wood paneled federal courtroom with a raised judge's bench, flags and tall windows.",
+        "setting": "courtroom",
+        "background": "a wood paneled federal courtroom with a raised judge's bench, flags and tall windows",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "RALPH WINS",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "ANSPACH WINS",
+        "scene_number": 85,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "His research put Lizzie Magie's name back into the record. But outside a small circle of game historians, almost nobody noticed.",
+        "image_prompt": "Cartoon frame of Ralph shrugging beside a thin stack of research papers, in a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers.",
+        "setting": "office",
+        "background": "a cluttered nineteen seventies university office with overflowing bookshelves, a typewriter and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Ralph",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ralph"
+        ],
+        "card_text": "BACK IN THE RECORD",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 86,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "It took until twenty fifteen, when journalist Mary Pilon published a book called The Monopolists, for Lizzie's story to finally reach a wide audience.",
+        "image_prompt": "Cartoon frame of Lizzie and Ralph beside a bookstore style display of a book about Monopoly, in a bright modern toy store aisle with tall shelves of colorful board game boxes.",
+        "setting": "store",
+        "background": "a bright modern toy store aisle with tall shelves of colorful board game boxes",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Ralph",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie",
+          "Ralph"
+        ],
+        "card_text": "THE MONOPOLISTS",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "THE MONOPOLISTS",
+        "scene_number": 87,
+        "chapter": "The Professor Who Dug Her Up"
+      },
+      {
+        "narration": "Today, Monopoly has sold hundreds of millions of copies around the world. It's one of the best selling board games in history. And for most of that time, millions of players had no idea who Lizzie Magie was.",
+        "image_prompt": "Cartoon frame of Charles pointing at endless shelves of Monopoly boxes while Lizzie looks on, in a bright modern toy store aisle with tall shelves of colorful board game boxes.",
+        "setting": "store",
+        "background": "a bright modern toy store aisle with tall shelves of colorful board game boxes",
+        "actors": [
+          {
+            "name": "Charles",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Lizzie",
+            "pose": "hips",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Charles",
+          "Lizzie"
+        ],
+        "card_text": "HUNDREDS OF MILLIONS",
+        "icon": "globe",
+        "sfx": "cash_register",
+        "popup": "100S OF MILLIONS",
+        "scene_number": 88,
+        "chapter": "Passing Go, Finally"
+      },
+      {
+        "narration": "And in twenty nineteen, a Ms. Monopoly edition celebrating women inventors hit stores. Critics quickly pointed out that it didn't mention Lizzie Magie.",
+        "image_prompt": "Cartoon frame of Lizzie holding a shiny new game box with an exasperated look, in a bright modern toy store aisle with tall shelves of colorful board game boxes.",
+        "setting": "store",
+        "background": "a bright modern toy store aisle with tall shelves of colorful board game boxes",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "MS. MONOPOLY",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 89,
+        "chapter": "Passing Go, Finally"
+      },
+      {
+        "narration": "Here's the irony. Lizzie made a game to show how one player can end up owning everything while the people who built it get almost nothing.",
+        "image_prompt": "Cartoon frame of Lizzie pointing at a game table where one pile of money towers over the rest, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "THE IRONY",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "THE IRONY",
+        "scene_number": 90,
+        "chapter": "Passing Go, Finally"
+      },
+      {
+        "narration": "Then her own game proved her point. A woman invented it, strangers shaped it, and one man walked away with the fortune.",
+        "image_prompt": "Cartoon frame of Lizzie, Charles and Ralph around a game table as Charles clutches all the money, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Charles",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          },
+          {
+            "name": "Ralph",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie",
+          "Charles",
+          "Ralph"
+        ],
+        "card_text": "SHE WAS RIGHT",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 91,
+        "chapter": "Passing Go, Finally"
+      },
+      {
+        "narration": "So the next time someone lands on Boardwalk and you hand over that rent, remember the woman who designed that moment to make you angry. Her name was Lizzie Magie.",
+        "image_prompt": "Cartoon frame of Lizzie standing proudly in front of a glowing game board as players look up at her, in a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight.",
+        "setting": "home",
+        "background": "a cozy modern living room with a coffee table covered in a board game, scattered paper money and warm lamplight",
+        "actors": [
+          {
+            "name": "Lizzie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Lizzie"
+        ],
+        "card_text": "LIZZIE MAGIE",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "LIZZIE MAGIE",
+        "scene_number": 92,
+        "chapter": "Passing Go, Finally"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why Octopuses Have Three Hearts",
+      "description": "Octopuses have three hearts and blue blood, and one of those hearts stops beating every time they swim.",
+      "tags": [
+        "octopus",
+        "octopus three hearts",
+        "animal facts",
+        "ocean animals",
+        "blue blood",
+        "hemocyanin",
+        "marine biology",
+        "nature explained"
+      ],
+      "characters": [
+        {
+          "name": "Mia",
+          "look": "Composite marine biologist with a black ponytail, a white lab coat over a coral shirt and an aquarium badge",
+          "skin": "brown",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "labcoat",
+          "top": "#F5F5F5",
+          "bottom": "#FF7043",
+          "hat": "none"
+        },
+        {
+          "name": "Leo",
+          "look": "Composite curious ten year old aquarium visitor with spiky brown hair and a bright yellow hoodie",
+          "skin": "fair",
+          "hair": "spiky",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#FBC02D",
+          "bottom": "#1565C0",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "This animal has three hearts, and its blood is blue.",
+          "image_prompt": "Cartoon frame of Leo pressing his face to the glass as a huge octopus glides past, in a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor.",
+          "setting": "lab",
+          "background": "a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "THREE HEARTS?!",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "THREE HEARTS?!"
+        },
+        {
+          "narration": "Leo was staring into an aquarium tank when Mia, a marine biologist, pointed at the octopus.",
+          "image_prompt": "Cartoon frame of Mia pointing at the octopus while Leo leans in curiously, in a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor.",
+          "setting": "lab",
+          "background": "a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mia",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo",
+            "Mia"
+          ],
+          "card_text": "MEET THE OCTOPUS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Two of its hearts have one job, she said. They pump blood through the gills to pick up oxygen.",
+          "image_prompt": "Cartoon frame of Mia pointing at a gill diagram with two small hearts glowing, in a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches.",
+          "setting": "lab",
+          "background": "a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Leo",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia",
+            "Leo"
+          ],
+          "card_text": "TWO GILL HEARTS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "2 GILL HEARTS"
+        },
+        {
+          "narration": "The third, bigger heart pushes that fresh blood out to the body and all eight arms.",
+          "image_prompt": "Cartoon frame of Mia holding up a chart of a big heart sending blood to eight arms, in a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches.",
+          "setting": "lab",
+          "background": "a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Leo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia",
+            "Leo"
+          ],
+          "card_text": "ONE BODY HEART",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Why so much pumping? Octopus blood uses a copper based molecule called hemocyanin, which turns it blue.",
+          "image_prompt": "Cartoon frame of Mia holding up a vial of blue liquid as Leo stares, in a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches.",
+          "setting": "lab",
+          "background": "a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mia",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "right",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo",
+            "Mia"
+          ],
+          "card_text": "COPPER BLOOD",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "BLUE BLOOD"
+        },
+        {
+          "narration": "Hemocyanin carries oxygen less efficiently than the iron in our blood, so the extra hearts help keep it flowing.",
+          "image_prompt": "Cartoon frame of Mia pointing at a side by side chart of red blood and blue blood, in a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches.",
+          "setting": "lab",
+          "background": "a bright marine biology lab with saltwater tanks, heart and gill diagrams on the wall and microscopes on white benches",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "EXTRA PUMP POWER",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "And here's the wild part. When an octopus swims, its main heart stops beating.",
+          "image_prompt": "Cartoon frame of Leo gasping as the octopus jets across the tank, in a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor.",
+          "setting": "lab",
+          "background": "a dim public aquarium hall with a giant glowing octopus tank, rocky reef decor and blue light rippling across the floor",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mia",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo",
+            "Mia"
+          ],
+          "card_text": "HEART STOPS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "HEART STOPS"
+        },
+        {
+          "narration": "That's one reason scientists think octopuses prefer crawling. Swimming tires them out fast.",
+          "image_prompt": "Cartoon frame of Mia and Leo crouching by a tide pool watching a small octopus crawl over rocks, in a sunny rocky shoreline at low tide with clear tide pools, seaweed covered rocks and gentle waves.",
+          "setting": "beach",
+          "background": "a sunny rocky shoreline at low tide with clear tide pools, seaweed covered rocks and gentle waves",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Leo",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia",
+            "Leo"
+          ],
+          "card_text": "CRAWL, DON'T SWIM",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So when you see one strolling across the sea floor, it's really just saving its hearts.",
+          "image_prompt": "Cartoon frame of Leo waving goodbye to a little octopus strolling along the rocks, in a sunny rocky shoreline at low tide with clear tide pools, seaweed covered rocks and gentle waves.",
+          "setting": "beach",
+          "background": "a sunny rocky shoreline at low tide with clear tide pools, seaweed covered rocks and gentle waves",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mia",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo",
+            "Mia"
+          ],
+          "card_text": "SAVING ITS HEARTS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Cats Knock Things Off Tables",
+      "description": "Your cat stares at you, then shoves your mug off the table. Scientists have a few good ideas why.",
+      "tags": [
+        "cats",
+        "why do cats knock things over",
+        "cat behavior",
+        "funny cats",
+        "pet facts",
+        "animal facts",
+        "cat instincts",
+        "nature explained"
+      ],
+      "characters": [
+        {
+          "name": "Nora",
+          "look": "Composite sleepy cat owner with long red hair in a green hoodie, always holding a coffee mug",
+          "skin": "light",
+          "hair": "long",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#2E7D32",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Sam",
+          "look": "Composite friendly animal behavior expert with short black hair, a trim beard, glasses and a navy shirt",
+          "skin": "dark",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#283593",
+          "bottom": "#5D4037",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your cat looks you dead in the eye, then pushes your mug off the table. Why?",
+          "image_prompt": "Cartoon frame of Nora gasping as a smug orange cat nudges a mug toward the table edge, in a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window.",
+          "setting": "kitchen",
+          "background": "a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window",
+          "actors": [
+            {
+              "name": "Nora",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nora"
+          ],
+          "card_text": "WHY, CAT?!",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "WHY, CAT?!"
+        },
+        {
+          "narration": "Nora's cat, Pickles, did it every morning, so she asked Sam, an animal behavior expert.",
+          "image_prompt": "Cartoon frame of Nora describing the problem as Sam takes notes, in a cheerful animal behavior clinic office with cat posters, a scratching post and shelves of pet books.",
+          "setting": "office",
+          "background": "a cheerful animal behavior clinic office with cat posters, a scratching post and shelves of pet books",
+          "actors": [
+            {
+              "name": "Nora",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Sam",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nora",
+            "Sam"
+          ],
+          "card_text": "ASK AN EXPERT",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Scientists haven't proven one answer, he said, but there are a few strong ideas.",
+          "image_prompt": "Cartoon frame of Sam holding up a clipboard with three question marks, in a cheerful animal behavior clinic office with cat posters, a scratching post and shelves of pet books.",
+          "setting": "office",
+          "background": "a cheerful animal behavior clinic office with cat posters, a scratching post and shelves of pet books",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "NO ONE ANSWER",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Idea one is hunting. Cats are built to tap and bat at small things to see if they move.",
+          "image_prompt": "Cartoon frame of Sam pointing at a cat batting a toy mouse across the floor, in a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window.",
+          "setting": "home",
+          "background": "a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Nora",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam",
+            "Nora"
+          ],
+          "card_text": "HUNTER MODE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "HUNTER MODE"
+        },
+        {
+          "narration": "Your mug isn't prey, but that paw tap is the same instinct, checking if something is alive.",
+          "image_prompt": "Cartoon frame of a cat tapping a mug with one paw while Nora and Sam watch, in a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window.",
+          "setting": "kitchen",
+          "background": "a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window",
+          "actors": [
+            {
+              "name": "Nora",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Sam",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nora",
+            "Sam"
+          ],
+          "card_text": "IS IT ALIVE?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Idea two is attention. The moment something crashes, you jump up, shout and come running.",
+          "image_prompt": "Cartoon frame of Nora running into the kitchen at the sound of a smashed mug, in a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window.",
+          "setting": "kitchen",
+          "background": "a sunny apartment kitchen with a wooden table, a fruit bowl, a row of mugs and a cat tree by the window",
+          "actors": [
+            {
+              "name": "Nora",
+              "pose": "point",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nora"
+          ],
+          "card_text": "CRASH!",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "To a cat, even an annoyed human is a reward. Get a reaction once, and the habit sticks.",
+          "image_prompt": "Cartoon frame of Sam explaining while Pickles sits proudly on the sofa, in a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window.",
+          "setting": "home",
+          "background": "a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Nora",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam",
+            "Nora"
+          ],
+          "card_text": "REACTION = REWARD",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "IT WORKS"
+        },
+        {
+          "narration": "Idea three is plain boredom. Indoor cats without enough play may invent their own entertainment.",
+          "image_prompt": "Cartoon frame of Sam holding a box of cat toys beside a cat yawning on a shelf, in a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window.",
+          "setting": "home",
+          "background": "a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "BORED CAT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Sam's advice? Play with Pickles more, and keep the good mugs away from the edge.",
+          "image_prompt": "Cartoon frame of Nora dangling a feather wand as Pickles leaps happily, in a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window.",
+          "setting": "home",
+          "background": "a cozy living room with a grey sofa, a crowded side table, scattered cat toys and a sunny window",
+          "actors": [
+            {
+              "name": "Nora",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Sam",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nora",
+            "Sam"
+          ],
+          "card_text": "PLAY MORE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Honey Never Spoils",
+      "description": "Honey can sit in a cupboard for decades without rotting, thanks to sugar, acid and a little bit of bee chemistry.",
+      "tags": [
+        "honey",
+        "why honey never spoils",
+        "food science",
+        "bees",
+        "food facts",
+        "does honey expire",
+        "kitchen science",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Grace",
+          "look": "Composite cheerful beekeeper with a blonde bun, a mustard vest over a white shirt and a jar of honey",
+          "skin": "fair",
+          "hair": "bun",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#F9A825",
+          "bottom": "#6D4C41",
+          "hat": "none"
+        },
+        {
+          "name": "Omar",
+          "look": "Composite food scientist with short black hair, a neat beard, glasses and a white lab coat",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#F5F5F5",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "There's one food that can sit in your cupboard for decades and still not rot.",
+          "image_prompt": "Cartoon frame of Grace holding up a dusty jar of honey in amazement, in a cozy old farmhouse pantry with wooden shelves of jars, a lace curtain and warm afternoon light.",
+          "setting": "home",
+          "background": "a cozy old farmhouse pantry with wooden shelves of jars, a lace curtain and warm afternoon light",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "NEVER ROTS?",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "NEVER ROTS?"
+        },
+        {
+          "narration": "Grace, a beekeeper, found an old jar of honey in her grandma's pantry. It still smelled fine.",
+          "image_prompt": "Cartoon frame of Grace sniffing an old honey jar with a faded label, in a cozy old farmhouse pantry with wooden shelves of jars, a lace curtain and warm afternoon light.",
+          "setting": "home",
+          "background": "a cozy old farmhouse pantry with wooden shelves of jars, a lace curtain and warm afternoon light",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "GRANDMA'S JAR",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Omar, a food scientist, explained secret one. Honey is about four fifths sugar and very little water.",
+          "image_prompt": "Cartoon frame of Omar pointing at a chart showing honey as mostly sugar, in a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters.",
+          "setting": "lab",
+          "background": "a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Grace",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Grace"
+          ],
+          "card_text": "MOSTLY SUGAR",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "MOSTLY SUGAR"
+        },
+        {
+          "narration": "Germs need water to survive. In honey, the sugar actually pulls water out of them.",
+          "image_prompt": "Cartoon frame of Omar showing Grace shriveled germs under a microscope, in a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters.",
+          "setting": "lab",
+          "background": "a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Grace"
+          ],
+          "card_text": "GERMS DRY OUT",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Second, honey is acidic, about as acidic as some fruit juices, which most germs hate.",
+          "image_prompt": "Cartoon frame of Omar holding a pH strip next to a honey jar and a glass of juice, in a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters.",
+          "setting": "lab",
+          "background": "a clean food science lab with glass beakers, a microscope and jars of golden honey on steel counters",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "TOO ACIDIC",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Third, bees add an enzyme that makes tiny amounts of hydrogen peroxide, a natural germ fighter.",
+          "image_prompt": "Cartoon frame of Grace lifting a honeycomb frame as Omar takes notes, in a sunny meadow full of wildflowers with rows of white wooden beehives and a picket fence.",
+          "setting": "outdoors_grass",
+          "background": "a sunny meadow full of wildflowers with rows of white wooden beehives and a picket fence",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Omar",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace",
+            "Omar"
+          ],
+          "card_text": "BEE CHEMISTRY",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "BEE CHEMISTRY"
+        },
+        {
+          "narration": "Bees even fan their wings to evaporate extra water before sealing the comb with wax.",
+          "image_prompt": "Cartoon frame of Grace holding a capped honeycomb frame with bees buzzing around, in a sunny meadow full of wildflowers with rows of white wooden beehives and a picket fence.",
+          "setting": "outdoors_grass",
+          "background": "a sunny meadow full of wildflowers with rows of white wooden beehives and a picket fence",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "WAX SEAL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "There's one catch. If honey soaks up too much moisture, it can ferment, so keep the lid tight.",
+          "image_prompt": "Cartoon frame of Omar pointing at an open honey jar near a steaming kettle, in a bright country kitchen with a stove, a pot of warm water and honey jars on the counter.",
+          "setting": "kitchen",
+          "background": "a bright country kitchen with a stove, a pot of warm water and honey jars on the counter",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Grace",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Grace"
+          ],
+          "card_text": "KEEP IT SEALED",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "LID ON!"
+        },
+        {
+          "narration": "And those crystals? Just sugar settling out. Grace warmed the jar, and it turned golden again.",
+          "image_prompt": "Cartoon frame of Grace lifting a glowing golden jar out of a pot of warm water, in a bright country kitchen with a stove, a pot of warm water and honey jars on the counter.",
+          "setting": "kitchen",
+          "background": "a bright country kitchen with a stove, a pot of warm water and honey jars on the counter",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Omar",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace",
+            "Omar"
+          ],
+          "card_text": "GOLDEN AGAIN",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How Doritos Were Born at Disneyland",
+      "description": "One of the world's most famous chips may have started as fried leftovers at a restaurant inside Disneyland.",
+      "tags": [
+        "doritos",
+        "doritos origin",
+        "disneyland",
+        "casa de fritos",
+        "snack history",
+        "food history",
+        "arch west",
+        "brand origins"
+      ],
+      "characters": [
+        {
+          "name": "Rosa",
+          "look": "Composite nineteen sixties restaurant cook with a black bun, a red blouse and a white apron",
+          "skin": "tan",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "apron",
+          "top": "#C62828",
+          "bottom": "#FAFAFA",
+          "hat": "none"
+        },
+        {
+          "name": "Arch",
+          "look": "Frito-Lay marketing executive Arch West, with short grey hair, glasses and a brown nineteen sixties suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#6D4C41",
+          "bottom": "#3E2723",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "One of the most famous snacks on Earth may have started as leftovers at Disneyland.",
+          "image_prompt": "Cartoon frame of Rosa holding a basket of triangle chips in front of a frontier town, in a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags.",
+          "setting": "outdoors_grass",
+          "background": "a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "DISNEYLAND?!",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "DISNEYLAND?!"
+        },
+        {
+          "narration": "When Disneyland opened in nineteen fifty five, it had a restaurant called Casa de Fritos, run with the Frito company.",
+          "image_prompt": "Cartoon frame of Rosa waving from the doorway of a Mexican restaurant in a frontier town, in a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags.",
+          "setting": "outdoors_grass",
+          "background": "a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "CASA DE FRITOS",
+          "icon": "house",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "The story goes that its cooks hated throwing away stale tortillas.",
+          "image_prompt": "Cartoon frame of Rosa frowning at a stack of stale tortillas over a trash can, in a busy nineteen sixties restaurant kitchen with bubbling fryers, stacks of corn tortillas and a seasoning shaker.",
+          "setting": "kitchen",
+          "background": "a busy nineteen sixties restaurant kitchen with bubbling fryers, stacks of corn tortillas and a seasoning shaker",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "STALE TORTILLAS",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So they cut them into triangles, fried them, seasoned them, and sold them as chips.",
+          "image_prompt": "Cartoon frame of Rosa shaking seasoning over golden triangle chips fresh from the fryer, in a busy nineteen sixties restaurant kitchen with bubbling fryers, stacks of corn tortillas and a seasoning shaker.",
+          "setting": "kitchen",
+          "background": "a busy nineteen sixties restaurant kitchen with bubbling fryers, stacks of corn tortillas and a seasoning shaker",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "FRIED LEFTOVERS",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "FRIED LEFTOVERS"
+        },
+        {
+          "narration": "Guests loved them, and word reached Frito-Lay, where an executive named Arch West saw big potential.",
+          "image_prompt": "Cartoon frame of Arch studying a sales report with a chip in his hand, in a nineteen sixties snack company office with wood paneling, sales charts and sample chip bags on the desk.",
+          "setting": "office",
+          "background": "a nineteen sixties snack company office with wood paneling, sales charts and sample chip bags on the desk",
+          "actors": [
+            {
+              "name": "Arch",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Arch"
+          ],
+          "card_text": "BIG POTENTIAL",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen sixty six, Doritos launched nationwide. The name loosely means little golden things in Spanish.",
+          "image_prompt": "Cartoon frame of Arch pointing proudly at shelves of brand new chip bags, in a nineteen sixties grocery store snack aisle with colorful chip bags and a checkout counter.",
+          "setting": "store",
+          "background": "a nineteen sixties grocery store snack aisle with colorful chip bags and a checkout counter",
+          "actors": [
+            {
+              "name": "Arch",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Rosa",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Arch",
+            "Rosa"
+          ],
+          "card_text": "LITTLE GOLDEN THINGS",
+          "icon": "globe",
+          "sfx": "cash_register",
+          "popup": "1966"
+        },
+        {
+          "narration": "The first chips were plain toasted corn. Taco came next, then Nacho Cheese in nineteen seventy two.",
+          "image_prompt": "Cartoon frame of Arch holding up an orange bag of cheese chips like a trophy, in a nineteen sixties grocery store snack aisle with colorful chip bags and a checkout counter.",
+          "setting": "store",
+          "background": "a nineteen sixties grocery store snack aisle with colorful chip bags and a checkout counter",
+          "actors": [
+            {
+              "name": "Arch",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Arch"
+          ],
+          "card_text": "NACHO CHEESE, 1972",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "NACHO CHEESE"
+        },
+        {
+          "narration": "To be fair, Arch West's family says he dreamed it up himself, so the origin is still debated.",
+          "image_prompt": "Cartoon frame of Arch and Rosa facing each other across a desk covered in chip bags, in a nineteen sixties snack company office with wood paneling, sales charts and sample chip bags on the desk.",
+          "setting": "office",
+          "background": "a nineteen sixties snack company office with wood paneling, sales charts and sample chip bags on the desk",
+          "actors": [
+            {
+              "name": "Arch",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Rosa",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Arch",
+            "Rosa"
+          ],
+          "card_text": "WHO INVENTED IT?",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Either way, Arch loved them. When he died in twenty eleven, his family tossed Doritos into his grave.",
+          "image_prompt": "Cartoon frame of Arch and Rosa raising chips in a toast under pennant flags, in a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags.",
+          "setting": "outdoors_grass",
+          "background": "a sunny nineteen fifties theme park frontier town with wooden storefronts, hitching posts and pennant flags",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Arch",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa",
+            "Arch"
+          ],
+          "card_text": "CHIPS FOREVER",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Switzerland Bans Owning Just One Guinea Pig",
+      "description": "In Switzerland, keeping a single guinea pig breaks animal welfare rules, and it created a very unusual rental business.",
+      "tags": [
+        "guinea pig",
+        "switzerland",
+        "strange laws",
+        "weird laws",
+        "animal welfare",
+        "pet facts",
+        "swiss law",
+        "travel facts"
+      ],
+      "characters": [
+        {
+          "name": "Lena",
+          "look": "Composite young Zurich office worker with a brown ponytail in a lavender hoodie",
+          "skin": "light",
+          "hair": "ponytail",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#9575CD",
+          "bottom": "#455A64",
+          "hat": "none"
+        },
+        {
+          "name": "Marco",
+          "look": "Composite friendly Swiss pet shop owner with curly grey hair, glasses and a green apron",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": true,
+          "outfit": "apron",
+          "top": "#388E3C",
+          "bottom": "#5D4037",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In Switzerland, owning just one guinea pig can get you in trouble with the law.",
+          "image_prompt": "Cartoon frame of Lena gasping while holding a single guinea pig in a small box, in a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter.",
+          "setting": "store",
+          "background": "a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "ONE IS ILLEGAL",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "ONE IS ILLEGAL"
+        },
+        {
+          "narration": "Lena wanted one fluffy guinea pig for her Zurich apartment. At the pet shop, Marco shook his head.",
+          "image_prompt": "Cartoon frame of Lena pointing at a guinea pig while Marco shakes his head behind the counter, in a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter.",
+          "setting": "store",
+          "background": "a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Marco",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena",
+            "Marco"
+          ],
+          "card_text": "JUST ONE, PLEASE",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Since two thousand eight, Swiss animal welfare rules say social animals like guinea pigs must have company of their own kind.",
+          "image_prompt": "Cartoon frame of Marco holding up an official rulebook in a government chamber, in a small Swiss government chamber with wooden benches, a red flag with a white cross and tall windows.",
+          "setting": "courtroom",
+          "background": "a small Swiss government chamber with wooden benches, a red flag with a white cross and tall windows",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "THE RULE",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "SINCE 2008"
+        },
+        {
+          "narration": "Guinea pigs are herd animals that chat with squeaks and purrs.",
+          "image_prompt": "Cartoon frame of Marco pointing at a group of guinea pigs huddled together in a run, in a green Swiss backyard with a fenced guinea pig run, little wooden huts and snowy mountains beyond.",
+          "setting": "outdoors_grass",
+          "background": "a green Swiss backyard with a fenced guinea pig run, little wooden huts and snowy mountains beyond",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Lena",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco",
+            "Lena"
+          ],
+          "card_text": "HERD ANIMALS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Kept alone, they can get stressed, and Swiss lawmakers treat that as a welfare problem.",
+          "image_prompt": "Cartoon frame of Lena looking sadly at a lone guinea pig in a big empty enclosure, in a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views.",
+          "setting": "home",
+          "background": "a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "LONELY = STRESSED",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So Lena went home with two. The same rule covers other social pets too.",
+          "image_prompt": "Cartoon frame of Lena cheering beside two guinea pigs munching hay together, in a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views.",
+          "setting": "home",
+          "background": "a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Marco",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena",
+            "Marco"
+          ],
+          "card_text": "TWO MINIMUM",
+          "icon": "lightbulb",
+          "sfx": "cash_register",
+          "popup": "TWO MINIMUM"
+        },
+        {
+          "narration": "But here's the twist. What happens when one of the pair dies?",
+          "image_prompt": "Cartoon frame of Lena biting her lip beside the enclosure, in a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views.",
+          "setting": "home",
+          "background": "a bright Zurich apartment living room with a big wooden guinea pig enclosure, potted plants and Alpine views",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "THE TWIST",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Buy a new partner, and it might outlive the old one, starting the cycle all over again.",
+          "image_prompt": "Cartoon frame of Marco shrugging beside a calendar while Lena gasps, in a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter.",
+          "setting": "store",
+          "background": "a tidy Swiss pet shop with rows of hutches, hay bales, water bottles and a wooden counter",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Lena",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco",
+            "Lena"
+          ],
+          "card_text": "ENDLESS CYCLE",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That's why a woman near Zurich started renting out guinea pigs, so the last one is never left alone.",
+          "image_prompt": "Cartoon frame of Marco carrying a guinea pig in a little box to a happy backyard run, in a green Swiss backyard with a fenced guinea pig run, little wooden huts and snowy mountains beyond.",
+          "setting": "outdoors_grass",
+          "background": "a green Swiss backyard with a fenced guinea pig run, little wooden huts and snowy mountains beyond",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Marco",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena",
+            "Marco"
+          ],
+          "card_text": "RENT-A-PIG",
+          "icon": "house",
+          "sfx": "none",
+          "popup": "RENT-A-PIG"
+        }
+      ]
+    },
+    {
+      "title": "Why Crows Hold Grudges",
+      "description": "Scientists wore a caveman mask to trap a few crows, and the birds remembered that face for years.",
+      "tags": [
+        "crows",
+        "crows hold grudges",
+        "crow intelligence",
+        "smart animals",
+        "animal facts",
+        "john marzluff",
+        "bird facts",
+        "nature explained"
+      ],
+      "characters": [
+        {
+          "name": "John",
+          "look": "Real wildlife scientist John Marzluff, with short grey hair, a grey beard and an olive field vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#6B8E23",
+          "bottom": "#4E342E",
+          "hat": "none"
+        },
+        {
+          "name": "Kim",
+          "look": "Composite graduate student researcher with a black bob, glasses, a red hoodie and a field notebook",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "hoodie",
+          "top": "#D32F2F",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "If you annoy a crow, it might remember your face for years, and tell its friends.",
+          "image_prompt": "Cartoon frame of Kim ducking as a crow glares down from a branch, in a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches.",
+          "setting": "outdoors_grass",
+          "background": "a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "CROW GRUDGE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "CROW GRUDGE"
+        },
+        {
+          "narration": "In two thousand six, scientist John Marzluff tested this at the University of Washington using a caveman mask.",
+          "image_prompt": "Cartoon frame of John holding up a rubber caveman mask in a research lab, in a university bird research lab with leg band kits, field notebooks, crow photos and a rubber caveman mask on a hook.",
+          "setting": "lab",
+          "background": "a university bird research lab with leg band kits, field notebooks, crow photos and a rubber caveman mask on a hook",
+          "actors": [
+            {
+              "name": "John",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Kim",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "John",
+            "Kim"
+          ],
+          "card_text": "THE MASK TEST",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Wearing the mask, his team trapped seven crows, banded their legs and released them unharmed.",
+          "image_prompt": "Cartoon frame of John in a caveman mask gently releasing a banded crow, in a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches.",
+          "setting": "outdoors_grass",
+          "background": "a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches",
+          "actors": [
+            {
+              "name": "John",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Kim",
+              "pose": "point",
+              "expression": "happy",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "John",
+            "Kim"
+          ],
+          "card_text": "SEVEN CROWS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "7 CROWS"
+        },
+        {
+          "narration": "Afterward, whenever someone walked through campus in that mask, crows dove, cawed and scolded loudly.",
+          "image_prompt": "Cartoon frame of Kim in the caveman mask surrounded by diving cawing crows, in a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches.",
+          "setting": "outdoors_grass",
+          "background": "a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "SCOLDED!",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Volunteers wearing a different, neutral mask were mostly ignored. The crows were reacting to that exact face.",
+          "image_prompt": "Cartoon frame of John pointing at calm crows while Kim wears a different mask, in a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches.",
+          "setting": "outdoors_grass",
+          "background": "a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches",
+          "actors": [
+            {
+              "name": "John",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Kim",
+              "pose": "shrug",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "John",
+            "Kim"
+          ],
+          "card_text": "THAT EXACT FACE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But here's the creepy part. Over the next few years, the number of scolding crows grew.",
+          "image_prompt": "Cartoon frame of John and Kim staring at power lines packed with angry crows, in a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars.",
+          "setting": "city_street",
+          "background": "a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "point",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "John",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim",
+            "John"
+          ],
+          "card_text": "IT SPREAD",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "IT SPREAD"
+        },
+        {
+          "narration": "Crows that were never trapped, even young ones born later, joined in. They had learned the grudge from others.",
+          "image_prompt": "Cartoon frame of John pointing at a young crow cawing beside older crows, in a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars.",
+          "setting": "city_street",
+          "background": "a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars",
+          "actors": [
+            {
+              "name": "John",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "John"
+          ],
+          "card_text": "LEARNED GRUDGE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "More than a decade later, crows on campus were still scolding the caveman mask.",
+          "image_prompt": "Cartoon frame of Kim checking a notebook as crows still scold the mask on campus, in a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches.",
+          "setting": "outdoors_grass",
+          "background": "a leafy university campus quad with brick buildings, tall trees, lamp posts and crows perched on branches",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "John",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim",
+            "John"
+          ],
+          "card_text": "A DECADE LATER",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "So be nice to the crows in your neighborhood. They're watching, and they talk.",
+          "image_prompt": "Cartoon frame of Kim waving at a row of crows perched on a fence, in a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars.",
+          "setting": "city_street",
+          "background": "a quiet Seattle neighborhood street with tall evergreen trees, power lines full of crows and parked cars",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "John",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim",
+            "John"
+          ],
+          "card_text": "BE NICE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

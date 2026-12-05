@@ -1,0 +1,4598 @@
+{
+  "topic": "How Chernobyl Exploded",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How Chernobyl Exploded",
+    "alt_titles": [
+      "Chernobyl Explained Like You're 5",
+      "The Off Button That Blew Up Chernobyl",
+      "Why Chernobyl's Safety Button Made It Worse",
+      "Chernobyl: The Last Forty Seconds"
+    ],
+    "description": "At one twenty three in the morning, the button meant to shut Chernobyl's reactor down helped blow it apart. Here is how a delayed safety test, a stalled reactor and a hidden design flaw turned into the worst nuclear accident in history.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "chernobyl",
+      "how chernobyl exploded",
+      "chernobyl explained",
+      "nuclear disaster",
+      "rbmk reactor",
+      "az-5",
+      "reactor 4",
+      "pripyat",
+      "dyatlov",
+      "akimov",
+      "toptunov",
+      "nuclear power",
+      "positive void coefficient",
+      "xenon poisoning",
+      "science explained",
+      "history explained",
+      "engineering disaster",
+      "animated explainer",
+      "soviet union",
+      "new safe confinement"
+    ],
+    "thumbnail_prompt": "A nervous young reactor operator in a white coat reaching for a big emergency button in a dim Soviet control room, while through the window a reactor building bursts apart in orange light and smoke.",
+    "thumbnail_text": "THE OFF BUTTON DID THIS",
+    "thumbnail_icon": "warning",
+    "characters": [
+      {
+        "name": "Akimov",
+        "look": "Calm night shift supervisor in his early thirties with short dark hair, thin rimmed glasses, a white operator coat and white cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": true,
+        "outfit": "labcoat",
+        "top": "#F5F5F5",
+        "bottom": "#455A64",
+        "hat": "cap"
+      },
+      {
+        "name": "Toptunov",
+        "look": "Young reactor control engineer, twenty five, with short black hair, a thin moustache, a pale blue operator coat and white cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "labcoat",
+        "top": "#BBDEFB",
+        "bottom": "#37474F",
+        "hat": "cap"
+      },
+      {
+        "name": "Dyatlov",
+        "look": "Stern deputy chief engineer in his fifties with short grey hair, a heavy brow and a dark grey suit with a brown tie",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#546E7A",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Nova",
+        "look": "Cheerful science teacher and explainer with a curly red bun, round glasses and a green cardigan",
+        "skin": "medium",
+        "hair": "bun",
+        "hair_color": "red",
+        "beard": false,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#2E7D32",
+        "bottom": "#3E2723",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "One Button at One Twenty Three AM",
+      "A Reactor That Speeds Up When It Boils",
+      "The Test That Kept Getting Delayed",
+      "Flying the Reactor by Hand",
+      "The Last Forty Seconds",
+      "The Night Nobody Believed",
+      "Who Was to Blame, and What Is Left"
+    ],
+    "scenes": [
+      {
+        "narration": "At one twenty three in the morning, someone in a Soviet control room pressed the emergency button that was supposed to shut a nuclear reactor down. Within seconds, it exploded.",
+        "image_prompt": "Cartoon frame of Toptunov holding something up with a shocked look and Akimov thinking with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'the off button' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "THE OFF BUTTON",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": "1:23 AM"
+      },
+      {
+        "narration": "The button was labeled AZ five, the ultimate safety net. So how could the off switch become the trigger?",
+        "image_prompt": "Cartoon frame of Akimov pointing with a talk look and Toptunov thinking with a thinking look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'az five' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "AZ FIVE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 2,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": "AZ-5"
+      },
+      {
+        "narration": "This is the story of Reactor Number Four at the Chernobyl Nuclear Power Plant, in what was then Soviet Ukraine, on April twenty sixth, nineteen eighty six.",
+        "image_prompt": "Cartoon frame of Akimov standing with a neutral look and Toptunov waving with a happy look in a huge Soviet power plant complex beside a calm cooling pond, with a tall red and white striped ventilation stack and green spring fields, with the moment 'reactor number four' clearly visible.",
+        "setting": "outdoors_grass",
+        "background": "a huge Soviet power plant complex beside a calm cooling pond, with a tall red and white striped ventilation stack and green spring fields",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "briefcase"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "REACTOR NUMBER FOUR",
+        "icon": "factory",
+        "sfx": "paper_flip",
+        "scene_number": 3,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": "APRIL 26, 1986"
+      },
+      {
+        "narration": "Three men are at the center of it. Alexander Akimov, the thirty two year old shift supervisor, calm and careful, in charge of the night shift.",
+        "image_prompt": "Cartoon frame of Akimov hands on hips with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'the supervisor' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "hips",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov"
+        ],
+        "card_text": "THE SUPERVISOR",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 4,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "Leonid Toptunov, just twenty five, the senior engineer whose hands were on the reactor controls. He had held that job for only a few months.",
+        "image_prompt": "Cartoon frame of Toptunov pointing with a talk look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'the rookie' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov"
+        ],
+        "card_text": "THE ROOKIE",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "And Anatoly Dyatlov, the deputy chief engineer, fifty five years old, demanding and famously hard to argue with. He was there to oversee a test.",
+        "image_prompt": "Cartoon frame of Dyatlov hands on hips with a angry look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'the boss' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "THE BOSS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 6,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "By sunrise, the reactor was an open crater, spewing radioactive smoke into the sky. Two workers were already dead, and many more were dying.",
+        "image_prompt": "Cartoon frame of Akimov standing with a sad look and Toptunov shrugging with a shocked look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'an open crater' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "AN OPEN CRATER",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 7,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "Most people think they know why. Careless operators broke the rules. And yes, rules were broken. But that is only half the story.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a smug look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'only half' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "ONLY HALF",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "The other half was hidden inside the reactor itself, a design flaw so dangerous that, under the wrong conditions, the safety button could make things worse.",
+        "image_prompt": "Cartoon frame of Nova pointing with a worried look and Toptunov thinking with a shocked look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'a hidden flaw' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "magnifier"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "A HIDDEN FLAW",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 9,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "To understand how, we need to rewind about a day. But first, you need to know how this strange machine actually worked.",
+        "image_prompt": "Cartoon frame of Nova waving with a happy look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'rewind' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "REWIND",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 10,
+        "chapter": "One Button at One Twenty Three AM",
+        "popup": ""
+      },
+      {
+        "narration": "Hi, I'm Nova. Think of a nuclear reactor as a very fancy kettle. Its job is to make heat, boil water, and use the steam to spin a turbine that makes electricity.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'a fancy kettle' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "Nova",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "A FANCY KETTLE",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "scene_number": 11,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "The heat comes from uranium fuel. When a uranium atom splits, it throws out tiny particles called neutrons, which split more atoms, which throw out more neutrons.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a talk look and Akimov thinking with a thinking look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'splitting atoms' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Akimov"
+        ],
+        "card_text": "SPLITTING ATOMS",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "That's a chain reaction. Too few neutrons and it fizzles out. Too many and it runs away. The whole art is keeping it perfectly balanced.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look and Toptunov standing with a neutral look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'perfect balance' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "PERFECT BALANCE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "Chernobyl used a Soviet design called the R B M K. It was enormous, with more than sixteen hundred fuel channels, packed inside a giant stack of graphite blocks.",
+        "image_prompt": "Cartoon frame of Akimov pointing with a talk look and Toptunov thinking with a happy look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'the rbmk' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "THE RBMK",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 14,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": "1,600+ CHANNELS"
+      },
+      {
+        "narration": "The graphite slows the neutrons down, which oddly makes them better at splitting atoms. Water is pumped up through the channels to carry the heat away.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'graphite and water' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "GRAPHITE AND WATER",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "scene_number": 15,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "To steer it, operators use control rods containing boron, which soaks up neutrons like a sponge. Rods in, the reaction slows. Rods out, it speeds up.",
+        "image_prompt": "Cartoon frame of Toptunov pointing with a talk look and Akimov standing with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'rods in, rods out' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "RODS IN, RODS OUT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "Now here's where it gets strange. In this reactor, the cooling water also soaks up some neutrons. So the water itself acts like a gentle brake.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a thinking look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'water is a brake' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "Nova",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "WATER IS A BRAKE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "But if that water boils into steam bubbles, the brake gets weaker. More neutrons survive, more atoms split, the reactor gets hotter, and even more water boils.",
+        "image_prompt": "Cartoon frame of Nova pointing with a worried look and Toptunov shrugging with a shocked look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'boil, heat, repeat' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "BOIL, HEAT, REPEAT",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 18,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": "FEEDBACK LOOP"
+      },
+      {
+        "narration": "Engineers call it a positive void coefficient. Picture a car where going faster pushes the gas pedal down even harder, all by itself.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a smug look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'a self pushing pedal' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "A SELF PUSHING PEDAL",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "Most Western reactors were designed the opposite way. When their water boils away, the reaction slows down on its own. The R B M K could do the reverse.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look and Akimov thinking with a worried look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'the opposite' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Akimov"
+        ],
+        "card_text": "THE OPPOSITE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 20,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "And the danger was greatest at low power, exactly where this reactor would be sitting that night. But that's not even the strangest part.",
+        "image_prompt": "Cartoon frame of Nova thinking with a worried look and Toptunov standing with a neutral look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'low power danger' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "think",
+            "expression": "worried",
+            "position": "left",
+            "prop": "magnifier"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "LOW POWER DANGER",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 21,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "The control rods had a secret. Below the boron section of most rods hung a long tip made of graphite, about four and a half meters long.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a talk look and Akimov thinking with a thinking look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'a graphite tip' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Akimov"
+        ],
+        "card_text": "A GRAPHITE TIP",
+        "icon": "question",
+        "sfx": "crayon_scribble",
+        "scene_number": 22,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "The idea was efficiency. With a rod pulled all the way out, the graphite tip filled the gap, so water didn't sit there soaking up neutrons.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'built for efficiency' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "BUILT FOR EFFICIENCY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 23,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "But when a fully withdrawn rod drives back in, for the first few seconds that graphite tip pushes water out of the bottom of the core.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a worried look and Toptunov thinking with a shocked look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'water pushed out' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "WATER PUSHED OUT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "Water was the brake. Graphite is the accelerator. So for a few moments, the bottom of the reactor actually speeds up, before the boron arrives to slow it down.",
+        "image_prompt": "Cartoon frame of Nova pointing with a shocked look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'brake becomes gas' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "BRAKE BECOMES GAS",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 25,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": "BRAKE = GAS"
+      },
+      {
+        "narration": "And the rods were slow. They took roughly eighteen to twenty seconds to go all the way in. In the worst case, those seconds were everything.",
+        "image_prompt": "Cartoon frame of Akimov thinking with a worried look and Toptunov standing with a sad look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'twenty slow seconds' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "TWENTY SLOW SECONDS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": "~20 SECONDS"
+      },
+      {
+        "narration": "Was this known? Partly. A similar effect was spotted at another plant in nineteen eighty three, but the warning never clearly reached operators like Akimov.",
+        "image_prompt": "Cartoon frame of Dyatlov holding something up with a neutral look and Akimov shrugging with a worried look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'a lost warning' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov"
+        ],
+        "card_text": "A LOST WARNING",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "scene_number": 27,
+        "chapter": "A Reactor That Speeds Up When It Boils",
+        "popup": ""
+      },
+      {
+        "narration": "So why was Dyatlov's team running a test at all? Ironically, it was a safety test.",
+        "image_prompt": "Cartoon frame of Dyatlov pointing with a talk look and Akimov thinking with a thinking look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'a safety test' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov"
+        ],
+        "card_text": "A SAFETY TEST",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 28,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "If the plant ever lost outside power, the giant pumps that cool the reactor would stop. Backup diesel generators would kick in, but they needed about a minute to get going.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look and Akimov standing with a worried look in a huge Soviet power plant complex beside a calm cooling pond, with a tall red and white striped ventilation stack and green spring fields, with the moment 'one minute gap' clearly visible.",
+        "setting": "outdoors_grass",
+        "background": "a huge Soviet power plant complex beside a calm cooling pond, with a tall red and white striped ventilation stack and green spring fields",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Akimov"
+        ],
+        "card_text": "ONE MINUTE GAP",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "A minute without cooling is a very long time. So could the turbine, still spinning as it slowed, make enough electricity to bridge the gap?",
+        "image_prompt": "Cartoon frame of Akimov thinking with a thinking look and Toptunov pointing with a talk look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'bridge the gap' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "BRIDGE THE GAP",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 30,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "It had been tried three times before, and never fully worked. This was the next try, timed for a planned maintenance shutdown.",
+        "image_prompt": "Cartoon frame of Dyatlov hands on hips with a smug look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'try number four' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "TRY NUMBER FOUR",
+        "icon": "chart_up",
+        "sfx": "paper_flip",
+        "scene_number": 31,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "On April twenty fifth, the crew began slowly lowering the reactor's power, and by early afternoon it was running at about half.",
+        "image_prompt": "Cartoon frame of Toptunov pointing with a neutral look and Akimov standing with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'half power' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "point",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "HALF POWER",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": "50% POWER"
+      },
+      {
+        "narration": "As part of the plan, the emergency core cooling system was disconnected. That broke the rules, though it didn't cause the explosion.",
+        "image_prompt": "Cartoon frame of Akimov shrugging with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'cooling switched off' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov"
+        ],
+        "card_text": "COOLING SWITCHED OFF",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "Then came a phone call. A grid controller in Kyiv needed the electricity, because another power station had unexpectedly gone offline. The test had to wait.",
+        "image_prompt": "Cartoon frame of Dyatlov holding something up with a angry look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'kyiv calls' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "KYIV CALLS",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 34,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": "WAIT!"
+      },
+      {
+        "narration": "So the reactor sat at half power for roughly nine more hours. And that waiting quietly set a trap.",
+        "image_prompt": "Cartoon frame of Toptunov standing with a sad look and Akimov thinking with a thinking look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'nine hour delay' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "coffee"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "NINE HOUR DELAY",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 35,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": "+9 HOURS"
+      },
+      {
+        "narration": "When a reactor runs, it makes a byproduct called xenon one thirty five, which gobbles up neutrons. Normally, it burns away about as fast as it forms.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'xenon' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "Nova",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "XENON",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "scene_number": 36,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "But after power drops, xenon builds up faster than it burns. Engineers call it xenon poisoning. The reactor turns sluggish, like trying to run through deep mud.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a worried look and Toptunov shrugging with a sad look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'xenon poisoning' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "XENON POISONING",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "Finally, at about eleven at night, Kyiv gave the go ahead. Then came the shift change at midnight. The day shift, who had prepared for the test, went home.",
+        "image_prompt": "Cartoon frame of Dyatlov pointing with a talk look and Akimov waving with a neutral look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'shift change' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Akimov",
+            "pose": "wave",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov"
+        ],
+        "card_text": "SHIFT CHANGE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 38,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "Akimov's night shift inherited it. They had less time to prepare, a test program with notes crossed out, and a reactor already loaded with xenon.",
+        "image_prompt": "Cartoon frame of Akimov holding something up with a worried look and Toptunov thinking with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'handed the mess' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "HANDED THE MESS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 39,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "And this is where things start to go very wrong.",
+        "image_prompt": "Cartoon frame of Toptunov standing with a shocked look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'very wrong' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov"
+        ],
+        "card_text": "VERY WRONG",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 40,
+        "chapter": "The Test That Kept Getting Delayed",
+        "popup": ""
+      },
+      {
+        "narration": "Just after midnight, Toptunov was lowering power toward the test level, around seven hundred megawatts of heat. The plan was to hold it there.",
+        "image_prompt": "Cartoon frame of Toptunov pointing with a talk look and Akimov standing with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment '700 megawatts' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "700 MEGAWATTS",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "Then, at about twenty eight minutes past midnight, power suddenly plunged to roughly thirty megawatts. Almost nothing. The reactor had nearly stalled.",
+        "image_prompt": "Cartoon frame of Toptunov holding something up with a shocked look and Akimov thinking with a shocked look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'power plunges' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "POWER PLUNGES",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 42,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "30 MW"
+      },
+      {
+        "narration": "Why? Accounts differ. It may have been a control setting slip during a handover between automatic systems, the xenon, or both. Either way, the reactor was in a deep hole.",
+        "image_prompt": "Cartoon frame of Akimov shrugging with a thinking look and Toptunov shrugging with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'what happened?' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "WHAT HAPPENED?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 43,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "The textbook move was to stop, shut it down, and wait a day or so for the xenon to clear. That would mean no test.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'shut it down' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "SHUT IT DOWN",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "Several operators later said Dyatlov pushed to raise power and carry on. Dyatlov disputed parts of that for the rest of his life. But the power did go back up.",
+        "image_prompt": "Cartoon frame of Dyatlov pointing with a angry look and Akimov standing with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'carry on' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov"
+        ],
+        "card_text": "CARRY ON",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 45,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "DISPUTED"
+      },
+      {
+        "narration": "To fight the xenon, the crew pulled control rods out, and kept pulling. Bit by bit, power crept back up, but only to about two hundred megawatts. Far below the plan.",
+        "image_prompt": "Cartoon frame of Toptunov holding something up with a worried look and Akimov thinking with a thinking look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'pulling rods' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "PULLING RODS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 46,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "200 MW"
+      },
+      {
+        "narration": "And here's the frightening part. The rules required a safety margin worth at least fifteen control rods. Shortly before the test, a printout suggested it was down to about eight.",
+        "image_prompt": "Cartoon frame of Akimov holding something up with a shocked look and Toptunov thinking with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment '15 required, 8 left' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "15 REQUIRED, 8 LEFT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 47,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "15 VS 8"
+      },
+      {
+        "narration": "Most rods were almost fully withdrawn, with their graphite tips parked near the bottom of the core. The trap was loaded.",
+        "image_prompt": "Cartoon frame of Nova pointing with a worried look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'the trap is set' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE TRAP IS SET",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 48,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "Meanwhile, two extra cooling pumps had been switched on, so all eight main pumps were running, pushing huge amounts of water through the core.",
+        "image_prompt": "Cartoon frame of Akimov pointing with a talk look and Toptunov standing with a neutral look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'all eight pumps' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "wrench"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "ALL EIGHT PUMPS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "8 PUMPS"
+      },
+      {
+        "narration": "The water was flowing so fast it barely had time to heat up, so it sat just below boiling. One small nudge, and it would flash into steam.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a worried look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'just below boiling' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "JUST BELOW BOILING",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "Let's add it up. Low power, where the reactor is least stable. Water right at boiling point. Almost all the rods out. And several automatic protections switched off.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look and Toptunov thinking with a worried look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'add it up' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "Nova",
+        "characters": [
+          "Nova",
+          "Toptunov"
+        ],
+        "card_text": "ADD IT UP",
+        "icon": "scale",
+        "sfx": "crayon_scribble",
+        "scene_number": 51,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "Some accounts say the operators were uneasy. But the test was scheduled, the boss was watching, and the clock was ticking.",
+        "image_prompt": "Cartoon frame of Dyatlov hands on hips with a smug look and Akimov standing with a worried look and Toptunov thinking with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'the clock ticks' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "far_left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "far_right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "THE CLOCK TICKS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": ""
+      },
+      {
+        "narration": "At one twenty three and four seconds in the morning, the test began.",
+        "image_prompt": "Cartoon frame of Akimov pointing with a talk look and Toptunov holding something up with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'test begins' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "TEST BEGINS",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 53,
+        "chapter": "Flying the Reactor by Hand",
+        "popup": "1:23:04"
+      },
+      {
+        "narration": "Steam to the turbine was cut off. The giant turbine began to coast, spinning down like a bicycle wheel after you stop pedaling.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look and Akimov standing with a neutral look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'the turbine coasts' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Akimov"
+        ],
+        "card_text": "THE TURBINE COASTS",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 54,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "As it slowed, it made less electricity, so the four pumps it was powering began to slow down too. Less water flowed through the reactor.",
+        "image_prompt": "Cartoon frame of Toptunov thinking with a worried look and Akimov standing with a worried look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'pumps slow down' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "PUMPS SLOW DOWN",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Less water meant more boiling. More boiling meant fewer neutrons soaked up. And fewer neutrons soaked up meant more power. The feedback loop had started.",
+        "image_prompt": "Cartoon frame of Nova pointing with a worried look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'the loop starts' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE LOOP STARTS",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "scene_number": 56,
+        "chapter": "The Last Forty Seconds",
+        "popup": "LOOP STARTS"
+      },
+      {
+        "narration": "For about thirty seconds, the instruments looked fairly calm. The test was running. Nobody in the room seemed alarmed.",
+        "image_prompt": "Cartoon frame of Akimov standing with a neutral look and Toptunov standing with a neutral look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'a calm thirty seconds' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "coffee"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "A CALM THIRTY SECONDS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Then, at one twenty three and forty seconds, the AZ five button was pressed. Emergency shutdown. Every control rod began driving down into the core.",
+        "image_prompt": "Cartoon frame of Akimov pointing with a shocked look and Toptunov holding something up with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'az five pressed' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "AZ FIVE PRESSED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 58,
+        "chapter": "The Last Forty Seconds",
+        "popup": "AZ-5!"
+      },
+      {
+        "narration": "Why it was pressed is still debated. Maybe it was the planned end of the test. Maybe someone saw power rising. Either way, it was meant to make everything safe.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a thinking look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'why press it?' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "WHY PRESS IT?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 59,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "And this is where the design flaw struck. Over two hundred rods started moving down at the same time, with their graphite tips leading the way.",
+        "image_prompt": "Cartoon frame of Nova pointing with a shocked look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'tips first' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "TIPS FIRST",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 60,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "At the bottom of the core, the graphite pushed out the water. Power down there jumped instantly. More heat, more steam, more power.",
+        "image_prompt": "Cartoon frame of Toptunov holding something up with a shocked look and Akimov thinking with a shocked look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'power jumps' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Akimov"
+        ],
+        "card_text": "POWER JUMPS",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 61,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Within a few seconds, power soared. Estimates suggest it reached around ten times the reactor's normal full output, maybe more. The instruments could not keep up.",
+        "image_prompt": "Cartoon frame of Akimov holding something up with a shocked look and Toptunov shrugging with a shocked look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'ten times full power' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "TEN TIMES FULL POWER",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 62,
+        "chapter": "The Last Forty Seconds",
+        "popup": "10X POWER"
+      },
+      {
+        "narration": "Fuel overheated and burst. Channels ruptured. The rods jammed, stuck only about a third of the way down. The off switch had become a match.",
+        "image_prompt": "Cartoon frame of Nova pointing with a sad look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'the rods jam' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE RODS JAM",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 63,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Then came the first explosion. Not a nuclear bomb, but a massive steam explosion, as water flashed into steam faster than anything could hold it.",
+        "image_prompt": "Cartoon frame of Akimov standing with a shocked look and Toptunov standing with a shocked look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'steam explosion' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "STEAM EXPLOSION",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 64,
+        "chapter": "The Last Forty Seconds",
+        "popup": "BOOM"
+      },
+      {
+        "narration": "It was strong enough to heave up the reactor's giant lid, a concrete and steel slab weighing well over a thousand tonnes, and drop it back down tilted on its side.",
+        "image_prompt": "Cartoon frame of Nova pointing with a shocked look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'the lid flies' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE LID FLIES",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "The Last Forty Seconds",
+        "popup": "1,000+ TONNES"
+      },
+      {
+        "narration": "Seconds later, a second explosion, possibly hydrogen, possibly a final burst of nuclear power. Its cause is still argued about. It tore the building open.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a worried look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'a second blast' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "A SECOND BLAST",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 66,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Burning chunks of graphite and fuel rained across the site and onto nearby roofs. The reactor core was now open to the sky.",
+        "image_prompt": "Cartoon frame of Akimov shrugging with a sad look and Toptunov thinking with a sad look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'open to the sky' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "think",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "OPEN TO THE SKY",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "From the button to the blast took only a few seconds. But what happened next might be even harder to believe.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a worried look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'harder to believe' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "HARDER TO BELIEVE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 68,
+        "chapter": "The Last Forty Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "In the control room, the lights flickered, dust fell from the ceiling, and alarms howled. Akimov and Toptunov had no idea the reactor was gone.",
+        "image_prompt": "Cartoon frame of Akimov thinking with a shocked look and Toptunov shrugging with a worried look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'alarms howl' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "ALARMS HOWL",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 69,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "Their instruments made no sense. The idea that the core itself had blown apart was so unthinkable that, at first, almost nobody believed it.",
+        "image_prompt": "Cartoon frame of Dyatlov hands on hips with a angry look and Akimov shrugging with a thinking look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'unthinkable' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Akimov",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov",
+          "Akimov"
+        ],
+        "card_text": "UNTHINKABLE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 70,
+        "chapter": "The Night Nobody Believed",
+        "popup": "IMPOSSIBLE?"
+      },
+      {
+        "narration": "Akimov believed the reactor was intact and just needed water. So the focus became pumping in more. But there was no core left to cool.",
+        "image_prompt": "Cartoon frame of Akimov pointing with a worried look and Dyatlov thinking with a thinking look in a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights, with the moment 'just add water' clearly visible.",
+        "setting": "office",
+        "background": "a dim nineteen eighties Soviet nuclear control room with long grey panels, hundreds of round dials, glowing push buttons and a big circular grid of indicator lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Dyatlov",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Dyatlov"
+        ],
+        "card_text": "JUST ADD WATER",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "Akimov and Toptunov went into the wrecked part of the building to open water valves by hand. They stayed for hours, absorbing deadly radiation.",
+        "image_prompt": "Cartoon frame of Akimov holding something up with a worried look and Toptunov holding something up with a worried look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'valves by hand' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "wrench"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "right",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "VALVES BY HAND",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "Firefighters arrived within minutes. Many were told it was an ordinary fire. They climbed onto the roofs in regular gear and fought the flames for hours.",
+        "image_prompt": "Cartoon frame of Nova pointing with a sad look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'firefighters arrive' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "FIREFIGHTERS ARRIVE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "By around five in the morning, the roof fires were out. But inside the reactor, the graphite kept burning for about ten days.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a sad look in a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack, with the moment 'ten days of fire' clearly visible.",
+        "setting": "night_city",
+        "background": "a Soviet power plant at night with a shattered reactor building, glowing debris, smoke rising into a dark sky and a red and white striped stack",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "TEN DAYS OF FIRE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 74,
+        "chapter": "The Night Nobody Believed",
+        "popup": "10 DAYS"
+      },
+      {
+        "narration": "Just three kilometers away was Pripyat, a young city of almost fifty thousand people, many of them plant workers and their families. Most slept right through it.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a quiet Soviet apartment city at night with tall white tower blocks, street lamps and a faint orange glow on the horizon, with the moment 'pripyat sleeps' clearly visible.",
+        "setting": "night_city",
+        "background": "a quiet Soviet apartment city at night with tall white tower blocks, street lamps and a faint orange glow on the horizon",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "PRIPYAT SLEEPS",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "The Night Nobody Believed",
+        "popup": "~50,000 PEOPLE"
+      },
+      {
+        "narration": "The next day was a warm Saturday. Children went to school. People went to weddings. Almost nobody knew anything serious had happened.",
+        "image_prompt": "Cartoon frame of Toptunov waving with a happy look and Nova shrugging with a worried look in a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses, with the moment 'a normal saturday' clearly visible.",
+        "setting": "city_street",
+        "background": "a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses",
+        "actors": [
+          {
+            "name": "Toptunov",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "food"
+          },
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Toptunov",
+          "Nova"
+        ],
+        "card_text": "A NORMAL SATURDAY",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 76,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "It wasn't until the afternoon of April twenty seventh, about thirty six hours after the explosion, that buses arrived to evacuate the entire city.",
+        "image_prompt": "Cartoon frame of Nova pointing with a worried look in a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses, with the moment 'the buses come' clearly visible.",
+        "setting": "city_street",
+        "background": "a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE BUSES COME",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 77,
+        "chapter": "The Night Nobody Believed",
+        "popup": "36 HOURS"
+      },
+      {
+        "narration": "Residents were told to pack for about three days. Almost none of them ever came back to live there.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a sad look in a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses, with the moment 'pack for three days' clearly visible.",
+        "setting": "city_street",
+        "background": "a sunny Soviet city street lined with white apartment blocks, poplar trees and a long row of yellow buses",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "PACK FOR THREE DAYS",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "And the outside world? It didn't hear from Moscow first. On April twenty eighth, at a nuclear plant in Sweden, more than a thousand kilometers away, radiation alarms went off.",
+        "image_prompt": "Cartoon frame of Nova pointing with a shocked look in a clean Swedish nuclear plant checkpoint with radiation monitor gates, blinking yellow lights and white tiled walls, with the moment 'sweden notices' clearly visible.",
+        "setting": "lab",
+        "background": "a clean Swedish nuclear plant checkpoint with radiation monitor gates, blinking yellow lights and white tiled walls",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "SWEDEN NOTICES",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 79,
+        "chapter": "The Night Nobody Believed",
+        "popup": "SWEDEN?!"
+      },
+      {
+        "narration": "At first, the Swedes suspected their own plant. But the contamination wasn't coming from their reactor. It was drifting in on the wind, from the Soviet Union.",
+        "image_prompt": "Cartoon frame of Nova thinking with a thinking look in a clean Swedish nuclear plant checkpoint with radiation monitor gates, blinking yellow lights and white tiled walls, with the moment 'blowing in the wind' clearly visible.",
+        "setting": "lab",
+        "background": "a clean Swedish nuclear plant checkpoint with radiation monitor gates, blinking yellow lights and white tiled walls",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "BLOWING IN THE WIND",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 80,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "Only that evening did Soviet state television read a short statement admitting there had been an accident. It was just a few sentences long.",
+        "image_prompt": "Cartoon frame of Dyatlov standing with a neutral look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'a few sentences' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "A FEW SENTENCES",
+        "icon": "phone",
+        "sfx": "paper_flip",
+        "scene_number": 81,
+        "chapter": "The Night Nobody Believed",
+        "popup": ""
+      },
+      {
+        "narration": "Akimov and Toptunov were flown to a hospital in Moscow. Both died of acute radiation sickness within weeks, Akimov on May eleventh and Toptunov on May fourteenth.",
+        "image_prompt": "Cartoon frame of Akimov standing with a sad look and Toptunov standing with a sad look in a plain nineteen eighties Moscow hospital ward with metal beds, white curtains and tall windows, with the moment 'lost in weeks' clearly visible.",
+        "setting": "hospital",
+        "background": "a plain nineteen eighties Moscow hospital ward with metal beds, white curtains and tall windows",
+        "actors": [
+          {
+            "name": "Akimov",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Toptunov",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Akimov",
+          "Toptunov"
+        ],
+        "card_text": "LOST IN WEEKS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "Two plant workers died on the night itself, and twenty eight more, including firefighters, died of radiation sickness in the months that followed.",
+        "image_prompt": "Cartoon frame of Nova standing with a sad look in a plain nineteen eighties Moscow hospital ward with metal beds, white curtains and tall windows, with the moment 'thirty lives' clearly visible.",
+        "setting": "hospital",
+        "background": "a plain nineteen eighties Moscow hospital ward with metal beds, white curtains and tall windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THIRTY LIVES",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 83,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": "30 DEATHS"
+      },
+      {
+        "narration": "The long term toll is fiercely debated. Thousands of thyroid cancers have been linked to the fallout, mostly in people exposed as children. Death estimates range from thousands to far higher.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a thinking look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'a debated toll' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "A DEBATED TOLL",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "Dyatlov survived his own heavy radiation dose. In nineteen eighty seven, he was sentenced to ten years in prison, along with the plant director and the chief engineer.",
+        "image_prompt": "Cartoon frame of Dyatlov standing with a angry look in a wood paneled Soviet courtroom with a raised judges bench, a red flag and rows of wooden benches, with the moment 'ten years' clearly visible.",
+        "setting": "courtroom",
+        "background": "a wood paneled Soviet courtroom with a raised judges bench, a red flag and rows of wooden benches",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "TEN YEARS",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 85,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": "10 YEARS"
+      },
+      {
+        "narration": "Early official reports blamed mostly the operators. But in nineteen ninety two, a revised international report put far more weight on the reactor's design flaws.",
+        "image_prompt": "Cartoon frame of Nova holding something up with a talk look and Dyatlov thinking with a smug look in a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant, with the moment 'the story changes' clearly visible.",
+        "setting": "office",
+        "background": "a cramped Soviet engineering office with stacks of paper, a rotary phone, a desk lamp and a wall chart of the power plant",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Dyatlov",
+            "pose": "think",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova",
+          "Dyatlov"
+        ],
+        "card_text": "THE STORY CHANGES",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 86,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "Dyatlov was released early because of poor health and died in nineteen ninety five, still insisting that the reactor, not his crew, was the real culprit.",
+        "image_prompt": "Cartoon frame of Dyatlov pointing with a angry look in a wood paneled Soviet courtroom with a raised judges bench, a red flag and rows of wooden benches, with the moment 'blame the machine' clearly visible.",
+        "setting": "courtroom",
+        "background": "a wood paneled Soviet courtroom with a raised judges bench, a red flag and rows of wooden benches",
+        "actors": [
+          {
+            "name": "Dyatlov",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dyatlov"
+        ],
+        "card_text": "BLAME THE MACHINE",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "The truth is both. The crew broke rules and pushed an unstable reactor. But the reactor was built so that, in that state, the safety button made things worse.",
+        "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'the truth is both' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE TRUTH IS BOTH",
+        "icon": "scale",
+        "sfx": "crayon_scribble",
+        "scene_number": 88,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "After the disaster, the remaining R B M K reactors were changed, with more control rods, faster shutdowns and fuel adjusted to tame that dangerous feedback loop.",
+        "image_prompt": "Cartoon frame of Nova cheering with a happy look in a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights, with the moment 'fixing the flaw' clearly visible.",
+        "setting": "factory",
+        "background": "a vast reactor hall with a huge circular floor made of square metal caps, a yellow overhead crane and pale concrete walls under harsh lights",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "FIXING THE FLAW",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "Today, Reactor Four sits under a giant steel arch, slid into place in twenty sixteen. It's taller than the Statue of Liberty and built to last about a hundred years.",
+        "image_prompt": "Cartoon frame of Nova pointing with a happy look in a gigantic silver steel arch covering an old reactor building, under a pale sky with wild grass in front, with the moment 'the giant arch' clearly visible.",
+        "setting": "outdoors_grass",
+        "background": "a gigantic silver steel arch covering an old reactor building, under a pale sky with wild grass in front",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE GIANT ARCH",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "scene_number": 90,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": "100 YEARS"
+      },
+      {
+        "narration": "Around it, a zone of roughly thirty kilometers in every direction is still largely off limits to residents. Wolves, deer and wild horses roam the empty streets.",
+        "image_prompt": "Cartoon frame of Nova thinking with a thinking look in an overgrown abandoned city with empty apartment blocks, a rusting yellow Ferris wheel and young birch trees pushing through cracked pavement, with the moment 'the zone' clearly visible.",
+        "setting": "forest",
+        "background": "an overgrown abandoned city with empty apartment blocks, a rusting yellow Ferris wheel and young birch trees pushing through cracked pavement",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "THE ZONE",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 91,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "So what do you think? Was Chernobyl mostly human error, or a machine that was waiting to fail? Tell us in the comments.",
+        "image_prompt": "Cartoon frame of Nova shrugging with a thinking look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'human or machine?' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "HUMAN OR MACHINE?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 92,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": ""
+      },
+      {
+        "narration": "Because the scariest lesson of Chernobyl is simple. Sometimes the button that's supposed to save you is only as safe as the design behind it.",
+        "image_prompt": "Cartoon frame of Nova hands on hips with a neutral look in a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows, with the moment 'as safe as the design' clearly visible.",
+        "setting": "classroom",
+        "background": "a bright classroom with a chalkboard showing a reactor diagram, a model cooling tower on the desk and sunny windows",
+        "actors": [
+          {
+            "name": "Nova",
+            "pose": "hips",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nova"
+        ],
+        "card_text": "AS SAFE AS THE DESIGN",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 93,
+        "chapter": "Who Was to Blame, and What Is Left",
+        "popup": "THE REAL LESSON"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why Space Is Completely Silent",
+      "description": "A giant explosion right next to you in space would make no sound at all. Here is why, and the one place space actually hums.",
+      "tags": [
+        "space",
+        "sound",
+        "vacuum",
+        "physics",
+        "why is space silent",
+        "astronauts",
+        "black hole sound",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Juno",
+          "look": "Composite astronaut with a short black ponytail, a white spacesuit with an orange stripe and a calm grin",
+          "skin": "brown",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "astronaut",
+          "top": "#FAFAFA",
+          "bottom": "#EF6C00",
+          "hat": "helmet"
+        },
+        {
+          "name": "Theo",
+          "look": "Composite physics teacher with curly grey hair, round glasses and a mustard sweater vest",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#F9A825",
+          "bottom": "#3E2723",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In space, an explosion right next to you would make zero sound.",
+          "image_prompt": "Cartoon frame of Juno holding something up with a shocked look in the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky, with the moment 'silent explosion' clearly visible.",
+          "setting": "space",
+          "background": "the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky",
+          "actors": [
+            {
+              "name": "Juno",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Juno"
+          ],
+          "card_text": "SILENT EXPLOSION",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "ZERO SOUND"
+        },
+        {
+          "narration": "Sound isn't a thing that flies. It's a shove passed from molecule to molecule.",
+          "image_prompt": "Cartoon frame of Theo pointing with a talk look and Juno thinking with a thinking look in a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows, with the moment 'sound is a shove' clearly visible.",
+          "setting": "classroom",
+          "background": "a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Juno",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo",
+            "Juno"
+          ],
+          "card_text": "SOUND IS A SHOVE",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "A sugar cube of air holds billions of billions of molecules, so the shove travels easily.",
+          "image_prompt": "Cartoon frame of Theo holding something up with a talk look in a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows, with the moment 'packed with air' clearly visible.",
+          "setting": "classroom",
+          "background": "a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "PACKED WITH AIR",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Between planets, there's only a handful of particles. Nobody's left to pass the shove along.",
+          "image_prompt": "Cartoon frame of Juno shrugging with a worried look in the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky, with the moment 'nobody to pass it' clearly visible.",
+          "setting": "space",
+          "background": "the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky",
+          "actors": [
+            {
+              "name": "Juno",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Juno"
+          ],
+          "card_text": "NOBODY TO PASS IT",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "EMPTY"
+        },
+        {
+          "narration": "So movie spaceship roars are fake. Space is nearly a vacuum, and a vacuum is silent.",
+          "image_prompt": "Cartoon frame of Theo shrugging with a smug look and Juno standing with a shocked look in a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows, with the moment 'movies lie' clearly visible.",
+          "setting": "classroom",
+          "background": "a bright classroom with a chalkboard full of wavy sound lines, a ringing bell in a glass jar on the desk and sunny windows",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Juno",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo",
+            "Juno"
+          ],
+          "card_text": "MOVIES LIE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "MOVIES LIE"
+        },
+        {
+          "narration": "Light is different. It needs no material at all, so we see stars we could never hear.",
+          "image_prompt": "Cartoon frame of Juno pointing with a happy look in the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky, with the moment 'light needs nothing' clearly visible.",
+          "setting": "space",
+          "background": "the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky",
+          "actors": [
+            {
+              "name": "Juno",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Juno"
+          ],
+          "card_text": "LIGHT NEEDS NOTHING",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Spacewalkers talk by radio. But a tool tapping their suit? They hear that, through solid material.",
+          "image_prompt": "Cartoon frame of Juno holding something up with a talk look and Theo thinking with a thinking look in the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky, with the moment 'radio and taps' clearly visible.",
+          "setting": "space",
+          "background": "the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky",
+          "actors": [
+            {
+              "name": "Juno",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Theo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Juno",
+            "Theo"
+          ],
+          "card_text": "RADIO AND TAPS",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The twist? Around one black hole in the Perseus cluster, thick gas carries a note fifty seven octaves below middle C.",
+          "image_prompt": "Cartoon frame of Theo pointing with a shocked look and Juno cheering with a shocked look in deep space with a glowing purple galaxy cluster, swirling gas clouds and a dark black hole at the center, with the moment 'a black hole hum' clearly visible.",
+          "setting": "space",
+          "background": "deep space with a glowing purple galaxy cluster, swirling gas clouds and a dark black hole at the center",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Juno",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo",
+            "Juno"
+          ],
+          "card_text": "A BLACK HOLE HUM",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "57 OCTAVES LOW"
+        },
+        {
+          "narration": "Far too deep to hear. So out there, an explosion next to you would make zero sound.",
+          "image_prompt": "Cartoon frame of Juno standing with a smug look in the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky, with the moment 'zero sound' clearly visible.",
+          "setting": "space",
+          "background": "the outside of a space station high above a blue Earth, with silver solar panels, handrails and a pitch black starry sky",
+          "actors": [
+            {
+              "name": "Juno",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Juno"
+          ],
+          "card_text": "ZERO SOUND",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Planes Don't Fly in Straight Lines on a Map",
+      "description": "That curved flight path on your seatback screen is not a detour. It is the shortcut, and the wind decides the rest.",
+      "tags": [
+        "aviation",
+        "flight paths",
+        "great circle",
+        "maps",
+        "mercator",
+        "jet stream",
+        "why planes curve",
+        "geography explained"
+      ],
+      "characters": [
+        {
+          "name": "Mara",
+          "look": "Composite airline captain with a short blonde bob, a navy pilot uniform with gold stripes and aviator calm",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#212121",
+          "hat": "cap"
+        },
+        {
+          "name": "Kai",
+          "look": "Composite curious kid passenger with spiky black hair, a red hoodie and a window seat obsession",
+          "skin": "tan",
+          "hair": "spiky",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#D32F2F",
+          "bottom": "#1565C0",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your flight path looks like a giant frown on the map. But it's actually the shortcut.",
+          "image_prompt": "Cartoon frame of Kai pointing with a shocked look and Mara standing with a smug look in a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route, with the moment 'the curvy route' clearly visible.",
+          "setting": "office",
+          "background": "a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Mara",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Mara"
+          ],
+          "card_text": "THE CURVY ROUTE",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "A SHORTCUT?!"
+        },
+        {
+          "narration": "Earth is a ball, and flat maps stretch it, like squashing an orange peel flat.",
+          "image_prompt": "Cartoon frame of Mara holding something up with a talk look and Kai thinking with a thinking look in a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string, with the moment 'squashed orange' clearly visible.",
+          "setting": "classroom",
+          "background": "a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string",
+          "actors": [
+            {
+              "name": "Mara",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Kai",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mara",
+            "Kai"
+          ],
+          "card_text": "SQUASHED ORANGE",
+          "icon": "globe",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "Mercator maps stretch the far north, so Greenland looks as big as Africa, which is about fourteen times bigger.",
+          "image_prompt": "Cartoon frame of Kai shrugging with a shocked look and Mara pointing with a talk look in a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string, with the moment 'greenland isn't huge' clearly visible.",
+          "setting": "classroom",
+          "background": "a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mara",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Mara"
+          ],
+          "card_text": "GREENLAND ISN'T HUGE",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": "14X BIGGER"
+        },
+        {
+          "narration": "On a globe, the shortest route is a great circle. Stretch a string from New York to Tokyo, and it swings way north.",
+          "image_prompt": "Cartoon frame of Mara pointing with a talk look in a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string, with the moment 'the string trick' clearly visible.",
+          "setting": "classroom",
+          "background": "a sunny classroom with a big spinning globe on the desk, a flat world map on the wall and a ball of red string",
+          "actors": [
+            {
+              "name": "Mara",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mara"
+          ],
+          "card_text": "THE STRING TRICK",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So those flights cross Alaska or the Arctic. A detour on paper, the short way for real.",
+          "image_prompt": "Cartoon frame of Kai cheering with a happy look and Mara waving with a happy look in a frozen Arctic landscape far below a high cruising jet, with icy white plains and a pale blue sky, with the moment 'over the top' clearly visible.",
+          "setting": "snow",
+          "background": "a frozen Arctic landscape far below a high cruising jet, with icy white plains and a pale blue sky",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mara",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Mara"
+          ],
+          "card_text": "OVER THE TOP",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "VIA THE ARCTIC"
+        },
+        {
+          "narration": "Then there's wind. Jet streams up high can blow over two hundred miles an hour.",
+          "image_prompt": "Cartoon frame of Mara pointing with a worried look in a green airfield under a wide blue sky with a white jet climbing above fluffy clouds, with the moment 'jet streams' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "a green airfield under a wide blue sky with a white jet climbing above fluffy clouds",
+          "actors": [
+            {
+              "name": "Mara",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mara"
+          ],
+          "card_text": "JET STREAMS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "200+ MPH"
+        },
+        {
+          "narration": "Flying east, pilots ride that tailwind to save fuel. Flying west, they dodge it, so routes change daily.",
+          "image_prompt": "Cartoon frame of Mara holding something up with a thinking look and Kai standing with a neutral look in a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route, with the moment 'ride the wind' clearly visible.",
+          "setting": "office",
+          "background": "a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route",
+          "actors": [
+            {
+              "name": "Mara",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Kai",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mara",
+            "Kai"
+          ],
+          "card_text": "RIDE THE WIND",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Storms, closed airspace and safety rules bend the path even more.",
+          "image_prompt": "Cartoon frame of Mara thinking with a thinking look in a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route, with the moment 'more bends' clearly visible.",
+          "setting": "office",
+          "background": "a modern jet cockpit with glowing screens, a curved windshield showing clouds and a map display with a curved route",
+          "actors": [
+            {
+              "name": "Mara",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mara"
+          ],
+          "card_text": "MORE BENDS",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So that giant frown on the map? It's actually the shortcut.",
+          "image_prompt": "Cartoon frame of Kai cheering with a happy look and Mara hands on hips with a smug look in a green airfield under a wide blue sky with a white jet climbing above fluffy clouds, with the moment 'the real shortcut' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "a green airfield under a wide blue sky with a white jet climbing above fluffy clouds",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Mara",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Mara"
+          ],
+          "card_text": "THE REAL SHORTCUT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How GPS Knows Exactly Where You Are",
+      "description": "Your phone finds you using clocks twelve thousand miles overhead, and Einstein is the reason they stay accurate.",
+      "tags": [
+        "gps",
+        "satellites",
+        "atomic clocks",
+        "relativity",
+        "einstein",
+        "how gps works",
+        "technology",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Sana",
+          "look": "Composite satellite engineer with long black hair, a white lab coat and a satellite pin",
+          "skin": "brown",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#FFFFFF",
+          "bottom": "#283593",
+          "hat": "none"
+        },
+        {
+          "name": "Milo",
+          "look": "Composite lost hiker with curly brown hair, a green vest over a red shirt and a big backpack",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#558B2F",
+          "bottom": "#6D4C41",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your phone finds you using clocks about twelve thousand miles up. And it never sends them a thing.",
+          "image_prompt": "Cartoon frame of Milo holding something up with a shocked look in a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley, with the moment 'clocks in space' clearly visible.",
+          "setting": "forest",
+          "background": "a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo"
+          ],
+          "card_text": "CLOCKS IN SPACE",
+          "icon": "phone",
+          "sfx": "bass_thud",
+          "popup": "12,000 MILES UP"
+        },
+        {
+          "narration": "About thirty GPS satellites circle Earth, each carrying ultra precise atomic clocks.",
+          "image_prompt": "Cartoon frame of Sana pointing with a talk look in a dark orbit high above a glowing blue Earth with a gold and silver GPS satellite spreading its solar panels, with the moment 'atomic clocks' clearly visible.",
+          "setting": "space",
+          "background": "a dark orbit high above a glowing blue Earth with a gold and silver GPS satellite spreading its solar panels",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana"
+          ],
+          "card_text": "ATOMIC CLOCKS",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "~30 SATELLITES"
+        },
+        {
+          "narration": "Each one broadcasts, here's the exact time, and here's exactly where I am.",
+          "image_prompt": "Cartoon frame of Sana holding something up with a talk look and Milo thinking with a thinking look in a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen, with the moment 'time and place' clearly visible.",
+          "setting": "lab",
+          "background": "a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Milo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana",
+            "Milo"
+          ],
+          "card_text": "TIME AND PLACE",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Your phone just listens. Signals travel at light speed, so the tiny delay reveals each satellite's distance.",
+          "image_prompt": "Cartoon frame of Milo pointing with a happy look and Sana standing with a smug look in a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley, with the moment 'just listening' clearly visible.",
+          "setting": "forest",
+          "background": "a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Sana",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo",
+            "Sana"
+          ],
+          "card_text": "JUST LISTENING",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "Three satellites pin down your spot. A fourth corrects your phone's cheaper clock.",
+          "image_prompt": "Cartoon frame of Sana pointing with a talk look in a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen, with the moment 'four bubbles' clearly visible.",
+          "setting": "lab",
+          "background": "a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana"
+          ],
+          "card_text": "FOUR BUBBLES",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": "4 SATELLITES"
+        },
+        {
+          "narration": "Timing is everything. Off by one millionth of a second, and you're off by about three hundred meters.",
+          "image_prompt": "Cartoon frame of Sana holding something up with a worried look and Milo shrugging with a shocked look in a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen, with the moment 'one millionth' clearly visible.",
+          "setting": "lab",
+          "background": "a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Milo",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana",
+            "Milo"
+          ],
+          "card_text": "ONE MILLIONTH",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "300 M OFF"
+        },
+        {
+          "narration": "Thanks to Einstein's relativity, satellite clocks run fast, by about thirty eight millionths of a second a day.",
+          "image_prompt": "Cartoon frame of Sana pointing with a shocked look in a dark orbit high above a glowing blue Earth with a gold and silver GPS satellite spreading its solar panels, with the moment 'einstein was right' clearly visible.",
+          "setting": "space",
+          "background": "a dark orbit high above a glowing blue Earth with a gold and silver GPS satellite spreading its solar panels",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana"
+          ],
+          "card_text": "EINSTEIN WAS RIGHT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "EINSTEIN!"
+        },
+        {
+          "narration": "Left alone, GPS would drift roughly ten kilometers daily. So engineers set the clocks to tick slightly slow.",
+          "image_prompt": "Cartoon frame of Sana cheering with a happy look and Milo thinking with a thinking look in a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen, with the moment 'set it slow' clearly visible.",
+          "setting": "lab",
+          "background": "a high tech satellite clean room with a gleaming atomic clock, blinking racks and a big orbit map on a screen",
+          "actors": [
+            {
+              "name": "Sana",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Milo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sana",
+            "Milo"
+          ],
+          "card_text": "SET IT SLOW",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "All that physics, so your map app can find you, using clocks about twelve thousand miles up.",
+          "image_prompt": "Cartoon frame of Milo cheering with a happy look and Sana waving with a happy look in a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley, with the moment 'found you' clearly visible.",
+          "setting": "forest",
+          "background": "a misty mountain hiking trail through tall pine trees with a wooden signpost and a distant valley",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Sana",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo",
+            "Sana"
+          ],
+          "card_text": "FOUND YOU",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Lightning Does Strike the Same Place Twice",
+      "description": "One park ranger was struck seven times. Here is why lightning keeps coming back to the same spots.",
+      "tags": [
+        "lightning",
+        "weather",
+        "thunderstorms",
+        "roy sullivan",
+        "empire state building",
+        "lake maracaibo",
+        "nature",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Roy",
+          "look": "Real park ranger Roy Sullivan, a sturdy man with short dark hair, a green ranger uniform and a wide brimmed hat",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#2E7D32",
+          "bottom": "#5D4037",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Ada",
+          "look": "Composite storm scientist with a curly black bun, glasses and a yellow rain jacket over a grey shirt",
+          "skin": "dark",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#FBC02D",
+          "bottom": "#424242",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "One man was struck by lightning seven times, and survived every single one.",
+          "image_prompt": "Cartoon frame of Roy holding something up with a shocked look in a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead, with the moment 'struck seven times' clearly visible.",
+          "setting": "forest",
+          "background": "a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead",
+          "actors": [
+            {
+              "name": "Roy",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Roy"
+          ],
+          "card_text": "STRUCK SEVEN TIMES",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "7 STRIKES"
+        },
+        {
+          "narration": "Roy Sullivan, a park ranger in Virginia's Shenandoah National Park, was hit between nineteen forty two and nineteen seventy seven.",
+          "image_prompt": "Cartoon frame of Roy waving with a happy look and Ada thinking with a thinking look in a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead, with the moment 'roy sullivan' clearly visible.",
+          "setting": "forest",
+          "background": "a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead",
+          "actors": [
+            {
+              "name": "Roy",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "trophy"
+            },
+            {
+              "name": "Ada",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Roy",
+            "Ada"
+          ],
+          "card_text": "ROY SULLIVAN",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "So lightning never strikes the same place twice? Totally wrong.",
+          "image_prompt": "Cartoon frame of Ada shrugging with a smug look in an open green meadow under a towering dark thundercloud with a single tall tree, with the moment 'myth busted' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "an open green meadow under a towering dark thundercloud with a single tall tree",
+          "actors": [
+            {
+              "name": "Ada",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ada"
+          ],
+          "card_text": "MYTH BUSTED",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "MYTH!"
+        },
+        {
+          "narration": "Lightning takes the easiest path down, and tall, pointy, isolated things give it a head start. So the same spots get hit again and again.",
+          "image_prompt": "Cartoon frame of Ada pointing with a talk look and Roy thinking with a worried look in an open green meadow under a towering dark thundercloud with a single tall tree, with the moment 'tall and pointy' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "an open green meadow under a towering dark thundercloud with a single tall tree",
+          "actors": [
+            {
+              "name": "Ada",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Roy",
+              "pose": "think",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ada",
+            "Roy"
+          ],
+          "card_text": "TALL AND POINTY",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "The Empire State Building gets struck about twenty three times a year.",
+          "image_prompt": "Cartoon frame of Ada pointing with a shocked look in a stormy New York skyline at night with the Empire State Building's tall spire lit by a jagged lightning bolt, with the moment 'empire state hits' clearly visible.",
+          "setting": "night_city",
+          "background": "a stormy New York skyline at night with the Empire State Building's tall spire lit by a jagged lightning bolt",
+          "actors": [
+            {
+              "name": "Ada",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ada"
+          ],
+          "card_text": "EMPIRE STATE HITS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "~23 PER YEAR"
+        },
+        {
+          "narration": "The twist? One flash is often three or four strokes down the same channel, in under a second. That's the flicker.",
+          "image_prompt": "Cartoon frame of Ada holding something up with a talk look and Roy shrugging with a shocked look in an open green meadow under a towering dark thundercloud with a single tall tree, with the moment 'the flicker' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "an open green meadow under a towering dark thundercloud with a single tall tree",
+          "actors": [
+            {
+              "name": "Ada",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Roy",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ada",
+            "Roy"
+          ],
+          "card_text": "THE FLICKER",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "3-4 STROKES"
+        },
+        {
+          "narration": "And over Lake Maracaibo in Venezuela, storms flash on up to around one hundred sixty nights a year.",
+          "image_prompt": "Cartoon frame of Ada cheering with a shocked look in the shore of a wide tropical lake at night with stilt houses on the water and a sky full of flickering lightning, with the moment 'lake maracaibo' clearly visible.",
+          "setting": "beach",
+          "background": "the shore of a wide tropical lake at night with stilt houses on the water and a sky full of flickering lightning",
+          "actors": [
+            {
+              "name": "Ada",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ada"
+          ],
+          "card_text": "LAKE MARACAIBO",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "160 NIGHTS"
+        },
+        {
+          "narration": "So when thunder roars, go indoors. Lightning loves a repeat.",
+          "image_prompt": "Cartoon frame of Roy pointing with a worried look and Ada hands on hips with a neutral look in an open green meadow under a towering dark thundercloud with a single tall tree, with the moment 'go indoors' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "an open green meadow under a towering dark thundercloud with a single tall tree",
+          "actors": [
+            {
+              "name": "Roy",
+              "pose": "point",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ada",
+              "pose": "hips",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Roy",
+            "Ada"
+          ],
+          "card_text": "GO INDOORS",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Just ask Roy Sullivan, struck seven times, who survived every single one.",
+          "image_prompt": "Cartoon frame of Roy cheering with a happy look and Ada waving with a happy look in a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead, with the moment 'still standing' clearly visible.",
+          "setting": "forest",
+          "background": "a stormy mountain forest in Shenandoah National Park with tall oaks, a winding trail and dark clouds overhead",
+          "actors": [
+            {
+              "name": "Roy",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "trophy"
+            },
+            {
+              "name": "Ada",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Roy",
+            "Ada"
+          ],
+          "card_text": "STILL STANDING",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Sunsets Are Red When the Sky Is Blue",
+      "description": "The sky turns red at sunset for the exact same reason it is blue at noon. It all comes down to the length of the trip.",
+      "tags": [
+        "sunset",
+        "blue sky",
+        "light",
+        "rayleigh scattering",
+        "krakatoa",
+        "physics",
+        "nature",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Lia",
+          "look": "Composite nature photographer with a long brown ponytail, a teal hoodie and a camera strap",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Omar",
+          "look": "Composite physics student with short black hair, a trimmed beard and an orange shirt",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#F57C00",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "The sky turns red at sunset for the exact same reason it's blue at noon.",
+          "image_prompt": "Cartoon frame of Lia holding something up with a shocked look in a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds, with the moment 'same reason' clearly visible.",
+          "setting": "beach",
+          "background": "a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds",
+          "actors": [
+            {
+              "name": "Lia",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lia"
+          ],
+          "card_text": "SAME REASON",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "SAME REASON?!"
+        },
+        {
+          "narration": "Sunlight looks white, but it's every color of the rainbow mixed together.",
+          "image_prompt": "Cartoon frame of Omar holding something up with a talk look and Lia thinking with a thinking look in a sunny classroom with a glass prism on the desk casting a rainbow onto a chalkboard full of light rays, with the moment 'all the colors' clearly visible.",
+          "setting": "classroom",
+          "background": "a sunny classroom with a glass prism on the desk casting a rainbow onto a chalkboard full of light rays",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Lia",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Lia"
+          ],
+          "card_text": "ALL THE COLORS",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "When it hits the air, tiny gas molecules scatter blue light about five times more than red.",
+          "image_prompt": "Cartoon frame of Omar pointing with a talk look in a sunny classroom with a glass prism on the desk casting a rainbow onto a chalkboard full of light rays, with the moment 'blue bounces more' clearly visible.",
+          "setting": "classroom",
+          "background": "a sunny classroom with a glass prism on the desk casting a rainbow onto a chalkboard full of light rays",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "BLUE BOUNCES MORE",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "5X MORE"
+        },
+        {
+          "narration": "So at noon, blue bounces all over the sky, coming at you from every direction.",
+          "image_prompt": "Cartoon frame of Lia pointing with a happy look and Omar standing with a smug look in a green hilltop at noon under a deep blue cloudless sky with a bright white sun, with the moment 'blue everywhere' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "a green hilltop at noon under a deep blue cloudless sky with a bright white sun",
+          "actors": [
+            {
+              "name": "Lia",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Omar",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lia",
+            "Omar"
+          ],
+          "card_text": "BLUE EVERYWHERE",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Why not violet? The sun gives off less of it, and our eyes favor blue.",
+          "image_prompt": "Cartoon frame of Lia shrugging with a thinking look and Omar pointing with a talk look in a green hilltop at noon under a deep blue cloudless sky with a bright white sun, with the moment 'why not violet?' clearly visible.",
+          "setting": "outdoors_grass",
+          "background": "a green hilltop at noon under a deep blue cloudless sky with a bright white sun",
+          "actors": [
+            {
+              "name": "Lia",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lia",
+            "Omar"
+          ],
+          "card_text": "WHY NOT VIOLET?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "NOT VIOLET?"
+        },
+        {
+          "narration": "At sunset, low light crosses up to about forty times more air to reach you.",
+          "image_prompt": "Cartoon frame of Omar pointing with a talk look and Lia standing with a neutral look in a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds, with the moment 'a longer trip' clearly visible.",
+          "setting": "beach",
+          "background": "a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Lia",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Lia"
+          ],
+          "card_text": "A LONGER TRIP",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "40X MORE AIR"
+        },
+        {
+          "narration": "Along the way, most of the blue gets scattered off. What survives is orange and red.",
+          "image_prompt": "Cartoon frame of Lia cheering with a happy look in a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds, with the moment 'red survives' clearly visible.",
+          "setting": "beach",
+          "background": "a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds",
+          "actors": [
+            {
+              "name": "Lia",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lia"
+          ],
+          "card_text": "RED SURVIVES",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Add dust and it gets wild. After Krakatoa erupted in eighteen eighty three, New York firefighters chased red skies, thinking something was burning.",
+          "image_prompt": "Cartoon frame of Omar shrugging with a shocked look and Lia standing with a shocked look in an eighteen eighties New York street at dusk with brick buildings, gas lamps and a blazing red sky, with the moment 'krakatoa skies' clearly visible.",
+          "setting": "city_street",
+          "background": "an eighteen eighties New York street at dusk with brick buildings, gas lamps and a blazing red sky",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Lia",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Lia"
+          ],
+          "card_text": "KRAKATOA SKIES",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "1883"
+        },
+        {
+          "narration": "Same light, same air, longer trip. Red at sunset, blue at noon, same reason.",
+          "image_prompt": "Cartoon frame of Lia waving with a happy look and Omar hands on hips with a smug look in a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds, with the moment 'just a longer trip' clearly visible.",
+          "setting": "beach",
+          "background": "a calm beach at sunset with a glowing orange sun sinking into the sea and pink streaky clouds",
+          "actors": [
+            {
+              "name": "Lia",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Omar",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lia",
+            "Omar"
+          ],
+          "card_text": "JUST A LONGER TRIP",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Volcanoes Make Their Own Lightning",
+      "description": "Some volcanoes build their own lightning storms without a single rain cloud. The secret is in the ash.",
+      "tags": [
+        "volcano",
+        "volcanic lightning",
+        "dirty thunderstorm",
+        "hunga tonga",
+        "lightning",
+        "nature",
+        "extreme earth",
+        "science explained"
+      ],
+      "characters": [
+        {
+          "name": "Kira",
+          "look": "Composite volcanologist with a short red bob, a silver heat suit jacket and a yellow hard hat",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#BDBDBD",
+          "bottom": "#E65100",
+          "hat": "hardhat"
+        },
+        {
+          "name": "Ben",
+          "look": "Composite storm photographer with short black hair, a beard, a navy hoodie and a camera",
+          "skin": "dark",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#1A237E",
+          "bottom": "#424242",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Some volcanoes erupt and then build their own lightning storm, no rain cloud needed.",
+          "image_prompt": "Cartoon frame of Ben holding something up with a shocked look in a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it, with the moment 'volcano lightning' clearly visible.",
+          "setting": "desert",
+          "background": "a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "VOLCANO LIGHTNING",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "NO RAIN CLOUD"
+        },
+        {
+          "narration": "People have seen it for ages. Nearly two thousand years ago, Pliny the Younger described flashes over Vesuvius.",
+          "image_prompt": "Cartoon frame of Kira pointing with a talk look and Ben thinking with a thinking look in ancient Roman ruins with stone columns and a smoking mountain in the distance under a dark sky, with the moment 'seen for ages' clearly visible.",
+          "setting": "castle",
+          "background": "ancient Roman ruins with stone columns and a smoking mountain in the distance under a dark sky",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira",
+            "Ben"
+          ],
+          "card_text": "SEEN FOR AGES",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": "AD 79"
+        },
+        {
+          "narration": "The secret is ash. Volcanic ash isn't soft. It's shattered rock and glass, blasted out by the trillions.",
+          "image_prompt": "Cartoon frame of Kira holding something up with a talk look in a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud, with the moment 'ash is rock' clearly visible.",
+          "setting": "lab",
+          "background": "a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira"
+          ],
+          "card_text": "ASH IS ROCK",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": "ROCK + GLASS"
+        },
+        {
+          "narration": "As jagged bits smash and grind in the rising plume, they build static charge, like socks in a dryer.",
+          "image_prompt": "Cartoon frame of Kira pointing with a talk look and Ben shrugging with a smug look in a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud, with the moment 'static charge' clearly visible.",
+          "setting": "lab",
+          "background": "a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Ben",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira",
+            "Ben"
+          ],
+          "card_text": "STATIC CHARGE",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Heavier bits fall, lighter ones rise, and positive and negative charges pull apart.",
+          "image_prompt": "Cartoon frame of Kira pointing with a thinking look in a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it, with the moment 'charges split' clearly visible.",
+          "setting": "desert",
+          "background": "a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "point",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira"
+          ],
+          "card_text": "CHARGES SPLIT",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "When the gap grows big enough, zap. A bolt leaps across the cloud.",
+          "image_prompt": "Cartoon frame of Ben cheering with a shocked look and Kira standing with a shocked look in a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it, with the moment 'zap' clearly visible.",
+          "setting": "desert",
+          "background": "a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Kira",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben",
+            "Kira"
+          ],
+          "card_text": "ZAP",
+          "icon": "power",
+          "sfx": "bass_thud",
+          "popup": "ZAP!"
+        },
+        {
+          "narration": "In the tallest plumes, water freezes into ice, which charges up like a normal thunderstorm.",
+          "image_prompt": "Cartoon frame of Kira holding something up with a talk look and Ben thinking with a thinking look in a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud, with the moment 'ice in the plume' clearly visible.",
+          "setting": "lab",
+          "background": "a volcano research lab with rock samples in jars, a seismograph scribbling and a big screen of an ash cloud",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira",
+            "Ben"
+          ],
+          "card_text": "ICE IN THE PLUME",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In twenty twenty two, Hunga Tonga set a record, peaking at over two thousand flashes a minute.",
+          "image_prompt": "Cartoon frame of Ben pointing with a shocked look and Kira cheering with a shocked look in a dark Pacific ocean seen from a rocky shore, with a gigantic mushroom shaped ash cloud on the horizon full of lightning, with the moment 'hunga tonga' clearly visible.",
+          "setting": "beach",
+          "background": "a dark Pacific ocean seen from a rocky shore, with a gigantic mushroom shaped ash cloud on the horizon full of lightning",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Kira",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben",
+            "Kira"
+          ],
+          "card_text": "HUNGA TONGA",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "2,000+ A MINUTE"
+        },
+        {
+          "narration": "Fire, ash and lightning from one mountain. A volcano that builds its own storm, no rain cloud needed.",
+          "image_prompt": "Cartoon frame of Kira hands on hips with a smug look and Ben waving with a happy look in a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it, with the moment 'its own storm' clearly visible.",
+          "setting": "desert",
+          "background": "a black volcanic landscape at night with an erupting volcano, a towering grey ash plume and purple lightning bolts inside it",
+          "actors": [
+            {
+              "name": "Kira",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ben",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kira",
+            "Ben"
+          ],
+          "card_text": "ITS OWN STORM",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4168 @@
+{
+  "topic": "How Depression era workers built Hoover Dam in about five years, from diverting the Colorado River to cooling the concrete from the inside",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How the Hoover Dam Was Built in Five Years",
+    "alt_titles": [
+      "How They Moved a River to Build Hoover Dam",
+      "The Dam That Would Take a Century to Cool",
+      "Hoover Dam Explained Like You're 5",
+      "The Men Who Hung From Cliffs to Build Hoover Dam"
+    ],
+    "description": "In nineteen thirty one, thousands of Depression era workers set out to plug the Colorado River with a wall of concrete over seven hundred feet tall. Here is how they moved a river, cooled the concrete from the inside and finished more than two years ahead of schedule, and what it cost them.",
+    "hashtags": [
+      "#explained",
+      "#storytime",
+      "#animation"
+    ],
+    "tags": [
+      "hoover dam",
+      "how hoover dam was built",
+      "hoover dam history",
+      "boulder dam",
+      "frank crowe",
+      "six companies",
+      "colorado river",
+      "lake mead",
+      "high scalers",
+      "great depression",
+      "engineering explained",
+      "concrete cooling",
+      "civil engineering",
+      "megaprojects",
+      "history of engineering",
+      "how things work",
+      "science explained",
+      "explained like you're 5",
+      "animated explainer",
+      "everyday science"
+    ],
+    "thumbnail_prompt": "A shocked high scaler dangling on a rope against a giant half built concrete dam in a deep desert canyon, cables and buckets overhead.",
+    "thumbnail_text": "5 YEARS?!",
+    "thumbnail_icon": "clock",
+    "characters": [
+      {
+        "name": "Crowe",
+        "look": "Real engineer Frank Crowe, tall lean man around fifty with short brown hair in a grey suit vest and white shirt",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#757575",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Eddie",
+        "look": "Composite nineteen thirties high scaler with short red hair and a beard in a denim work vest and hard hat",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "red",
+        "beard": true,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#1E88E5",
+        "bottom": "#5D4037",
+        "hat": "hardhat"
+      },
+      {
+        "name": "Tess",
+        "look": "Composite present day twelve year old visitor with long black hair in a purple hoodie",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "hoodie",
+        "top": "#7E57C2",
+        "bottom": "#263238",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "Cold Open: A River in the Way",
+      "The Wild River and the Big Bet",
+      "Moving a River Out of the Way",
+      "The Men on the Ropes",
+      "The Concrete That Would Take a Century to Cool",
+      "The Race to the Finish",
+      "What It Cost and What It Gave Us"
+    ],
+    "scenes": [
+      {
+        "narration": "In nineteen thirty one, thousands of men set out to plug one of the wildest rivers in America with a wall of concrete about as tall as a sixty story building. They were given seven years. They finished two years early.",
+        "image_prompt": "A gigantic curved concrete dam towering over a tiny girl on its walkway, her mouth open in shock.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "HOOVER DAM",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": "2 YEARS EARLY"
+      },
+      {
+        "narration": "Today, Tess is standing on top of that wall. Hoover Dam. She leans over the railing and looks down more than seven hundred feet to the river below.",
+        "image_prompt": "Tess leaning over the dam railing looking straight down a dizzying concrete face to a thin river.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "SEVEN HUNDRED FEET DOWN",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 2,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": "726 FEET"
+      },
+      {
+        "narration": "Wait. How do you even build something this big inside a canyon? And where did the river go while they were working?",
+        "image_prompt": "Tess turning to the camera with a puzzled face, the huge dam behind her.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "Tess",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "WHERE DID THE RIVER GO?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Great question. Because to build this dam, they first had to make an entire river disappear. And that was just the warm up.",
+        "image_prompt": "A muddy river vanishing into a dark tunnel in the canyon wall, Tess amazed.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "MAKE A RIVER VANISH",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 4,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": ""
+      },
+      {
+        "narration": "The men who built it worked in heat that could kill, hung from ropes over cliffs, and poured enough concrete to pave a road from San Francisco to New York.",
+        "image_prompt": "Workers dangling on ropes over a canyon while giant buckets of concrete swing overhead.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "HEAT, ROPES, CONCRETE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Some of them never went home. And one family's story here has a coincidence so strange it sounds made up. It isn't.",
+        "image_prompt": "A faded old photograph of a surveyor pinned to a wall, a calendar beside it.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "A STRANGE COINCIDENCE",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "scene_number": 6,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Leading the charge was a man the workers called Hurry Up Crowe. He had built dams across the American West for decades, and this was the one he had been waiting for.",
+        "image_prompt": "Frank Crowe in a suit vest standing on a canyon rim with blueprints under his arm, looking determined.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "FRANK CROWE",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 7,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": "HURRY UP CROWE"
+      },
+      {
+        "narration": "So how did they pull it off in about five years? To understand, we need to start with the river itself, and why the whole country wanted it tamed.",
+        "image_prompt": "A wild brown river roaring through a canyon, Crowe watching from above.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Tess",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe",
+          "Tess"
+        ],
+        "card_text": "TAME THE RIVER",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "Cold Open: A River in the Way",
+        "popup": ""
+      },
+      {
+        "narration": "The Colorado River drains parts of seven states and carved the Grand Canyon. In spring, melting mountain snow could turn it into a roaring brown monster.",
+        "image_prompt": "A map of the American Southwest with a winding river and snowy mountains feeding it.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE COLORADO RIVER",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "scene_number": 9,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "Farmers in California's Imperial Valley depended on its water. But in some years the river flooded their fields. In others, it shrank to a trickle.",
+        "image_prompt": "A farmer's field half drowned in brown floodwater beside a cracked dry patch.",
+        "setting": "outdoors_grass",
+        "background": "a flooded desert farm valley with muddy brown water spreading across fields, fences and a lone farmhouse",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "FLOOD OR DROUGHT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen oh five, the river broke through an irrigation canal and poured into a dry desert basin for about two years. It created a brand new lake, the Salton Sea.",
+        "image_prompt": "Brown water pouring through a broken canal bank into a desert basin, forming a huge lake.",
+        "setting": "outdoors_grass",
+        "background": "a flooded desert farm valley with muddy brown water spreading across fields, fences and a lone farmhouse",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE SALTON SEA",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 11,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": "OOPS, A LAKE"
+      },
+      {
+        "narration": "People wanted three things. Stop the floods. Store water for the dry years. And make electricity for fast growing cities like Los Angeles.",
+        "image_prompt": "Three big icons floating over the desert, a shield, a water drop and a lightning bolt, Tess counting on her fingers.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "FLOODS, WATER, POWER",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "Engineers from the federal Bureau of Reclamation scouted the canyons and settled on a narrow gorge on the border of Nevada and Arizona called Black Canyon.",
+        "image_prompt": "Surveyors with tripods on a canyon rim looking down at a narrow gorge.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "BLACK CANYON",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen twenty eight, Congress passed the Boulder Canyon Project Act to pay for the dam, and President Calvin Coolidge signed it into law.",
+        "image_prompt": "A pen signing an official document on a grand wooden desk with flags behind it.",
+        "setting": "courtroom",
+        "background": "a grand nineteen twenties government hall with tall columns, wooden benches and a raised desk with flags",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE LAW IS SIGNED",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 14,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": "1928"
+      },
+      {
+        "narration": "So the government just grabbed some shovels and started digging?",
+        "image_prompt": "Tess in the visitor center raising an eyebrow while holding a toy shovel.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "Tess",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "GRAB A SHOVEL?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 15,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "Not quite. The government designed the dam, but it hired private builders. And the job was so huge that no single company dared to take it on alone.",
+        "image_prompt": "Nervous businessmen staring at an enormous blueprint unrolled across a long table.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Tess",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe",
+          "Tess"
+        ],
+        "card_text": "TOO BIG FOR ONE",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "So several construction firms teamed up and called themselves, simply, Six Companies. Partners included names that later became famous, like Henry Kaiser and Bechtel.",
+        "image_prompt": "Six businessmen shaking hands around a table under a sign with six interlocking circles.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "SIX COMPANIES",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": "SIX COMPANIES"
+      },
+      {
+        "narration": "In nineteen thirty one, they won the contract with a bid of about forty nine million dollars, one of the biggest the government had ever signed.",
+        "image_prompt": "A huge check-like contract with a big number being handed over a desk.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "FORTY NINE MILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 18,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": "$49 MILLION"
+      },
+      {
+        "narration": "Their man on the ground was Frank Crowe. He was known for speed and for using overhead cable systems to swing materials across rough sites, and he hated waiting.",
+        "image_prompt": "Crowe pointing up at a steel cable stretched across a canyon with a loaded bucket on it.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "BUILT FOR SPEED",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "The contract gave them about seven years, with stiff daily penalties for missing key deadlines. Crowe planned to beat every one of them.",
+        "image_prompt": "A wall calendar with dates crossed out and a ticking clock, Crowe tapping it impatiently.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "BEAT THE DEADLINES",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 20,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": "BEAT THE CLOCK"
+      },
+      {
+        "narration": "But before a single bucket of concrete could be poured, they had to solve a problem that sounds impossible. Where do you put a river?",
+        "image_prompt": "Crowe staring down at the rushing river in the canyon, scratching his chin.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "WHERE DO YOU PUT A RIVER?",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 21,
+        "chapter": "The Wild River and the Big Bet",
+        "popup": ""
+      },
+      {
+        "narration": "It was the Great Depression. Millions of Americans were out of work. When word spread about jobs at the dam, thousands of desperate people poured into the desert.",
+        "image_prompt": "A long line of old cars and trucks piled with belongings driving across a desert road.",
+        "setting": "desert",
+        "background": "a long empty desert highway with old cars piled high with furniture and suitcases under a harsh sun",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "THE GREAT DEPRESSION",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "scene_number": 22,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "One of them could have been Eddie, a young man from Oklahoma with a wife, a baby and almost no money left. He drove west with everything his family owned tied to the car.",
+        "image_prompt": "Eddie standing by a dusty old car loaded with a mattress and pots, squinting at the desert.",
+        "setting": "desert",
+        "background": "a long empty desert highway with old cars piled high with furniture and suitcases under a harsh sun",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "HEADED WEST",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 23,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "There was no town waiting for them. Families camped by the river in tents and cardboard shacks. People called the place Ragtown.",
+        "image_prompt": "A dusty camp of patched tents and shacks along a river, laundry hanging in the heat.",
+        "setting": "desert",
+        "background": "a dusty riverside camp of patched canvas tents and cardboard shacks in a barren desert, heat shimmer in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "RAGTOWN",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "Moving a River Out of the Way",
+        "popup": "RAGTOWN"
+      },
+      {
+        "narration": "The summer of nineteen thirty one was brutal. Temperatures regularly soared past one hundred and fifteen degrees, and the nights barely cooled off.",
+        "image_prompt": "A thermometer bursting at the top beside a sagging tent, Eddie wiping sweat from his brow.",
+        "setting": "desert",
+        "background": "a dusty riverside camp of patched canvas tents and cardboard shacks in a barren desert, heat shimmer in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "OVER 115 DEGREES",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 25,
+        "chapter": "Moving a River Out of the Way",
+        "popup": "115 DEGREES"
+      },
+      {
+        "narration": "Heat sickness killed workers and family members that summer. In August, angry workers went on strike over the conditions. The strike failed, and many strikers lost their jobs.",
+        "image_prompt": "Workers holding hand painted signs in front of a construction gate under the desert sun.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Crowe",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "THE STRIKE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Within months, a planned government town called Boulder City started rising on a cooler plateau nearby, with dormitories, mess halls and small houses.",
+        "image_prompt": "A neat new desert town with rows of white houses and fresh streets, Eddie arriving with a suitcase.",
+        "setting": "city_street",
+        "background": "a neat nineteen thirties desert company town with small white houses, fresh dirt streets and young trees",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "BOULDER CITY",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "It came with strict rules. No gambling and no booze, while about twenty five miles away, Las Vegas was happy to take the workers' paychecks.",
+        "image_prompt": "A sign at the town limits reading no gambling, with the faint lights of a distant city on the horizon.",
+        "setting": "city_street",
+        "background": "a neat nineteen thirties desert company town with small white houses, fresh dirt streets and young trees",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "NO GAMBLING",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 28,
+        "chapter": "Moving a River Out of the Way",
+        "popup": "NO GAMBLING"
+      },
+      {
+        "narration": "Meanwhile, Crowe attacked the river. His plan was to blast four giant tunnels through the canyon walls, two on the Nevada side and two on the Arizona side.",
+        "image_prompt": "Crowe pointing at a map of the canyon with four tunnels drawn in red, two on each side.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "FOUR TUNNELS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Each tunnel was blasted out fifty six feet across, about as tall as a five story building.",
+        "image_prompt": "A worker standing tiny at the mouth of a gigantic round tunnel in the canyon wall.",
+        "setting": "factory",
+        "background": "a huge round tunnel blasted through dark rock, lit by bare bulbs, with drill trucks and piles of broken stone",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "FIFTY SIX FEET WIDE",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 30,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Together, the tunnels ran about three miles through solid rock. And Crowe wanted them done fast.",
+        "image_prompt": "A cutaway diagram of long tunnels curving through rock around a canyon bend.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "THREE MILES OF ROCK",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 31,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "So the crews built drilling jumbos. They mounted platforms on big trucks and loaded them with dozens of drills, so a whole wall of rock could be drilled at once.",
+        "image_prompt": "A big truck with stacked platforms bristling with drills facing a rock wall in a tunnel.",
+        "setting": "factory",
+        "background": "a huge round tunnel blasted through dark rock, lit by bare bulbs, with drill trucks and piles of broken stone",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "DRILLING JUMBO",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "Moving a River Out of the Way",
+        "popup": "DRILL JUMBO"
+      },
+      {
+        "narration": "Drill the holes. Pack them with dynamite. Blast. Haul away the rubble. Repeat. Day and night, in shifts, around the clock.",
+        "image_prompt": "A flash of an explosion deep in a tunnel with rock flying, workers ducking.",
+        "setting": "factory",
+        "background": "a huge round tunnel blasted through dark rock, lit by bare bulbs, with drill trucks and piles of broken stone",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "DRILL, BLAST, REPEAT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 33,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Inside the tunnels, gasoline trucks filled the air with exhaust. Workers fell sick, and the company called it pneumonia. Many historians suspect carbon monoxide poisoning.",
+        "image_prompt": "A hazy tunnel thick with grey exhaust, a worker coughing near a truck.",
+        "setting": "factory",
+        "background": "a huge round tunnel blasted through dark rock, lit by bare bulbs, with drill trucks and piles of broken stone",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "BAD AIR",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 34,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "In November nineteen thirty two, the crews blasted away the last barrier, and the Colorado River turned aside into the Arizona tunnels, well ahead of schedule.",
+        "image_prompt": "The brown river swirling into the mouth of two giant tunnels while workers cheer on the bank.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Eddie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe",
+          "Eddie"
+        ],
+        "card_text": "RIVER DIVERTED",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 35,
+        "chapter": "Moving a River Out of the Way",
+        "popup": "RIVER MOVED"
+      },
+      {
+        "narration": "Then they piled up huge walls of earth and rock called cofferdams above and below the site. Between them, the riverbed finally went dry. But the scariest job was waiting on the cliffs above.",
+        "image_prompt": "A dry riverbed between two earthen walls, with tiny figures on ropes high on the canyon walls.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "A DRY RIVERBED",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 36,
+        "chapter": "Moving a River Out of the Way",
+        "popup": ""
+      },
+      {
+        "narration": "Before concrete could touch the canyon walls, every loose and cracked rock had to go. Otherwise the dam would be leaning on weak stone.",
+        "image_prompt": "Close up of a cracked canyon wall with loose boulders ready to fall.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "CLEAN THE WALLS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "That job belonged to the high scalers. They were lowered over the canyon rim on ropes, sitting on little wooden seats, hundreds of feet above the riverbed.",
+        "image_prompt": "A worker dangling on a rope and tiny wooden seat against a sheer cliff far above the river.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "HIGH SCALERS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 38,
+        "chapter": "The Men on the Ropes",
+        "popup": "HIGH SCALERS"
+      },
+      {
+        "narration": "Eddie took the job because it paid better than most work on the site. Swinging from his rope, he wrestled a heavy jackhammer and set dynamite charges in the cliff.",
+        "image_prompt": "Eddie hanging on a rope drilling into the rock face with a jackhammer, dust flying.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "BETTER PAY, MORE DANGER",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 39,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "Crews reportedly included former sailors and even circus performers, people who were used to heights and ropes.",
+        "image_prompt": "A line of high scalers on ropes, one doing a playful acrobatic swing.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "SAILORS AND ACROBATS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 40,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "Falling rocks and dropped tools were a constant danger. So workers dipped cloth hats in tar and let them dry hard as shells.",
+        "image_prompt": "Eddie dipping a cloth hat into a bucket of black tar beside a campfire.",
+        "setting": "desert",
+        "background": "a dusty riverside camp of patched canvas tents and cardboard shacks in a barren desert, heat shimmer in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "TAR HATS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "The Men on the Ropes",
+        "popup": "TAR HATS"
+      },
+      {
+        "narration": "They called them hard boiled hats. The idea caught on, and the company eventually bought factory made hard hats for the crews. It was one of the earliest big uses of hard hats in America.",
+        "image_prompt": "A row of shiny early hard hats on a shelf, Eddie trying one on proudly.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "cheer",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "EARLY HARD HATS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 42,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "High scalers also became famous for daring rescues. In one story told for decades, a high scaler swung out on his rope and grabbed a man who had slipped off the edge, in mid fall.",
+        "image_prompt": "A high scaler swinging out on his rope to catch a falling man against the canyon wall.",
+        "setting": "desert",
+        "background": "a sheer dark canyon wall high above a river, ropes and tiny wooden seats dangling from the rim, dust in the air",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "MID AIR RESCUE",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 43,
+        "chapter": "The Men on the Ropes",
+        "popup": "MID AIR SAVE"
+      },
+      {
+        "narration": "But not every fall ended with a rescue. During construction, ninety six men died in accidents on the job, according to the official count.",
+        "image_prompt": "A simple memorial plaque on a canyon wall with a single flower beneath it.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "NINETY SIX DEATHS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "The Men on the Ropes",
+        "popup": "96 DEATHS"
+      },
+      {
+        "narration": "They died from falls, falling rocks, blasts, drowning and heavy machinery. Heat sickness and illness took others who are not on that official list.",
+        "image_prompt": "Tess reading names on a memorial in the visitor center, looking somber.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "NOT ON THE LIST",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 45,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "You may have heard that workers are buried inside the dam. That is a myth. The concrete went in as low layers a few feet deep, and no one is entombed in it.",
+        "image_prompt": "A stamp reading myth over a cartoon of a body in concrete, Tess shaking her head.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "BURIED IN CONCRETE?",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 46,
+        "chapter": "The Men on the Ropes",
+        "popup": "MYTH"
+      },
+      {
+        "narration": "Now for that strange coincidence. In December nineteen twenty two, a surveyor named J G Tierney drowned in the river while scouting the area for the dam.",
+        "image_prompt": "An old surveyor's tripod on a riverbank beside a rushing river, sepia tones.",
+        "setting": "desert",
+        "background": "a deep narrow desert canyon of dark volcanic rock with a muddy brown river rushing between sheer cliffs under a blazing sun",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE FIRST DEATH",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 47,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "Exactly thirteen years later, to the day, his son Patrick Tierney fell from one of the intake towers. He is recorded as the last man to die building Hoover Dam.",
+        "image_prompt": "Two calendar pages side by side showing the same December date, years apart.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "SAME DAY, 13 YEARS LATER",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 48,
+        "chapter": "The Men on the Ropes",
+        "popup": "SAME DAY"
+      },
+      {
+        "narration": "That gives me chills. Okay, so the river's gone and the walls are clean. Now they just pour the concrete, right?",
+        "image_prompt": "Tess rubbing her arms with goosebumps, then shrugging hopefully.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "Tess",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "JUST POUR IT?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "The Men on the Ropes",
+        "popup": ""
+      },
+      {
+        "narration": "Just pour it? That would have been a disaster, because concrete has a hidden problem. It gets hot.",
+        "image_prompt": "A giant cement mixer glowing red hot with steam rising off fresh concrete.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "CONCRETE GETS HOT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 50,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": "IT GETS HOT"
+      },
+      {
+        "narration": "When cement mixes with water, a chemical reaction kicks in that gives off heat. In a sidewalk, that heat escapes quickly.",
+        "image_prompt": "A scientist's chart of cement and water with heat waves rising from a small slab.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "CEMENT PLUS WATER",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 51,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "But Hoover Dam is about six hundred and sixty feet thick at its base. Engineers calculated that poured as one solid block, it would take roughly a hundred and twenty five years to cool.",
+        "image_prompt": "A huge solid block of concrete with a thermometer and a calendar flipping through a century.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "A CENTURY TO COOL",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": "125 YEARS"
+      },
+      {
+        "narration": "And as it cooled unevenly, it would crack and shrink, leaving a weak, leaky wall holding back an entire lake. Not ideal.",
+        "image_prompt": "Cracks spreading across a cartoon dam with water spurting out, Crowe grimacing.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "CRACKS AND LEAKS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "So they did something clever. Instead of one massive slab, they built the dam out of many separate columns, like giant interlocking building blocks.",
+        "image_prompt": "A grid of tall concrete columns of different heights rising in the canyon like stacked blocks.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "BUILD IT IN BLOCKS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 54,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "Each column rose in layers only about five feet deep at a time. Workers tramped and vibrated the wet concrete to squeeze out air pockets.",
+        "image_prompt": "Workers in boots stomping in fresh concrete inside a wooden form, one holding a vibrator tool.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "FIVE FEET AT A TIME",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "Then came the real genius. Inside the concrete, they laid thin steel pipes, about five hundred and eighty two miles of them in total.",
+        "image_prompt": "A web of thin steel pipes laid across a fresh concrete layer, Eddie unrolling one.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "MILES OF PIPE",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 56,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": "582 MILES"
+      },
+      {
+        "narration": "First they pumped cool river water through the pipes. Then they switched to chilled water from a refrigeration plant built right at the site.",
+        "image_prompt": "A boxy refrigeration plant with frosty pipes running down into the concrete columns.",
+        "setting": "factory",
+        "background": "a giant nineteen thirties steel fabrication shop with enormous curved pipe sections and showers of welding sparks",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "COLD WATER INSIDE",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "That plant could produce cooling equal to about a thousand tons of ice every day. The dam was basically air conditioned from the inside.",
+        "image_prompt": "Mountains of ice blocks beside the dam with a big thermometer dropping.",
+        "setting": "factory",
+        "background": "a giant nineteen thirties steel fabrication shop with enormous curved pipe sections and showers of welding sparks",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "AIR CONDITIONED DAM",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 58,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": "1,000 TONS ICE"
+      },
+      {
+        "narration": "Once a column had cooled and shrunk, workers pumped liquid cement grout into the gaps between the columns, locking everything together into one solid wall.",
+        "image_prompt": "Workers pumping grey grout into narrow gaps between concrete columns.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "GLUED INTO ONE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 59,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "But how do you get that much concrete into a canyon? Crowe built concrete mixing plants and an overhead highway of steel cables stretched across the gorge.",
+        "image_prompt": "Steel cables strung across the canyon from tall towers, a mixing plant on the rim.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "A HIGHWAY IN THE SKY",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 60,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "Giant buckets, each holding eight cubic yards of wet concrete, rode the cables out over the canyon and were lowered right where they were needed.",
+        "image_prompt": "A huge steel bucket hanging from a cable, lowering toward a column while workers wave it in.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "wave",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "EIGHT CUBIC YARDS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "Signal men on the columns guided each load by signal, because the operators often could not see exactly where the bucket was landing.",
+        "image_prompt": "A signal man waving flags from the top of a column as a bucket descends.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "GUIDE IT DOWN",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 62,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "The first concrete went into the dam on June sixth, nineteen thirty three. From then on, crews kept pouring in shifts around the clock.",
+        "image_prompt": "Floodlit buckets of concrete swinging over the canyon at night, workers on every column.",
+        "setting": "night_city",
+        "background": "a canyon construction site at night lit by blazing floodlights, cables and cranes silhouetted against black cliffs",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "FIRST POUR",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 63,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": "JUNE 6, 1933"
+      },
+      {
+        "narration": "When they finished, the dam itself held about three and a quarter million cubic yards of concrete. Enough, the Bureau of Reclamation says, to pave a highway from San Francisco to New York.",
+        "image_prompt": "A cartoon highway of grey concrete stretching across a map of the United States.",
+        "setting": "lab",
+        "background": "a nineteen thirties concrete testing laboratory with cylinders of concrete on shelves, gauges and chalkboards full of numbers",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "SAN FRANCISCO TO NEW YORK",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 64,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "So the dam is basically a giant stack of blocks, glued together, with cooling pipes inside?",
+        "image_prompt": "Tess holding up a stack of toy blocks with tiny straws poking through them.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "Tess",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "BLOCKS WITH PIPES",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "The Concrete That Would Take a Century to Cool",
+        "popup": ""
+      },
+      {
+        "narration": "Exactly. But holding back water was only half the job. Hoover Dam was also built to be a giant power station, and that created another enormous headache.",
+        "image_prompt": "The base of the dam with a long powerhouse building, lightning bolt icons above it.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "A POWER STATION TOO",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "scene_number": 66,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "Water would rush from the lake through massive steel pipes called penstocks, down to spinning turbines in the powerhouse.",
+        "image_prompt": "A cutaway of water rushing down a huge pipe into a spinning turbine.",
+        "setting": "factory",
+        "background": "a long powerhouse hall with a row of huge round generators, polished floors and tall windows",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "PENSTOCKS",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "The biggest of those pipes were thirty feet across. Far too big to fit on any train. So how do you deliver something that cannot be shipped?",
+        "image_prompt": "A giant steel pipe section dwarfing a railroad flatcar beside it.",
+        "setting": "factory",
+        "background": "a giant nineteen thirties steel fabrication shop with enormous curved pipe sections and showers of welding sparks",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "TOO BIG TO SHIP",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 68,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "You build the factory next door. A steel plant went up near the dam, where workers rolled thick steel plates and welded them into giant pipe sections on the spot.",
+        "image_prompt": "Sparks flying as workers weld a gigantic curved steel pipe in a factory near the canyon.",
+        "setting": "factory",
+        "background": "a giant nineteen thirties steel fabrication shop with enormous curved pipe sections and showers of welding sparks",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "FACTORY NEXT DOOR",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 69,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "Finished sections were hauled to the canyon on special trailers and lowered into place by a heavy duty cableway.",
+        "image_prompt": "A giant steel pipe dangling from cables being lowered into a tunnel opening.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Eddie",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe",
+          "Eddie"
+        ],
+        "card_text": "LOWERING GIANTS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 70,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "Meanwhile, four tall intake towers rose up from what would become the lake, like giant concrete chess pieces ready to feed water into the pipes.",
+        "image_prompt": "Four tall concrete towers standing in the canyon upstream of the dam.",
+        "setting": "desert",
+        "background": "a towering grid of concrete blocks rising inside a canyon, wooden forms, pipes and steel cables overhead carrying huge buckets",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "INTAKE TOWERS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "At its peak in nineteen thirty four, the workforce topped five thousand people. Night shifts worked under floodlights that lit the canyon like a stadium.",
+        "image_prompt": "A blazing floodlit canyon at night swarming with workers and machines.",
+        "setting": "night_city",
+        "background": "a canyon construction site at night lit by blazing floodlights, cables and cranes silhouetted against black cliffs",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "FIVE THOUSAND WORKERS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "The Race to the Finish",
+        "popup": "5,000+ WORKERS"
+      },
+      {
+        "narration": "Crowe seemed to be everywhere. He reportedly walked the site at all hours and pushed his foremen hard to stay ahead of schedule.",
+        "image_prompt": "Crowe walking along a floodlit column at night checking a pocket watch.",
+        "setting": "night_city",
+        "background": "a canyon construction site at night lit by blazing floodlights, cables and cranes silhouetted against black cliffs",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "ALWAYS WATCHING",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "Critics said that speed came at the expense of workers' safety and health, and historians still debate how hard the crews were pushed.",
+        "image_prompt": "A balance scale with a stopwatch on one side and a hard hat on the other.",
+        "setting": "courtroom",
+        "background": "a grand nineteen twenties government hall with tall columns, wooden benches and a raised desk with flags",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "SPEED VS SAFETY",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 74,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "On May twenty ninth, nineteen thirty five, the last concrete was placed in the dam itself. The great wall was complete.",
+        "image_prompt": "Workers cheering on top of the finished dam as the final bucket empties.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Crowe",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie",
+          "Crowe"
+        ],
+        "card_text": "LAST CONCRETE",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 75,
+        "chapter": "The Race to the Finish",
+        "popup": "LAST POUR"
+      },
+      {
+        "narration": "Behind it, the water was already rising. It became Lake Mead, named after Elwood Mead, the commissioner who led the Bureau of Reclamation.",
+        "image_prompt": "Blue water slowly filling the canyon behind the new dam.",
+        "setting": "beach",
+        "background": "a vast blue desert lake ringed by a pale white mineral band on rocky canyon shores",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "LAKE MEAD",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 76,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "When full, Lake Mead is the largest reservoir in the United States by volume. It can hold close to two years of the river's average flow.",
+        "image_prompt": "An aerial view of a huge blue lake snaking through desert canyons.",
+        "setting": "beach",
+        "background": "a vast blue desert lake ringed by a pale white mineral band on rocky canyon shores",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "BIGGEST RESERVOIR",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 77,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "On September thirtieth, nineteen thirty five, President Franklin Roosevelt came to dedicate the dam in front of a crowd of thousands.",
+        "image_prompt": "A president at a podium on top of the dam with crowds and flags all around.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "THE DEDICATION",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "scene_number": 78,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "The contract had allowed about seven years. Six Companies finished more than two years early. Hurry Up Crowe had won his race. But who paid the price, and what did America get?",
+        "image_prompt": "Crowe raising a trophy on the dam walkway with a calendar showing years crossed off.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "cheer",
+            "expression": "smug",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "RACE WON",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 79,
+        "chapter": "The Race to the Finish",
+        "popup": ""
+      },
+      {
+        "narration": "Let's add it up. Ninety six official deaths. Countless injuries. And families who survived a summer in Ragtown they would never forget.",
+        "image_prompt": "A ledger page with columns of costs, a memorial photo pinned beside it.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE HUMAN COST",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 80,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "For workers like Eddie, though, the dam also meant steady paychecks during the worst economic crisis in American history. For many families, that meant survival.",
+        "image_prompt": "Eddie handing a pay envelope to his smiling wife at the door of a small white house.",
+        "setting": "city_street",
+        "background": "a neat nineteen thirties desert company town with small white houses, fresh dirt streets and young trees",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "A STEADY PAYCHECK",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 81,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "Then there's the name. It was first called Hoover Dam, after President Herbert Hoover. When Roosevelt's administration took over, officials started calling it Boulder Dam instead.",
+        "image_prompt": "Two name signs, Hoover Dam and Boulder Dam, being swapped by workers on ladders.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "HOOVER OR BOULDER?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "The argument dragged on until nineteen forty seven, when Congress officially restored the name Hoover Dam.",
+        "image_prompt": "A gavel coming down in a grand legislative hall.",
+        "setting": "courtroom",
+        "background": "a grand nineteen twenties government hall with tall columns, wooden benches and a raised desk with flags",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "NAME RESTORED",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 83,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": "NAME FIGHT"
+      },
+      {
+        "narration": "So what did America get? The dam's first generators started running in nineteen thirty six, sending electricity to Southern California, Nevada and Arizona.",
+        "image_prompt": "Power lines marching across the desert from the dam toward glowing distant cities.",
+        "setting": "factory",
+        "background": "a long powerhouse hall with a row of huge round generators, polished floors and tall windows",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "THE LIGHTS COME ON",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "Today it can generate more than two thousand megawatts, enough to serve the yearly electricity needs of about one point three million people.",
+        "image_prompt": "A row of giant generators humming in the powerhouse, Tess looking tiny beside them.",
+        "setting": "factory",
+        "background": "a long powerhouse hall with a row of huge round generators, polished floors and tall windows",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "MEGAWATTS",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 85,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": "1.3 MILLION"
+      },
+      {
+        "narration": "It tamed the worst floods downstream, and the water stored behind it helps irrigate farmland and supply millions of people across the Southwest.",
+        "image_prompt": "Green farm fields and a sprawling city under a bright sun, water flowing through canals.",
+        "setting": "outdoors_grass",
+        "background": "green irrigated farm fields crossed by straight blue canals under a bright sun, desert mountains beyond",
+        "actors": [
+          {
+            "name": "Eddie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Eddie"
+        ],
+        "card_text": "WATER FOR MILLIONS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 86,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "And the project paid for itself. Money from selling its electricity repaid the federal construction costs, with interest, by nineteen eighty seven.",
+        "image_prompt": "A stack of old bills turning into a paid stamp on a government ledger.",
+        "setting": "office",
+        "background": "a nineteen thirties construction office with wooden desks, rolled blueprints, a wall map of a canyon and a ticking wall clock",
+        "actors": [
+          {
+            "name": "Crowe",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Crowe"
+        ],
+        "card_text": "PAID BACK",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 87,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": "PAID OFF"
+      },
+      {
+        "narration": "But there's a twist. Years of drought have dropped Lake Mead far below full, leaving a pale bathtub ring on the canyon walls.",
+        "image_prompt": "A pale white band of mineral stains high above a shrunken blue lake.",
+        "setting": "beach",
+        "background": "a vast blue desert lake ringed by a pale white mineral band on rocky canyon shores",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "BATHTUB RING",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 88,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": "BATHTUB RING"
+      },
+      {
+        "narration": "So the dam still works, but the river it was built to tame is running low?",
+        "image_prompt": "Tess looking from the giant dam down to the low lake with a worried face.",
+        "setting": "beach",
+        "background": "a vast blue desert lake ringed by a pale white mineral band on rocky canyon shores",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "Tess",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "RUNNING LOW",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "Exactly. They built a wall meant to last for generations in about five years. Now the challenge is sharing the water it holds.",
+        "image_prompt": "The dam glowing at sunset, a map of the Southwest showing many cities sharing one river.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "SHARE THE WATER",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "So that's how Hoover Dam was built so fast. They moved a river, hung men from cliffs, air conditioned the concrete and built a factory in the desert, all to beat the clock.",
+        "image_prompt": "A montage of tunnels, high scalers, cooling pipes and the steel shop around the finished dam.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "trophy"
+          },
+          {
+            "name": "Eddie",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess",
+          "Eddie"
+        ],
+        "card_text": "HOW THEY DID IT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 91,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      },
+      {
+        "narration": "Now it's your turn, so tell us in the comments. Would you have signed up to be a high scaler swinging over Black Canyon, or would you have stayed home?",
+        "image_prompt": "Tess waving goodbye on the dam walkway, a high scaler's rope dangling over the edge beside her.",
+        "setting": "desert",
+        "background": "the curved white face of a giant concrete dam wedged between dark canyon walls, a deep blue lake on one side and a walkway along the top",
+        "actors": [
+          {
+            "name": "Tess",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Tess"
+        ],
+        "card_text": "WOULD YOU DO IT?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 92,
+        "chapter": "What It Cost and What It Gave Us",
+        "popup": ""
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why Steel Ships Don't Sink",
+      "description": "Steel is about eight times denser than water, yet giant cargo ships float. The secret is shape, air and a rule Archimedes worked out over two thousand years ago.",
+      "tags": [
+        "why ships float",
+        "buoyancy",
+        "archimedes principle",
+        "physics explained",
+        "steel ships",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Milo",
+          "look": "Composite curious ten year old boy with short curly brown hair in an orange hoodie",
+          "skin": "medium",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#F57C00",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Rosa",
+          "look": "Composite harbor pilot captain with a grey ponytail in a navy uniform and white cap",
+          "skin": "tan",
+          "hair": "ponytail",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#263238",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A loaded cargo ship can weigh over two hundred thousand tons, and it still floats.",
+          "image_prompt": "A gigantic steel cargo ship towering over a tiny boy on the dock, the boy staring up in shock.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo"
+          ],
+          "card_text": "200,000 TONS AFLOAT",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "200,000 TONS"
+        },
+        {
+          "narration": "Milo dropped a steel bolt off the dock. Plunk. So why does the giant ship stay up?",
+          "image_prompt": "Milo leaning over the dock edge watching a small bolt sink into the water, the huge ship behind him.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo"
+          ],
+          "card_text": "BOLT SINKS, SHIP FLOATS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Captain Rosa explained. Steel is about eight times denser than water. A solid block of it always sinks.",
+          "image_prompt": "Captain Rosa holding up a heavy steel block while Milo listens on the dock.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Milo",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa",
+            "Milo"
+          ],
+          "card_text": "8X DENSER",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "8X DENSER"
+        },
+        {
+          "narration": "But a ship isn't a solid block. It's a steel shell, mostly full of air.",
+          "image_prompt": "Cutaway of a cargo ship hull showing thin steel walls and a vast empty space inside, Rosa pointing.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Milo",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa",
+            "Milo"
+          ],
+          "card_text": "MOSTLY AIR",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "As the hull settles, it shoves water aside, and the water pushes back. That's buoyancy.",
+          "image_prompt": "Arrows of water pushing up under a ship hull, Milo watching with growing understanding.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo"
+          ],
+          "card_text": "WATER PUSHES BACK",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Archimedes found the rule over two thousand years ago. The push equals the weight of the water moved.",
+          "image_prompt": "An ancient Greek scroll with a bathtub sketch held by Captain Rosa.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "ARCHIMEDES RULE",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "ARCHIMEDES"
+        },
+        {
+          "narration": "So a ship sinks just until it has moved its own weight in water. Then it floats.",
+          "image_prompt": "A cargo ship settling to a steady waterline, Milo cheering on the dock.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            },
+            {
+              "name": "Rosa",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "left",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo",
+            "Rosa"
+          ],
+          "card_text": "BALANCED",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "More cargo means it rides deeper, which is why ships have painted load lines.",
+          "image_prompt": "Close up of a painted load line mark on the side of a red ship hull, Rosa pointing at it.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "LOAD LINE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "LOAD LINE"
+        },
+        {
+          "narration": "Milo grinned. Floating isn't about being light. It's about taking up enough space.",
+          "image_prompt": "Milo grinning and giving a thumbs up in front of the giant floating ship at sunset.",
+          "setting": "beach",
+          "background": "a busy cargo harbor with a concrete dock, stacked shipping containers and a giant steel cargo ship moored in calm blue water",
+          "actors": [
+            {
+              "name": "Milo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "trophy"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Milo"
+          ],
+          "card_text": "SHAPE BEATS STEEL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Your Phone Battery Dies Faster in the Cold",
+      "description": "Your phone says thirty percent, then dies on the ski lift. Cold slows the chemistry inside lithium ion batteries, and your phone mistakes sluggish for empty.",
+      "tags": [
+        "phone battery cold",
+        "lithium ion battery",
+        "why phones die in cold",
+        "battery science",
+        "chemistry",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Jade",
+          "look": "Composite young skier with long black hair in a bright pink hoodie and ski cap",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#EC407A",
+          "bottom": "#212121",
+          "hat": "cap"
+        },
+        {
+          "name": "Theo",
+          "look": "Composite battery engineer with short blonde hair and glasses in a white lab coat",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": true,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#F5F5F5",
+          "bottom": "#455A64",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your phone can say thirty percent, then die in the cold a minute later.",
+          "image_prompt": "A phone screen showing thirty percent going black on a snowy chairlift, Jade shocked.",
+          "setting": "snow",
+          "background": "a snowy mountain ski slope with a chairlift, pine trees and bright white snow under a cold blue sky",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "30% TO DEAD",
+          "icon": "phone",
+          "sfx": "bass_thud",
+          "popup": "30% TO 0%"
+        },
+        {
+          "narration": "Jade was snapping photos on a ski lift when her screen died, at thirty percent.",
+          "image_prompt": "Jade on a chairlift holding up a dead black phone, snowflakes swirling.",
+          "setting": "snow",
+          "background": "a snowy mountain ski slope with a chairlift, pine trees and bright white snow under a cold blue sky",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "SCREEN WENT BLACK",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Her friend Theo, a battery engineer, explained. Phones run on lithium ion batteries, which run on chemistry.",
+          "image_prompt": "Theo pointing at a cutaway diagram of a lithium ion battery while Jade listens.",
+          "setting": "lab",
+          "background": "a bright battery research lab with workbenches, a big cutaway battery diagram on the wall and testing equipment",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Jade",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo",
+            "Jade"
+          ],
+          "card_text": "LITHIUM ION",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "To make power, charged lithium particles called ions travel through a liquid inside the battery.",
+          "image_prompt": "Animated diagram of glowing ions flowing across a battery, Theo explaining.",
+          "setting": "lab",
+          "background": "a bright battery research lab with workbenches, a big cutaway battery diagram on the wall and testing equipment",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "IONS ON THE MOVE",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Cold makes that liquid thicker and the reactions slower. The ions crawl, like wading through syrup.",
+          "image_prompt": "Ions moving slowly through a thick blue syrupy liquid, Jade wincing.",
+          "setting": "lab",
+          "background": "a bright battery research lab with workbenches, a big cutaway battery diagram on the wall and testing equipment",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            },
+            {
+              "name": "Theo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade",
+            "Theo"
+          ],
+          "card_text": "IONS IN SYRUP",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "SLOW IONS"
+        },
+        {
+          "narration": "So when the camera demands a burst of power, the battery lags, and its voltage dips.",
+          "image_prompt": "A voltage meter needle dropping as a phone camera flashes, Theo holding the meter.",
+          "setting": "lab",
+          "background": "a bright battery research lab with workbenches, a big cutaway battery diagram on the wall and testing equipment",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "VOLTAGE DIPS",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The phone reads that low voltage as empty, and shuts down to protect itself.",
+          "image_prompt": "A phone showing a shutdown icon while Jade stares in disbelief.",
+          "setting": "snow",
+          "background": "a snowy mountain ski slope with a chairlift, pine trees and bright white snow under a cold blue sky",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "FAKE EMPTY",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "FAKE EMPTY"
+        },
+        {
+          "narration": "Good news? The energy is usually still there. Warm the phone, and much of it returns.",
+          "image_prompt": "Jade warming her phone in her hands by a cozy lodge fire, the battery icon rising.",
+          "setting": "snow",
+          "background": "a snowy mountain ski slope with a chairlift, pine trees and bright white snow under a cold blue sky",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Theo",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade",
+            "Theo"
+          ],
+          "card_text": "CHARGE COMES BACK",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Just never charge a frozen battery, which can cause lasting damage. Theo's tip? Keep it in an inside pocket.",
+          "image_prompt": "Theo tucking a phone into the inside pocket of a jacket while Jade nods.",
+          "setting": "snow",
+          "background": "a snowy mountain ski slope with a chairlift, pine trees and bright white snow under a cold blue sky",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Jade",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo",
+            "Jade"
+          ],
+          "card_text": "INSIDE POCKET",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "INSIDE POCKET"
+        }
+      ]
+    },
+    {
+      "title": "Why Planes Leave White Trails in the Sky",
+      "description": "Those long white lines behind jets are clouds made of ice. Here is how hot engine exhaust and freezing air build them, and why some vanish in seconds while others last for hours.",
+      "tags": [
+        "contrails",
+        "why planes leave trails",
+        "condensation trails",
+        "airplane science",
+        "weather",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Ava",
+          "look": "Composite curious nine year old girl with a red bun in a yellow hoodie",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#FDD835",
+          "bottom": "#3949AB",
+          "hat": "none"
+        },
+        {
+          "name": "Sol",
+          "look": "Composite retired airline pilot grandpa with white hair and a white beard in a navy pilot uniform",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "white",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#0D47A1",
+          "bottom": "#212121",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Those white lines behind planes are actually man made clouds.",
+          "image_prompt": "A jet high in a blue sky drawing a long white trail, Ava pointing up in amazement.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "MAN MADE CLOUDS",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "CLOUDS?!"
+        },
+        {
+          "narration": "Ava noticed one plane leaving a long white streak, and another leaving nothing. Why?",
+          "image_prompt": "Two planes in the sky, one with a long trail and one with none, Ava confused.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "ONE TRAIL, NO TRAIL",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Her grandpa Sol, a retired pilot, explained. Burning jet fuel makes hot exhaust full of water vapor.",
+          "image_prompt": "Sol holding a toy jet and pointing at its engines while Ava listens.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Sol",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Ava",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sol",
+            "Ava"
+          ],
+          "card_text": "EXHAUST IS WET",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Up where jets cruise, about seven miles high, the air is often colder than minus forty degrees.",
+          "image_prompt": "A thermometer frozen at minus forty next to a cruising jet high above the clouds.",
+          "setting": "snow",
+          "background": "a frozen sky high above white clouds with a cruising jet and thin icy air",
+          "actors": [
+            {
+              "name": "Sol",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sol"
+          ],
+          "card_text": "MINUS FORTY UP HIGH",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "MINUS 40"
+        },
+        {
+          "narration": "When hot, wet exhaust hits freezing air, the water turns into tiny ice crystals around specks of soot.",
+          "image_prompt": "Close up of steamy exhaust turning into sparkling ice crystals behind a jet engine.",
+          "setting": "snow",
+          "background": "a frozen sky high above white clouds with a cruising jet and thin icy air",
+          "actors": [
+            {
+              "name": "Sol",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ava",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sol",
+            "Ava"
+          ],
+          "card_text": "INSTANT ICE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That's a condensation trail, or contrail. Basically, a skinny cloud made of ice.",
+          "image_prompt": "A long white contrail across the sky labeled like a skinny cloud, Ava cheering.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "CONTRAIL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "CONTRAIL"
+        },
+        {
+          "narration": "In dry air, the ice vanishes in seconds. In damp air, it can linger for hours.",
+          "image_prompt": "Split sky, one side a trail fading fast, the other a trail spreading wide, Sol explaining.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Sol",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Ava",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sol",
+            "Ava"
+          ],
+          "card_text": "DRY VS DAMP AIR",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In World War Two, those trails could even give away where bomber formations were flying.",
+          "image_prompt": "Old propeller bombers in formation leaving white trails over a city at war.",
+          "setting": "city_street",
+          "background": "a nineteen forties city skyline under a sky filled with bomber formations trailing white lines",
+          "actors": [
+            {
+              "name": "Sol",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sol"
+          ],
+          "card_text": "TRAILS GAVE THEM AWAY",
+          "icon": "warning",
+          "sfx": "paper_flip",
+          "popup": "WORLD WAR II"
+        },
+        {
+          "narration": "Scientists study them because lingering trails can trap heat. Ava smiled. That plane didn't paint the sky. It made a cloud.",
+          "image_prompt": "Ava lying in the meadow smiling up at a sky full of contrails beside her grandpa.",
+          "setting": "outdoors_grass",
+          "background": "a wide green meadow under a deep blue sky crisscrossed by white airplane trails, a wooden fence and distant hills",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Sol",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava",
+            "Sol"
+          ],
+          "card_text": "IT MADE A CLOUD",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Mirrors Flip Left and Right but Not Up and Down",
+      "description": "Mirrors do not really swap left and right. They flip front to back, and your brain does the rest. Here is the trick, and why ambulances spell their name backwards.",
+      "tags": [
+        "mirror reflection",
+        "why mirrors flip",
+        "optics",
+        "physics explained",
+        "brain tricks",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Nia",
+          "look": "Composite thirteen year old student with long curly black hair in a green hoodie",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#43A047",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Okafor",
+          "look": "Composite cheerful science teacher with a bald head, glasses and a beard in a white lab coat",
+          "skin": "brown",
+          "hair": "bald",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#FAFAFA",
+          "bottom": "#5D4037",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your mirror does not actually flip left and right.",
+          "image_prompt": "Nia staring at her reflection in a tall mirror with a puzzled, shocked face.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "NO LEFT RIGHT FLIP",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "NO FLIP?!"
+        },
+        {
+          "narration": "Nia raised her right hand. Her reflection's hand went up on the same side. So what's backwards?",
+          "image_prompt": "Nia raising her right hand while her reflection raises the hand on the same side of the mirror.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "wave",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "SAME SIDE?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Her teacher, Mr Okafor, smiled. A mirror flips only one way, he said. Front to back.",
+          "image_prompt": "Mr Okafor drawing a front and back arrow on the whiteboard while Nia watches.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Okafor",
+              "pose": "point",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Nia",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Okafor",
+            "Nia"
+          ],
+          "card_text": "ONE FLIP ONLY",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Point at the mirror, and your reflection points back. That reversal is the only flip.",
+          "image_prompt": "Nia pointing at the mirror and her reflection pointing back at her, fingertip to fingertip.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "FRONT TO BACK",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FRONT TO BACK"
+        },
+        {
+          "narration": "Your right hand stays on the right. Your head stays on top. Only depth is reversed.",
+          "image_prompt": "Diagram of a person and reflection with arrows showing up and right unchanged and depth reversed.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Okafor",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Okafor"
+          ],
+          "card_text": "ONLY DEPTH FLIPS",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Why say left and right, then? Your brain imagines walking around to stand where the reflection is.",
+          "image_prompt": "A thought bubble above Nia showing her walking behind the mirror and turning around.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            },
+            {
+              "name": "Okafor",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia",
+            "Okafor"
+          ],
+          "card_text": "BRAIN TRICK",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "BRAIN TRICK"
+        },
+        {
+          "narration": "Turning around is like a revolving door. Left and right swap in your head. Up and down never do.",
+          "image_prompt": "A spinning figure on a revolving door axis, arrows showing left and right trading places.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Okafor",
+              "pose": "shrug",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Okafor"
+          ],
+          "card_text": "SPIN, NOT FLIP",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "That's why ambulances often spell their name backwards on the front. In a rearview mirror, it reads right.",
+          "image_prompt": "An ambulance with mirror lettering on the hood seen in a car rearview mirror reading correctly.",
+          "setting": "city_street",
+          "background": "a busy city street at rush hour with cars, a white ambulance with flashing lights and tall buildings",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "BACKWARDS ON PURPOSE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "ECNALUBMA"
+        },
+        {
+          "narration": "Nia held up her notebook. The words looked backwards only because she turned the page herself.",
+          "image_prompt": "Nia holding a notebook up to the mirror, the reflected words backwards, grinning.",
+          "setting": "classroom",
+          "background": "a sunny science classroom with a tall wall mirror, a whiteboard covered in arrows and rows of wooden desks",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Okafor",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia",
+            "Okafor"
+          ],
+          "card_text": "YOU DID THE FLIP",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Bridges Have Gaps in Them",
+      "description": "Those bumps you feel crossing a bridge are expansion joints. Steel and concrete grow in the heat, and a long bridge can change length by about half a meter.",
+      "tags": [
+        "expansion joints",
+        "why bridges have gaps",
+        "thermal expansion",
+        "engineering explained",
+        "bridges",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Leah",
+          "look": "Composite curious eleven year old girl with a blonde ponytail in a sky blue hoodie",
+          "skin": "fair",
+          "hair": "ponytail",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#29B6F6",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Dev",
+          "look": "Composite bridge inspector uncle with short black hair and a beard in an orange safety vest and hard hat",
+          "skin": "tan",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#FF6D00",
+          "bottom": "#1E3A5F",
+          "hat": "hardhat"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Big bridges grow longer in the summer.",
+          "image_prompt": "A long steel bridge stretching visibly in the heat, Leah staring in shock from the walkway.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Leah",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leah"
+          ],
+          "card_text": "BRIDGES GROW",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "BRIDGES GROW?"
+        },
+        {
+          "narration": "Crossing a bridge, Leah felt ba dum, ba dum. She asked her uncle Dev, a bridge inspector, why.",
+          "image_prompt": "Leah in the passenger seat bouncing as the car crosses a metal joint, Dev driving.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Leah",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            },
+            {
+              "name": "Dev",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leah",
+            "Dev"
+          ],
+          "card_text": "BA DUM, BA DUM",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Those are expansion joints, he said. Gaps built on purpose, because steel and concrete grow when heated.",
+          "image_prompt": "Dev kneeling by a metal finger joint on the bridge deck, pointing at the gap.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "GAPS ON PURPOSE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "ON PURPOSE"
+        },
+        {
+          "narration": "Steel grows about one hundredth of a millimeter per meter, per degree. Tiny, but bridges are huge.",
+          "image_prompt": "A ruler on a steel beam with a magnified tiny growth mark, Dev holding a magnifier.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "magnifier"
+            },
+            {
+              "name": "Leah",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev",
+            "Leah"
+          ],
+          "card_text": "TINY BUT REAL",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A one kilometer steel bridge can change length by about half a meter from winter night to summer day.",
+          "image_prompt": "Split scene of the same bridge in snow and in blazing sun, a half meter gap difference highlighted.",
+          "setting": "snow",
+          "background": "the same long steel bridge covered in snow and ice on a freezing winter night",
+          "actors": [
+            {
+              "name": "Leah",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leah"
+          ],
+          "card_text": "HALF A METER",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "HALF A METER"
+        },
+        {
+          "narration": "Without gaps, that growth has nowhere to go. The deck would crack or buckle.",
+          "image_prompt": "A cartoon bridge deck bending upward like a squeezed ruler, Dev wincing.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "CRACK OR BUCKLE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Railroads learned this the hard way. On very hot days, rails can bend sideways, into sun kinks.",
+          "image_prompt": "Railroad tracks in a desert twisted into a sideways curve under a blazing sun.",
+          "setting": "desert",
+          "background": "railroad tracks crossing a hot desert under a blazing sun with heat shimmer and a bent section of rail",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "point",
+              "expression": "worried",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Leah",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev",
+            "Leah"
+          ],
+          "card_text": "SUN KINKS",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "SUN KINKS"
+        },
+        {
+          "narration": "So joints look like interlocking steel fingers, sliding together in heat and apart in the cold.",
+          "image_prompt": "Close up of steel finger joints sliding together and apart, Dev demonstrating with his hands.",
+          "setting": "city_street",
+          "background": "a long steel highway bridge over a wide river on a hot summer day, metal finger joints across the road deck",
+          "actors": [
+            {
+              "name": "Dev",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dev"
+          ],
+          "card_text": "STEEL FINGERS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Even the arch of Sydney Harbour Bridge rises and falls up to about eighteen centimeters with temperature. The bridge breathes.",
+          "image_prompt": "Leah smiling on a walkway with a giant steel arch bridge glowing at sunset behind her.",
+          "setting": "city_street",
+          "background": "a giant steel arch bridge over a sparkling harbor at sunset with a city skyline",
+          "actors": [
+            {
+              "name": "Leah",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Dev",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leah",
+            "Dev"
+          ],
+          "card_text": "THE BRIDGE BREATHES",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Elevators Have Mirrors",
+      "description": "Elevator mirrors make tiny rides feel shorter and tiny boxes feel bigger. They also help wheelchair users and keep riders aware of who is behind them.",
+      "tags": [
+        "elevator mirrors",
+        "why elevators have mirrors",
+        "psychology",
+        "waiting psychology",
+        "building design",
+        "how things work",
+        "science explained",
+        "everyday science"
+      ],
+      "characters": [
+        {
+          "name": "Max",
+          "look": "Composite office worker with short brown hair in a grey suit and red tie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#616161",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Priya",
+          "look": "Composite building manager with a black bun in a teal vest",
+          "skin": "brown",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#00897B",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Elevator mirrors may have started as a trick to stop people complaining.",
+          "image_prompt": "Max in an elevator staring at his reflection with a surprised face.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Max",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Max"
+          ],
+          "card_text": "A MIRROR TRICK",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "A TRICK?"
+        },
+        {
+          "narration": "Max stared at his reflection in the office elevator. Why is there always a mirror in here?",
+          "image_prompt": "Max sipping coffee in a mirrored elevator, thinking.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Max",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Max"
+          ],
+          "card_text": "WHY A MIRROR?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Priya, the building manager, shared a famous story about early skyscrapers.",
+          "image_prompt": "Priya holding a clipboard in the lobby, leaning in to tell Max a story.",
+          "setting": "office",
+          "background": "a grand nineteen fifties office lobby with brass elevator doors, marble floors and a clock above the doors",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Max",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya",
+            "Max"
+          ],
+          "card_text": "A FAMOUS STORY",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Tenants in one tall building kept complaining the elevators were too slow. Faster ones would cost a fortune.",
+          "image_prompt": "Angry office workers crowding outside closed brass elevator doors, tapping watches.",
+          "setting": "office",
+          "background": "a grand nineteen fifties office lobby with brass elevator doors, marble floors and a clock above the doors",
+          "actors": [
+            {
+              "name": "Max",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Max"
+          ],
+          "card_text": "TOO SLOW",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "TOO SLOW!"
+        },
+        {
+          "narration": "So the owners added mirrors instead. Complaints reportedly dropped, even though the ride took just as long.",
+          "image_prompt": "Workers inside a newly mirrored elevator fixing their hair and smiling.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "point",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Max",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya",
+            "Max"
+          ],
+          "card_text": "SAME RIDE, FEWER GRIPES",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "SAME SPEED"
+        },
+        {
+          "narration": "Waiting feels shorter with something to look at, and most of us love looking at ourselves.",
+          "image_prompt": "Max adjusting his tie in the mirror with a smug grin.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Max",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Max"
+          ],
+          "card_text": "WAIT FEELS SHORTER",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Mirrors also make a small box feel bigger, which helps people who get nervous in tight spaces.",
+          "image_prompt": "The elevator appearing twice as deep thanks to the mirror, Priya gesturing at it.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "shrug",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "FEELS BIGGER",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "They do serious jobs too, helping wheelchair users see behind them and riders see who stepped in.",
+          "image_prompt": "A wheelchair user reversing out of an elevator using the mirror, Priya pointing at it.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Max",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya",
+            "Max"
+          ],
+          "card_text": "SEE BEHIND YOU",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "SEE BEHIND"
+        },
+        {
+          "narration": "Max checked his tie and laughed. He hadn't noticed the wait in years. That was the whole point.",
+          "image_prompt": "Max laughing in the mirrored elevator as the doors open onto his floor.",
+          "setting": "office",
+          "background": "a polished office building elevator interior with a full wall mirror, steel buttons and soft ceiling lights",
+          "actors": [
+            {
+              "name": "Max",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Max"
+          ],
+          "card_text": "THAT WAS THE POINT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}
