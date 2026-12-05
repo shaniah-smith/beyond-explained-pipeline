@@ -75,7 +75,7 @@ Optional settings go in the **Variables** tab on the same page:
 | `UPLOAD_PRIVACY` | `private` | `private`, `unlisted` or `public` for scheduled runs |
 | `MAX_SCENES` | `120` | Max images in the long video (lower = cheaper) |
 | `NUM_SHORTS` | `3` | Shorts per day |
-| `GEMINI_TEXT_MODEL` | `gemini-3.5-flash` | Change when Google releases newer models |
+| `GEMINI_TEXT_MODEL` | `gemini-3.8-flash` | Change when Google releases newer models |
 | `GEMINI_IMAGE_MODEL` | `gemini-3.1-flash-image` | Image model ID (Imagen or Gemini image) |
 | `TTS_VOICE` | `en-US-AndrewMultilingualNeural` | Any edge-tts voice |
 

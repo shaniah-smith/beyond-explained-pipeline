@@ -69,7 +69,7 @@ class Config:
     channel_name: str = field(default_factory=lambda: env("CHANNEL_NAME", "Beyond Explained"))
     channel_url: str = field(default_factory=lambda: env("CHANNEL_URL", "https://www.youtube.com/@BeyondExplainedTV"))
 
-    text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.5-flash"))
+    text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.8-flash"))
     image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"))
     fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-nano-banana-2.1"))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
