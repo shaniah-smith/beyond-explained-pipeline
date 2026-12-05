@@ -4,12 +4,16 @@ name: Upload queued videos
 # the channel are skipped. Artifacts last 30 days.
 on:
   schedule:
-    - cron: "10 8 * * *" # just after YouTube's daily quota resets (midnight Pacific)
+    - cron: "10 */3 * * *" # every 3 hours: YouTube's upload limit frees up on a rolling 24 hours, so catch it early
   workflow_dispatch:
     inputs:
       run_id:
         description: "Batch run ID (the number in the run's URL); empty = every batch run since BATCH_MIN_RUN"
         required: false
+
+concurrency:
+  group: upload-queue # never two uploaders at once (they could both upload the same title)
+  cancel-in-progress: false
 
 permissions:
   contents: read
