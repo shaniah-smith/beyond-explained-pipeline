@@ -1530,7 +1530,7 @@ def upload_pending(cfg: Config, root: Path) -> int:
             upload_video(yt, cfg, video, title, description, tags, thumb, schedule_key=meta["title"])
             done += 1
         except Exception as exc:  # noqa: BLE001
-            log.error("Upload failed for %s: %s", meta["title"], str(exc)[:200])
+            log.error("Upload failed for %s: %s", title, str(exc)[:200])
             failed += 1
             if "quota" in str(exc).lower() or "limit" in str(exc).lower():
                 log.error("YouTube upload limit reached; run this again tomorrow (already-uploaded ones are skipped)")
