@@ -484,7 +484,9 @@ For each Short:
 - title: under 50 characters, a curiosity statement or "Why/How" question, no hashtags, no clickbait lies.
 - description: one curious sentence.
 - tags: 8 search tags.
-- characters: 1-3 recurring characters with fixed looks.
+- characters: 2-3 characters with fixed looks: the main character plus who they deal with (a boss, coworker,
+  customer, doctor, scientist, rival). At least 4 of the 9 scenes show two actors reacting to each other, and the
+  story moves through 2-3 different settings so it never feels static.
 - scenes: exactly 9 scenes, 125-145 spoken words total (about 50-55 seconds). Each scene's narration is 1-2 short
   sentences (13-17 words). Scene 1 is the hook: the most surprising fact or image, under 8 words, then the story
   starts in scene 2. The final scene delivers the payoff and its last words loop naturally into scene 1.

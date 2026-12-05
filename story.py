@@ -329,7 +329,9 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
            "-i", "-", "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
            "-pix_fmt", "yuv420p", "-an", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    surf = skia.Surface(w, h)
+    # explicit RGBA: skia's native order is BGRA on Linux, which would swap red and blue in the video
+    surf = skia.Surface.MakeRaster(skia.ImageInfo.Make(w, h, skia.ColorType.kRGBA_8888_ColorType,
+                                                       skia.AlphaType.kPremul_AlphaType))
     canvas = surf.getCanvas()
     paint_img = skia.Paint(AntiAlias=True)
     sampling = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
@@ -377,7 +379,7 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
                                     x * w, floor + bob, char_h * pop)
             canvas.restore()
             img = surf.makeImageSnapshot()
-            proc.stdin.write(img.tobytes())
+            proc.stdin.write(img.toarray(colorType=skia.ColorType.kRGBA_8888_ColorType).tobytes())
     finally:
         proc.stdin.close()
         rc = proc.wait()
