@@ -1,0 +1,3915 @@
+{
+ "topic": "How NASA Actually Saved Apollo 13",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "How NASA Actually Saved Apollo 13",
+  "alt_titles": [
+   "Apollo 13 Explained Like You're 5",
+   "The Real Reason Apollo 13 Exploded",
+   "How Duct Tape Saved Three Astronauts",
+   "Apollo 13: The Square Peg That Saved Lives"
+  ],
+  "description": "Two hundred thousand miles from Earth, one routine switch turned a Moon landing into a fight to survive. Here is how a lifeboat, a slingshot and a cardboard box brought the crew home, and the hidden flaw that started it all.",
+  "hashtags": [
+   "#explained",
+   "#storytime",
+   "#animation"
+  ],
+  "tags": [
+   "apollo 13",
+   "nasa",
+   "space history",
+   "apollo 13 explained",
+   "houston we have a problem",
+   "moon mission",
+   "space explained",
+   "gene kranz",
+   "jim lovell",
+   "lunar module",
+   "duct tape",
+   "engineering disaster",
+   "space story",
+   "animated explainer",
+   "how nasa saved apollo 13",
+   "artemis ii",
+   "space facts",
+   "history explained",
+   "astronauts",
+   "science story"
+  ],
+  "thumbnail_prompt": "Three astronauts in a frosty, dim lunar module cabin frantically taping a cardboard box to a square filter while warning lights glow red and a cracked spaceship drifts past the window.",
+  "thumbnail_text": "SQUARE PEG, ROUND HOLE",
+  "thumbnail_icon": "warning",
+  "characters": [
+   {
+    "name": "Lovell",
+    "look": "Calm mission commander in a white flight suit with neat short brown hair and a steady gaze",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "astronaut",
+    "top": "#ECEFF1",
+    "bottom": "#B0BEC5",
+    "hat": "none"
+   },
+   {
+    "name": "Swigert",
+    "look": "Young last minute pilot with wavy blond hair in a light blue flight suit and a nervous grin",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "astronaut",
+    "top": "#81D4FA",
+    "bottom": "#546E7A",
+    "hat": "none"
+   },
+   {
+    "name": "Haise",
+    "look": "Lanky lunar module pilot with dark short hair in a tan flight suit, often looking worried",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "astronaut",
+    "top": "#D7A86E",
+    "bottom": "#5D4037",
+    "hat": "none"
+   },
+   {
+    "name": "Kranz",
+    "look": "Flight director with a flat top crew cut, white vest over a short sleeve shirt and a headset",
+    "skin": "light",
+    "hair": "spiky",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#FFFFFF",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Nova",
+    "look": "Cheerful science teacher and explainer with a curly red bun, round glasses and a green cardigan",
+    "skin": "medium",
+    "hair": "bun",
+    "hair_color": "red",
+    "beard": false,
+    "glasses": true,
+    "outfit": "shirt",
+    "top": "#2E7D32",
+    "bottom": "#3E2723",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Bang Two Hundred Thousand Miles Out",
+   "A Spaceship Is Just a Fancy Thermos",
+   "The Lifeboat Plan",
+   "The Twist Hiding in a Tank",
+   "Who Won, Who Lost, and What Changed",
+   "The Record, the Lesson, and Your Turn"
+  ],
+  "scenes": [
+   {
+    "narration": "Two hundred thousand miles from home, an astronaut flipped a routine switch, and the whole spaceship shook with a bang. Within minutes, his ship was bleeding oxygen into space.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a shocked look and Lovell thinking with a worried look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'a routine switch' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "A ROUTINE SWITCH",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 1,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "Jack Swigert keyed his microphone and calmly said a line that history would later get slightly wrong. Okay, Houston, we've had a problem here.",
+    "image_prompt": "Cartoon frame of Swigert pointing with a talk look and Haise standing with a worried look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'houston, a problem' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Haise"
+    ],
+    "card_text": "HOUSTON, A PROBLEM",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 2,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "Down in Houston, flight director Gene Kranz watched the numbers on his screens drop like a rock. Oxygen pressure was falling, and two of three fuel cells were dying.",
+    "image_prompt": "Cartoon frame of Kranz thinking with a shocked look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'numbers dropping' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "NUMBERS DROPPING",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 3,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "Commander Jim Lovell looked out the window and saw gas spraying away from the ship. That gas was their breathing oxygen and their electricity, leaking into the void.",
+    "image_prompt": "Cartoon frame of Lovell pointing with a shocked look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'gas spraying out' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell"
+    ],
+    "card_text": "GAS SPRAYING OUT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 4,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "The Moon landing was over, just like that. The only question left was whether three men could get home alive in a broken spaceship with almost no power.",
+    "image_prompt": "Cartoon frame of Lovell standing with a sad look and Haise shrugging with a worried look and Swigert thinking with a worried look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'landing cancelled' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "LANDING CANCELLED",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 5,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "So how did NASA bring them back with cardboard, duct tape and a lot of nerve? To understand it, we need to rewind a few days and start small.",
+    "image_prompt": "Cartoon frame of Kranz hands on hips with a thinking look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'rewind' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "hips",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "REWIND",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 6,
+    "chapter": "The Bang Two Hundred Thousand Miles Out"
+   },
+   {
+    "narration": "April eleventh, nineteen seventy. A giant Saturn Five rocket roared off a Florida launch pad carrying Apollo thirteen, the third mission meant to land people on the Moon.",
+    "image_prompt": "Cartoon frame of Lovell waving with a happy look and Haise waving with a happy look and Swigert cheering with a happy look in a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees, with the moment 'april eleventh, nineteen seventy' clearly visible.",
+    "setting": "outdoors_grass",
+    "background": "a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "APRIL ELEVENTH, NINETEEN SEVENTY",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "scene_number": 7,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "The crew was Jim Lovell, Fred Haise and Jack Swigert. But Swigert was a last minute swap, added just days before launch because of German measles.",
+    "image_prompt": "Cartoon frame of Swigert shrugging with a smug look and Lovell pointing with a talk look in a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees, with the moment 'last minute swap' clearly visible.",
+    "setting": "outdoors_grass",
+    "background": "a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "LAST MINUTE SWAP",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 8,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "The original pilot, Ken Mattingly, had been exposed and had no immunity, so doctors grounded him. The funny part is that Mattingly never actually got sick.",
+    "image_prompt": "Cartoon frame of Haise thinking with a thinking look and Swigert standing with a happy look in a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees, with the moment 'never got sick' clearly visible.",
+    "setting": "outdoors_grass",
+    "background": "a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "NEVER GOT SICK",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 9,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Think of Apollo like three toy train cars snapped together. The cone shaped car was Odyssey, where the crew sat, and the only part built to survive the trip home.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Lovell thinking with a thinking look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'three train cars' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Lovell"
+    ],
+    "card_text": "THREE TRAIN CARS",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "scene_number": 10,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Behind it sat the service module, a big metal can holding the engine, the water and the oxygen tanks. Think of it as the pantry and the battery pack.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a happy look and Haise standing with a neutral look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'the pantry can' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Haise"
+    ],
+    "card_text": "THE PANTRY CAN",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 11,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Docked to the nose was Aquarius, the lunar module, a spindly little lander. Its only job was dropping two astronauts onto the Moon and lifting them back off.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Haise cheering with a happy look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'aquarius the lander' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     },
+     {
+      "name": "Haise",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Haise"
+    ],
+    "card_text": "AQUARIUS THE LANDER",
+    "icon": "robot",
+    "sfx": "none",
+    "scene_number": 12,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Here is the clever part. Odyssey made its electricity by mixing oxygen and hydrogen inside fuel cells, which also made drinking water as a bonus.",
+    "image_prompt": "Cartoon frame of Nova thinking with a thinking look and Swigert shrugging with a shocked look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'power makes water' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Swigert"
+    ],
+    "card_text": "POWER MAKES WATER",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 13,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "So the oxygen tanks were not just for breathing. They were like the gas tank, the power plant and the water tap of the whole ship, all in one.",
+    "image_prompt": "Cartoon frame of Nova hands on hips with a smug look and Lovell shrugging with a shocked look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'gas, power and water' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Lovell"
+    ],
+    "card_text": "GAS, POWER AND WATER",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 14,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Each tank worked a bit like a super cold thermos. Inside, the oxygen was kept so cold and squeezed so hard that it behaved like a thick, chilly soup.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a talk look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'a super cold thermos' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "A SUPER COLD THERMOS",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "scene_number": 15,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Soup like that settles into layers, which confuses the fuel gauge. So every so often, Mission Control asked the crew to flip on little fans and stir it.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Swigert thinking with a thinking look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'stir the soup' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Swigert"
+    ],
+    "card_text": "STIR THE SOUP",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 16,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "For two days, everything went so smoothly that the TV networks barely cared. The crew broadcast a tour of their ship that the big networks did not even air live.",
+    "image_prompt": "Cartoon frame of Lovell waving with a happy look and Haise cheering with a happy look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'nobody watching' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise"
+    ],
+    "card_text": "NOBODY WATCHING",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 17,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Then, about fifty six hours into the flight, Mission Control made that routine request. Stir up your cryo tanks, they said, just like they had before.",
+    "image_prompt": "Cartoon frame of Kranz standing with a neutral look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'stir your tanks' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "STIR YOUR TANKS",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 18,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Swigert flipped the switches, and seconds later there was a loud bang and a shudder. Warning lights lit up all over the panel like a Christmas tree.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a shocked look and Lovell shrugging with a shocked look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'bang' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "BANG",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 19,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "Lovell first suspected Haise had popped a noisy cabin valve, a trick that had startled them before. One look at Haise's worried face told him otherwise.",
+    "image_prompt": "Cartoon frame of Lovell pointing with a angry look and Haise shrugging with a worried look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'not a prank' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "angry",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise"
+    ],
+    "card_text": "NOT A PRANK",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 20,
+    "chapter": "A Spaceship Is Just a Fancy Thermos"
+   },
+   {
+    "narration": "In Houston, Gene Kranz told his team to stay calm and work the problem. Guessing could make things worse, and there was no time for wrong turns.",
+    "image_prompt": "Cartoon frame of Kranz pointing with a talk look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'work the problem' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "WORK THE PROBLEM",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 21,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Here is the scary math. Odyssey was dying, and its small batteries had to be saved for one thing only, the final plunge back through Earth's air.",
+    "image_prompt": "Cartoon frame of Lovell thinking with a worried look and Swigert pointing with a talk look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'save the batteries' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Swigert"
+    ],
+    "card_text": "SAVE THE BATTERIES",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 22,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "So the crew crawled into Aquarius and turned the Moon lander into a lifeboat. Built for two men for two days, it now had to keep three alive for four.",
+    "image_prompt": "Cartoon frame of Lovell waving with a neutral look and Haise holding something up with a worried look and Swigert standing with a worried look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'the lifeboat' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "wave",
+      "expression": "neutral",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "THE LIFEBOAT",
+    "icon": "house",
+    "sfx": "bass_thud",
+    "scene_number": 23,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Next problem, the route home. They were already racing toward the Moon, and turning around in space is nothing like making a U turn in a parking lot.",
+    "image_prompt": "Cartoon frame of Lovell thinking with a thinking look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'no u turns' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell"
+    ],
+    "card_text": "NO U TURNS",
+    "icon": "globe",
+    "sfx": "none",
+    "scene_number": 24,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "So NASA chose the long way, swinging around the back of the Moon like a ball on a string. The Moon's gravity would help fling them home.",
+    "image_prompt": "Cartoon frame of Kranz pointing with a talk look and Lovell thinking with a thinking look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'the moon slingshot' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz",
+     "Lovell"
+    ],
+    "card_text": "THE MOON SLINGSHOT",
+    "icon": "globe",
+    "sfx": "crayon_scribble",
+    "scene_number": 25,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Then, two hours after swinging past the Moon, they fired the lander's engine to speed up. That burn shaved about ten hours off the trip home.",
+    "image_prompt": "Cartoon frame of Haise holding something up with a talk look and Lovell cheering with a happy look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'ten hours faster' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Lovell"
+    ],
+    "card_text": "TEN HOURS FASTER",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 26,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Now came the cold. To save every drop of power, they switched off almost everything, including the heaters, and the cabin sank to about thirty eight degrees.",
+    "image_prompt": "Cartoon frame of Swigert hands on hips with a worried look and Haise standing with a sad look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'thirty eight degrees' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hips",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Haise"
+    ],
+    "card_text": "THIRTY EIGHT DEGREES",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 27,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Water beaded and chilled on the walls, and the crew shivered in thin flight suits. Haise developed a painful infection and a fever, likely helped along by too little water.",
+    "image_prompt": "Cartoon frame of Haise standing with a sad look and Lovell thinking with a worried look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'sick and freezing' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Lovell"
+    ],
+    "card_text": "SICK AND FREEZING",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 28,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "But the biggest danger was invisible. Every breath they exhaled added carbon dioxide, and the lander's air filters were made for two people, not three.",
+    "image_prompt": "Cartoon frame of Lovell thinking with a worried look and Swigert shrugging with a worried look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'the invisible danger' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Swigert"
+    ],
+    "card_text": "THE INVISIBLE DANGER",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 29,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Odyssey had plenty of spare filters on board. There was just one tiny problem, Odyssey's filters were square and the lander's sockets were round.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a shocked look and Lovell shrugging with a angry look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'square vs round' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "SQUARE VS ROUND",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 30,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Yes, really. NASA had to fit a square peg into a round hole, while the nearest hardware store was on another world.",
+    "image_prompt": "Cartoon frame of Haise shrugging with a smug look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'square peg, round hole' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise"
+    ],
+    "card_text": "SQUARE PEG, ROUND HOLE",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 31,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "On the ground, engineer Ed Smylie and his team laid out only things the crew actually had on board. Bags, hoses, cardboard covers, socks and grey duct tape.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look in a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape, with the moment 'only what's on board' clearly visible.",
+    "setting": "lab",
+    "background": "a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "ONLY WHAT'S ON BOARD",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "scene_number": 32,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "They built a clunky box nicknamed the mailbox and tested it until it worked. Then they read the instructions up to the crew, step by step.",
+    "image_prompt": "Cartoon frame of Kranz holding something up with a talk look and Swigert thinking with a thinking look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'the mailbox' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz",
+     "Swigert"
+    ],
+    "card_text": "THE MAILBOX",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 33,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Swigert and Lovell taped it together in the freezing lander, following every word. When they switched it on, the carbon dioxide reading started dropping.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a thinking look and Lovell holding something up with a neutral look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'tape it together' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "TAPE IT TOGETHER",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 34,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Mission Control breathed a quiet sigh of relief. One crisis down, but nobody yet knew why the ship had exploded, and that answer was even weirder.",
+    "image_prompt": "Cartoon frame of Kranz cheering with a happy look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'one crisis down' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "ONE CRISIS DOWN",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 35,
+    "chapter": "The Lifeboat Plan"
+   },
+   {
+    "narration": "Here is the twist. The bang was not caused by a meteor or a pilot mistake, it was planted inside that oxygen tank long before launch.",
+    "image_prompt": "Cartoon frame of Nova pointing with a shocked look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'the real twist' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "THE REAL TWIST",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 36,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Rewind to nineteen sixty five. The tanks were designed to run on the spaceship's twenty eight volt power, like a toy built for small batteries.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a talk look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'nineteen sixty five' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "NINETEEN SIXTY FIVE",
+    "icon": "power",
+    "sfx": "paper_flip",
+    "scene_number": 37,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Then the rules changed, and the tanks were upgraded to also handle sixty five volts from ground equipment at the launch pad. Almost every part got the memo.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Kranz thinking with a thinking look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'sixty five volts' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kranz",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Kranz"
+    ],
+    "card_text": "SIXTY FIVE VOLTS",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 38,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Almost. Two tiny safety switches inside the heaters, thermostats meant to cut power if things got hot, were never swapped out. Nobody caught it.",
+    "image_prompt": "Cartoon frame of Nova shrugging with a worried look and Kranz hands on hips with a angry look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'two missed switches' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Kranz",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Kranz"
+    ],
+    "card_text": "TWO MISSED SWITCHES",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 39,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Then in nineteen sixty eight, at the factory, that same tank was being lifted out of a different spacecraft. Something slipped, and the tank dropped about two inches.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a shocked look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'the two inch drop' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "THE TWO INCH DROP",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "scene_number": 40,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Two inches does not sound like much, and tests said it was fine. But a little tube inside was quietly jarred loose, like a bent straw in a juice box.",
+    "image_prompt": "Cartoon frame of Nova thinking with a thinking look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'a bent straw' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "A BENT STRAW",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 41,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Fast forward to a launch rehearsal weeks before the flight. Technicians tried to empty the tank the normal way, and the oxygen would not come out.",
+    "image_prompt": "Cartoon frame of Nova shrugging with a worried look in a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees, with the moment 'it won't empty' clearly visible.",
+    "setting": "outdoors_grass",
+    "background": "a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "IT WON'T EMPTY",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 42,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "So they did something that sounded sensible. They switched on the heaters, using that sixty five volt ground power, to boil the oxygen away.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Kranz thinking with a worried look in a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees, with the moment 'boil it out' clearly visible.",
+    "setting": "outdoors_grass",
+    "background": "a Florida launch pad at sunrise with a towering white rocket, a steel launch tower, green grass and palm trees",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kranz",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Kranz"
+    ],
+    "card_text": "BOIL IT OUT",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 43,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "When the tank got warm, the little thermostat tried to click off. But it was only built for twenty eight volts, and the bigger jolt welded it shut.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a shocked look and Haise shrugging with a shocked look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'welded shut' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Haise"
+    ],
+    "card_text": "WELDED SHUT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 44,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Now picture a toaster that cannot pop up. For about eight hours, the heaters ran with no shutoff, and the wiring inside got hot enough to damage its protective coating.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Swigert thinking with a worried look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'a toaster that won't pop' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Swigert"
+    ],
+    "card_text": "A TOASTER THAT WON'T POP",
+    "icon": "clock",
+    "sfx": "crayon_scribble",
+    "scene_number": 45,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "The outside gauge only read up to eighty degrees, so nobody saw the danger. The tank looked normal, got refilled, and flew to space like a hidden bomb.",
+    "image_prompt": "Cartoon frame of Nova hands on hips with a worried look and Lovell shrugging with a shocked look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'gauge stopped at eighty' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hips",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Lovell"
+    ],
+    "card_text": "GAUGE STOPPED AT EIGHTY",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 46,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "So when Swigert flipped on those stirring fans, damaged wires sparked inside a tank of pure oxygen. The fire blew the tank apart and tore off a whole side panel.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a shocked look and Haise standing with a shocked look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'spark meets oxygen' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Haise"
+    ],
+    "card_text": "SPARK MEETS OXYGEN",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 47,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "That is the real twist. Swigert, the backup pilot who joined days before launch, was the one asked to flip a switch on a problem planted years earlier.",
+    "image_prompt": "Cartoon frame of Swigert thinking with a sad look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'the backup's switch' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert"
+    ],
+    "card_text": "THE BACKUP'S SWITCH",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 48,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "Nobody did one dramatic thing wrong. It was a chain of small, ordinary misses, each harmless alone, lined up perfectly like dominoes falling in the dark.",
+    "image_prompt": "Cartoon frame of Kranz thinking with a thinking look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'a chain of dominoes' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "A CHAIN OF DOMINOES",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 49,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "That tank would end up teaching NASA one of its biggest lessons. But first, the crew still had to survive the scariest few minutes of all.",
+    "image_prompt": "Cartoon frame of Lovell standing with a worried look and Haise standing with a sad look and Swigert thinking with a worried look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'the scariest minutes' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "THE SCARIEST MINUTES",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 50,
+    "chapter": "The Twist Hiding in a Tank"
+   },
+   {
+    "narration": "After four days in the freezing lifeboat, the crew had to wake Odyssey up from a cold, dead sleep. Nobody had ever planned to do that in flight.",
+    "image_prompt": "Cartoon frame of Swigert holding something up with a thinking look and Lovell pointing with a talk look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'wake up odyssey' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "WAKE UP ODYSSEY",
+    "icon": "power",
+    "sfx": "paper_flip",
+    "scene_number": 51,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "People on the ground had written brand new power up steps and tested them in simulators. Every step had to fit inside a tiny power budget.",
+    "image_prompt": "Cartoon frame of Kranz holding something up with a talk look and Nova pointing with a thinking look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'a brand new checklist' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz",
+     "Nova"
+    ],
+    "card_text": "A BRAND NEW CHECKLIST",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 52,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "First they let go of the broken service module. As it drifted away, the crew finally saw the damage, an entire panel ripped clean off.",
+    "image_prompt": "Cartoon frame of Lovell pointing with a shocked look and Haise shrugging with a shocked look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'a panel ripped off' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise"
+    ],
+    "card_text": "A PANEL RIPPED OFF",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 53,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Then they said goodbye to Aquarius, the lander that kept them alive. It fell toward Earth and burned up in the atmosphere over the Pacific.",
+    "image_prompt": "Cartoon frame of Haise waving with a sad look and Lovell waving with a sad look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'goodbye aquarius' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "wave",
+      "expression": "sad",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "wave",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Lovell"
+    ],
+    "card_text": "GOODBYE AQUARIUS",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 54,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Odyssey hit the air at blistering speed, wrapped in a fireball of glowing gas. Radio always cut out during reentry, but this silence stretched longer than expected.",
+    "image_prompt": "Cartoon frame of Lovell standing with a worried look and Haise standing with a worried look and Swigert thinking with a worried look in the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth, with the moment 'radio silence' clearly visible.",
+    "setting": "space",
+    "background": "the cramped grey interior of an Apollo command module packed with switches, small round windows showing black space and a distant blue Earth",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "RADIO SILENCE",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 55,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "In Mission Control, the room went quiet. Seconds ticked by as people stared at their consoles, wondering if the explosion had cracked the heat shield.",
+    "image_prompt": "Cartoon frame of Kranz thinking with a worried look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'waiting' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "WAITING",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 56,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Then a voice crackled through, and three parachutes bloomed over the South Pacific. On April seventeenth, nineteen seventy, Odyssey splashed down safely.",
+    "image_prompt": "Cartoon frame of Lovell cheering with a happy look and Haise cheering with a happy look and Swigert waving with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'splashdown' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "SPLASHDOWN",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 57,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "The capsule landed less than four miles from the recovery ship, USS Iwo Jima. The crew spent their first night back on Earth aboard that ship.",
+    "image_prompt": "Cartoon frame of Swigert waving with a happy look and Lovell pointing with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'uss iwo jima' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Swigert",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Swigert",
+     "Lovell"
+    ],
+    "card_text": "USS IWO JIMA",
+    "icon": "globe",
+    "sfx": "none",
+    "scene_number": 58,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "So who won? First, three astronauts who came home tired, cold, dehydrated and lighter than when they left, but very much alive.",
+    "image_prompt": "Cartoon frame of Haise standing with a happy look and Lovell cheering with a happy look and Swigert cheering with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'who won' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Lovell",
+     "Swigert"
+    ],
+    "card_text": "WHO WON",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 59,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Mission Control won too. Hundreds of people solved problems nobody had ever practiced, using only what the crew could reach with their hands.",
+    "image_prompt": "Cartoon frame of Kranz cheering with a happy look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'the ground team' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "THE GROUND TEAM",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 60,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "And who lost? The Moon landing itself. Lovell and Haise never got to walk on the Moon, and Lovell never flew in space again.",
+    "image_prompt": "Cartoon frame of Lovell standing with a sad look and Haise thinking with a sad look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'who lost' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "think",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise"
+    ],
+    "card_text": "WHO LOST",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 61,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Their landing site, a hilly region called Fra Mauro, went to the next crew instead. Apollo fourteen landed there less than a year later.",
+    "image_prompt": "Cartoon frame of Haise pointing with a thinking look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'fra mauro' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise"
+    ],
+    "card_text": "FRA MAURO",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "scene_number": 62,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "NASA lost time and money too. Apollo fourteen was pushed back for months while an investigation board traced every detail of the explosion.",
+    "image_prompt": "Cartoon frame of Kranz hands on hips with a neutral look and Nova holding something up with a talk look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'the investigation' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "left"
+     },
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz",
+     "Nova"
+    ],
+    "card_text": "THE INVESTIGATION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "scene_number": 63,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "The fixes were smart. The stirring fans were removed from the tanks, the wiring was sealed in metal, and a third oxygen tank went in a separate spot.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'the fixes' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "THE FIXES",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 64,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "There was even a little joke afterward. The company that built the lander sent a pretend towing bill to the company that built Odyssey, for hauling it home.",
+    "image_prompt": "Cartoon frame of Kranz shrugging with a smug look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'a towing bill' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "A TOWING BILL",
+    "icon": "money",
+    "sfx": "cash_register",
+    "scene_number": 65,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Now, what does any of this mean for ordinary people like us? More than you might think, because the lessons spread far beyond rockets.",
+    "image_prompt": "Cartoon frame of Nova thinking with a thinking look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'what it means for us' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "WHAT IT MEANS FOR US",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 66,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Engineers love Apollo thirteen as a lesson in how tiny mistakes chain together. That same idea, catching small errors before they stack, is why airlines and hospitals lean on checklists.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look and Haise thinking with a thinking look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'small errors stack' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Haise"
+    ],
+    "card_text": "SMALL ERRORS STACK",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "scene_number": 67,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "It also shows a great way to solve problems. Use what you actually have, test it carefully on the ground, then send clear and simple instructions.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a happy look in a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape, with the moment 'use what you have' clearly visible.",
+    "setting": "lab",
+    "background": "a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "USE WHAT YOU HAVE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 68,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "Some teachers still hand students a box of random junk and say, build the mailbox. It turns a near disaster into a lesson about staying calm.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a happy look and Swigert cheering with a happy look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'build the mailbox' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Swigert"
+    ],
+    "card_text": "BUILD THE MAILBOX",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "scene_number": 69,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "And here is a fun myth buster. Gene Kranz never said failure is not an option during the mission, that line was written for the nineteen ninety five movie.",
+    "image_prompt": "Cartoon frame of Kranz shrugging with a smug look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'myth busted' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "MYTH BUSTED",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 70,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "The real talk in that room was calmer and plainer, like a team quietly working through a list. Which, honestly, is a better lesson than any movie line.",
+    "image_prompt": "Cartoon frame of Kranz standing with a neutral look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'calm and plain' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "CALM AND PLAIN",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 71,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "So the crew survived because of a lifeboat, a slingshot, a cardboard box and very cool heads. But the story did not end in nineteen seventy.",
+    "image_prompt": "Cartoon frame of Lovell standing with a happy look and Haise waving with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'not the end' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise"
+    ],
+    "card_text": "NOT THE END",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 72,
+    "chapter": "Who Won, Who Lost, and What Changed"
+   },
+   {
+    "narration": "For more than fifty five years, Apollo thirteen held a strange record. Its crew had flown farther from Earth than any humans in history, almost by accident.",
+    "image_prompt": "Cartoon frame of Lovell pointing with a smug look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'a strange record' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell"
+    ],
+    "card_text": "A STRANGE RECORD",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "scene_number": 73,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Because they looped around the far side of the Moon on that emergency path, they reached nearly two hundred forty nine thousand miles from home.",
+    "image_prompt": "Cartoon frame of Haise pointing with a talk look and Swigert thinking with a shocked look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'farthest ever' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Haise",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "FARTHEST EVER",
+    "icon": "globe",
+    "sfx": "none",
+    "scene_number": 74,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Then in April twenty twenty six, NASA's Artemis two crew swung around the Moon and reportedly passed that mark. The old record finally fell.",
+    "image_prompt": "Cartoon frame of Nova cheering with a happy look in deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away, with the moment 'record broken' clearly visible.",
+    "setting": "space",
+    "background": "deep black space full of stars with the grey cratered Moon close by and a tiny blue Earth far away",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "RECORD BROKEN",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 75,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Artemis is NASA's program to send people back to the Moon. Its crews fly with backup plans layered on backup plans, the kind of thinking Apollo thirteen made famous.",
+    "image_prompt": "Cartoon frame of Nova pointing with a talk look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'backup plans' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "BACKUP PLANS",
+    "icon": "robot",
+    "sfx": "none",
+    "scene_number": 76,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "So what is the lesson for the rest of us? Big disasters rarely come from one giant mistake, they grow from small ones nobody bothered to check.",
+    "image_prompt": "Cartoon frame of Nova thinking with a thinking look and Lovell standing with a neutral look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'the lesson' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Lovell",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Lovell"
+    ],
+    "card_text": "THE LESSON",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 77,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "A switch nobody swapped, a drop nobody worried about, a gauge that stopped at eighty degrees. Each one shrugged off, until all of them lined up.",
+    "image_prompt": "Cartoon frame of Nova shrugging with a sad look in a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls, with the moment 'shrugged off' clearly visible.",
+    "setting": "factory",
+    "background": "a clean nineteen sixties aerospace factory with a polished round steel tank on a shelf, overhead cranes and white walls",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "SHRUGGED OFF",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 78,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "And the fix came from the opposite habit. Calm people, honest numbers, and a team willing to say, we do not know yet, so let us test it.",
+    "image_prompt": "Cartoon frame of Kranz pointing with a talk look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'honest numbers' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "HONEST NUMBERS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 79,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Next time something breaks in your life, try the Apollo method. Ask what still works, what you actually have on hand, and what one step comes next.",
+    "image_prompt": "Cartoon frame of Nova holding something up with a happy look and Haise thinking with a thinking look in a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows, with the moment 'the apollo method' clearly visible.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in rocket doodles, a model spaceship on the desk and sunny windows",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova",
+     "Haise"
+    ],
+    "card_text": "THE APOLLO METHOD",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "scene_number": 80,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Lovell, Haise and Swigert never landed on the Moon. But they became famous for something maybe even bigger, coming home when everything said they could not.",
+    "image_prompt": "Cartoon frame of Lovell waving with a happy look and Haise standing with a happy look and Swigert waving with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'coming home' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "COMING HOME",
+    "icon": "house",
+    "sfx": "none",
+    "scene_number": 81,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "NASA later called it a successful failure. The mission missed its goal, but it succeeded at the thing that mattered most, bringing everyone home.",
+    "image_prompt": "Cartoon frame of Kranz cheering with a happy look in a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path, with the moment 'a successful failure' clearly visible.",
+    "setting": "office",
+    "background": "a nineteen seventy mission control room with rows of glowing green consoles, coiled phone cords and a giant wall screen showing a curved flight path",
+    "actors": [
+     {
+      "name": "Kranz",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kranz"
+    ],
+    "card_text": "A SUCCESSFUL FAILURE",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 82,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "So here is your question for the comments. If you were stuck in that freezing lander, which job would you want, flying, fixing or keeping everyone calm?",
+    "image_prompt": "Cartoon frame of Lovell thinking with a thinking look and Swigert shrugging with a thinking look in the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags, with the moment 'which job?' clearly visible.",
+    "setting": "space",
+    "background": "the tiny freezing lunar module cabin with triangular windows, frosty metal panels, dim instrument lights and stowed cloth bags",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Swigert",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Swigert"
+    ],
+    "card_text": "WHICH JOB?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 83,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "And if you had to build a life saving gadget from the stuff in your backpack right now, what would you grab first? Tell us below.",
+    "image_prompt": "Cartoon frame of Nova shrugging with a happy look in a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape, with the moment 'what would you grab?' clearly visible.",
+    "setting": "lab",
+    "background": "a cluttered engineering test lab with long tables covered in hoses, cardboard sheets, plastic bags and rolls of grey duct tape",
+    "actors": [
+     {
+      "name": "Nova",
+      "pose": "shrug",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nova"
+    ],
+    "card_text": "WHAT WOULD YOU GRAB?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 84,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   },
+   {
+    "narration": "Because sometimes the difference between disaster and survival is a roll of duct tape, a cardboard box, and a team that refuses to panic.",
+    "image_prompt": "Cartoon frame of Lovell cheering with a happy look and Haise cheering with a happy look and Swigert cheering with a happy look in the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon, with the moment 'don't panic' clearly visible.",
+    "setting": "beach",
+    "background": "the wide open blue Pacific Ocean under a sunny sky with gentle waves and a grey navy ship on the horizon",
+    "actors": [
+     {
+      "name": "Lovell",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Haise",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     },
+     {
+      "name": "Swigert",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lovell",
+     "Haise",
+     "Swigert"
+    ],
+    "card_text": "DON'T PANIC",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 85,
+    "chapter": "The Record, the Lesson, and Your Turn"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Why Airplane Windows Are Never Square",
+   "description": "A sharp corner smaller than your hand once helped tear the world's first jet airliner apart.",
+   "tags": [
+    "airplane windows",
+    "aviation",
+    "engineering",
+    "metal fatigue",
+    "de havilland comet",
+    "why planes",
+    "aviation history",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Ivy",
+     "look": "Sharp young aircraft engineer with a dark ponytail, safety glasses and a navy work shirt",
+     "skin": "brown",
+     "hair": "ponytail",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#1A237E",
+     "bottom": "#424242",
+     "hat": "none"
+    },
+    {
+     "name": "Gus",
+     "look": "Curious older pilot with a grey hair, clean shaven, in a captain's uniform and cap",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D47A1",
+     "bottom": "#212121",
+     "hat": "cap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Square corners once tore a jet apart.",
+     "image_prompt": "Cartoon frame of Gus thinking with a shocked look in a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors, with the moment 'square corners' clearly visible.",
+     "setting": "factory",
+     "background": "a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "think",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "SQUARE CORNERS",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "In nineteen fifty four, the de Havilland Comet, the world's first jet airliner, was the future.",
+     "image_prompt": "Cartoon frame of Gus waving with a happy look and Ivy cheering with a happy look in a green airfield under a wide blue sky with a silver jet climbing above white clouds, with the moment 'first jet airliner' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a green airfield under a wide blue sky with a silver jet climbing above white clouds",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Ivy",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus",
+      "Ivy"
+     ],
+     "card_text": "FIRST JET AIRLINER",
+     "icon": "globe",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Then, over the sea near Elba, one broke apart in midair, and everyone aboard died.",
+     "image_prompt": "Cartoon frame of Gus standing with a shocked look and Ivy shrugging with a shocked look in a green airfield under a wide blue sky with a silver jet climbing above white clouds, with the moment 'broke apart' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a green airfield under a wide blue sky with a silver jet climbing above white clouds",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Ivy",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus",
+      "Ivy"
+     ],
+     "card_text": "BROKE APART",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Picture an engineer named Ivy facing the same question investigators did. How does a jet crumble?",
+     "image_prompt": "Cartoon frame of Ivy thinking with a thinking look and Gus shrugging with a worried look in a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors, with the moment 'how?' clearly visible.",
+     "setting": "factory",
+     "background": "a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "left"
+      },
+      {
+       "name": "Gus",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Gus"
+     ],
+     "card_text": "HOW?",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Every flight, the cabin gets pumped full of air, then let down again, like a balloon breathing.",
+     "image_prompt": "Cartoon frame of Ivy pointing with a talk look and Gus thinking with a thinking look in an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall, with the moment 'like a balloon' clearly visible.",
+     "setting": "lab",
+     "background": "an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Gus",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Gus"
+     ],
+     "card_text": "LIKE A BALLOON",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble"
+    },
+    {
+     "narration": "Stretch and relax, again and again. Metal gets tired, and tiny cracks start wherever stress piles up.",
+     "image_prompt": "Cartoon frame of Ivy holding something up with a talk look in an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall, with the moment 'metal gets tired' clearly visible.",
+     "setting": "lab",
+     "background": "an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "METAL GETS TIRED",
+     "icon": "chart_down",
+     "sfx": "none"
+    },
+    {
+     "narration": "Sharp corners are the worst spot, because stress crowds into the point like traffic at a bottleneck.",
+     "image_prompt": "Cartoon frame of Ivy pointing with a talk look and Gus shrugging with a shocked look in an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall, with the moment 'stress bottleneck' clearly visible.",
+     "setting": "lab",
+     "background": "an engineering test lab with a metal fuselage section on stands, pressure pipes and dials on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Gus",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Gus"
+     ],
+     "card_text": "STRESS BOTTLENECK",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "Investigators traced a fatigue crack starting near the corner of a square opening in the Comet's roof.",
+     "image_prompt": "Cartoon frame of Ivy pointing with a shocked look and Gus standing with a shocked look in a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors, with the moment 'crack at the corner' clearly visible.",
+     "setting": "factory",
+     "background": "a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Gus",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Gus"
+     ],
+     "card_text": "CRACK AT THE CORNER",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Now every jet window is rounded to spread stress, because square corners once tore a jet apart.",
+     "image_prompt": "Cartoon frame of Gus cheering with a happy look and Ivy hands on hips with a smug look in a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors, with the moment 'round windows' clearly visible.",
+     "setting": "factory",
+     "background": "a huge nineteen fifties aircraft hangar with a sleek silver jet airliner, shiny riveted panels and tall sliding doors",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Ivy",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus",
+      "Ivy"
+     ],
+     "card_text": "ROUND WINDOWS",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why Death Valley Rocks Move By Themselves",
+   "description": "Heavy stones in Death Valley slide across the desert floor with no one pushing them, and the culprit is surprisingly thin.",
+   "tags": [
+    "death valley",
+    "sailing stones",
+    "racetrack playa",
+    "nature mystery",
+    "science explained",
+    "geology",
+    "mystery solved",
+    "extreme places"
+   ],
+   "characters": [
+    {
+     "name": "Dex",
+     "look": "Friendly park ranger with a short beard, green uniform and wide ranger hat",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": true,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#33691E",
+     "bottom": "#795548",
+     "hat": "flatcap"
+    },
+    {
+     "name": "Lena",
+     "look": "Field scientist with long black hair, glasses, an orange vest over a grey shirt",
+     "skin": "medium",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#EF6C00",
+     "bottom": "#455A64",
+     "hat": "cap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "These rocks crawl across the desert alone.",
+     "image_prompt": "Cartoon frame of Dex pointing with a shocked look in a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones, with the moment 'rocks that crawl' clearly visible.",
+     "setting": "desert",
+     "background": "a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones",
+     "actors": [
+      {
+       "name": "Dex",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dex"
+     ],
+     "card_text": "ROCKS THAT CRAWL",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "At Racetrack Playa in Death Valley, heavy stones leave long trails across the flat, cracked mud.",
+     "image_prompt": "Cartoon frame of Dex pointing with a talk look and Lena thinking with a thinking look in a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones, with the moment 'racetrack playa' clearly visible.",
+     "setting": "desert",
+     "background": "a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones",
+     "actors": [
+      {
+       "name": "Dex",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dex",
+      "Lena"
+     ],
+     "card_text": "RACETRACK PLAYA",
+     "icon": "globe",
+     "sfx": "none"
+    },
+    {
+     "narration": "For decades nobody saw them move, so people blamed everything from aliens to sneaky pranksters.",
+     "image_prompt": "Cartoon frame of Dex shrugging with a smug look and Lena shrugging with a thinking look in a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones, with the moment 'aliens? pranks?' clearly visible.",
+     "setting": "desert",
+     "background": "a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones",
+     "actors": [
+      {
+       "name": "Dex",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dex",
+      "Lena"
+     ],
+     "card_text": "ALIENS? PRANKS?",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Some of these stones weigh as much as a big dog, so nudging them is no joke.",
+     "image_prompt": "Cartoon frame of Lena holding something up with a shocked look and Dex hands on hips with a neutral look in a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones, with the moment 'too heavy to push' clearly visible.",
+     "setting": "desert",
+     "background": "a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Dex",
+       "pose": "hips",
+       "expression": "neutral",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Dex"
+     ],
+     "card_text": "TOO HEAVY TO PUSH",
+     "icon": "scale",
+     "sfx": "none"
+    },
+    {
+     "narration": "In twenty thirteen, a team of scientists finally caught them moving, using cameras and GPS trackers.",
+     "image_prompt": "Cartoon frame of Lena pointing with a talk look and Dex thinking with a thinking look in a desert field station table with laptops, a weather station, a small camera on a tripod and a rock with a tracker strapped on, with the moment 'cameras and trackers' clearly visible.",
+     "setting": "lab",
+     "background": "a desert field station table with laptops, a weather station, a small camera on a tripod and a rock with a tracker strapped on",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Dex",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Dex"
+     ],
+     "card_text": "CAMERAS AND TRACKERS",
+     "icon": "robot",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "The secret starts with rare winter rain, which leaves a shallow pond lying across the playa.",
+     "image_prompt": "Cartoon frame of Lena pointing with a talk look in a desert field station table with laptops, a weather station, a small camera on a tripod and a rock with a tracker strapped on, with the moment 'winter rain' clearly visible.",
+     "setting": "lab",
+     "background": "a desert field station table with laptops, a weather station, a small camera on a tripod and a rock with a tracker strapped on",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "WINTER RAIN",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble"
+    },
+    {
+     "narration": "On cold nights, the pond freezes into ice just a few millimeters thick, like window glass.",
+     "image_prompt": "Cartoon frame of Lena holding something up with a talk look and Dex shrugging with a shocked look in the same flat desert lakebed at dawn covered by a thin shallow sheet of frozen water, glinting under a pink sky, with the moment 'paper thin ice' clearly visible.",
+     "setting": "snow",
+     "background": "the same flat desert lakebed at dawn covered by a thin shallow sheet of frozen water, glinting under a pink sky",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Dex",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Dex"
+     ],
+     "card_text": "PAPER THIN ICE",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "When the sun cracks it, gentle wind pushes big floating ice panels that shove the rocks along.",
+     "image_prompt": "Cartoon frame of Dex standing with a shocked look and Lena cheering with a happy look in the same flat desert lakebed at dawn covered by a thin shallow sheet of frozen water, glinting under a pink sky, with the moment 'ice bulldozer' clearly visible.",
+     "setting": "snow",
+     "background": "the same flat desert lakebed at dawn covered by a thin shallow sheet of frozen water, glinting under a pink sky",
+     "actors": [
+      {
+       "name": "Dex",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dex",
+      "Lena"
+     ],
+     "card_text": "ICE BULLDOZER",
+     "icon": "chart_up",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Moving inches a second, they leave trails, and that's how these rocks crawl across the desert alone.",
+     "image_prompt": "Cartoon frame of Dex cheering with a happy look and Lena hands on hips with a smug look in a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones, with the moment 'mystery solved' clearly visible.",
+     "setting": "desert",
+     "background": "a vast flat cracked mud lakebed ringed by dark rocky mountains under a hot pale sky, with long curving trails behind scattered stones",
+     "actors": [
+      {
+       "name": "Dex",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dex",
+      "Lena"
+     ],
+     "card_text": "MYSTERY SOLVED",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why CAPTCHAs Make You Pick Traffic Lights",
+   "description": "Every time you proved you were human online, you may have been quietly helping digitize old books and maps.",
+   "tags": [
+    "captcha",
+    "recaptcha",
+    "im not a robot",
+    "google",
+    "technology explained",
+    "internet history",
+    "artificial intelligence",
+    "how the internet works"
+   ],
+   "characters": [
+    {
+     "name": "Jay",
+     "look": "Impatient young guy in a red hoodie with spiky black hair, clutching his phone",
+     "skin": "tan",
+     "hair": "spiky",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#C62828",
+     "bottom": "#1E88E5",
+     "hat": "none"
+    },
+    {
+     "name": "Priya",
+     "look": "Clever computer scientist with a long black ponytail, glasses and a purple lab coat",
+     "skin": "brown",
+     "hair": "ponytail",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#F3E5F5",
+     "bottom": "#4A148C",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Those squiggly words were secretly old books.",
+     "image_prompt": "Cartoon frame of Jay thinking with a shocked look in a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug, with the moment 'secret books' clearly visible.",
+     "setting": "home",
+     "background": "a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug",
+     "actors": [
+      {
+       "name": "Jay",
+       "pose": "think",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jay"
+     ],
+     "card_text": "SECRET BOOKS",
+     "icon": "question",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Jay just wanted to buy concert tickets, but the website demanded he prove he was human.",
+     "image_prompt": "Cartoon frame of Jay holding something up with a angry look in a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug, with the moment 'prove you're human' clearly visible.",
+     "setting": "home",
+     "background": "a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug",
+     "actors": [
+      {
+       "name": "Jay",
+       "pose": "hold",
+       "expression": "angry",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jay"
+     ],
+     "card_text": "PROVE YOU'RE HUMAN",
+     "icon": "robot",
+     "sfx": "none"
+    },
+    {
+     "narration": "Back in two thousand seven, computer scientist Luis von Ahn helped launch a test called reCAPTCHA.",
+     "image_prompt": "Cartoon frame of Priya pointing with a talk look and Jay thinking with a thinking look in a busy university computer lab with whiteboards full of squiggly letters and rows of computers, with the moment 'recaptcha is born' clearly visible.",
+     "setting": "office",
+     "background": "a busy university computer lab with whiteboards full of squiggly letters and rows of computers",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jay",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Jay"
+     ],
+     "card_text": "RECAPTCHA IS BORN",
+     "icon": "lightbulb",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "He realized people worldwide were spending hundreds of thousands of hours every day typing these puzzles.",
+     "image_prompt": "Cartoon frame of Priya holding something up with a talk look and Jay shrugging with a shocked look in a busy university computer lab with whiteboards full of squiggly letters and rows of computers, with the moment 'wasted hours' clearly visible.",
+     "setting": "office",
+     "background": "a busy university computer lab with whiteboards full of squiggly letters and rows of computers",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jay",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Jay"
+     ],
+     "card_text": "WASTED HOURS",
+     "icon": "clock",
+     "sfx": "none"
+    },
+    {
+     "narration": "So he showed people two words, one the computer already knew, and one it couldn't read.",
+     "image_prompt": "Cartoon frame of Priya pointing with a talk look and Jay thinking with a thinking look in a busy university computer lab with whiteboards full of squiggly letters and rows of computers, with the moment 'two words' clearly visible.",
+     "setting": "office",
+     "background": "a busy university computer lab with whiteboards full of squiggly letters and rows of computers",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jay",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Jay"
+     ],
+     "card_text": "TWO WORDS",
+     "icon": "question",
+     "sfx": "crayon_scribble"
+    },
+    {
+     "narration": "The mystery word came from scanned old books and newspapers, including the New York Times archive.",
+     "image_prompt": "Cartoon frame of Priya holding something up with a happy look and Jay standing with a shocked look in a busy university computer lab with whiteboards full of squiggly letters and rows of computers, with the moment 'old newspapers' clearly visible.",
+     "setting": "office",
+     "background": "a busy university computer lab with whiteboards full of squiggly letters and rows of computers",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Jay",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Jay"
+     ],
+     "card_text": "OLD NEWSPAPERS",
+     "icon": "globe",
+     "sfx": "none"
+    },
+    {
+     "narration": "Millions of people typing together helped turn blurry pages into searchable text, one word at a time.",
+     "image_prompt": "Cartoon frame of Jay cheering with a happy look and Priya pointing with a smug look in a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug, with the moment 'millions of readers' clearly visible.",
+     "setting": "home",
+     "background": "a cozy apartment desk with a glowing laptop showing a checkbox puzzle, a lamp and a mug",
+     "actors": [
+      {
+       "name": "Jay",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "point",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jay",
+      "Priya"
+     ],
+     "card_text": "MILLIONS OF READERS",
+     "icon": "chart_up",
+     "sfx": "none"
+    },
+    {
+     "narration": "Google bought reCAPTCHA in two thousand nine, and later swapped words for photos of streets and signs.",
+     "image_prompt": "Cartoon frame of Priya pointing with a talk look and Jay shrugging with a thinking look in a sunny city street with traffic lights, a crosswalk, storefronts and numbered house doors, with the moment 'street photos' clearly visible.",
+     "setting": "city_street",
+     "background": "a sunny city street with traffic lights, a crosswalk, storefronts and numbered house doors",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jay",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Jay"
+     ],
+     "card_text": "STREET PHOTOS",
+     "icon": "globe",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Google says those clicks help improve its maps, just like the squiggly words were secretly old books.",
+     "image_prompt": "Cartoon frame of Jay pointing with a shocked look and Priya hands on hips with a smug look in a sunny city street with traffic lights, a crosswalk, storefronts and numbered house doors, with the moment 'you're labeling maps' clearly visible.",
+     "setting": "city_street",
+     "background": "a sunny city street with traffic lights, a crosswalk, storefronts and numbered house doors",
+     "actors": [
+      {
+       "name": "Jay",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jay",
+      "Priya"
+     ],
+     "card_text": "YOU'RE LABELING MAPS",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why Are Flamingos Pink?",
+   "description": "Flamingos are not born pink at all, and they would slowly lose the color if they stopped eating it.",
+   "tags": [
+    "flamingos",
+    "why are flamingos pink",
+    "animal facts",
+    "nature explained",
+    "birds",
+    "zoo",
+    "science for kids",
+    "carotenoids"
+   ],
+   "characters": [
+    {
+     "name": "Zoe",
+     "look": "Upbeat zookeeper with a curly blonde ponytail in a khaki uniform and cap",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#A1887F",
+     "bottom": "#4E342E",
+     "hat": "cap"
+    },
+    {
+     "name": "Milo",
+     "look": "Wide eyed kid visitor with curly brown hair in a bright yellow hoodie",
+     "skin": "dark",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#FDD835",
+     "bottom": "#1565C0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Baby flamingos hatch grey, not pink.",
+     "image_prompt": "Cartoon frame of Milo pointing with a shocked look in a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence, with the moment 'born grey' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence",
+     "actors": [
+      {
+       "name": "Milo",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Milo"
+     ],
+     "card_text": "BORN GREY",
+     "icon": "question",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Milo visited the zoo expecting bright pink birds everywhere, then spotted a fluffy grey chick instead.",
+     "image_prompt": "Cartoon frame of Milo pointing with a shocked look and Zoe waving with a happy look in a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence, with the moment 'where's the pink?' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence",
+     "actors": [
+      {
+       "name": "Milo",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Milo",
+      "Zoe"
+     ],
+     "card_text": "WHERE'S THE PINK?",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Zookeeper Zoe laughed and told him that flamingo pink is not built into the bird at all.",
+     "image_prompt": "Cartoon frame of Zoe hands on hips with a smug look and Milo thinking with a thinking look in a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence, with the moment 'not built in' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Milo",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Milo"
+     ],
+     "card_text": "NOT BUILT IN",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "In the wild, flamingos eat algae and tiny brine shrimp packed with natural pigments called carotenoids.",
+     "image_prompt": "Cartoon frame of Zoe pointing with a talk look and Milo thinking with a thinking look in a shallow salty lagoon with pinkish water, mud flats and distant hazy hills, with the moment 'algae and shrimp' clearly visible.",
+     "setting": "beach",
+     "background": "a shallow salty lagoon with pinkish water, mud flats and distant hazy hills",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Milo",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Milo"
+     ],
+     "card_text": "ALGAE AND SHRIMP",
+     "icon": "globe",
+     "sfx": "none"
+    },
+    {
+     "narration": "Those are the same family of pigments that make carrots orange and ripe tomatoes red.",
+     "image_prompt": "Cartoon frame of Zoe holding something up with a talk look and Milo shrugging with a shocked look in a bright zoo food prep kitchen with steel counters, buckets of pellets and bowls of shrimp and carrots, with the moment 'carrot colors' clearly visible.",
+     "setting": "kitchen",
+     "background": "a bright zoo food prep kitchen with steel counters, buckets of pellets and bowls of shrimp and carrots",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Milo",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Milo"
+     ],
+     "card_text": "CARROT COLORS",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble"
+    },
+    {
+     "narration": "A flamingo's body breaks those pigments down and stores them in its feathers, legs and beak.",
+     "image_prompt": "Cartoon frame of Zoe pointing with a talk look in a shallow salty lagoon with pinkish water, mud flats and distant hazy hills, with the moment 'stored in feathers' clearly visible.",
+     "setting": "beach",
+     "background": "a shallow salty lagoon with pinkish water, mud flats and distant hazy hills",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "STORED IN FEATHERS",
+     "icon": "chart_up",
+     "sfx": "none"
+    },
+    {
+     "narration": "It can take a couple of years before a young flamingo shows its full adult color.",
+     "image_prompt": "Cartoon frame of Milo thinking with a worried look and Zoe standing with a talk look in a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence, with the moment 'it takes years' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence",
+     "actors": [
+      {
+       "name": "Milo",
+       "pose": "think",
+       "expression": "worried",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "idle",
+       "expression": "talk",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Milo",
+      "Zoe"
+     ],
+     "card_text": "IT TAKES YEARS",
+     "icon": "clock",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "That's why zoos add pigment to the food, or their flamingos would slowly fade to pale.",
+     "image_prompt": "Cartoon frame of Zoe holding something up with a happy look and Milo standing with a shocked look in a bright zoo food prep kitchen with steel counters, buckets of pellets and bowls of shrimp and carrots, with the moment 'pink in the food' clearly visible.",
+     "setting": "kitchen",
+     "background": "a bright zoo food prep kitchen with steel counters, buckets of pellets and bowls of shrimp and carrots",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Milo",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Milo"
+     ],
+     "card_text": "PINK IN THE FOOD",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "Pink is basically a lifetime of snacks, which explains why baby flamingos hatch grey, not pink.",
+     "image_prompt": "Cartoon frame of Milo cheering with a happy look and Zoe hands on hips with a smug look in a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence, with the moment 'a lifetime of snacks' clearly visible.",
+     "setting": "outdoors_grass",
+     "background": "a sunny zoo enclosure with a shallow blue pond, green grass, palm fronds and a wooden fence",
+     "actors": [
+      {
+       "name": "Milo",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Milo",
+      "Zoe"
+     ],
+     "card_text": "A LIFETIME OF SNACKS",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why the Ocean's Deepest Spot Could Crush You",
+   "description": "At the bottom of the Mariana Trench, the water above you weighs so much that it can crack a window built for the deep.",
+   "tags": [
+    "mariana trench",
+    "challenger deep",
+    "deep sea",
+    "ocean pressure",
+    "trieste",
+    "extreme places",
+    "ocean facts",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Kai",
+     "look": "Curious teen with short black hair in a teal hoodie and backpack",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#00897B",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Rita",
+     "look": "Seasoned ocean scientist with grey curly hair, glasses and a navy research jacket",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "uniform",
+     "top": "#0D47A1",
+     "bottom": "#263238",
+     "hat": "cap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "A window cracked over five miles down.",
+     "image_prompt": "Cartoon frame of Rita thinking with a shocked look in the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks, with the moment 'the window cracked' clearly visible.",
+     "setting": "night_city",
+     "background": "the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks",
+     "actors": [
+      {
+       "name": "Rita",
+       "pose": "think",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rita"
+     ],
+     "card_text": "THE WINDOW CRACKED",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "The Challenger Deep, in the Pacific's Mariana Trench, sits nearly seven miles below the surface.",
+     "image_prompt": "Cartoon frame of Rita pointing with a talk look and Kai thinking with a thinking look in the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky, with the moment 'challenger deep' clearly visible.",
+     "setting": "beach",
+     "background": "the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky",
+     "actors": [
+      {
+       "name": "Rita",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Kai",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rita",
+      "Kai"
+     ],
+     "card_text": "CHALLENGER DEEP",
+     "icon": "globe",
+     "sfx": "none"
+    },
+    {
+     "narration": "Kai asked scientist Rita why nobody can simply swim down there and take a look around.",
+     "image_prompt": "Cartoon frame of Kai shrugging with a thinking look and Rita hands on hips with a smug look in the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky, with the moment 'why not swim down?' clearly visible.",
+     "setting": "beach",
+     "background": "the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "left"
+      },
+      {
+       "name": "Rita",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai",
+      "Rita"
+     ],
+     "card_text": "WHY NOT SWIM DOWN?",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Rita explained that every bit of water above you is heavy, and all of it presses down.",
+     "image_prompt": "Cartoon frame of Rita pointing with a talk look and Kai thinking with a thinking look in an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor, with the moment 'water is heavy' clearly visible.",
+     "setting": "lab",
+     "background": "an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor",
+     "actors": [
+      {
+       "name": "Rita",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Kai",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rita",
+      "Kai"
+     ],
+     "card_text": "WATER IS HEAVY",
+     "icon": "scale",
+     "sfx": "crayon_scribble"
+    },
+    {
+     "narration": "At the bottom, the pressure is about a thousand times stronger than at the beach.",
+     "image_prompt": "Cartoon frame of Rita holding something up with a talk look and Kai standing with a shocked look in an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor, with the moment 'a thousand times' clearly visible.",
+     "setting": "lab",
+     "background": "an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor",
+     "actors": [
+      {
+       "name": "Rita",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Kai",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rita",
+      "Kai"
+     ],
+     "card_text": "A THOUSAND TIMES",
+     "icon": "chart_up",
+     "sfx": "none"
+    },
+    {
+     "narration": "That's around eight tons squeezing every square inch, enough to crush an ordinary submarine flat.",
+     "image_prompt": "Cartoon frame of Kai shrugging with a shocked look and Rita pointing with a talk look in an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor, with the moment 'eight tons' clearly visible.",
+     "setting": "lab",
+     "background": "an ocean research lab with a model of a deep sea submersible, a pressure tank and charts of the seafloor",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Rita",
+       "pose": "point",
+       "expression": "talk",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai",
+      "Rita"
+     ],
+     "card_text": "EIGHT TONS",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Yet in nineteen sixty, two men rode a steel bathyscaphe named Trieste all the way down.",
+     "image_prompt": "Cartoon frame of Rita pointing with a talk look in the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky, with the moment 'trieste' clearly visible.",
+     "setting": "beach",
+     "background": "the deck of a research ship rolling on deep blue Pacific waves under a cloudy sky",
+     "actors": [
+      {
+       "name": "Rita",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rita"
+     ],
+     "card_text": "TRIESTE",
+     "icon": "clock",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "On the way, an outer window cracked with a loud bang, but their thick steel sphere held.",
+     "image_prompt": "Cartoon frame of Kai standing with a shocked look and Rita holding something up with a worried look in the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks, with the moment 'a loud bang' clearly visible.",
+     "setting": "night_city",
+     "background": "the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Rita",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai",
+      "Rita"
+     ],
+     "card_text": "A LOUD BANG",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "They still spent twenty minutes on the bottom, even though a window cracked over five miles down.",
+     "image_prompt": "Cartoon frame of Kai cheering with a happy look and Rita hands on hips with a smug look in the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks, with the moment 'twenty minutes' clearly visible.",
+     "setting": "night_city",
+     "background": "the pitch dark deep ocean floor lit by a single beam of light, fine grey silt and drifting specks",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Rita",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai",
+      "Rita"
+     ],
+     "card_text": "TWENTY MINUTES",
+     "icon": "clock",
+     "sfx": "none"
+    }
+   ]
+  }
+ ]
+}

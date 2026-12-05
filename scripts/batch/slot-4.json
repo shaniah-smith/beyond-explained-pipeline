@@ -1,0 +1,3937 @@
+{
+ "topic": "How Phineas Gage survived an iron rod through his brain, and the real story of his recovery",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "How Phineas Gage Actually Survived an Iron Rod",
+  "alt_titles": [
+   "Phineas Gage Explained Like You're 5",
+   "The Real Reason Phineas Gage Is Famous",
+   "The Man Who Survived an Iron Bar Through His Brain",
+   "Everything You Learned About Phineas Gage Is Wrong"
+  ],
+  "description": "In 1848 a thirteen pound iron bar shot straight through a railroad foreman's brain, and minutes later he was talking. The textbooks say it ruined him forever, but the real story has a twist almost nobody tells.",
+  "hashtags": [
+   "#explained",
+   "#storytime",
+   "#animation"
+  ],
+  "tags": [
+   "phineas gage",
+   "brain injury",
+   "frontal lobe",
+   "psychology",
+   "neuroscience",
+   "history of psychology",
+   "brain explained",
+   "iron rod through head",
+   "personality and the brain",
+   "psychology myths",
+   "neuroplasticity",
+   "medical history",
+   "weird history",
+   "brain facts",
+   "true story",
+   "explained like im 5",
+   "animated story",
+   "science history",
+   "how the brain works",
+   "harlow phineas gage"
+  ],
+  "thumbnail_prompt": "A railroad foreman in an 1840s flat cap frozen mid-blast as a long glowing iron bar shoots up through his head into an orange sky, smoke exploding around him.",
+  "thumbnail_text": "HE SURVIVED?!",
+  "thumbnail_icon": "warning",
+  "characters": [
+   {
+    "name": "Phineas",
+    "look": "Young nineteenth century railroad foreman with short brown hair, clean shaven, brown work vest over a white shirt and a flat cap",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#795548",
+    "bottom": "#3E2723",
+    "hat": "flatcap"
+   },
+   {
+    "name": "Harlow",
+    "look": "Serious young country doctor with neat black hair and a short beard, wearing a black frock suit",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": true,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#212121",
+    "bottom": "#424242",
+    "hat": "none"
+   },
+   {
+    "name": "Williams",
+    "look": "Older country doctor with grey hair and round spectacles in a brown wool suit",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#5D4037",
+    "bottom": "#3E2723",
+    "hat": "none"
+   },
+   {
+    "name": "Nadia",
+    "look": "Friendly modern neuroscientist with curly black hair and glasses in a white lab coat over teal",
+    "skin": "brown",
+    "hair": "curly",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "labcoat",
+    "top": "#F5F5F5",
+    "bottom": "#00796B",
+    "hat": "none"
+   },
+   {
+    "name": "Kai",
+    "look": "Curious teenage student with spiky black hair in a bright orange hoodie and grey jeans",
+    "skin": "medium",
+    "hair": "spiky",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#FF7043",
+    "bottom": "#546E7A",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Rod Through His Skull",
+   "Your Brain Explained Like You're Five",
+   "How Did He Survive?",
+   "The Twist: He Got Better",
+   "Who Won, Who Lost, and You",
+   "What Gage Still Teaches Us"
+  ],
+  "scenes": [
+   {
+    "narration": "On September thirteenth, eighteen forty eight, a thirteen pound iron bar shot straight up through a man's skull. A few minutes later, that man was talking.",
+    "image_prompt": "A railroad foreman reels back in a burst of smoke as a long iron bar streaks into the orange sky above a rocky Vermont cut.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "IRON THROUGH SKULL",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 1
+   },
+   {
+    "narration": "His name was Phineas Gage, a twenty five year old railroad foreman in Cavendish, Vermont. He was the capable guy his bosses trusted with the dangerous explosives.",
+    "image_prompt": "Phineas stands proudly beside a powder barrel on the rail bed, tamping iron resting on his shoulder.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "TRUSTED FOREMAN",
+    "icon": "person",
+    "sfx": "none",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 2
+   },
+   {
+    "narration": "The bar entered under his left cheekbone, passed behind his left eye, and burst out the top of his head. By most accounts it landed about eighty feet away.",
+    "image_prompt": "A dramatic diagram style frame of a glowing arrow path rising from a cheek through the top of a cartoon skull, Phineas frozen in shock.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "EIGHTY FEET",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 3
+   },
+   {
+    "narration": "His crew loaded him into an oxcart, and he rode three quarters of a mile into town sitting upright. Then the first doctor arrived at his lodging.",
+    "image_prompt": "Phineas sits upright in a wooden oxcart rolling down a dusk road, bandage around his head, looking oddly calm.",
+    "setting": "outdoors_grass",
+    "background": "a dusty country road winding past split rail fences and maple trees toward a small white New England village at dusk",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "SITTING UPRIGHT",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 4
+   },
+   {
+    "narration": "Phineas reportedly greeted him by saying, doctor, here is business enough for you. That calm line would follow him into psychology textbooks around the world.",
+    "image_prompt": "Phineas on a chair in a boarding house room gives a lopsided grin to a stunned older doctor carrying a black bag.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "wave",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Williams",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas",
+     "Williams"
+    ],
+    "card_text": "BUSINESS ENOUGH",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 5
+   },
+   {
+    "narration": "But the story those textbooks tell is not quite the true one. To see why, we need to rewind and start with the squishy thing inside your head.",
+    "image_prompt": "Phineas glances at the camera from his bed as the room seems to spin backward like a rewinding tape.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "REWIND",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "chapter": "The Rod Through His Skull",
+    "scene_number": 6
+   },
+   {
+    "narration": "Meet Nadia, a made up neuroscientist who will be our guide, and Kai, her curious student. Kai has one big question: how is a brain even organized?",
+    "image_prompt": "A cheerful scientist in a lab coat waves beside a plastic brain model while a student in a hoodie scratches his head.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "HOW BRAINS WORK",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 7
+   },
+   {
+    "narration": "Nadia says to picture your brain like a busy company. Different departments do different jobs, and they send each other messages all day long.",
+    "image_prompt": "Nadia points at a glowing brain scan divided into colorful zones while Kai leans in fascinated.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "BRAIN COMPANY",
+    "icon": "factory",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 8
+   },
+   {
+    "narration": "The back of the brain handles seeing, the sides help with hearing and language, and a strip across the top moves your muscles. Everyone has a desk.",
+    "image_prompt": "Nadia taps colored regions of a large plastic brain model as Kai counts on his fingers.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "EVERYONE HAS A JOB",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 9
+   },
+   {
+    "narration": "Right behind your forehead sits the front office, called the frontal lobes. That is where planning, patience, and self control get decided.",
+    "image_prompt": "Nadia taps her own forehead with a smile while a chalkboard behind her shows a brain with the front glowing.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE FRONT OFFICE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 10
+   },
+   {
+    "narration": "When you want to yell at your little brother but stop yourself, thank your frontal lobes. They are the brakes on the car of your personality.",
+    "image_prompt": "Kai clenches his fists and then calmly exhales while Nadia gives an approving thumbs up gesture.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "angry",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "PERSONALITY BRAKES",
+    "icon": "power",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 11
+   },
+   {
+    "narration": "Kai frowns and asks how anyone figured that out. Back in eighteen forty eight, nobody could look inside a living person's head at all.",
+    "image_prompt": "Kai raises a hand at his desk looking puzzled while Nadia pauses at the chalkboard.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "NO WAY TO LOOK",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 12
+   },
+   {
+    "narration": "There were no brain scanners and no X ray machines, nothing. X rays would not even be discovered for another forty seven years, in eighteen ninety five.",
+    "image_prompt": "Nadia shrugs beside an empty space where a scanner should be, while Kai looks shocked.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "shrug",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "NO X RAYS",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 13
+   },
+   {
+    "narration": "Instead, a popular fad called phrenology claimed the bumps on your skull revealed your character. Feel the lumps, supposedly, and you could read a person like a book.",
+    "image_prompt": "A Victorian study full of porcelain heads with Kai cautiously poking one as Nadia rolls her eyes.",
+    "setting": "office",
+    "background": "a cluttered nineteenth century study with white porcelain phrenology heads on the shelves, stacks of leather books, and a flickering oil lamp",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "SKULL BUMPS",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 14
+   },
+   {
+    "narration": "Doctors who studied real brains suspected that injuries in different spots caused different problems. But proof was rare, because most people with huge brain wounds simply died.",
+    "image_prompt": "Nadia holds an old leather medical book open as Kai looks worried among shelves of porcelain heads.",
+    "setting": "office",
+    "background": "a cluttered nineteenth century study with white porcelain phrenology heads on the shelves, stacks of leather books, and a flickering oil lamp",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "PROOF WAS RARE",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 15
+   },
+   {
+    "narration": "Your brain is only about two percent of your body weight, yet it burns around twenty percent of your energy. It is expensive, delicate, and usually unforgiving.",
+    "image_prompt": "Back in the modern lab, Nadia gestures at a monitor showing a tiny brain using a giant slice of an energy pie.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "TWENTY PERCENT",
+    "icon": "power",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 16
+   },
+   {
+    "narration": "It floats in fluid inside a hard skull, a bit like an egg yolk in a sealed jar. Shake the jar too hard, and the yolk gets hurt.",
+    "image_prompt": "Kai gently shakes a glass jar holding an egg yolk in water while Nadia watches with raised eyebrows.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "think",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "EGG IN A JAR",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 17
+   },
+   {
+    "narration": "So imagine a doctor back then hearing that a man survived an iron bar straight through the front office of his brain. Impossible, right?",
+    "image_prompt": "Kai drops the jar onto the bench in disbelief while Nadia folds her arms with a knowing smile.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "IMPOSSIBLE",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 18
+   },
+   {
+    "narration": "Kai leans in and asks what happens to a person who loses part of their frontal lobes. Phineas Gage was about to become the answer.",
+    "image_prompt": "Kai leans over the brain model, eyes wide, while Nadia points to its glowing frontal area.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "THE BIG QUESTION",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 19
+   },
+   {
+    "narration": "Nobody planned this experiment, and nobody would ever be allowed to. But one ordinary afternoon on a Vermont railroad was about to run it anyway.",
+    "image_prompt": "Wide shot of the sunny rocky rail cut as Phineas strides in carrying his tamping iron.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "ONE AFTERNOON",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "chapter": "Your Brain Explained Like You're Five",
+    "scene_number": 20
+   },
+   {
+    "narration": "Phineas worked for the Rutland and Burlington Railroad, clearing a path through solid rock. The job was to blast that rock apart, one hole at a time.",
+    "image_prompt": "Phineas points at a granite ledge where a fresh hole has been drilled for blasting.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "BLAST THE ROCK",
+    "icon": "factory",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 21
+   },
+   {
+    "narration": "First, you drill a deep hole in the rock and pour in black powder. Then you add a fuse and pack sand on top to aim the blast.",
+    "image_prompt": "Close shot of Phineas pouring black powder from a horn into a drilled hole in the rock.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "POWDER AND SAND",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 22
+   },
+   {
+    "narration": "The packing was done with a tamping iron, a smooth bar about three feet seven inches long and an inch and a quarter thick. Phineas had his own.",
+    "image_prompt": "Phineas holds up his long shiny tamping iron proudly, sunlight glinting off its pointed tip.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "THE TAMPING IRON",
+    "icon": "scale",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 23
+   },
+   {
+    "narration": "Around four thirty that afternoon, something went wrong. The iron struck the rock, threw a spark, and the powder exploded right underneath it.",
+    "image_prompt": "A bright spark flashes at the bottom of a drill hole as Phineas bends over it with the iron.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "ONE SPARK",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "chapter": "How Did He Survive?",
+    "scene_number": 24
+   },
+   {
+    "narration": "The iron became a missile. It flew up through his face and brain and out the top of his skull before he could even blink.",
+    "image_prompt": "The iron rockets skyward in a cloud of smoke while Phineas is thrown backward onto the dirt.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "HUMAN MISSILE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "chapter": "How Did He Survive?",
+    "scene_number": 25
+   },
+   {
+    "narration": "Here is the strange part. He may have twitched for a moment, but within minutes Phineas was awake and talking to his stunned crew.",
+    "image_prompt": "Phineas sits up dazed on the rail bed, blinking and talking as smoke drifts around him.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "think",
+      "expression": "talk",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "STILL TALKING",
+    "icon": "person",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 26
+   },
+   {
+    "narration": "Doctor Edward Williams arrived first and reportedly could see the brain pulsing through the wound. Phineas calmly told him how the whole thing happened.",
+    "image_prompt": "Dr. Williams leans in with a lantern, horrified, while Phineas gestures casually as he explains.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Williams",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Phineas",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Williams",
+     "Phineas"
+    ],
+    "card_text": "FIRST DOCTOR",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 27
+   },
+   {
+    "narration": "Then came Doctor John Harlow, who took charge around six that evening. He cleaned the wound, set loose bits of skull back in place, and bandaged him up.",
+    "image_prompt": "Dr. Harlow rolls up his sleeves beside the bed, carefully wrapping a bandage around Phineas's head.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow",
+     "Phineas"
+    ],
+    "card_text": "DR HARLOW",
+    "icon": "person",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 28
+   },
+   {
+    "narration": "For a few days, things looked surprisingly good. Then, about two weeks in, a severe infection set in, and Phineas slipped into a coma.",
+    "image_prompt": "Phineas lies pale in the iron bed under lamplight as Harlow checks his pulse with a worried face.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow",
+     "Phineas"
+    ],
+    "card_text": "INFECTION",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "chapter": "How Did He Survive?",
+    "scene_number": 29
+   },
+   {
+    "narration": "A coffin was reportedly made ready for him. Harlow drained a large amount of pus from the wound, and Phineas, against all odds, pulled through.",
+    "image_prompt": "Harlow works urgently over the bed with medical tools while the lamp flickers.",
+    "setting": "home",
+    "background": "a cramped eighteen forties boarding house bedroom with a narrow iron bed, a washstand with a porcelain bowl, glowing oil lamps, and wide plank floors",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow",
+     "Phineas"
+    ],
+    "card_text": "AGAINST ALL ODDS",
+    "icon": "power",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 30
+   },
+   {
+    "narration": "About ten weeks after the accident, he went home to his parents in Lebanon, New Hampshire. He had lost the sight in his left eye, but he was alive.",
+    "image_prompt": "Phineas, bandage over one eye, waves goodbye from the boarding house doorway as Harlow smiles.",
+    "setting": "outdoors_grass",
+    "background": "a dusty country road winding past split rail fences and maple trees toward a small white New England village at dusk",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Harlow",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas",
+     "Harlow"
+    ],
+    "card_text": "TEN WEEKS LATER",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "chapter": "How Did He Survive?",
+    "scene_number": 31
+   },
+   {
+    "narration": "So how did he survive? Later studies of his skull suggest the iron stayed on the left side and missed the biggest blood vessels running down the middle.",
+    "image_prompt": "Nadia holds up a model skull in the lab with a rod path marked on the left side while Kai stares.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "MISSED THE MIDDLE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 32
+   },
+   {
+    "narration": "Nadia explains that the iron tore through the front office but spared the departments that keep you breathing and moving. His body kept running just fine.",
+    "image_prompt": "Nadia points to the brainstem on a glowing scan as Kai nods slowly in understanding.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "BODY STILL WORKED",
+    "icon": "power",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 33
+   },
+   {
+    "narration": "But Harlow kept watching, and he noticed something else. Phineas was healing, yet according to his friends, he did not seem like the same man.",
+    "image_prompt": "Harlow sits at his desk writing notes by candlelight, glancing up with a troubled expression.",
+    "setting": "office",
+    "background": "a small eighteen hundreds country doctor's office with glass medicine bottles, a wooden desk piled with handwritten notes, and a frosty window onto a village street",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow"
+    ],
+    "card_text": "NOT THE SAME",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 34
+   },
+   {
+    "narration": "Harlow later wrote that before, Phineas had been efficient and well balanced. After, he could be impatient and rude, full of plans he never finished.",
+    "image_prompt": "Phineas stomps around the doctor's office waving his arms while Harlow takes notes with raised eyebrows.",
+    "setting": "office",
+    "background": "a small eighteen hundreds country doctor's office with glass medicine bottles, a wooden desk piled with handwritten notes, and a frosty window onto a village street",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "point",
+      "expression": "angry",
+      "position": "left"
+     },
+     {
+      "name": "Harlow",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas",
+     "Harlow"
+    ],
+    "card_text": "BEFORE AND AFTER",
+    "icon": "scale",
+    "sfx": "none",
+    "chapter": "How Did He Survive?",
+    "scene_number": 35
+   },
+   {
+    "narration": "His friends, Harlow reported, said he was no longer Gage. That single sentence would make him famous for more than a hundred and fifty years.",
+    "image_prompt": "Harlow holds up a handwritten page dramatically as Phineas looks away, hurt.",
+    "setting": "office",
+    "background": "a small eighteen hundreds country doctor's office with glass medicine bottles, a wooden desk piled with handwritten notes, and a frosty window onto a village street",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow",
+     "Phineas"
+    ],
+    "card_text": "NO LONGER GAGE",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 36
+   },
+   {
+    "narration": "The legend grew fast. Later retellings painted him as a drunk, a liar, a brawler, and a drifter wandering around showing off his iron bar.",
+    "image_prompt": "Kai flips through a stack of old textbooks in the classroom, looking horrified at what he reads.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "THE LEGEND",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 37
+   },
+   {
+    "narration": "Then a researcher named Malcolm Macmillan spent decades digging through the actual historical records. He found that much of that legend had simply been made up.",
+    "image_prompt": "Nadia drops a thick folder of old documents onto a desk with a satisfied look as Kai gasps.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "smug",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "MADE UP",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 38
+   },
+   {
+    "narration": "There is no solid evidence that Phineas was ever a drunk or a criminal. And this is where the story flips completely upside down.",
+    "image_prompt": "Kai turns a textbook upside down in confusion while Nadia grins.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "STORY FLIPS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 39
+   },
+   {
+    "narration": "For a while he did show himself and his iron in public, reportedly including at Barnum's American Museum in New York. Then he worked at a horse stable.",
+    "image_prompt": "Phineas stands on a busy New York street holding his iron like a showpiece in front of a giant museum.",
+    "setting": "city_street",
+    "background": "a bustling eighteen fifties New York street with gas lamps, horse drawn carriages, and a towering museum building draped in giant colorful painted banners",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "ON DISPLAY",
+    "icon": "money",
+    "sfx": "cash_register",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 40
+   },
+   {
+    "narration": "In eighteen fifty two, he sailed off to Chile. There he got a job driving a stagecoach between the cities of Valparaiso and Santiago.",
+    "image_prompt": "Phineas sits high on a stagecoach seat holding the reins on a sunny mountain road in Chile.",
+    "setting": "desert",
+    "background": "a dusty mountain stagecoach road winding through dry golden Chilean hills under a blazing blue sky with snowy Andes peaks in the distance",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "OFF TO CHILE",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 41
+   },
+   {
+    "narration": "Kai stops cold, because a man with a damaged frontal lobe was driving a stagecoach. That sounds like one of the hardest planning jobs imaginable.",
+    "image_prompt": "Kai stares at a map of Chile on the lab monitor, jaw dropped, as Nadia nods.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "WAIT WHAT",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 42
+   },
+   {
+    "narration": "The route was roughly a hundred miles of mountain road, often covered in one long day. He had to guide a team of horses carrying paying passengers.",
+    "image_prompt": "Phineas drives a team of horses around a dusty mountain bend with the Andes behind him.",
+    "setting": "desert",
+    "background": "a dusty mountain stagecoach road winding through dry golden Chilean hills under a blazing blue sky with snowy Andes peaks in the distance",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "ONE HUNDRED MILES",
+    "icon": "clock",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 43
+   },
+   {
+    "narration": "That meant rising early, keeping a schedule, handling the reins, and dealing politely with strangers. And he reportedly did it for around seven years.",
+    "image_prompt": "Phineas tips his cap to a passenger climbing aboard the stagecoach at dawn.",
+    "setting": "desert",
+    "background": "a dusty mountain stagecoach road winding through dry golden Chilean hills under a blazing blue sky with snowy Andes peaks in the distance",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "SEVEN YEARS",
+    "icon": "clock",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 44
+   },
+   {
+    "narration": "An acquaintance who knew him in Chile reported no impairment whatever in his mind. That is not the ruined man from the textbook legend.",
+    "image_prompt": "Phineas laughs confidently on the coachman's seat under a blazing blue sky.",
+    "setting": "desert",
+    "background": "a dusty mountain stagecoach road winding through dry golden Chilean hills under a blazing blue sky with snowy Andes peaks in the distance",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "NO IMPAIRMENT",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 45
+   },
+   {
+    "narration": "Macmillan's idea is called the social recovery hypothesis. The strict daily routine of the job may have helped Phineas rebuild the skills the iron knocked loose.",
+    "image_prompt": "Nadia draws a rising arrow on the lab whiteboard next to a sketch of a stagecoach while Kai copies it.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "SOCIAL RECOVERY",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 46
+   },
+   {
+    "narration": "Nadia puts it simply. Every morning the job handed him a to do list, and following it may have worked like physical therapy for his frontal lobes.",
+    "image_prompt": "Nadia holds up a clipboard checklist as Kai mimes holding reins and grins.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "ROUTINE AS THERAPY",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 47
+   },
+   {
+    "narration": "So the man who supposedly lost his personality may have slowly found much of it again. The brain, it turns out, can be surprisingly stubborn about recovering.",
+    "image_prompt": "Kai and Nadia high five in front of a glowing brain scan showing bright new connections.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "STUBBORN BRAIN",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 48
+   },
+   {
+    "narration": "Sadly, the ending is still tragic. In eighteen fifty nine his health failed, and he went to join his mother and sister in San Francisco.",
+    "image_prompt": "A tired Phineas walks up a foggy San Francisco street carrying a small travel bag.",
+    "setting": "city_street",
+    "background": "a foggy eighteen sixties San Francisco hillside street with wooden row houses and tall ship masts poking out of the bay below",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "HEALTH FAILS",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 49
+   },
+   {
+    "narration": "In early eighteen sixty he began having seizures, likely linked to the old injury. He died on May twenty first, eighteen sixty, at just thirty six.",
+    "image_prompt": "Fog rolls over quiet San Francisco rooftops at dusk as Phineas gazes sadly toward the bay.",
+    "setting": "city_street",
+    "background": "a foggy eighteen sixties San Francisco hillside street with wooden row houses and tall ship masts poking out of the bay below",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "GONE AT THIRTY SIX",
+    "icon": "clock",
+    "sfx": "none",
+    "chapter": "The Twist: He Got Better",
+    "scene_number": 50
+   },
+   {
+    "narration": "So who won and who lost in the story of Phineas Gage? Start with the strangest winner of all, which is his skull.",
+    "image_prompt": "Kai and Nadia walk into a hushed museum gallery toward a spotlit glass case.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "WHO WON",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 51
+   },
+   {
+    "narration": "A few years after he died, his family agreed to have his body exhumed. His skull and the tamping iron were then sent to Doctor Harlow.",
+    "image_prompt": "Harlow carefully unwraps a wooden box on his desk, revealing a skull and a long iron bar.",
+    "setting": "office",
+    "background": "a small eighteen hundreds country doctor's office with glass medicine bottles, a wooden desk piled with handwritten notes, and a frosty window onto a village street",
+    "actors": [
+     {
+      "name": "Harlow",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Harlow"
+    ],
+    "card_text": "THE SKULL",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 52
+   },
+   {
+    "narration": "Harlow published his famous report in eighteen sixty eight. Today the skull and iron sit in the Warren Anatomical Museum at Harvard Medical School.",
+    "image_prompt": "A glowing glass case holds a skull with a hole in the top beside a long iron rod, Kai pressing close.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "STILL AT HARVARD",
+    "icon": "bank",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 53
+   },
+   {
+    "narration": "The first winner was science. Phineas became one of the earliest famous cases linking a specific part of the brain to personality and behavior.",
+    "image_prompt": "Nadia gestures proudly at the display case while Kai claps.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "SCIENCE WINS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 54
+   },
+   {
+    "narration": "Before him, doctors had little hard evidence that the frontal lobes shape who you are. After him, they had a real person to point to.",
+    "image_prompt": "Nadia writes Before and After columns on the classroom chalkboard as Kai nods.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "HARD EVIDENCE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 55
+   },
+   {
+    "narration": "The biggest loser was Phineas himself, or at least his reputation. For over a century, students learned a cartoon version of him that was mostly wrong.",
+    "image_prompt": "Kai holds up a cartoonish villain drawing of Phineas from an old textbook and frowns.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "REPUTATION RUINED",
+    "icon": "chart_down",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 56
+   },
+   {
+    "narration": "Each retelling made him a little worse, because a ruined man makes a more dramatic lesson. Facts quietly got bent to fit the story people wanted to hear.",
+    "image_prompt": "Nadia stacks progressively bigger textbooks on a desk as Kai shakes his head.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "FACTS GOT BENT",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 57
+   },
+   {
+    "narration": "Even modern scientists argued about his injury. In nineteen ninety four, a team led by Hanna Damasio concluded the iron probably damaged both frontal lobes.",
+    "image_prompt": "Nadia points at an old computer reconstruction of a skull with two damaged frontal areas on a lab screen.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "BOTH LOBES",
+    "icon": "chip",
+    "sfx": "paper_flip",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 58
+   },
+   {
+    "narration": "Later studies using CT scans of the actual skull disagreed. They found the damage was most likely limited to the left frontal lobe.",
+    "image_prompt": "A new scan on the monitor highlights only the left side of the brain as Kai looks surprised.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "LEFT SIDE ONLY",
+    "icon": "chip",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 59
+   },
+   {
+    "narration": "A twenty twelve study went further and mapped the brain's wiring. It suggested damage to the connecting cables, called white matter, mattered as much as the surface.",
+    "image_prompt": "A colorful web of brain wiring glows on screen with a gap torn through it while Nadia explains.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "WHITE MATTER",
+    "icon": "chip",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 60
+   },
+   {
+    "narration": "Nadia uses a city analogy. Knocking down a few buildings is bad, but cutting the highways between neighborhoods can snarl traffic across the whole town.",
+    "image_prompt": "Nadia and Kai look down at a glowing night city where one highway of lights suddenly goes dark.",
+    "setting": "night_city",
+    "background": "a glowing city at night seen from above with tangled highways of light connecting dense neighborhoods",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "CUT THE HIGHWAYS",
+    "icon": "globe",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 61
+   },
+   {
+    "narration": "Then there was the photograph. For about a hundred and fifty years after his death, nobody alive knew what Phineas Gage actually looked like.",
+    "image_prompt": "Kai peers through a magnifying lamp at a stack of antique photographs in a collector's living room.",
+    "setting": "home",
+    "background": "a cozy collector's living room crammed with antique cameras, framed old photographs, and a magnifying lamp on a wooden table",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "NO PHOTO",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 62
+   },
+   {
+    "narration": "In two thousand nine, collectors Jack and Beverly Wilgus went public with an old photo they owned. They had assumed it showed a whaler with a harpoon.",
+    "image_prompt": "An antique daguerreotype in a small velvet case sits under the magnifying lamp as Kai and Nadia lean in.",
+    "setting": "home",
+    "background": "a cozy collector's living room crammed with antique cameras, framed old photographs, and a magnifying lamp on a wooden table",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "think",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "THE WHALER",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 63
+   },
+   {
+    "narration": "But the harpoon was a tamping iron, and the man was Phineas. He sat neatly dressed with one eye closed, holding his iron like a trophy.",
+    "image_prompt": "Kai holds up the old photo, mouth open, as Nadia points to the iron rod in it.",
+    "setting": "home",
+    "background": "a cozy collector's living room crammed with antique cameras, framed old photographs, and a magnifying lamp on a wooden table",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "IT WAS HIM",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 64
+   },
+   {
+    "narration": "So what does all this mean for ordinary people? Frontal lobe injuries still happen every day, from car crashes, falls, and hard hits in sports.",
+    "image_prompt": "Kai and Nadia walk down a busy modern hospital hallway past rolling beds.",
+    "setting": "hospital",
+    "background": "a modern hospital hallway with bright ceiling lights, rolling beds, and glass doors opening onto a busy emergency room",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "IT STILL HAPPENS",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 65
+   },
+   {
+    "narration": "Families sometimes notice what Gage's friends noticed. After a head injury, a loved one can seem different, more impulsive, or quicker to anger.",
+    "image_prompt": "Nadia speaks gently in the hospital hallway as Kai listens with a sad face.",
+    "setting": "hospital",
+    "background": "a modern hospital hallway with bright ceiling lights, rolling beds, and glass doors opening onto a busy emergency room",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "SEEMS DIFFERENT",
+    "icon": "person",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 66
+   },
+   {
+    "narration": "Gage's real story offers a more hopeful message. Personality changes after a brain injury are real, but they are not always permanent.",
+    "image_prompt": "Nadia smiles reassuringly as sunlight pours through the hospital hallway windows.",
+    "setting": "hospital",
+    "background": "a modern hospital hallway with bright ceiling lights, rolling beds, and glass doors opening onto a busy emergency room",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "NOT ALWAYS PERMANENT",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 67
+   },
+   {
+    "narration": "Today, many brain injury rehab programs use structured routines and repeated practice to rebuild everyday skills. That sounds a little like driving a stagecoach, doesn't it?",
+    "image_prompt": "In a bright rehab room, Kai stacks puzzle blocks while Nadia points to a daily schedule on the whiteboard.",
+    "setting": "hospital",
+    "background": "a cheerful rehabilitation therapy room with parallel walking bars, puzzle tables, a whiteboard schedule, and big sunny windows",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "ROUTINE HELPS",
+    "icon": "clock",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 68
+   },
+   {
+    "narration": "Kai realizes the textbooks got the lesson backwards. The real story is not that the brain breaks forever, but that it can adapt.",
+    "image_prompt": "Kai snaps his fingers with a lightbulb moment beside the parallel bars as Nadia grins.",
+    "setting": "hospital",
+    "background": "a cheerful rehabilitation therapy room with parallel walking bars, puzzle tables, a whiteboard schedule, and big sunny windows",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "IT CAN ADAPT",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 69
+   },
+   {
+    "narration": "Scientists call that ability neuroplasticity, the brain's habit of rewiring itself with practice. It cannot fix everything, but it is more powerful than people once believed.",
+    "image_prompt": "Nadia holds a tablet showing glowing new neural connections as Kai watches amazed.",
+    "setting": "hospital",
+    "background": "a cheerful rehabilitation therapy room with parallel walking bars, puzzle tables, a whiteboard schedule, and big sunny windows",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "NEUROPLASTICITY",
+    "icon": "chip",
+    "sfx": "none",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 70
+   },
+   {
+    "narration": "And there is one more loser here, the comfortable myth. When the evidence finally caught up, the simple story of the ruined man fell apart.",
+    "image_prompt": "Kai tosses an old textbook into a recycling bin as Nadia gives a thumbs up.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "MYTH BUSTED",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "chapter": "Who Won, Who Lost, and You",
+    "scene_number": 71
+   },
+   {
+    "narration": "So where does the story of Phineas Gage go next? Strangely, it is still being written, more than a hundred and seventy years after the accident.",
+    "image_prompt": "Nadia and Kai stand in the lab in front of a rotating three dimensional skull model on a big monitor.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "STILL BEING WRITTEN",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 72
+   },
+   {
+    "narration": "Researchers keep studying his skull with new tools and building digital models of the iron's path. Every new method adds a little more detail.",
+    "image_prompt": "A glowing digital rod passes through a translucent skull on screen as Kai zooms in with a mouse.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "DIGITAL MODELS",
+    "icon": "chip",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 73
+   },
+   {
+    "narration": "Modern scanners now let scientists watch living frontal lobes at work as people make choices, resist temptation, and plan ahead. No iron bars required.",
+    "image_prompt": "Kai lies on a scanner bed giving a thumbs up while Nadia watches colorful brain activity on a monitor.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "NO IRON NEEDED",
+    "icon": "chip",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 74
+   },
+   {
+    "narration": "Nadia points out that most of what we know now comes from thousands of patients and volunteers, not one man. Phineas was the spark, not the whole fire.",
+    "image_prompt": "Nadia gestures at a wall of tiny brain scan thumbnails as Kai nods thoughtfully.",
+    "setting": "lab",
+    "background": "a bright modern neuroscience lab with glowing brain scan monitors, a plastic brain model on a white bench, and tall glass cabinets",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "THE SPARK",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 75
+   },
+   {
+    "narration": "But his case still teaches a lesson that has nothing to do with neurons. Stories get simpler and more dramatic every single time they are retold.",
+    "image_prompt": "Kai and Nadia sit at classroom desks passing an old book between them like a game of telephone.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "STORIES GROW",
+    "icon": "warning",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 76
+   },
+   {
+    "narration": "A real person became a legend, and the legend became a warning. It took careful digging through old letters and records to bring the real Phineas back.",
+    "image_prompt": "Nadia blows dust off a bundle of old letters while Kai holds a magnifying glass.",
+    "setting": "classroom",
+    "background": "a sunny classroom with a big green chalkboard covered in colorful brain diagrams, wooden desks, and an anatomy poster of a skull",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia",
+     "Kai"
+    ],
+    "card_text": "DIG FOR TRUTH",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 77
+   },
+   {
+    "narration": "Kai thinks about how often that happens online today. A dramatic clip spreads in seconds, while the boring correction barely gets noticed at all.",
+    "image_prompt": "Kai sits on his bed at night scrolling a glowing laptop, frowning at a viral video.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by string lights, with posters on the walls, a messy desk, and a glowing laptop",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "GOING VIRAL",
+    "icon": "phone",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 78
+   },
+   {
+    "narration": "So here is the takeaway. The brain is less like glass that shatters, and more like a forest that can slowly grow back.",
+    "image_prompt": "Kai closes his laptop and smiles as Nadia appears on a video call gesturing like a growing tree.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by string lights, with posters on the walls, a messy desk, and a glowing laptop",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "A FOREST GROWS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 79
+   },
+   {
+    "narration": "And people are more than their worst moments. Phineas was written off as ruined, yet he spent years guiding horses through the mountains of Chile.",
+    "image_prompt": "Phineas drives his stagecoach proudly along a sunlit mountain road, reins steady.",
+    "setting": "desert",
+    "background": "a dusty mountain stagecoach road winding through dry golden Chilean hills under a blazing blue sky with snowy Andes peaks in the distance",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "MORE THAN RUINED",
+    "icon": "person",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 80
+   },
+   {
+    "narration": "Remember that iron bar flying eighty feet through the Vermont air? It changed his brain, but it did not get the final word on his life.",
+    "image_prompt": "Phineas stands tall on the rocky rail cut at sunset, holding his tamping iron at his side.",
+    "setting": "outdoors_grass",
+    "background": "a rocky railroad cut through green Vermont hills with drilled granite ledges, scattered wooden powder barrels, and a dirt rail bed under an orange late afternoon sky",
+    "actors": [
+     {
+      "name": "Phineas",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Phineas"
+    ],
+    "card_text": "NOT THE FINAL WORD",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 81
+   },
+   {
+    "narration": "His skull still sits at Harvard, next to the iron that nearly killed him. Visitors come to see a disaster, but really they are looking at a comeback.",
+    "image_prompt": "Kai and Nadia stand before the spotlit museum case, smiling at the skull and iron.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "A COMEBACK",
+    "icon": "chart_up",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 82
+   },
+   {
+    "narration": "Now it is your turn: if you lost the part of your brain that runs patience, what would your friends notice first? Tell us in the comments below.",
+    "image_prompt": "Kai turns to face the viewer with a grin, pointing outward, as Nadia waves.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "YOUR TURN",
+    "icon": "question",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 83
+   },
+   {
+    "narration": "And if you ever heard a version of the Gage story that turned out to be wrong, share it. Sometimes the truth is stranger than the legend.",
+    "image_prompt": "Kai and Nadia cheer together beside the museum case as the spotlights glow.",
+    "setting": "lab",
+    "background": "a hushed museum gallery with glass display cases on polished wood floors and soft spotlights glowing over old medical specimens",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left"
+     },
+     {
+      "name": "Nadia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nadia"
+    ],
+    "card_text": "TRUTH IS STRANGER",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "chapter": "What Gage Still Teaches Us",
+    "scene_number": 84
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Why You Can't Tickle Yourself",
+   "description": "Your brain secretly cancels your own tickles before you can even feel them.",
+   "tags": [
+    "tickling",
+    "why cant you tickle yourself",
+    "brain facts",
+    "cerebellum",
+    "psychology",
+    "neuroscience",
+    "human body",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Mia",
+     "look": "Playful girl with a brown ponytail in a bright yellow hoodie",
+     "skin": "tan",
+     "hair": "ponytail",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#FBC02D",
+     "bottom": "#1E88E5",
+     "hat": "none"
+    },
+    {
+     "name": "Theo",
+     "look": "Mischievous older brother with curly red hair in a green shirt",
+     "skin": "fair",
+     "hair": "curly",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#43A047",
+     "bottom": "#37474F",
+     "hat": "cap"
+    },
+    {
+     "name": "Dr. Ruth",
+     "look": "Cheerful brain scientist with a grey bun and glasses in a lab coat",
+     "skin": "dark",
+     "hair": "bun",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#FFFFFF",
+     "bottom": "#6A1B9A",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "You physically cannot tickle yourself.",
+     "image_prompt": "Mia frantically wiggles her own fingers under her ribs on the couch with a totally bored face.",
+     "setting": "home",
+     "background": "a cozy living room with a squashy green couch, fluffy throw pillows, a striped rug, and afternoon sun through big windows",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia"
+     ],
+     "card_text": "CANT TICKLE YOURSELF",
+     "icon": "question",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Mia tried anyway, wiggling her own fingers under her ribs, and felt absolutely nothing at all.",
+     "image_prompt": "Mia slumps on the couch tickling herself, unimpressed, while sunlight streams in.",
+     "setting": "home",
+     "background": "a cozy living room with a squashy green couch, fluffy throw pillows, a striped rug, and afternoon sun through big windows",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "shrug",
+       "expression": "neutral",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia"
+     ],
+     "card_text": "NOTHING",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Then her brother Theo poked her once from behind, and she shrieked so loud the cat ran.",
+     "image_prompt": "Theo sneaks up and pokes Mia's side as she shrieks and jumps off the couch.",
+     "setting": "home",
+     "background": "a cozy living room with a squashy green couch, fluffy throw pillows, a striped rug, and afternoon sun through big windows",
+     "actors": [
+      {
+       "name": "Theo",
+       "pose": "point",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Mia",
+       "pose": "cheer",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Theo",
+      "Mia"
+     ],
+     "card_text": "ONE POKE",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "So why does the exact same poke feel totally different coming from somebody else's hand?",
+     "image_prompt": "Mia glares at Theo with her hands on her hips while he shrugs innocently.",
+     "setting": "home",
+     "background": "a cozy living room with a squashy green couch, fluffy throw pillows, a striped rug, and afternoon sun through big windows",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "left"
+      },
+      {
+       "name": "Theo",
+       "pose": "shrug",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia",
+      "Theo"
+     ],
+     "card_text": "SAME POKE",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Doctor Ruth says it lives in your cerebellum, a wrinkly bundle at the back of your brain.",
+     "image_prompt": "Dr. Ruth points to the back of a brain model in her lab as Mia and Theo lean in.",
+     "setting": "lab",
+     "background": "a university psychology lab with a robotic arm on a white table, wires, computer monitors, and soundproof foam walls",
+     "actors": [
+      {
+       "name": "Dr. Ruth",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Mia",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center"
+      },
+      {
+       "name": "Theo",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Ruth",
+      "Mia",
+      "Theo"
+     ],
+     "card_text": "CEREBELLUM",
+     "icon": "lightbulb",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Whenever you move, it predicts exactly what the movement will feel like, then turns it down.",
+     "image_prompt": "Dr. Ruth turns an imaginary volume dial down while Mia watches amazed.",
+     "setting": "lab",
+     "background": "a university psychology lab with a robotic arm on a white table, wires, computer monitors, and soundproof foam walls",
+     "actors": [
+      {
+       "name": "Dr. Ruth",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Mia",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Ruth",
+      "Mia"
+     ],
+     "card_text": "VOLUME DOWN",
+     "icon": "power",
+     "sfx": "none"
+    },
+    {
+     "narration": "Scientists in London tested this with a robot that let people tickle themselves from a distance.",
+     "image_prompt": "Mia moves a joystick that makes a robot arm brush foam across her other palm.",
+     "setting": "lab",
+     "background": "a university psychology lab with a robotic arm on a white table, wires, computer monitors, and soundproof foam walls",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "left"
+      },
+      {
+       "name": "Dr. Ruth",
+       "pose": "point",
+       "expression": "talk",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia",
+      "Dr. Ruth"
+     ],
+     "card_text": "TICKLE ROBOT",
+     "icon": "robot",
+     "sfx": "none"
+    },
+    {
+     "narration": "Instant robot moves barely tickled. But add a split second delay, and the tickles crept back.",
+     "image_prompt": "Mia giggles as the robot arm lags behind her joystick while Theo laughs.",
+     "setting": "lab",
+     "background": "a university psychology lab with a robotic arm on a white table, wires, computer monitors, and soundproof foam walls",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Theo",
+       "pose": "point",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia",
+      "Theo"
+     ],
+     "card_text": "ADD A DELAY",
+     "icon": "clock",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Surprise is the secret ingredient, and your own brain never lets you surprise yourself, which is why",
+     "image_prompt": "Back on the couch, Mia tries tickling herself again and shrugs at Theo with a grin.",
+     "setting": "home",
+     "background": "a cozy living room with a squashy green couch, fluffy throw pillows, a striped rug, and afternoon sun through big windows",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Theo",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia",
+      "Theo"
+     ],
+     "card_text": "NO SURPRISE",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why Ice Cream Stabs You in the Forehead",
+   "description": "Brain freeze has nothing to do with your brain freezing, and everything to do with a sneaky rush of blood.",
+   "tags": [
+    "brain freeze",
+    "ice cream headache",
+    "why do we get brain freeze",
+    "human body",
+    "brain facts",
+    "health myths",
+    "science explained",
+    "cold headache"
+   ],
+   "characters": [
+    {
+     "name": "Jayden",
+     "look": "Energetic boy with short black hair in a red tank top and blue shorts",
+     "skin": "dark",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#E53935",
+     "bottom": "#1565C0",
+     "hat": "cap"
+    },
+    {
+     "name": "Grandma Lou",
+     "look": "Sassy grandmother with white curly hair and glasses in a floral apron",
+     "skin": "light",
+     "hair": "curly",
+     "hair_color": "white",
+     "beard": false,
+     "glasses": true,
+     "outfit": "apron",
+     "top": "#F06292",
+     "bottom": "#5D4037",
+     "hat": "none"
+    },
+    {
+     "name": "Dr. Sam",
+     "look": "Calm researcher with short brown hair in light blue scrubs",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": true,
+     "glasses": false,
+     "outfit": "scrubs",
+     "top": "#4FC3F7",
+     "bottom": "#0277BD",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Ice cream can stab your forehead.",
+     "image_prompt": "Jayden clutches his forehead in agony holding a giant milkshake on the sunny boardwalk.",
+     "setting": "beach",
+     "background": "a sunny boardwalk beside a sparkling turquoise ocean with striped umbrellas, golden sand, and a pastel ice cream stand",
+     "actors": [
+      {
+       "name": "Jayden",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jayden"
+     ],
+     "card_text": "FOREHEAD STAB",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Jayden gulped a giant milkshake on the boardwalk, then grabbed his head like he had been zapped.",
+     "image_prompt": "Jayden slurps a huge milkshake through a straw, then winces as Grandma Lou watches.",
+     "setting": "beach",
+     "background": "a sunny boardwalk beside a sparkling turquoise ocean with striped umbrellas, golden sand, and a pastel ice cream stand",
+     "actors": [
+      {
+       "name": "Jayden",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "left"
+      },
+      {
+       "name": "Grandma Lou",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jayden",
+      "Grandma Lou"
+     ],
+     "card_text": "TOO FAST",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "Grandma Lou laughed and said his brain had frozen solid. But your brain does not actually freeze.",
+     "image_prompt": "Grandma Lou laughs and points at Jayden while he groans with both hands on his head.",
+     "setting": "beach",
+     "background": "a sunny boardwalk beside a sparkling turquoise ocean with striped umbrellas, golden sand, and a pastel ice cream stand",
+     "actors": [
+      {
+       "name": "Grandma Lou",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Jayden",
+       "pose": "idle",
+       "expression": "angry",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grandma Lou",
+      "Jayden"
+     ],
+     "card_text": "NOT FROZEN",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Doctors call it a cold stimulus headache, and it usually fades within a few seconds or minutes.",
+     "image_prompt": "In the kitchen, Grandma Lou reads from a tablet as Jayden recovers with a sigh.",
+     "setting": "kitchen",
+     "background": "a bright retro kitchen with a checkered floor, mint green cabinets, and a humming fridge covered in magnets",
+     "actors": [
+      {
+       "name": "Grandma Lou",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jayden",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grandma Lou",
+      "Jayden"
+     ],
+     "card_text": "COLD HEADACHE",
+     "icon": "clock",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "The cold hits the roof of your mouth and the back of your throat first.",
+     "image_prompt": "Jayden opens his mouth wide and points at the roof of it while Grandma Lou peers in.",
+     "setting": "kitchen",
+     "background": "a bright retro kitchen with a checkered floor, mint green cabinets, and a humming fridge covered in magnets",
+     "actors": [
+      {
+       "name": "Jayden",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Grandma Lou",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jayden",
+      "Grandma Lou"
+     ],
+     "card_text": "ROOF OF MOUTH",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "In a twenty twelve study, researchers watched a major brain artery widen right as brain freeze hit.",
+     "image_prompt": "Dr. Sam watches a monitor showing a blood vessel ballooning as a volunteer sips ice water.",
+     "setting": "lab",
+     "background": "a clean medical research lab with an ultrasound machine, glowing monitors showing blood flow, and a reclining chair",
+     "actors": [
+      {
+       "name": "Dr. Sam",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Jayden",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Sam",
+      "Jayden"
+     ],
+     "card_text": "ARTERY WIDENS",
+     "icon": "chart_up",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Warm blood rushes in to protect the brain, and that sudden pressure may be what actually hurts.",
+     "image_prompt": "Dr. Sam explains with hand gestures as Jayden rubs his temples.",
+     "setting": "lab",
+     "background": "a clean medical research lab with an ultrasound machine, glowing monitors showing blood flow, and a reclining chair",
+     "actors": [
+      {
+       "name": "Dr. Sam",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jayden",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Sam",
+      "Jayden"
+     ],
+     "card_text": "BLOOD RUSH",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "Because a big face nerve carries the alarm, your brain blames your forehead instead of your mouth.",
+     "image_prompt": "Dr. Sam taps his own forehead while Jayden looks surprised.",
+     "setting": "lab",
+     "background": "a clean medical research lab with an ultrasound machine, glowing monitors showing blood flow, and a reclining chair",
+     "actors": [
+      {
+       "name": "Dr. Sam",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Jayden",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Sam",
+      "Jayden"
+     ],
+     "card_text": "WRONG ADDRESS",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "So sip slowly, warm the roof of your mouth with your tongue, because one fast gulp means",
+     "image_prompt": "Back on the boardwalk, Jayden sips his milkshake slowly while Grandma Lou gives a thumbs up.",
+     "setting": "beach",
+     "background": "a sunny boardwalk beside a sparkling turquoise ocean with striped umbrellas, golden sand, and a pastel ice cream stand",
+     "actors": [
+      {
+       "name": "Jayden",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Grandma Lou",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jayden",
+      "Grandma Lou"
+     ],
+     "card_text": "SIP SLOWLY",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why Your Fingers Wrinkle in the Bath",
+   "description": "Pruney bath fingers are not soggy skin at all, they are a signal from your nervous system.",
+   "tags": [
+    "wrinkly fingers",
+    "pruney fingers",
+    "why do fingers wrinkle in water",
+    "human body",
+    "nervous system",
+    "body facts",
+    "health myths",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Priya",
+     "look": "Bubbly girl with long black hair in a purple bathrobe",
+     "skin": "brown",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#8E24AA",
+     "bottom": "#CE93D8",
+     "hat": "none"
+    },
+    {
+     "name": "Dad",
+     "look": "Laid back dad with a short brown beard in a grey hoodie",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": true,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#757575",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Dr. Okafor",
+     "look": "Confident nerve doctor with a shaved head and glasses in navy scrubs",
+     "skin": "dark",
+     "hair": "bald",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "scrubs",
+     "top": "#1A237E",
+     "bottom": "#1A237E",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Your bath wrinkles come from your nerves.",
+     "image_prompt": "Priya holds up pruney fingertips in a bubble bath, staring at them in shock.",
+     "setting": "home",
+     "background": "a cheerful bathroom with a white clawfoot tub full of bubbles, blue tiles, rubber ducks on the ledge, and fluffy towels",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya"
+     ],
+     "card_text": "NERVES DID THIS",
+     "icon": "lightbulb",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Priya stayed in the bath so long that her fingertips looked like tiny pink raisins.",
+     "image_prompt": "Priya wiggles her wrinkled fingers above the bubbles, giggling.",
+     "setting": "home",
+     "background": "a cheerful bathroom with a white clawfoot tub full of bubbles, blue tiles, rubber ducks on the ledge, and fluffy towels",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya"
+     ],
+     "card_text": "RAISIN FINGERS",
+     "icon": "clock",
+     "sfx": "none"
+    },
+    {
+     "narration": "Her dad said the skin just soaks up water like a sponge. That seems obvious, right?",
+     "image_prompt": "Dad leans in the doorway explaining confidently while Priya looks at her fingers.",
+     "setting": "home",
+     "background": "a cheerful bathroom with a white clawfoot tub full of bubbles, blue tiles, rubber ducks on the ledge, and fluffy towels",
+     "actors": [
+      {
+       "name": "Dad",
+       "pose": "point",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dad",
+      "Priya"
+     ],
+     "card_text": "LIKE A SPONGE",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "But back in the nineteen thirties, doctors noticed something strange about patients with damaged hand nerves.",
+     "image_prompt": "Dr. Okafor examines a patient's hand next to a bowl of water, frowning thoughtfully.",
+     "setting": "hospital",
+     "background": "a hospital exam room with a padded table, a sink, a bowl of warm water, and nerve diagrams on the wall",
+     "actors": [
+      {
+       "name": "Dr. Okafor",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Okafor"
+     ],
+     "card_text": "STRANGE CLUE",
+     "icon": "warning",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Their fingers stayed perfectly smooth in water. No nerve signal meant no wrinkles, no matter how long.",
+     "image_prompt": "Dr. Okafor holds up a smooth finger next to a wrinkly one as Dad stares, shocked.",
+     "setting": "hospital",
+     "background": "a hospital exam room with a padded table, a sink, a bowl of warm water, and nerve diagrams on the wall",
+     "actors": [
+      {
+       "name": "Dr. Okafor",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Dad",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Okafor",
+      "Dad"
+     ],
+     "card_text": "NO NERVE NO WRINKLE",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Your nervous system actually squeezes tiny blood vessels, and the skin above them puckers into grooves.",
+     "image_prompt": "Dr. Okafor points to a diagram of shrinking blood vessels under fingertip skin as Priya listens.",
+     "setting": "hospital",
+     "background": "a hospital exam room with a padded table, a sink, a bowl of warm water, and nerve diagrams on the wall",
+     "actors": [
+      {
+       "name": "Dr. Okafor",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Okafor",
+      "Priya"
+     ],
+     "card_text": "VESSELS SQUEEZE",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "Doctors can even use a warm water soak to check whether hand nerves still work.",
+     "image_prompt": "Dr. Okafor dips Priya's hand in a bowl of warm water while she watches curiously.",
+     "setting": "hospital",
+     "background": "a hospital exam room with a padded table, a sink, a bowl of warm water, and nerve diagrams on the wall",
+     "actors": [
+      {
+       "name": "Dr. Okafor",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dr. Okafor",
+      "Priya"
+     ],
+     "card_text": "NERVE TEST",
+     "icon": "person",
+     "sfx": "none"
+    },
+    {
+     "narration": "But why bother? One twenty thirteen study found wrinkly fingers moved wet marbles faster, like tire treads.",
+     "image_prompt": "Priya races to move wet marbles between bowls in a lab as Dad times her with a stopwatch.",
+     "setting": "lab",
+     "background": "a bright research lab with trays of glass marbles, plastic containers, stopwatches, and bowls of water on a long bench",
+     "actors": [
+      {
+       "name": "Priya",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Dad",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Priya",
+      "Dad"
+     ],
+     "card_text": "TIRE TREADS",
+     "icon": "chart_up",
+     "sfx": "none"
+    },
+    {
+     "narration": "Other scientists could not repeat that result, so the mystery stays open. But one thing is certain.",
+     "image_prompt": "Dad shrugs holding a stopwatch while Priya grins and holds up her wrinkly fingers.",
+     "setting": "lab",
+     "background": "a bright research lab with trays of glass marbles, plastic containers, stopwatches, and bowls of water on a long bench",
+     "actors": [
+      {
+       "name": "Dad",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "left"
+      },
+      {
+       "name": "Priya",
+       "pose": "cheer",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dad",
+      "Priya"
+     ],
+     "card_text": "STILL A MYSTERY",
+     "icon": "question",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why Yawning Has Nothing to Do With Oxygen",
+   "description": "You were probably taught that yawns pull in extra oxygen, but a simple experiment proved that wrong.",
+   "tags": [
+    "yawning",
+    "why do we yawn",
+    "contagious yawning",
+    "health myths",
+    "brain facts",
+    "psychology",
+    "human body",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Sam",
+     "look": "Sleepy office worker with messy blonde hair in a rumpled blue shirt",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#42A5F5",
+     "bottom": "#455A64",
+     "hat": "none"
+    },
+    {
+     "name": "Lena",
+     "look": "Sharp team boss with a black bun and red blazer",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "suit",
+     "top": "#C62828",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Professor Provine",
+     "look": "Friendly psychology professor with grey hair and a beard in a lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": true,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#FFFFFF",
+     "bottom": "#5D4037",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Yawning is not about getting more oxygen.",
+     "image_prompt": "Sam lets out an enormous yawn at his desk under flickering office lights.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "NOT OXYGEN",
+     "icon": "warning",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Sam yawned through his entire meeting, and his boss Lena told him he clearly needed fresh air.",
+     "image_prompt": "Lena stands over Sam's desk with arms crossed while he yawns mid meeting.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "left"
+      },
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Sam"
+     ],
+     "card_text": "NEEDS AIR",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "That is what most of us were taught. A yawn is your body begging for more oxygen.",
+     "image_prompt": "Lena points at a whiteboard sketch of lungs while Sam nods sleepily.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Sam",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Sam"
+     ],
+     "card_text": "THE OLD IDEA",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "In nineteen eighty seven, psychologist Robert Provine actually tested it with a group of college students.",
+     "image_prompt": "Professor Provine adjusts a breathing mask on Sam in a retro lab full of gas tanks.",
+     "setting": "lab",
+     "background": "a nineteen eighties university lab with beige computers, tall gas tanks, breathing masks, and a wall clock",
+     "actors": [
+      {
+       "name": "Professor Provine",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Professor Provine",
+      "Sam"
+     ],
+     "card_text": "THE TEST",
+     "icon": "chart_up",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Some breathed pure oxygen, others breathed extra carbon dioxide. Their breathing changed, but their yawning did not.",
+     "image_prompt": "Sam breathes through a mask while Professor Provine studies a printout with a shocked face.",
+     "setting": "lab",
+     "background": "a nineteen eighties university lab with beige computers, tall gas tanks, breathing masks, and a wall clock",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "left"
+      },
+      {
+       "name": "Professor Provine",
+       "pose": "think",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Professor Provine"
+     ],
+     "card_text": "NO CHANGE",
+     "icon": "chart_down",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Even exercise that doubled their breathing had no effect on their yawns. The oxygen idea simply collapsed.",
+     "image_prompt": "Sam pedals an exercise bike panting while Professor Provine shrugs at the clipboard.",
+     "setting": "lab",
+     "background": "a nineteen eighties university lab with beige computers, tall gas tanks, breathing masks, and a wall clock",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "cheer",
+       "expression": "worried",
+       "position": "left"
+      },
+      {
+       "name": "Professor Provine",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Professor Provine"
+     ],
+     "card_text": "IDEA COLLAPSED",
+     "icon": "chart_down",
+     "sfx": "none"
+    },
+    {
+     "narration": "Now one leading idea is cooling, where a big yawn may help chill a warm brain.",
+     "image_prompt": "Back at the office, Sam yawns beside an open window as Lena listens thoughtfully.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Lena"
+     ],
+     "card_text": "BRAIN COOLING",
+     "icon": "lightbulb",
+     "sfx": "none"
+    },
+    {
+     "narration": "And yawns are wildly contagious. Provine found that even reading about yawning can set people off.",
+     "image_prompt": "Lena reads a page and suddenly yawns as Sam points and laughs.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Lena"
+     ],
+     "card_text": "CONTAGIOUS",
+     "icon": "person",
+     "sfx": "none"
+    },
+    {
+     "narration": "So if you yawned at least once while watching this, you just proved it yourself, because",
+     "image_prompt": "Sam and Lena both yawn at the same time, then laugh at each other.",
+     "setting": "office",
+     "background": "an open plan office with rows of desks, glowing monitors, a whiteboard full of charts, and a big window with grey afternoon light",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left"
+      },
+      {
+       "name": "Lena",
+       "pose": "shrug",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Lena"
+     ],
+     "card_text": "YOU YAWNED",
+     "icon": "question",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "title": "Why the Ten Percent Brain Myth Is Wrong",
+   "description": "Movies love the idea that ninety percent of your brain is asleep, but your energy bill says otherwise.",
+   "tags": [
+    "ten percent brain myth",
+    "brain myths",
+    "do we only use ten percent of our brain",
+    "brain facts",
+    "psychology",
+    "neuroscience",
+    "health myths",
+    "science explained"
+   ],
+   "characters": [
+    {
+     "name": "Zoe",
+     "look": "Excited teenage girl with long blonde hair in a teal hoodie",
+     "skin": "light",
+     "hair": "long",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#26A69A",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Mr. Brooks",
+     "look": "Patient science teacher with a grey flat cap, short beard and green vest",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": true,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#2E7D32",
+     "bottom": "#4E342E",
+     "hat": "flatcap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "You use almost all of your brain.",
+     "image_prompt": "Zoe freezes outside a glowing movie theater, clutching a popcorn bucket in surprise.",
+     "setting": "night_city",
+     "background": "a glowing movie theater entrance at night with flashing marquee bulbs, neon reflections on wet pavement, and city towers behind",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "ALL OF IT",
+     "icon": "lightbulb",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "Zoe walked out of a sci fi movie convinced she could unlock the other ninety percent.",
+     "image_prompt": "Zoe strikes a superhero pose under the marquee lights, eyes glowing with excitement.",
+     "setting": "night_city",
+     "background": "a glowing movie theater entrance at night with flashing marquee bulbs, neon reflections on wet pavement, and city towers behind",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "UNLOCK NINETY",
+     "icon": "power",
+     "sfx": "none"
+    },
+    {
+     "narration": "Her teacher, Mr. Brooks, asked her one question. Then why does your brain eat so much food?",
+     "image_prompt": "Mr. Brooks raises an eyebrow at Zoe outside the theater as she lowers her popcorn.",
+     "setting": "night_city",
+     "background": "a glowing movie theater entrance at night with flashing marquee bulbs, neon reflections on wet pavement, and city towers behind",
+     "actors": [
+      {
+       "name": "Mr. Brooks",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mr. Brooks",
+      "Zoe"
+     ],
+     "card_text": "ONE QUESTION",
+     "icon": "question",
+     "sfx": "none"
+    },
+    {
+     "narration": "Your brain is about two percent of your weight, but burns around twenty percent of your energy.",
+     "image_prompt": "In class, Mr. Brooks points to a pie chart where a tiny brain eats a huge slice while Zoe gasps.",
+     "setting": "classroom",
+     "background": "a high school science classroom with a skeleton model, a brain diagram on the whiteboard, and rows of lab desks",
+     "actors": [
+      {
+       "name": "Mr. Brooks",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mr. Brooks",
+      "Zoe"
+     ],
+     "card_text": "TWENTY PERCENT",
+     "icon": "power",
+     "sfx": "paper_flip"
+    },
+    {
+     "narration": "Bodies do not waste that much fuel on parts that just sit around doing absolutely nothing.",
+     "image_prompt": "Mr. Brooks shakes his head beside the whiteboard as Zoe taps her chin.",
+     "setting": "classroom",
+     "background": "a high school science classroom with a skeleton model, a brain diagram on the whiteboard, and rows of lab desks",
+     "actors": [
+      {
+       "name": "Mr. Brooks",
+       "pose": "shrug",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mr. Brooks",
+      "Zoe"
+     ],
+     "card_text": "NO WASTED FUEL",
+     "icon": "chart_down",
+     "sfx": "none"
+    },
+    {
+     "narration": "Brain scans show activity all over the brain across a normal day, even while you are asleep.",
+     "image_prompt": "Zoe and Mr. Brooks watch colorful brain activity light up on scanner screens.",
+     "setting": "hospital",
+     "background": "a modern brain imaging room with a large white scanner, a control desk with screens of colorful brain activity, and soft blue lighting",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left"
+      },
+      {
+       "name": "Mr. Brooks",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Mr. Brooks"
+     ],
+     "card_text": "ALL LIT UP",
+     "icon": "chip",
+     "sfx": "none"
+    },
+    {
+     "narration": "And damage to almost any small area can cause real problems. There is no spare ninety percent.",
+     "image_prompt": "Mr. Brooks points at a highlighted spot on a brain scan while Zoe looks worried.",
+     "setting": "hospital",
+     "background": "a modern brain imaging room with a large white scanner, a control desk with screens of colorful brain activity, and soft blue lighting",
+     "actors": [
+      {
+       "name": "Mr. Brooks",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mr. Brooks",
+      "Zoe"
+     ],
+     "card_text": "NO SPARE PARTS",
+     "icon": "warning",
+     "sfx": "none"
+    },
+    {
+     "narration": "A nineteen thirty six book foreword pinned the number on psychologist William James, who never said it.",
+     "image_prompt": "Mr. Brooks holds up an old dusty book in class while Zoe looks shocked.",
+     "setting": "classroom",
+     "background": "a high school science classroom with a skeleton model, a brain diagram on the whiteboard, and rows of lab desks",
+     "actors": [
+      {
+       "name": "Mr. Brooks",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left"
+      },
+      {
+       "name": "Zoe",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mr. Brooks",
+      "Zoe"
+     ],
+     "card_text": "HE NEVER SAID IT",
+     "icon": "question",
+     "sfx": "bass_thud"
+    },
+    {
+     "narration": "So the real secret is not unlocking anything, because right now, while you are watching this,",
+     "image_prompt": "Zoe grins and taps her head as Mr. Brooks gives an approving nod.",
+     "setting": "classroom",
+     "background": "a high school science classroom with a skeleton model, a brain diagram on the whiteboard, and rows of lab desks",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "point",
+       "expression": "smug",
+       "position": "left"
+      },
+      {
+       "name": "Mr. Brooks",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe",
+      "Mr. Brooks"
+     ],
+     "card_text": "NOTHING TO UNLOCK",
+     "icon": "lightbulb",
+     "sfx": "none"
+    }
+   ]
+  }
+ ]
+}
