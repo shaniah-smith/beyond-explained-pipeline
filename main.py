@@ -1697,7 +1697,7 @@ def main() -> int:
         return 1
     finally:
         shutil.rmtree(cfg.tmp, ignore_errors=True)
-        if ok and cfg.upload:
+        if ok and cfg.upload and not (cfg.out / "pending").exists():  # queued videos must survive for the queue
             shutil.rmtree(cfg.out, ignore_errors=True)  # uploaded, so nothing worth keeping
             log.info("Work directory wiped")
 
