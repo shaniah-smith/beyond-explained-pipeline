@@ -83,6 +83,7 @@ Optional settings go in the **Variables** tab on the same page:
 | `TTS_VOICE` | `en-GB-RyanNeural` | Any edge-tts voice |
 | `TTS_RATE` | `+6%` | Narration speed |
 | `ANIMATE` | `true` | `false` = still cards with slow zoom (faster render) |
+| `HOST` | `true` | `false` = hide Bex, the cartoon host |
 
 ## Step 5: Test, then go live
 

@@ -221,6 +221,7 @@ class ShortScene(BaseModel):
     image_prompt: str
     card_text: str
     icon: str
+    host_mood: str
 
 
 class ShortPlan(BaseModel):
@@ -247,6 +248,7 @@ class Scene(BaseModel):
     image_prompt: str
     card_text: str
     icon: str
+    host_mood: str
     sfx: str
 
 
@@ -278,7 +280,10 @@ ACCURACY RULES (critical):
   (understand what you own, check your bill, compare rates, talk to a licensed professional).
 
 ON-SCREEN CARDS: every scene also gets card_text (2 to 5 punchy words shown big on screen, the key idea or number of
-that moment, numbers as digits like "$50B" or "20%", no full sentences) and icon (exactly one of: {', '.join(drawn.ICONS)}).
+that moment, numbers as digits like "$50B" or "20%", no full sentences), icon (exactly one of: {', '.join(drawn.ICONS)})
+and host_mood: how Bex, the channel's cartoon host who stands beside every card, reacts to that line (exactly one of:
+{', '.join(drawn.HOST_MOODS)}). Vary it with the story: "explain" for walkthroughs, "shocked" for big reveals,
+"worried" for risks, "thinking" for questions, "smug" for clever twists, "excited" for wins, "sad" for losses.
 
 TTS RULES for every narration field: plain spoken English, numbers written as words ("fifty billion dollars",
 "twenty percent"), no symbols, no emojis, no stage directions, no brackets."""
@@ -415,7 +420,7 @@ SHORTS: {cfg.num_shorts} different "did you know / here's why" moments, each abo
 8-11 scenes of 3-5 seconds. Scene 1 is a 2-second shock hook. The last line must loop seamlessly back into the first
 line. Title under 70 characters ending with "#shorts". description: one sentence.
 Shorts image_prompt: vertical 9:16 composition, one big simple metaphor, the house crayon style.
-Every Shorts scene also needs card_text and icon.""", VideoPlan)
+Every Shorts scene also needs card_text, icon and host_mood.""", VideoPlan)
 
     scenes: list[dict] = []
     previous_tail = ""
@@ -434,7 +439,7 @@ Previous lines (continue naturally from these, do not repeat them): {previous_ta
 
 Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is ONE natural
 spoken sentence of 12-18 words (5-7 seconds). Each scene gets its own image_prompt showing that exact moment as a
-witty crayon visual metaphor (composition 16:9), plus card_text and icon. sfx is one of: crayon_scribble, paper_flip, cash_register,
+witty crayon visual metaphor (composition 16:9), plus card_text, icon and host_mood. sfx is one of: crayon_scribble, paper_flip, cash_register,
 bass_thud, none. Use sfx sparingly (about 1 in 4 scenes): paper_flip on topic shifts, cash_register on money
 moments, bass_thud on shocking reveals, crayon_scribble when something gets drawn or circled.
 {'Drop a retention loop about every 90 seconds ("And that is just the surface. Wait until you see...").' if idx in (2, 3, 4, 5) else ''}
@@ -446,6 +451,7 @@ moments, bass_thud on shocking reveals, crayon_scribble when something gets draw
                 "image_prompt": styled(scene.image_prompt),
                 "card_text": scene.card_text.strip(),
                 "icon": scene.icon.strip().lower(),
+                "host_mood": scene.host_mood.strip().lower(),
                 "sfx": scene.sfx if scene.sfx in SFX_KINDS else "none",
                 "chapter": chapter.title,
             })
@@ -473,7 +479,8 @@ moments, bass_thud on shocking reveals, crayon_scribble when something gets draw
                 "title": s.title[:100],
                 "description": s.description,
                 "scenes": [{"narration": sc.narration.strip(), "image_prompt": styled(sc.image_prompt),
-                            "card_text": sc.card_text.strip(), "icon": sc.icon.strip().lower()} for sc in s.scenes],
+                            "card_text": sc.card_text.strip(), "icon": sc.icon.strip().lower(),
+                            "host_mood": sc.host_mood.strip().lower()} for sc in s.scenes],
             }
             for s in plan.shorts[: cfg.num_shorts]
         ],
@@ -543,14 +550,20 @@ def card_spec(scene: dict) -> dict:
     narration = scene.get("narration", "")
     text = scene.get("card_text") or drawn.guess_card_text(narration)
     icon = scene.get("icon") if scene.get("icon") in drawn.ICONS else drawn.guess_icon(f"{text} {narration}")
-    return {"text": text, "icon": icon, "seed": narration}
+    mood = None
+    if env_bool("HOST", True):
+        mood = scene.get("host_mood")
+        if mood not in drawn.HOST_MOODS:
+            mood = drawn.guess_mood(f"{text} {narration}")
+    return {"text": text, "icon": icon, "seed": narration, "mood": mood}
 
 
 def drawn_card(scene: dict, size: tuple[int, int], out: Path) -> Path:
     """Free still crayon card (used as the fallback image and for CHECK)."""
     spec = card_spec(scene)
     drawn.set_font_path(find_font_file())
-    return drawn.draw_scene(spec["text"], spec["icon"], size, out.with_suffix(".png"), seed=spec["seed"])
+    return drawn.draw_scene(spec["text"], spec["icon"], size, out.with_suffix(".png"), seed=spec["seed"],
+                            mood=spec["mood"])
 
 
 def scene_image(client, cfg: Config, scene: dict, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
@@ -833,7 +846,7 @@ def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> 
         try:
             drawn.set_font_path(find_font_file())
             return drawn.animate_scene(seg.card["text"], seg.card["icon"], size, seg.duration, fps, out,
-                                       seed=seg.card["seed"], style=seg.index)
+                                       seed=seg.card["seed"], style=seg.index, mood=seg.card.get("mood"))
         except Exception as exc:  # noqa: BLE001 - fall back to the still card with Ken Burns
             log.warning("Animation failed for segment %d, using a still: %s", seg.index, exc)
     w, h = size
@@ -963,7 +976,7 @@ def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
             icon = drawn.guess_icon(f"{lf.get('thumbnail_text', '')} {lf.get('title', '')}")
         drawn.set_font_path(find_font_file())
         base = drawn.draw_scene("", icon, (1280, 720), cfg.tmp / "thumb_base.png", seed=lf.get("title", ""),
-                                layout="thumb")
+                                layout="thumb", mood="shocked" if env_bool("HOST", True) else None)
     else:
         base = generate_image(client, cfg, lf["thumbnail_prompt"] + ", absolutely no text or letters in the image",
                               "16:9", cfg.tmp / "thumb_base.raw", (1280, 720), mock)

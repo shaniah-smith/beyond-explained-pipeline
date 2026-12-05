@@ -46,6 +46,7 @@ env:
   TTS_VOICE: ${{ vars.TTS_VOICE }}
   TTS_RATE: ${{ vars.TTS_RATE }}
   ANIMATE: ${{ vars.ANIMATE }}
+  HOST: ${{ vars.HOST }}
 
 jobs:
   plan:

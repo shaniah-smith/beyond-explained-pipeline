@@ -131,6 +131,15 @@ class Crayon:
         layer.putalpha(ImageChops.multiply(layer.getchannel("A"), mask))
         self.img.alpha_composite(layer)
 
+    def solid(self, pts01, color, outline=INK, alpha: int = 255, passes: int = 2) -> None:
+        """Flat fill (for eyes, mouths, the host's skin base) with an optional crayon outline."""
+        pts = [self.p(x, y) for x, y in pts01]
+        layer = Image.new("RGBA", self.img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(layer).polygon(pts, fill=color + (alpha,))
+        self.img.alpha_composite(layer)
+        if outline:
+            self.line(pts01, outline, closed=True, passes=passes)
+
     def shape(self, pts01, color, outline=INK, angle: float = 35) -> None:
         self.fill(pts01, color, angle)
         self.line(pts01, outline, closed=True)
@@ -312,6 +321,183 @@ ICON_FUNCS: dict[str, Callable[[Crayon], None]] = {name: globals()[f"icon_{name}
 
 
 # --------------------------------------------------------------------------------------
+# The host: "Bex", the channel's own crayon character (original design: purple pebble body, curly
+# antenna with a yellow bulb, red scarf, blue sneakers). One mood per scene.
+# --------------------------------------------------------------------------------------
+
+HOST_MOODS = ["explain", "shocked", "excited", "worried", "smug", "thinking", "sad"]
+HOST_PURPLE = (112, 72, 204)
+HOST_TINT = (222, 212, 248)
+SHOE = (40, 60, 140)
+WHITE = (255, 255, 255)
+MOUTH = (92, 26, 40)
+BLUSH = (255, 140, 160)
+DROP = (90, 170, 255)
+
+MOOD_KEYWORDS = [
+    (r"crash|plunge|collapse|record|shock|stun|insane|wild|massive|\bnever\b|biggest|explod", "shocked"),
+    (r"soar|surge|boom|win|profit|jackpot|free|rich|gain|rally|\bup\b", "excited"),
+    (r"risk|warn|fear|danger|debt|crisis|threat|hack|fall|drop|lose|loss|scam|fraud|bubble", "worried"),
+    (r"\?|why|how|what if|mystery|secret|hidden|really", "thinking"),
+    (r"genius|trick|loophole|smart|actually|truth|catch", "smug"),
+    (r"fired|layoff|broke|poor|bankrupt|closed|dead|gone", "sad"),
+]
+
+
+def guess_mood(text: str) -> str:
+    for pattern, mood in MOOD_KEYWORDS:
+        if re.search(pattern, text, re.I):
+            return mood
+    return "explain"
+
+
+def _lighter(color, k: float = 0.55):
+    return tuple(int(c + (255 - c) * k) for c in color)
+
+
+def _paint(c: Crayon, pts, color, angle: float = 35) -> None:
+    c.solid(pts, _lighter(color), outline=None)
+    c.fill(pts, color, angle, density=1.2)
+    c.line(pts, INK, closed=True)
+
+
+def _drop(c: Crayon, x: float, y: float, r: float = 0.022) -> None:
+    arc = [(x + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(-30, 211, 15)]
+    c.solid([(x, y - r * 2.1)] + arc, DROP, passes=1)
+
+
+def _star(c: Crayon, x: float, y: float, r: float) -> None:
+    q = r * 0.3
+    c.solid([(x, y - r), (x + q, y - q), (x + r, y), (x + q, y + q), (x, y + r), (x - q, y + q), (x - r, y),
+             (x - q, y - q)], YELLOW, passes=1)
+
+
+def _arm(c: Crayon, pts) -> None:
+    c.line(pts, INK, width=int(c.w * 1.3))
+    hx, hy = pts[-1]
+    c.solid(c.ellipse_pts(hx, hy, 0.032, 0.032, 20), HOST_TINT, passes=1)
+
+
+ARMS = {  # shoulder -> elbow -> hand, for (left, right)
+    "explain": ([(0.27, 0.56), (0.15, 0.50), (0.05, 0.44)], [(0.73, 0.56), (0.85, 0.63), (0.75, 0.70)]),
+    "shocked": ([(0.27, 0.56), (0.15, 0.45), (0.17, 0.30)], [(0.73, 0.56), (0.85, 0.45), (0.83, 0.30)]),
+    "excited": ([(0.27, 0.56), (0.14, 0.38), (0.10, 0.20)], [(0.73, 0.56), (0.86, 0.38), (0.90, 0.20)]),
+    "worried": ([(0.27, 0.56), (0.33, 0.70), (0.46, 0.68)], [(0.73, 0.56), (0.67, 0.70), (0.54, 0.68)]),
+    "smug": ([(0.27, 0.56), (0.40, 0.67), (0.66, 0.63)], [(0.73, 0.56), (0.60, 0.69), (0.34, 0.64)]),
+    "thinking": ([(0.27, 0.56), (0.34, 0.70), (0.44, 0.60)], [(0.73, 0.56), (0.85, 0.63), (0.75, 0.70)]),
+    "sad": ([(0.27, 0.56), (0.22, 0.68), (0.22, 0.78)], [(0.73, 0.56), (0.78, 0.68), (0.78, 0.78)]),
+}
+BROWS = {
+    "explain": ([(0.37, 0.31), (0.47, 0.30)], [(0.53, 0.30), (0.63, 0.31)]),
+    "shocked": ([(0.36, 0.28), (0.42, 0.25), (0.48, 0.27)], [(0.52, 0.27), (0.58, 0.25), (0.64, 0.28)]),
+    "excited": ([(0.37, 0.30), (0.42, 0.28), (0.47, 0.29)], [(0.53, 0.29), (0.58, 0.28), (0.63, 0.30)]),
+    "worried": ([(0.37, 0.32), (0.47, 0.29)], [(0.53, 0.29), (0.63, 0.32)]),
+    "smug": ([(0.37, 0.335), (0.47, 0.335)], [(0.53, 0.29), (0.63, 0.27)]),
+    "thinking": ([(0.37, 0.325), (0.47, 0.335)], [(0.53, 0.28), (0.63, 0.29)]),
+    "sad": ([(0.37, 0.34), (0.47, 0.30)], [(0.53, 0.30), (0.63, 0.34)]),
+}
+PUPILS = {"explain": (-0.025, 0.005), "shocked": (0, 0), "excited": (0, 0), "worried": (0, 0.02),
+          "smug": (0.018, 0.012), "thinking": (0.022, -0.025), "sad": (0, 0.025)}
+
+
+def _host_draw(c: Crayon, mood: str, blink: bool) -> None:
+    # antenna (behind the body) with a yellow bulb
+    c.line([(0.5, 0.25), (0.48, 0.17), (0.52, 0.11), (0.57, 0.10)], INK, width=int(c.w * 1.1))
+    c.solid(c.ellipse_pts(0.585, 0.095, 0.035, 0.035, 24), YELLOW)
+    for fx in (0.41, 0.59):  # sneakers
+        _paint(c, c.ellipse_pts(fx, 0.84, 0.075, 0.04, 28), SHOE)
+    _paint(c, c.ellipse_pts(0.5, 0.52, 0.25, 0.31, 64), HOST_PURPLE)  # body
+    # scarf + tail
+    _paint(c, [(0.255, 0.565), (0.745, 0.565), (0.738, 0.625), (0.262, 0.625)], RED, angle=-30)
+    _paint(c, [(0.60, 0.61), (0.67, 0.75), (0.60, 0.77), (0.56, 0.62)], RED, angle=-30)
+    # eyes
+    r = 0.08 if mood == "shocked" else 0.066
+    for ex in (0.42, 0.58):
+        ey = 0.405
+        if blink:
+            c.line([(ex - r, ey), (ex, ey + r * 0.45), (ex + r, ey)], INK, width=int(c.w * 1.1), passes=1)
+            continue
+        c.solid(c.ellipse_pts(ex, ey, r, r * 1.15, 32), WHITE)
+        dx, dy = PUPILS[mood]
+        pr = 0.018 if mood == "shocked" else 0.03
+        c.solid(c.ellipse_pts(ex + dx, ey + dy, pr, pr * 1.1, 20), INK, outline=None)
+        c.solid(c.ellipse_pts(ex + dx + pr * 0.35, ey + dy - pr * 0.4, pr * 0.3, pr * 0.3, 12), WHITE, outline=None)
+        if mood == "smug":  # heavy lids
+            lid = [(ex + r * math.cos(math.radians(a)), ey - 0.004 + r * 1.15 * math.sin(math.radians(a)))
+                   for a in range(180, 361, 15)]
+            c.solid(lid, HOST_TINT, outline=None)
+            c.line([(ex - r, ey - 0.004), (ex + r, ey - 0.004)], INK, passes=1)
+    for brow in BROWS[mood]:
+        c.line(brow, INK, width=int(c.w * 1.2), passes=1)
+    # mouth
+    if mood == "explain":
+        c.line([(0.5 + 0.06 * math.cos(math.radians(a)), 0.50 + 0.045 * math.sin(math.radians(a)))
+                for a in range(20, 161, 20)], INK, passes=1)
+    elif mood == "shocked":
+        c.solid(c.ellipse_pts(0.5, 0.53, 0.035, 0.045, 24), MOUTH)
+    elif mood == "excited":
+        arc = [(0.5 + 0.075 * math.cos(math.radians(a)), 0.505 + 0.07 * math.sin(math.radians(a)))
+               for a in range(0, 181, 15)]
+        c.solid([(0.425, 0.505)] + arc, MOUTH)
+        c.solid(c.ellipse_pts(0.5, 0.55, 0.035, 0.016, 16), RED, outline=None)
+    elif mood == "worried":
+        c.line([(0.44, 0.535), (0.47, 0.52), (0.5, 0.535), (0.53, 0.52), (0.56, 0.535)], INK, passes=1)
+    elif mood == "smug":
+        c.line([(0.45, 0.525), (0.52, 0.53), (0.575, 0.505)], INK, passes=1)
+    elif mood == "thinking":
+        c.line([(0.47, 0.53), (0.54, 0.525)], INK, passes=1)
+    else:  # sad
+        c.line([(0.44, 0.545), (0.5, 0.515), (0.56, 0.545)], INK, passes=1)
+    if mood in ("explain", "excited", "smug"):
+        for bx in (0.355, 0.645):
+            c.solid(c.ellipse_pts(bx, 0.475, 0.03, 0.017, 16), BLUSH, outline=None, alpha=150)
+    left, right = ARMS[mood]
+    _arm(c, left)
+    _arm(c, right)
+    # extras
+    if mood == "shocked":
+        c.line([(0.17, 0.17), (0.21, 0.23)], RED, passes=1)
+        c.line([(0.11, 0.24), (0.17, 0.26)], RED, passes=1)
+        c.line([(0.83, 0.17), (0.79, 0.23)], RED, passes=1)
+        c.line([(0.89, 0.24), (0.83, 0.26)], RED, passes=1)
+    elif mood == "excited":
+        _star(c, 0.2, 0.1, 0.045)
+        _star(c, 0.83, 0.07, 0.035)
+        _star(c, 0.95, 0.3, 0.03)
+    elif mood == "worried":
+        _drop(c, 0.74, 0.3)
+    elif mood == "thinking":
+        c.solid(c.ellipse_pts(0.76, 0.27, 0.015, 0.015, 12), WHITE, passes=1)
+        c.solid(c.ellipse_pts(0.80, 0.21, 0.022, 0.022, 14), WHITE, passes=1)
+        c.solid(c.ellipse_pts(0.88, 0.11, 0.075, 0.065, 28), WHITE)
+        c.text(0.88, 0.115, "?", 0.1, RED)
+    elif mood == "sad" and not blink:
+        _drop(c, 0.395, 0.5, 0.016)
+
+
+_HOST_CACHE: dict = {}
+
+
+def host_image(mood: str, variant: int = 0, blink: bool = False, canvas: int = 640) -> Image.Image:
+    """The host in one mood, cropped to its drawing. Cached: the host looks the same in every scene."""
+    mood = mood if mood in HOST_MOODS else "explain"
+    key = (mood, variant, blink, canvas)
+    if key not in _HOST_CACHE:
+        img = Image.new("RGBA", (canvas, canvas), (0, 0, 0, 0))
+        _host_draw(Crayon(img, (0, 0, canvas, canvas), random.Random(f"bex|{variant}")), mood, blink)
+        _HOST_CACHE[key] = img.crop(img.getbbox() or (0, 0, 1, 1))
+    return _HOST_CACHE[key]
+
+
+def fit_host(img: Image.Image, region: tuple[int, int, int, int]) -> tuple[Image.Image, tuple[int, int]]:
+    """Scale the host into `region`, centred horizontally and standing on the region's bottom edge."""
+    x0, y0, x1, y1 = region
+    k = min((x1 - x0) / img.width, (y1 - y0) / img.height)
+    out = img.resize((max(1, int(img.width * k)), max(1, int(img.height * k))), Image.LANCZOS)
+    return out, (int(x0 + ((x1 - x0) - out.width) / 2), int(y1 - out.height))
+
+
+# --------------------------------------------------------------------------------------
 # Text + page
 # --------------------------------------------------------------------------------------
 
@@ -392,25 +578,36 @@ def draw_words(img: Image.Image, text: str, box: tuple[int, int, int, int], rng:
         y += size * 1.15
 
 
-def _layout(size: tuple[int, int], layout: str):
+def _layout(size: tuple[int, int], layout: str, host: bool = False):
+    """(icon_box, text_box, host_region). The bottom of the frame stays clear for burned-in captions."""
     w, h = size
     if layout == "thumb":
-        return (int(w * 0.55), int(h * 0.12), int(w * 0.95), int(h * 0.88)), None
-    if h > w:  # vertical: captions sit around 65-72% of the height, keep that clear
-        return ((int(w * 0.2), int(h * 0.29), int(w * 0.8), int(h * 0.29) + int(w * 0.6)),
-                (int(w * 0.08), int(h * 0.07), int(w * 0.92), int(h * 0.27)))
-    # horizontal: captions sit in the bottom ~25%, keep that clear
+        if host:
+            return ((int(w * 0.46), int(h * 0.16), int(w * 0.46) + int(h * 0.55), int(h * 0.71)), None,
+                    (int(w * 0.73), int(h * 0.12), int(w * 0.99), int(h * 0.97)))
+        return (int(w * 0.55), int(h * 0.12), int(w * 0.95), int(h * 0.88)), None, None
+    if h > w:  # vertical: captions sit around 65-72% of the height
+        text_box = (int(w * 0.08), int(h * 0.07), int(w * 0.92), int(h * 0.27))
+        if host:
+            return ((int(w * 0.04), int(h * 0.32), int(w * 0.52), int(h * 0.32) + int(w * 0.48)), text_box,
+                    (int(w * 0.54), int(h * 0.29), int(w * 0.98), int(h * 0.635)))
+        return (int(w * 0.2), int(h * 0.29), int(w * 0.8), int(h * 0.29) + int(w * 0.6)), text_box, None
+    # horizontal: captions sit in the bottom ~25%
+    if host:
+        return ((int(w * 0.05), int(h * 0.1), int(w * 0.05) + int(h * 0.6), int(h * 0.7)),
+                (int(w * 0.39), int(h * 0.12), int(w * 0.74), int(h * 0.7)),
+                (int(w * 0.745), int(h * 0.07), int(w * 0.99), int(h * 0.75)))
     return ((int(w * 0.07), int(h * 0.1), int(w * 0.07) + int(h * 0.62), int(h * 0.72)),
-            (int(w * 0.45), int(h * 0.12), int(w * 0.93), int(h * 0.7)))
+            (int(w * 0.45), int(h * 0.12), int(w * 0.93), int(h * 0.7)), None)
 
 
 def scene_layers(card_text: str, icon: str, size: tuple[int, int], seed: str = "", layout: str = "auto",
-                 variants: int = 3) -> dict:
+                 variants: int = 3, mood: Optional[str] = None) -> dict:
     """Separate RGBA layers so the animator can move them: paper background, `variants` slightly different
     redraws of the icon (for the hand-drawn "boil" wobble), and the words."""
     rng = random.Random(seed or card_text)
     icon = icon if icon in ICON_FUNCS else "question"
-    icon_box, text_box = _layout(size, layout)
+    icon_box, text_box, host_region = _layout(size, layout, host=mood is not None)
     bg = paper(size, rng)
     blob = Image.new("RGBA", size, (0, 0, 0, 0))
     bx0, by0, bx1, by1 = icon_box
@@ -425,16 +622,20 @@ def scene_layers(card_text: str, icon: str, size: tuple[int, int], seed: str = "
     text = Image.new("RGBA", size, (0, 0, 0, 0))
     if text_box and card_text:
         draw_words(text, card_text, text_box, random.Random(f"{seed}|text"))
-    return {"bg": bg, "icons": icons, "text": text, "icon_box": icon_box, "text_box": text_box}
+    return {"bg": bg, "icons": icons, "text": text, "icon_box": icon_box, "text_box": text_box,
+            "host_region": host_region, "mood": mood}
 
 
 def draw_scene(card_text: str, icon: str, size: tuple[int, int], out: Path, seed: str = "",
-               layout: str = "auto") -> Path:
+               layout: str = "auto", mood: Optional[str] = None) -> Path:
     """Render one still crayon scene card to `out` (PNG). layout: auto | thumb (text left, icon right)."""
-    lay = scene_layers(card_text, icon, size, seed, layout, variants=1)
+    lay = scene_layers(card_text, icon, size, seed, layout, variants=1, mood=mood)
     img = lay["bg"]
     img.alpha_composite(lay["icons"][0])
     img.alpha_composite(lay["text"])
+    if mood is not None:
+        host, pos = fit_host(host_image(mood), lay["host_region"])
+        img.alpha_composite(host, pos)
     out.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out)
     return out
@@ -456,12 +657,19 @@ def _crop(layer: Image.Image) -> tuple[Image.Image, tuple[int, int]]:
 
 
 def animate_scene(card_text: str, icon: str, size: tuple[int, int], duration: float, fps: int, out: Path,
-                  seed: str = "", style: int = 0, ffmpeg: str = "ffmpeg") -> Path:
+                  seed: str = "", style: int = 0, ffmpeg: str = "ffmpeg", mood: Optional[str] = None) -> Path:
     import subprocess
 
     w, h = size
-    lay = scene_layers(card_text, icon, size, seed)
+    lay = scene_layers(card_text, icon, size, seed, mood=mood)
     icons = [_crop(layer) for layer in lay["icons"]]
+    hosts = {}
+    if mood is not None:  # (boil variant, blink) -> fitted host image + position
+        hosts = {(v, b): fit_host(host_image(mood, v, b), lay["host_region"]) for v in range(len(icons))
+                 for b in (False, True)}
+    hop_dur, hop_h, bob_h = 0.32, h * 0.035, h * 0.007
+    blink_phase = random.Random(seed).uniform(0, 3.0)
+    host_frames: dict[tuple, Image.Image] = {}
     text_img, text_pos = _crop(lay["text"])
     bg = lay["bg"]
     n = max(1, round(duration * fps))
@@ -501,7 +709,24 @@ def animate_scene(card_text: str, icon: str, size: tuple[int, int], duration: fl
     try:
         for i in range(n):
             t = i / fps
-            frame = compose(t, int(t * boil_fps) % len(icons))
+            v = int(t * boil_fps) % len(icons)
+            frame = compose(t, v)
+            if hosts:
+                step = int(t * boil_fps)  # host moves "on twos" like hand-drawn animation
+                blink = (t + blink_phase) % 3.2 < 0.13
+                dy = -math.sin(2 * math.pi * (step % 12) / 12) * bob_h
+                if t < hop_dur:  # little hop as the host reacts to the new scene
+                    dy -= math.sin(math.pi * t / hop_dur) * hop_h
+                key = (id(frame), v, blink, int(dy))
+                if key not in host_frames:
+                    img, (hx, hy) = hosts[(v, blink)]
+                    composed = frame.copy()
+                    composed.alpha_composite(img, (hx, int(hy + dy)))
+                    if t >= hop_dur and frame is settled.get(v):
+                        host_frames[key] = composed
+                    frame = composed
+                else:
+                    frame = host_frames[key]
             z = 1 + 0.05 * (i / n if zoom_in else 1 - i / n)  # gentle camera drift
             if z > 1.001:
                 cw, ch = w / z, h / z
