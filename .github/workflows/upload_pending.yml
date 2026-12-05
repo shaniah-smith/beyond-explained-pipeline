@@ -22,7 +22,7 @@ permissions:
 jobs:
   upload:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 340
     env:
       UPLOAD_TO_YOUTUBE: "true"
       UPLOAD_PRIVACY: private
@@ -57,9 +57,23 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python main.py --mode UPLOAD_PENDING --script /tmp/queued
+        # GitHub's cron never fires for this repo, so the queue drives itself: retry every 30 minutes for ~5 hours
+        # (YouTube's limit frees up on a rolling 24 hours), then hand over to a fresh run (next step).
+        run: |
+          start=$(date +%s)
+          until python main.py --mode UPLOAD_PENDING --script /tmp/queued; do
+            if [ $(( $(date +%s) - start )) -gt 17400 ]; then echo "queue_left=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "YouTube limit still reached; next try in 30 minutes"; sleep 1800
+          done
+        id: upload
+      - name: Keep the queue going
+        if: steps.upload.outputs.queue_left == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run upload_pending.yml -R "$GITHUB_REPOSITORY"  # a dispatch from GITHUB_TOKEN does start runs
       # Queue empty: the daily pipeline was paused while the queue used YouTube's upload quota; turn it back on
       - name: Resume the daily pipeline
+        if: steps.upload.outputs.queue_left != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
