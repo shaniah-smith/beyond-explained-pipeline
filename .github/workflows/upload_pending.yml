@@ -1,0 +1,43 @@
+name: Upload queued videos
+
+# Uploads videos a batch run rendered but couldn't upload (YouTube daily limit). Safe to re-run: titles already on
+# the channel are skipped. Artifacts last 7 days.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Batch run ID (the number in the run's URL)"
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      UPLOAD_TO_YOUTUBE: "true"
+      UPLOAD_PRIVACY: private
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: |
+          sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1)
+          pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          pattern: slot-*
+          path: /tmp/queued
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python main.py --mode UPLOAD_PENDING --script /tmp/queued

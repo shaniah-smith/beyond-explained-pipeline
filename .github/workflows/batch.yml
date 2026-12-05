@@ -71,10 +71,23 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Use the pre-written script if there is one
+        id: pre
+        run: |
+          f="scripts/batch/slot-${{ matrix.slot }}.json"
+          if [ -f "$f" ]; then
+            mkdir -p "$WORK_DIR" && cp "$f" "$WORK_DIR/script.json" && python validate_script.py "$f"
+            echo "have=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "have=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Stagger slots (stay under Gemini free-tier rate limits)
+        if: steps.pre.outputs.have != 'true'
         run: sleep $(( (${{ matrix.slot }} - 1) * 75 ))
 
       - name: Write scripts
+        if: steps.pre.outputs.have != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

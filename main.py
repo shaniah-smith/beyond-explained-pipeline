@@ -447,8 +447,15 @@ def recent_titles(limit: int = 60) -> list[str]:
         yt = youtube_client()
         ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
         uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-        items = yt.playlistItems().list(part="snippet", playlistId=uploads, maxResults=min(50, limit)).execute()
-        titles = [it["snippet"]["title"] for it in items.get("items", [])]
+        titles: list[str] = []
+        token = None
+        while len(titles) < limit:
+            items = yt.playlistItems().list(part="snippet", playlistId=uploads, maxResults=50,
+                                            pageToken=token).execute()
+            titles += [it["snippet"]["title"] for it in items.get("items", [])]
+            token = items.get("nextPageToken")
+            if not token:
+                break
         log.info("Found %d existing channel titles to avoid", len(titles))
         return titles
     except Exception as exc:  # noqa: BLE001 - nice to have
@@ -1395,6 +1402,46 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
     return video_id
 
 
+def upload_or_queue(yt, cfg: Config, path: Path, title: str, description: str, tags: list[str],
+                    thumbnail: Optional[Path] = None) -> str:
+    """Upload; if YouTube refuses (e.g. the daily upload quota), leave a pending/*.json so it can go up later."""
+    try:
+        return upload_video(yt, cfg, path, title, description, tags, thumbnail)
+    except Exception:
+        pending = cfg.out / "pending"
+        pending.mkdir(parents=True, exist_ok=True)
+        (pending / f"{path.stem}.json").write_text(json.dumps({
+            "file": path.name, "title": title, "description": description, "tags": tags,
+            "thumbnail": thumbnail.name if thumbnail else None}, indent=1, ensure_ascii=False))
+        log.warning("Upload of %s failed; queued in %s for a later run", path.name, pending)
+        raise
+
+
+def upload_pending(cfg: Config, root: Path) -> int:
+    """Upload every queued video under root (downloaded artifacts), skipping titles already on the channel."""
+    yt = youtube_client()
+    have = {t.strip().lower() for t in recent_titles(200)}
+    done = failed = 0
+    for meta_path in sorted(root.rglob("pending/*.json")):
+        meta = json.loads(meta_path.read_text())
+        if meta["title"].strip().lower() in have:
+            log.info("Already on the channel, skipping: %s", meta["title"])
+            continue
+        video = meta_path.parent.parent / meta["file"]
+        thumb = meta_path.parent.parent / meta["thumbnail"] if meta.get("thumbnail") else None
+        try:
+            upload_video(yt, cfg, video, meta["title"], meta["description"], meta["tags"], thumb)
+            done += 1
+        except Exception as exc:  # noqa: BLE001
+            log.error("Upload failed for %s: %s", meta["title"], str(exc)[:200])
+            failed += 1
+            if "quota" in str(exc).lower() or "limit" in str(exc).lower():
+                log.error("YouTube upload limit reached; run this again tomorrow (already-uploaded ones are skipped)")
+                break
+    log.info("Pending uploads: %d uploaded, %d failed", done, failed)
+    return 0 if not failed else 1
+
+
 # --------------------------------------------------------------------------------------
 # Producers
 # --------------------------------------------------------------------------------------
@@ -1448,7 +1495,7 @@ def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict
         f"More stories: {cfg.channel_url}", DISCLAIMER, hashtags]))
     result = {"file": str(video), "thumbnail": str(thumb), "title": lf["title"], "description": description}
     if yt:
-        result["video_id"] = upload_video(yt, cfg, video, lf["title"], description, lf.get("tags", []), thumb)
+        result["video_id"] = upload_or_queue(yt, cfg, video, lf["title"], description, lf.get("tags", []), thumb)
     return result
 
 
@@ -1467,8 +1514,8 @@ def produce_shorts(client, cfg: Config, script: dict, mock: bool, yt) -> list[di
                                        "#shorts #explained #didyouknow"])
             result = {"file": str(video), "title": title}
             if yt:
-                result["video_id"] = upload_video(yt, cfg, video, title, description,
-                                                  (short.get("tags") or [])[:12] + ["shorts"])
+                result["video_id"] = upload_or_queue(yt, cfg, video, title, description,
+                                                     (short.get("tags") or [])[:12] + ["shorts"])
             results.append(result)
         except Exception as exc:  # noqa: BLE001 - one bad short shouldn't kill the others
             log.exception("Short %d failed: %s", i, exc)
@@ -1542,7 +1589,7 @@ def check_credentials(cfg: Config) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Beyond Explained daily video pipeline")
-    parser.add_argument("--mode", choices=["CHECK", "PLAN", "LONG_FORM", "SHORTS", "ALL"], default=env("MODE", "ALL"))
+    parser.add_argument("--mode", choices=["CHECK", "PLAN", "LONG_FORM", "SHORTS", "ALL", "UPLOAD_PENDING"], default=env("MODE", "ALL"))
     parser.add_argument("--script", help="Use an existing script JSON instead of planning a new one")
     parser.add_argument("--script-out", help="Write the script JSON here")
     parser.add_argument("--mock", action="store_true", help="No Gemini/Imagen calls: placeholder images + mock script")
@@ -1551,6 +1598,8 @@ def main() -> int:
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stdout)
     cfg = Config()
+    if args.mode == "UPLOAD_PENDING":
+        return upload_pending(cfg, Path(args.script or cfg.out))
     if args.mode == "CHECK":
         return check_credentials(cfg)
     if args.no_upload or args.mock:
