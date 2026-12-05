@@ -1,14 +1,14 @@
 name: Upload queued videos
 
 # Uploads videos a batch run rendered but couldn't upload (YouTube daily limit). Safe to re-run: titles already on
-# the channel are skipped. Artifacts last 7 days.
+# the channel are skipped. Artifacts last 30 days.
 on:
   schedule:
     - cron: "10 8 * * *" # just after YouTube's daily quota resets (midnight Pacific)
   workflow_dispatch:
     inputs:
       run_id:
-        description: "Batch run ID (the number in the run's URL); empty = latest batch run"
+        description: "Batch run ID (the number in the run's URL); empty = every batch run since BATCH_MIN_RUN"
         required: false
 
 permissions:
@@ -32,24 +32,22 @@ jobs:
       - run: |
           sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1)
           pip install -r requirements.txt
-      - name: Find the batch run
-        id: run
+      # Every batch run since BATCH_MIN_RUN (repo variable) that still has artifacts, so a second batch can queue
+      # up behind the first. A title rendered twice uploads from the newest run.
+      - name: Download queued videos
         env:
           GH_TOKEN: ${{ github.token }}
           INPUT: ${{ inputs.run_id }}
+          MIN_RUN: ${{ vars.BATCH_MIN_RUN }}
         run: |
-          id="$INPUT"
-          if [ -z "$id" ]; then
-            id=$(gh run list -R "$GITHUB_REPOSITORY" -w batch.yml -L 1 --json databaseId -q '.[0].databaseId')
+          if [ -n "$INPUT" ]; then ids="$INPUT"; else
+            ids=$(gh run list -R "$GITHUB_REPOSITORY" -w batch.yml -L 10 --json databaseId,status \
+                  -q ".[] | select(.status==\"completed\" and .databaseId >= ${MIN_RUN:-0}) | .databaseId")
           fi
-          echo "Using batch run $id"
-          echo "id=$id" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: ${{ steps.run.outputs.id }}
-          github-token: ${{ github.token }}
-          pattern: slot-*
-          path: /tmp/queued
+          for id in $ids; do
+            echo "Batch run $id"
+            gh run download "$id" -R "$GITHUB_REPOSITORY" -p 'slot-*' -D "/tmp/queued/$id" || echo "  (no artifacts left)"
+          done
       - name: Upload
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

@@ -1429,16 +1429,24 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
 
 def upload_or_queue(yt, cfg: Config, path: Path, title: str, description: str, tags: list[str],
                     thumbnail: Optional[Path] = None) -> str:
-    """Upload; if YouTube refuses (e.g. the daily upload quota), leave a pending/*.json so it can go up later."""
-    try:
-        return upload_video(yt, cfg, path, title, description, tags, thumbnail)
-    except Exception:
+    """Upload; if YouTube refuses (e.g. the daily upload quota), leave a pending/*.json so it can go up later.
+    QUEUE_ONLY=true skips the upload and just queues it, so a new batch waits its turn behind an older queue."""
+    def queue() -> Path:
         pending = cfg.out / "pending"
         pending.mkdir(parents=True, exist_ok=True)
         (pending / f"{path.stem}.json").write_text(json.dumps({
             "file": path.name, "title": title, "description": description, "tags": tags,
             "thumbnail": thumbnail.name if thumbnail else None}, indent=1, ensure_ascii=False))
-        log.warning("Upload of %s failed; queued in %s for a later run", path.name, pending)
+        return pending
+
+    if env_bool("QUEUE_ONLY", False):
+        log.info("Queued %s for the daily upload run (QUEUE_ONLY)", path.name)
+        queue()
+        return "queued"
+    try:
+        return upload_video(yt, cfg, path, title, description, tags, thumbnail)
+    except Exception:
+        log.warning("Upload of %s failed; queued in %s for a later run", path.name, queue())
         raise
 
 
@@ -1447,7 +1455,16 @@ def upload_pending(cfg: Config, root: Path) -> int:
     yt = youtube_client()
     have = {t.strip().lower() for t in recent_titles(200)}
     done = failed = 0
-    queued = sorted(root.rglob("pending/*.json"),  # earliest scheduled first, so nothing misses its slot
+    def run_id(p_: Path) -> int:  # artifacts are downloaded as <root>/<batch run id>/<artifact>/...
+        top = p_.relative_to(root).parts[0]
+        return int(top) if top.isdigit() else 0
+
+    by_title: dict[str, Path] = {}  # same title in two batch runs (a re-render): keep the newest run's video
+    for p_ in root.rglob("pending/*.json"):
+        key = json.loads(p_.read_text())["title"].strip().lower()
+        if key not in by_title or run_id(p_) > run_id(by_title[key]):
+            by_title[key] = p_
+    queued = sorted(by_title.values(),  # earliest scheduled first, so nothing misses its slot
                     key=lambda p_: publish_time(json.loads(p_.read_text())["title"]) or "9999")
     for meta_path in queued:
         meta = json.loads(meta_path.read_text())

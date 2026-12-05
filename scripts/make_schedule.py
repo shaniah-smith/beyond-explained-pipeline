@@ -6,7 +6,9 @@ Shorts: 5 a day at the US-Eastern peak windows for Shorts
 Long videos: 2 a week (Wed + Sat) at 2pm Eastern = 19:00 UTC; the first one goes on the start day
   so the channel opens with a long video.
 Every time lands after the 08:10 UTC daily upload run, so each video is uploaded before its slot.
-Usage: python scripts/make_schedule.py 2026-12-06"""
+Usage: python scripts/make_schedule.py 2026-12-06                      (first batch: scripts/batch)
+       python scripts/make_schedule.py 2026-12-12 scripts/batch2       (later batch: added to the same
+         schedule.json; long videos carry on Wed/Sat after the last long video already scheduled)"""
 import datetime as dt
 import json
 import sys
@@ -16,22 +18,30 @@ SHORT_SLOTS = [(0, 14), (0, 17), (0, 20), (0, 23), (1, 2)]  # (day offset, UTC h
 LONG_DAYS = (2, 5)  # Wednesday, Saturday
 LONG_HOUR = 19
 
-root = Path(__file__).resolve().parent / "batch"
+here = Path(__file__).resolve().parent
+out = here / "batch" / "schedule.json"
 start = dt.date.fromisoformat(sys.argv[1])
-files = sorted(root.glob("slot-*.json"))
+src = Path(sys.argv[2]) if len(sys.argv) > 2 else here / "batch"
+merge = src.resolve() != (here / "batch").resolve()
+existing = json.loads(out.read_text()) if merge and out.exists() else {}
+files = sorted(src.glob("slot-*.json"))
 data = [json.loads(f.read_text()) for f in files]
 shorts = []
 for k in range(max(len(d["shorts"]) for d in data)):  # interleave lanes so topics alternate
     shorts += [d["shorts"][k]["title"] for d in data if k < len(d["shorts"])]
 longs = [d["long_form"]["title"] for d in data if d.get("long_form", {}).get("title")]
 
-sched = {}
+sched = dict(existing)
 for i, t in enumerate(shorts):
     off, hour = SHORT_SLOTS[i % len(SHORT_SLOTS)]
     day = start + dt.timedelta(days=i // len(SHORT_SLOTS) + off)
     sched[t] = f"{day}T{hour:02d}:00:00Z"
 
-long_days, d = [start], start + dt.timedelta(days=1)
+old_longs = [v for k, v in existing.items() if v.endswith(f"T{LONG_HOUR}:00:00Z")]
+if old_longs:  # carry on after the last long video already scheduled
+    long_days, d = [], dt.date.fromisoformat(max(old_longs)[:10]) + dt.timedelta(days=1)
+else:  # open with a long video on the start day
+    long_days, d = [start], start + dt.timedelta(days=1)
 while len(long_days) < len(longs):
     if d.weekday() in LONG_DAYS:
         long_days.append(d)
@@ -39,6 +49,6 @@ while len(long_days) < len(longs):
 for t, day in zip(longs, long_days):
     sched[t] = f"{day}T{LONG_HOUR}:00:00Z"
 
-(root / "schedule.json").write_text(json.dumps(dict(sorted(sched.items(), key=lambda kv: kv[1])), indent=1))
+out.write_text(json.dumps(dict(sorted(sched.items(), key=lambda kv: kv[1])), indent=1))
 print(f"{len(shorts)} Shorts ({len(SHORT_SLOTS)}/day) + {len(longs)} long videos (2/week) "
-      f"from {start} to {max(sched.values())[:10]}")
+      f"from {start} to {max(sched.values())[:10]}; {len(sched)} entries in {out.name}")

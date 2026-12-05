@@ -16,6 +16,13 @@ on:
       long_minutes:
         description: "Long video length in minutes"
         default: "15"
+      script_dir:
+        description: "Folder of pre-written slot-N.json scripts"
+        default: "scripts/batch"
+      queue_only:
+        description: "Don't upload now; queue everything for the daily upload run (use while an older queue is still uploading)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -33,6 +40,7 @@ env:
   IMAGE_MODE: ${{ vars.IMAGE_MODE }}
   TTS_VOICE: ${{ vars.TTS_VOICE }}
   TTS_RATE: ${{ vars.TTS_RATE }}
+  QUEUE_ONLY: ${{ inputs.queue_only }}
   SCHEDULE_PUBLISH: ${{ vars.SCHEDULE_PUBLISH }} # true = each video goes public at its time in scripts/batch/schedule.json
 
 jobs:
@@ -77,7 +85,7 @@ jobs:
       - name: Use the pre-written script if there is one
         id: pre
         run: |
-          f="scripts/batch/slot-${{ matrix.slot }}.json"
+          f="${{ inputs.script_dir }}/slot-${{ matrix.slot }}.json"
           if [ -f "$f" ]; then
             mkdir -p "$WORK_DIR" && cp "$f" "$WORK_DIR/script.json" && python validate_script.py "$f"
             echo "have=true" >> "$GITHUB_OUTPUT"
@@ -125,5 +133,5 @@ jobs:
           path: |
             /tmp/pipeline/out/
             /tmp/pipeline/script.json
-          retention-days: 7
+          retention-days: 30
           if-no-files-found: ignore
