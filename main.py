@@ -551,7 +551,7 @@ def card_spec(scene: dict) -> dict:
     text = scene.get("card_text") or drawn.guess_card_text(narration)
     icon = scene.get("icon") if scene.get("icon") in drawn.ICONS else drawn.guess_icon(f"{text} {narration}")
     mood = None
-    if env_bool("HOST", True):
+    if env_bool("HOST", False):
         mood = scene.get("host_mood")
         if mood not in drawn.HOST_MOODS:
             mood = drawn.guess_mood(f"{text} {narration}")
@@ -976,7 +976,7 @@ def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
             icon = drawn.guess_icon(f"{lf.get('thumbnail_text', '')} {lf.get('title', '')}")
         drawn.set_font_path(find_font_file())
         base = drawn.draw_scene("", icon, (1280, 720), cfg.tmp / "thumb_base.png", seed=lf.get("title", ""),
-                                layout="thumb", mood="shocked" if env_bool("HOST", True) else None)
+                                layout="thumb", mood="shocked" if env_bool("HOST", False) else None)
     else:
         base = generate_image(client, cfg, lf["thumbnail_prompt"] + ", absolutely no text or letters in the image",
                               "16:9", cfg.tmp / "thumb_base.raw", (1280, 720), mock)
@@ -1257,7 +1257,8 @@ def main() -> int:
     cfg.tmp.mkdir(parents=True, exist_ok=True)
     ok = False
     try:
-        client = None if args.mock else gemini_client()
+        render_only = bool(args.script and Path(args.script).exists()) and cfg.image_mode != "gemini"
+        client = None if args.mock or render_only else gemini_client()  # drawn renders need no API
         if args.script and Path(args.script).exists():
             script = json.loads(Path(args.script).read_text())
             log.info("Loaded script: %s", script.get("topic"))
