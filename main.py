@@ -1092,9 +1092,32 @@ def produce_shorts(client, cfg: Config, script: dict, mock: bool, yt) -> list[di
 # --------------------------------------------------------------------------------------
 
 
+def check_credentials(cfg: Config) -> int:
+    """Cheap test of every secret: no images, no rendering, no uploads."""
+    ok = True
+    try:
+        client = gemini_client()
+        resp = client.models.generate_content(model=cfg.text_model, contents="Reply with the single word OK.")
+        log.info("Gemini key works (%s replied: %s)", cfg.text_model, (resp.text or "").strip()[:20])
+    except Exception as exc:  # noqa: BLE001
+        log.error("Gemini check FAILED: %s", exc)
+        ok = False
+    try:
+        yt = youtube_client()
+        items = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+        if not items:
+            raise RuntimeError("signed-in account has no YouTube channel")
+        log.info("YouTube login works: channel '%s'", items[0]["snippet"]["title"])
+    except Exception as exc:  # noqa: BLE001
+        log.error("YouTube check FAILED: %s", exc)
+        ok = False
+    log.info("All credentials OK" if ok else "Some credentials are wrong, see errors above")
+    return 0 if ok else 1
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Beyond Explained daily video pipeline")
-    parser.add_argument("--mode", choices=["PLAN", "LONG_FORM", "SHORTS", "ALL"], default=env("MODE", "ALL"))
+    parser.add_argument("--mode", choices=["CHECK", "PLAN", "LONG_FORM", "SHORTS", "ALL"], default=env("MODE", "ALL"))
     parser.add_argument("--script", help="Use an existing script JSON instead of planning a new one")
     parser.add_argument("--script-out", help="Write the script JSON here")
     parser.add_argument("--mock", action="store_true", help="No Gemini/Imagen calls: placeholder images + mock script")
@@ -1103,6 +1126,8 @@ def main() -> int:
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stdout)
     cfg = Config()
+    if args.mode == "CHECK":
+        return check_credentials(cfg)
     if args.no_upload or args.mock:
         cfg.upload = False
     for tool in ("ffmpeg", "ffprobe"):
