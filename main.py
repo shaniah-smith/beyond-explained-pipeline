@@ -69,9 +69,9 @@ class Config:
     channel_name: str = field(default_factory=lambda: env("CHANNEL_NAME", "Beyond Explained"))
     channel_url: str = field(default_factory=lambda: env("CHANNEL_URL", "https://www.youtube.com/@BeyondExplainedTV"))
 
-    text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-2.5-flash"))
-    image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "imagen-4.0-generate-001"))
-    fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-2.5-flash-image"))
+    text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.5-flash"))
+    image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"))
+    fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-nano-banana-2.1"))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
 
     voice: str = field(default_factory=lambda: env("TTS_VOICE", "en-US-AndrewMultilingualNeural"))
@@ -523,32 +523,36 @@ def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, siz
 
     full_prompt = styled(prompt)
 
-    def imagen():
-        resp = client.models.generate_images(
-            model=cfg.image_model, prompt=full_prompt,
-            config=types.GenerateImagesConfig(number_of_images=1, aspect_ratio=aspect),
-        )
-        if not resp.generated_images:
-            raise RuntimeError("no image returned (probably blocked by the safety filter)")
-        out.write_bytes(resp.generated_images[0].image.image_bytes)
+    def make_with(model: str) -> Callable[[], None]:
+        def imagen():
+            resp = client.models.generate_images(
+                model=model, prompt=full_prompt,
+                config=types.GenerateImagesConfig(number_of_images=1, aspect_ratio=aspect),
+            )
+            if not resp.generated_images:
+                raise RuntimeError("no image returned (probably blocked by the safety filter)")
+            out.write_bytes(resp.generated_images[0].image.image_bytes)
 
-    def gemini_image():
-        kwargs: dict[str, Any] = {"response_modalities": ["IMAGE"]}
-        try:
-            kwargs["image_config"] = types.ImageConfig(aspect_ratio=aspect)
-        except (AttributeError, TypeError):
-            pass
-        resp = client.models.generate_content(
-            model=cfg.fallback_image_model, contents=f"{full_prompt}. Aspect ratio {aspect}.",
-            config=types.GenerateContentConfig(**kwargs),
-        )
-        for part in resp.candidates[0].content.parts:
-            if getattr(part, "inline_data", None) and part.inline_data.data:
-                out.write_bytes(part.inline_data.data)
-                return
-        raise RuntimeError("no image part in response")
+        def gemini_image():
+            kwargs: dict[str, Any] = {"response_modalities": ["IMAGE"]}
+            try:
+                kwargs["image_config"] = types.ImageConfig(aspect_ratio=aspect)
+            except (AttributeError, TypeError):
+                pass
+            resp = client.models.generate_content(
+                model=model, contents=f"{full_prompt}. Aspect ratio {aspect}.",
+                config=types.GenerateContentConfig(**kwargs),
+            )
+            for part in resp.candidates[0].content.parts:
+                if getattr(part, "inline_data", None) and part.inline_data.data:
+                    out.write_bytes(part.inline_data.data)
+                    return
+            raise RuntimeError("no image part in response")
 
-    for fn, name, attempts in ((imagen, cfg.image_model, 3), (gemini_image, cfg.fallback_image_model, 2)):
+        return imagen if model.startswith("imagen") else gemini_image
+
+    for name, attempts in ((cfg.image_model, 3), (cfg.fallback_image_model, 2)):
+        fn = make_with(name)
         try:
             retry(fn, what=f"{name} image {out.name}", attempts=attempts, base=3)
             with Image.open(out) as im:  # validate + normalize
@@ -1099,10 +1103,38 @@ def check_credentials(cfg: Config) -> int:
         client = gemini_client()
         names = sorted(m.name.replace("models/", "") for m in client.models.list())
         log.info("Models this key can use: %s", ", ".join(n for n in names if "gemini" in n or "imagen" in n))
-        for wanted in (cfg.image_model, cfg.fallback_image_model):
-            log.info("Image model %s available: %s", wanted, wanted in names)
-        resp = client.models.generate_content(model=cfg.text_model, contents="Reply with the single word OK.")
-        log.info("Gemini key works (%s replied: %s)", cfg.text_model, (resp.text or "").strip()[:20])
+        working_text = []
+        for model in [cfg.text_model] + [n for n in ("gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash",
+                                                     "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-4-neon")
+                                         if n != cfg.text_model]:
+            try:
+                client.models.generate_content(model=model, contents="Reply with the single word OK.")
+                working_text.append(model)
+                log.info("Text model %s: works", model)
+            except Exception as exc:  # noqa: BLE001
+                log.info("Text model %s: unavailable (%s)", model, str(exc)[:120])
+        if cfg.text_model not in working_text:
+            ok = False
+            log.error("Configured text model %s does not work. Set repo variable GEMINI_TEXT_MODEL to one of: %s",
+                      cfg.text_model, working_text)
+        tmp = Path(env("WORK_DIR", "/tmp/pipeline")) / "check"
+        tmp.mkdir(parents=True, exist_ok=True)
+        for model in (cfg.image_model, cfg.fallback_image_model):
+            try:
+                cfg_one = Config()
+                cfg_one.image_model = model
+                cfg_one.fallback_image_model = model
+                from google.genai import types  # noqa: F401
+                path = generate_image(client, cfg_one, "a smiling crayon piggy bank", "16:9",
+                                      tmp / f"{model}.raw", (640, 360), mock=False)
+                with Image.open(path) as im:
+                    real = im.size != (640, 360)
+                log.info("Image model %s: %s", model, "works" if real else "FAILED (placeholder used)")
+                if model == cfg.image_model and not real:
+                    ok = False
+            except Exception as exc:  # noqa: BLE001
+                log.error("Image model %s check failed: %s", model, exc)
+                ok = False
     except Exception as exc:  # noqa: BLE001
         log.error("Gemini check FAILED: %s", exc)
         ok = False
