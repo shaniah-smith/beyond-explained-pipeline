@@ -1,0 +1,11 @@
+# Exact versions tested together on Dec 4, 2026 (mock render + schema checks).
+# System packages (installed by the workflow, not pip): ffmpeg, fonts-montserrat
+google-genai==3.7.0
+google-api-python-client==2.203.0
+google-auth==2.63.3
+edge-tts==7.4.2
+feedparser==6.0.14
+requests==2.34.2
+pillow==13.0.0
+numpy==2.5.5
+pydantic==2.14.4

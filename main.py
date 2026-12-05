@@ -1,0 +1,1161 @@
+#!/usr/bin/env python3
+"""
+Beyond Explained: daily faceless explainer pipeline (cloud-only).
+
+  Google News RSS -> Gemini (topic, research, script JSON)
+  -> Imagen / Gemini image (crayon scenes + thumbnail)
+  -> edge-tts (narration + word timestamps)
+  -> ffmpeg (Ken Burns motion, word-by-word captions, music, SFX)
+  -> YouTube Data API v3 (upload, thumbnail, metadata)
+  -> wipe the work dir
+
+Modes:
+  PLAN       only write the script JSON (used by the first GitHub Actions job)
+  LONG_FORM  render + upload the 16:9 long-form video
+  SHORTS     render + upload the 9:16 Shorts
+  ALL        everything in one process
+
+Examples:
+  python main.py --mode PLAN --script-out /tmp/pipeline/script.json
+  python main.py --mode LONG_FORM --script /tmp/pipeline/script.json
+  python main.py --mode ALL --mock --no-upload     # free offline test of the render path
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import datetime as dt
+import json
+import logging
+import os
+import random
+import re
+import shutil
+import subprocess
+import sys
+import textwrap
+import time
+import wave
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Optional, TypeVar
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+from pydantic import BaseModel
+
+log = logging.getLogger("pipeline")
+T = TypeVar("T")
+
+# --------------------------------------------------------------------------------------
+# Configuration (everything can be overridden with env vars / GitHub repo variables)
+# --------------------------------------------------------------------------------------
+
+
+def env(name: str, default: Optional[str] = None) -> Optional[str]:
+    value = os.environ.get(name)
+    return value if value not in (None, "") else default
+
+
+def env_bool(name: str, default: bool) -> bool:
+    return str(env(name, str(default))).strip().lower() in ("1", "true", "yes", "on")
+
+
+@dataclass
+class Config:
+    work_dir: Path = field(default_factory=lambda: Path(env("WORK_DIR", "/tmp/pipeline")))
+    assets_dir: Path = field(default_factory=lambda: Path(env("ASSETS_DIR", str(Path(__file__).resolve().parent / "assets"))))
+    channel_name: str = field(default_factory=lambda: env("CHANNEL_NAME", "Beyond Explained"))
+    channel_url: str = field(default_factory=lambda: env("CHANNEL_URL", "https://www.youtube.com/@BeyondExplainedTV"))
+
+    text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-2.5-flash"))
+    image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "imagen-4.0-generate-001"))
+    fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-2.5-flash-image"))
+    use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
+
+    voice: str = field(default_factory=lambda: env("TTS_VOICE", "en-US-AndrewMultilingualNeural"))
+    tts_rate: str = field(default_factory=lambda: env("TTS_RATE", "+4%"))
+
+    long_minutes: int = field(default_factory=lambda: int(env("LONG_FORM_MINUTES", "12")))
+    max_scenes: int = field(default_factory=lambda: int(env("MAX_SCENES", "120")))
+    short_max_scenes: int = field(default_factory=lambda: int(env("SHORT_MAX_SCENES", "12")))
+    num_shorts: int = field(default_factory=lambda: int(env("NUM_SHORTS", "3")))
+    fps: int = field(default_factory=lambda: int(env("FPS", "30")))
+    image_workers: int = field(default_factory=lambda: int(env("IMAGE_WORKERS", "3")))
+    render_workers: int = field(default_factory=lambda: int(env("RENDER_WORKERS", str(max(1, (os.cpu_count() or 2) // 2)))))
+
+    music_db: float = field(default_factory=lambda: float(env("MUSIC_DB", "-22")))
+    sfx_db: float = field(default_factory=lambda: float(env("SFX_DB", "-14")))
+    caption_font: str = field(default_factory=lambda: env("CAPTION_FONT", "Montserrat ExtraBold"))
+
+    upload: bool = field(default_factory=lambda: env_bool("UPLOAD_TO_YOUTUBE", False))
+    privacy: str = field(default_factory=lambda: env("UPLOAD_PRIVACY", "private"))
+
+    @property
+    def tmp(self) -> Path:
+        return self.work_dir / "tmp"
+
+    @property
+    def out(self) -> Path:
+        return self.work_dir / "out"
+
+
+STYLE_ANCHOR = (
+    "hand-drawn colored wax crayon and pastel illustration on textured cream sketchpad paper (#F8F5EE), "
+    "witty editorial cartoon style, rough waxy crayon outlines, vibrant primary crayon colors "
+    "(red, yellow, blue, green), minimalist clean paper background, flat 2D illustration, "
+    "no 3D, no shading gradients, no photorealism"
+)
+
+DISCLAIMER = (
+    "⚠️ This video is for educational and entertainment purposes only and is not financial, "
+    "investment, tax or legal advice. We are not licensed financial advisors. News figures reflect "
+    "reporting at the time of production and may change. Do your own research and talk to a licensed "
+    "professional before making financial decisions."
+)
+
+SFX_KINDS = ("crayon_scribble", "paper_flip", "cash_register", "bass_thud")
+
+NEWS_FEEDS = [
+    "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=artificial+intelligence+when:1d&hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=stock+market+OR+interest+rates+OR+inflation+when:1d&hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=personal+finance+OR+credit+cards+OR+mortgage+rates+when:1d&hl=en-US&gl=US&ceid=US:en",
+]
+
+# --------------------------------------------------------------------------------------
+# Small utilities
+# --------------------------------------------------------------------------------------
+
+
+def retry(fn: Callable[[], T], *, what: str, attempts: int = 5, base: float = 2.0) -> T:
+    for i in range(1, attempts + 1):
+        try:
+            return fn()
+        except Exception as exc:  # noqa: BLE001 - we re-raise on the final attempt
+            if i == attempts:
+                raise
+            wait = min(base ** i, 90) + random.random()
+            log.warning("%s failed (attempt %d/%d): %s. Retrying in %.0fs", what, i, attempts, exc, wait)
+            time.sleep(wait)
+    raise RuntimeError("unreachable")
+
+
+def run(cmd: list[str], *, cwd: Optional[Path] = None, what: str = "ffmpeg") -> subprocess.CompletedProcess:
+    proc = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    if proc.returncode != 0:
+        tail = "\n".join(proc.stderr.strip().splitlines()[-25:])
+        raise RuntimeError(f"{what} failed (exit {proc.returncode}):\n{tail}")
+    return proc
+
+
+def ffprobe_duration(path: Path) -> float:
+    proc = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(path)],
+               what="ffprobe")
+    return float(proc.stdout.strip())
+
+
+def fmt_ts(seconds: float) -> str:
+    seconds = int(seconds)
+    h, rem = divmod(seconds, 3600)
+    m, s = divmod(rem, 60)
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
+
+
+def styled(prompt: str) -> str:
+    """Strip Midjourney flags and force the house style onto every image prompt."""
+    prompt = re.sub(r"--\w+\s+\S+", "", prompt).strip().rstrip(",. ")
+    if "no photorealism" not in prompt.lower():
+        prompt = f"{prompt}, {STYLE_ANCHOR}"
+    return prompt + ". Any written labels must be 1 to 3 short, correctly spelled words."
+
+
+def find_font_file() -> Optional[str]:
+    if env("THUMB_FONT_FILE") and Path(env("THUMB_FONT_FILE")).exists():
+        return env("THUMB_FONT_FILE")
+    if shutil.which("fc-match"):
+        for query in ("Montserrat:style=ExtraBold", "Montserrat:style=Black", "Fredoka:style=Bold"):
+            try:
+                path = subprocess.run(["fc-match", "-f", "%{file}", query], capture_output=True, text=True).stdout.strip()
+                if path and ("ontserrat" in path or "redoka" in path):
+                    return path
+            except OSError:
+                pass
+    for path in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                 "/System/Library/Fonts/Supplemental/Arial Black.ttf",
+                 "/Library/Fonts/Arial Bold.ttf"):
+        if Path(path).exists():
+            return path
+    return None
+
+
+# --------------------------------------------------------------------------------------
+# Schemas (no default values: the Gemini response_schema rejects them)
+# --------------------------------------------------------------------------------------
+
+
+class TopicPick(BaseModel):
+    topic: str
+    angle: str
+    why_now: str
+    source_headlines: list[str]
+
+
+class ChapterPlan(BaseModel):
+    title: str
+    purpose: str
+    beats: list[str]
+    target_words: int
+
+
+class ShortScene(BaseModel):
+    narration: str
+    image_prompt: str
+
+
+class ShortPlan(BaseModel):
+    title: str
+    description: str
+    scenes: list[ShortScene]
+
+
+class VideoPlan(BaseModel):
+    title: str
+    alt_titles: list[str]
+    description: str
+    tags: list[str]
+    thumbnail_prompt: str
+    thumbnail_text: str
+    chapters: list[ChapterPlan]
+    shorts: list[ShortPlan]
+
+
+class Scene(BaseModel):
+    scene_number: int
+    narration: str
+    image_prompt: str
+    sfx: str
+
+
+class ChapterScenes(BaseModel):
+    scenes: list[Scene]
+
+
+# --------------------------------------------------------------------------------------
+# 1. Trend + script engine (Gemini)
+# --------------------------------------------------------------------------------------
+
+SYSTEM_PROMPT = f"""You are the autonomous Creative Director and head writer for "{{channel}}", a faceless YouTube
+explainer channel about finance, AI and technology. Tagline: big finance and tech, drawn small.
+
+VOICE: sharp, curious, conversational, slightly dramatic, radically simple. Explain billion-dollar mechanics like you
+are sketching on a diner napkin for a smart friend. Every topic is framed around a hidden mechanism
+("How X secretly...", "Why X is actually...", "X explained like you're 5", "What nobody tells you about X").
+
+VISUAL STYLE for every image prompt: {STYLE_ANCHOR}. Use one concrete, funny visual metaphor per scene
+(e.g. an AI data center drawn as a giant thirsty monster drinking a town's power lines). Never 3D, never photorealistic.
+Never imitate a real channel's branding, a real person's likeness or a company logo; draw companies as simple
+generic characters or buildings with a short label.
+
+ACCURACY RULES (critical):
+- Only state specific numbers, dates or events that appear in the provided headlines or research notes, or that are
+  widely established. Never invent statistics, quotes or sources.
+- Attribute fresh news figures ("reportedly", "according to reports").
+- Educational only. Never tell the viewer to buy or sell a specific investment. Practical takeaways are general
+  (understand what you own, check your bill, compare rates, talk to a licensed professional).
+
+TTS RULES for every narration field: plain spoken English, numbers written as words ("fifty billion dollars",
+"twenty percent"), no symbols, no emojis, no stage directions, no brackets."""
+
+
+def fetch_headlines(limit: int = 50) -> list[str]:
+    import feedparser
+    import requests
+
+    seen: set[str] = set()
+    headlines: list[str] = []
+    for url in NEWS_FEEDS:
+        try:
+            resp = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (compatible; explainer-bot/1.0)"})
+            resp.raise_for_status()
+            feed = feedparser.parse(resp.content)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("News feed failed (%s): %s", url[:70], exc)
+            continue
+        for entry in feed.entries[:15]:
+            title = re.sub(r"\s+-\s+[^-]+$", "", entry.get("title", "")).strip()
+            key = title.lower()
+            if title and key not in seen:
+                seen.add(key)
+                headlines.append(f"- {title} ({entry.get('published', '')[:16]})")
+    log.info("Collected %d headlines", len(headlines))
+    if not headlines:
+        raise RuntimeError("No headlines fetched from Google News RSS")
+    return headlines[:limit]
+
+
+def gemini_client():
+    from google import genai
+
+    key = env("GEMINI_API_KEY") or env("GOOGLE_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY is not set")
+    return genai.Client(api_key=key)
+
+
+def gemini_json(client, cfg: Config, prompt: str, schema: type[BaseModel], temperature: float = 0.9) -> Any:
+    from google.genai import types
+
+    system = SYSTEM_PROMPT.replace("{channel}", cfg.channel_name)
+
+    def call():
+        resp = client.models.generate_content(
+            model=cfg.text_model,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=system,
+                temperature=temperature,
+                response_mime_type="application/json",
+                response_schema=schema,
+            ),
+        )
+        text = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip())
+        return schema.model_validate_json(text)
+
+    return retry(call, what=f"Gemini {schema.__name__}")
+
+
+def gemini_research(client, cfg: Config, pick: TopicPick) -> str:
+    """Optional grounded research pass so the script uses real, current facts."""
+    if not cfg.use_search_grounding:
+        return ""
+    from google.genai import types
+
+    prompt = (
+        f"Research this topic for a YouTube explainer published today ({dt.date.today():%B %d, %Y}).\n"
+        f"Topic: {pick.topic}\nAngle: {pick.angle}\n\n"
+        "Return 10-15 short bullet points of verified, current facts and figures (each with the outlet name), "
+        "plus 3 bullets on how the underlying mechanism works and 3 on how it affects ordinary people's money. "
+        "Flag anything uncertain as uncertain."
+    )
+    try:
+        resp = retry(lambda: client.models.generate_content(
+            model=cfg.text_model, contents=prompt,
+            config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.2),
+        ), what="Gemini grounded research", attempts=3)
+        notes = (resp.text or "").strip()
+        log.info("Research notes: %d chars", len(notes))
+        return notes
+    except Exception as exc:  # noqa: BLE001 - research is a nice-to-have
+        log.warning("Search grounding unavailable, continuing with headlines only: %s", exc)
+        return ""
+
+
+def plan_script(client, cfg: Config) -> dict:
+    today = dt.date.today().strftime("%A, %B %d, %Y")
+    headlines = "\n".join(fetch_headlines())
+
+    pick: TopicPick = gemini_json(client, cfg, f"""Today is {today}. Here are today's live Google News headlines:
+{headlines}
+
+Pick the ONE topic with the biggest "dinner table curiosity gap": a finance, AI or tech story people are hearing about
+right now but don't understand how it works or why it hits their wallet. It must have high advertiser appeal
+(personal finance, AI, big tech, markets, consumer money) and strong crayon visual-metaphor potential.
+Return the topic, the hidden-mechanism angle, why it matters now, and the headlines you based it on.""", TopicPick)
+    log.info("Topic: %s", pick.topic)
+
+    research = gemini_research(client, cfg, pick)
+    total_words = cfg.long_minutes * 150
+    context = f"""Today is {today}.
+TOPIC: {pick.topic}
+ANGLE: {pick.angle}
+WHY NOW: {pick.why_now}
+HEADLINES USED: {'; '.join(pick.source_headlines)}
+RESEARCH NOTES:
+{research or '(none, so rely only on the headlines and widely established facts)'}"""
+
+    plan: VideoPlan = gemini_json(client, cfg, f"""{context}
+
+Plan a {cfg.long_minutes}-minute long-form explainer (about {total_words} spoken words total) plus {cfg.num_shorts}
+self-contained YouTube Shorts.
+
+LONG FORM
+- title: high-CTR, under 55 characters, front-loaded with curiosity or a number. Also give 4 alt_titles.
+- description: a 2-sentence curiosity hook (no chapters, no hashtags, no disclaimer; those are added later).
+- tags: 20 high-RPM search tags, no '#'.
+- thumbnail_prompt: a bold, high-contrast crayon caricature or diagram, no text in the image.
+- thumbnail_text: exactly 2 punchy words (shown in chunky crayon text, added separately).
+- chapters: exactly 6, in this order, with target_words that sum to about {total_words}:
+  1. The hook (relatable question or shocking stat, promise the answer by the end) ~6%
+  2. Explained like you're 5 (one simple physical metaphor, zero jargon) ~18%
+  3. How it actually works, part 1 (the hidden engine, money trail) ~16%
+  4. How it actually works, part 2 (the part nobody talks about) ~16%
+  5. The real why, and who wins and who loses (jobs, data, bank accounts) ~28%
+  6. The takeaway (one practical, general how-to step) and a bridge to a related next video ~16%
+  Each chapter gets 4-8 concrete beats.
+
+SHORTS: {cfg.num_shorts} different "did you know / here's why" moments, each about 45 seconds (105-115 words) split into
+8-11 scenes of 3-5 seconds. Scene 1 is a 2-second shock hook. The last line must loop seamlessly back into the first
+line. Title under 70 characters ending with "#shorts". description: one sentence.
+Shorts image_prompt: vertical 9:16 composition, one big simple metaphor, the house crayon style.""", VideoPlan)
+
+    scenes: list[dict] = []
+    previous_tail = ""
+    for idx, chapter in enumerate(plan.chapters, start=1):
+        n_scenes = max(3, round(chapter.target_words / 15))
+        chunk: ChapterScenes = gemini_json(client, cfg, f"""{context}
+
+VIDEO TITLE: {plan.title}
+FULL CHAPTER PLAN: {' | '.join(f'{i}. {c.title}' for i, c in enumerate(plan.chapters, 1))}
+
+Write chapter {idx} of 6: "{chapter.title}". Purpose: {chapter.purpose}
+Beats to cover, in order: {json.dumps(chapter.beats)}
+Previous lines (continue naturally from these, do not repeat them): {previous_tail or '(this is the opening)'}
+
+Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is ONE natural
+spoken sentence of 12-18 words (5-7 seconds). Each scene gets its own image_prompt showing that exact moment as a
+witty crayon visual metaphor (composition 16:9). sfx is one of: crayon_scribble, paper_flip, cash_register,
+bass_thud, none. Use sfx sparingly (about 1 in 4 scenes): paper_flip on topic shifts, cash_register on money
+moments, bass_thud on shocking reveals, crayon_scribble when something gets drawn or circled.
+{'Drop a retention loop about every 90 seconds ("And that is just the surface. Wait until you see...").' if idx in (2, 3, 4, 5) else ''}
+{'End with the general takeaway, a reminder that this is educational and not financial advice, and a bridge into a related next video on the channel.' if idx == 6 else ''}""", ChapterScenes, temperature=0.85)
+        for scene in chunk.scenes:
+            scenes.append({
+                "scene_number": len(scenes) + 1,
+                "narration": scene.narration.strip(),
+                "image_prompt": styled(scene.image_prompt),
+                "sfx": scene.sfx if scene.sfx in SFX_KINDS else "none",
+                "chapter": chapter.title,
+            })
+        previous_tail = " ".join(s["narration"] for s in scenes[-2:])
+        log.info("Chapter %d/6 '%s': %d scenes", idx, chapter.title, len(chunk.scenes))
+
+    return {
+        "topic": pick.topic,
+        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "source_headlines": pick.source_headlines,
+        "long_form": {
+            "title": plan.title[:100],
+            "alt_titles": plan.alt_titles,
+            "description": plan.description,
+            "hashtags": ["#finance", "#ai", "#explained"],
+            "tags": plan.tags,
+            "thumbnail_prompt": styled(plan.thumbnail_prompt) + " --ar 16:9",
+            "thumbnail_text": plan.thumbnail_text,
+            "chapters": [c.title for c in plan.chapters],
+            "scenes": scenes,
+        },
+        "shorts": [
+            {
+                "title": s.title[:100],
+                "description": s.description,
+                "scenes": [{"narration": sc.narration.strip(), "image_prompt": styled(sc.image_prompt)} for sc in s.scenes],
+            }
+            for s in plan.shorts[: cfg.num_shorts]
+        ],
+    }
+
+
+def mock_script() -> dict:
+    """Tiny built-in script for free test runs (no Gemini, no Imagen)."""
+    lf = [
+        ("You probably used an AI tool today without realizing who is quietly paying for it.", "bass_thud", "The hook"),
+        ("By the end of this video you will know exactly where that money comes from.", "none", "The hook"),
+        ("Imagine a lemonade stand that buys every lemon from just one farmer.", "paper_flip", "Explained like you're five"),
+        ("The farmer invests in the stand, and the stand spends that money on her lemons.", "cash_register", "Explained like you're five"),
+        ("That circle makes both businesses look huge, as long as real customers keep showing up.", "none", "How it works"),
+        ("And that is just the surface. Wait until you see how fast those lemons go bad.", "crayon_scribble", "How it works"),
+    ]
+    return {
+        "topic": "Mock run",
+        "long_form": {
+            "title": "MOCK: The AI Money Merry-Go-Round",
+            "description": "A free test render of the pipeline. Nothing here is real news.",
+            "hashtags": ["#finance", "#ai", "#explained"],
+            "tags": ["test", "pipeline"],
+            "thumbnail_prompt": "a wobbly crayon merry-go-round passing a dollar bill",
+            "thumbnail_text": "MONEY CIRCLE",
+            "chapters": ["The hook", "Explained like you're five", "How it works"],
+            "scenes": [{"scene_number": i + 1, "narration": n, "image_prompt": n, "sfx": s, "chapter": c}
+                       for i, (n, s, c) in enumerate(lf)],
+        },
+        "shorts": [{
+            "title": "MOCK: AI chips go bad like milk #shorts",
+            "description": "Test short.",
+            "scenes": [{"narration": n, "image_prompt": n} for n in (
+                "This thirty thousand dollar chip has an expiration date.",
+                "A building lasts fifty years, but an AI chip is more like milk.",
+                "Every year a faster chip arrives and the old one loses value.",
+                "Which is why this thirty thousand dollar chip has an expiration date.",
+            )],
+        }],
+    }
+
+
+# --------------------------------------------------------------------------------------
+# 2. Images (Imagen -> Gemini image -> placeholder card)
+# --------------------------------------------------------------------------------------
+
+
+def placeholder_image(text: str, out: Path, size: tuple[int, int]) -> Path:
+    w, h = size
+    img = Image.new("RGB", size, "#F8F5EE")
+    draw = ImageDraw.Draw(img)
+    rng = random.Random(text)
+    for _ in range(3):  # wobbly crayon border
+        pts = [(rng.randint(20, 50), rng.randint(20, 50)), (w - rng.randint(20, 50), rng.randint(20, 50)),
+               (w - rng.randint(20, 50), h - rng.randint(20, 50)), (rng.randint(20, 50), h - rng.randint(20, 50))]
+        draw.line(pts + [pts[0]], fill=rng.choice(["#E63946", "#1D4ED8", "#F4B400", "#2A9D8F"]), width=6)
+    font_path = find_font_file()
+    font = ImageFont.truetype(font_path, size=max(28, w // 22)) if font_path else ImageFont.load_default()
+    wrapped = textwrap.fill(text, width=24 if h > w else 34)
+    draw.multiline_text((w / 2, h / 2), wrapped, font=font, fill="#2B2B2B", anchor="mm", align="center", spacing=14)
+    img.save(out)
+    return out
+
+
+def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
+    if mock or client is None:
+        return placeholder_image(prompt, out.with_suffix(".png"), size)
+    from google.genai import types
+
+    full_prompt = styled(prompt)
+
+    def imagen():
+        resp = client.models.generate_images(
+            model=cfg.image_model, prompt=full_prompt,
+            config=types.GenerateImagesConfig(number_of_images=1, aspect_ratio=aspect),
+        )
+        if not resp.generated_images:
+            raise RuntimeError("no image returned (probably blocked by the safety filter)")
+        out.write_bytes(resp.generated_images[0].image.image_bytes)
+
+    def gemini_image():
+        kwargs: dict[str, Any] = {"response_modalities": ["IMAGE"]}
+        try:
+            kwargs["image_config"] = types.ImageConfig(aspect_ratio=aspect)
+        except (AttributeError, TypeError):
+            pass
+        resp = client.models.generate_content(
+            model=cfg.fallback_image_model, contents=f"{full_prompt}. Aspect ratio {aspect}.",
+            config=types.GenerateContentConfig(**kwargs),
+        )
+        for part in resp.candidates[0].content.parts:
+            if getattr(part, "inline_data", None) and part.inline_data.data:
+                out.write_bytes(part.inline_data.data)
+                return
+        raise RuntimeError("no image part in response")
+
+    for fn, name, attempts in ((imagen, cfg.image_model, 3), (gemini_image, cfg.fallback_image_model, 2)):
+        try:
+            retry(fn, what=f"{name} image {out.name}", attempts=attempts, base=3)
+            with Image.open(out) as im:  # validate + normalize
+                im.convert("RGB").save(out.with_suffix(".png"))
+            return out.with_suffix(".png")
+        except Exception as exc:  # noqa: BLE001
+            log.warning("%s gave up on %s: %s", name, out.name, exc)
+    log.error("All image models failed for %s, using a placeholder card", out.name)
+    return placeholder_image(prompt, out.with_suffix(".png"), size)
+
+
+# --------------------------------------------------------------------------------------
+# 3. Voiceover (edge-tts, free, with word timestamps)
+# --------------------------------------------------------------------------------------
+
+
+@dataclass
+class Word:
+    text: str
+    start: float
+    end: float
+
+
+async def _tts(text: str, voice: str, rate: str, mp3: Path) -> list[Word]:
+    import edge_tts
+
+    try:
+        comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    except TypeError:  # edge-tts < 7 always emits word boundaries
+        comm = edge_tts.Communicate(text, voice, rate=rate)
+    words: list[Word] = []
+    with open(mp3, "wb") as fh:
+        async for chunk in comm.stream():
+            if chunk["type"] == "audio":
+                fh.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                start = chunk["offset"] / 1e7
+                words.append(Word(chunk["text"], start, start + chunk["duration"] / 1e7))
+    if mp3.stat().st_size < 1000:
+        raise RuntimeError("edge-tts returned no audio")
+    return words
+
+
+def synthesize(cfg: Config, text: str, mp3: Path) -> tuple[list[Word], float]:
+    words = retry(lambda: asyncio.run(_tts(text, cfg.voice, cfg.tts_rate, mp3)), what=f"TTS {mp3.name}")
+    duration = ffprobe_duration(mp3)
+    if not words:  # fallback: spread words evenly
+        tokens = text.split()
+        step = duration / max(1, len(tokens))
+        words = [Word(t, i * step, (i + 1) * step) for i, t in enumerate(tokens)]
+    return words, duration
+
+
+# --------------------------------------------------------------------------------------
+# 4. Captions (ASS, word-by-word, keyword colors)
+# --------------------------------------------------------------------------------------
+
+YELLOW = "&H003BD4FF&"  # #FFD43B in ASS BGR
+RED = "&H004D4DFF&"     # #FF4D4D
+WHITE = "&H00FFFFFF&"
+MONEY_RE = re.compile(r"[$€£%]|\d|^(hundreds?|thousands?|millions?|billions?|trillions?|percent|dollars?|cents?|"
+                      r"one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|forty|fifty|sixty|seventy|"
+                      r"eighty|ninety)$", re.I)
+POWER_WORDS = {
+    "ai", "why", "how", "secret", "secretly", "hidden", "nobody", "crash", "crashed", "bubble", "debt", "free",
+    "risk", "warning", "never", "scam", "lose", "loses", "loser", "wins", "winner", "truth", "actually", "exactly",
+    "biggest", "dangerous", "broke", "panic", "rich", "taxes", "inflation", "recession", "monopoly", "algorithm",
+}
+
+
+def ass_time(t: float) -> str:
+    t = max(0.0, t)
+    cs = int(round(t * 100))
+    h, cs = divmod(cs, 360000)
+    m, cs = divmod(cs, 6000)
+    s, cs = divmod(cs, 100)
+    return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
+
+
+def word_color(word: str) -> Optional[str]:
+    clean = re.sub(r"[^\w$%€£]", "", word).lower()
+    if MONEY_RE.search(clean):
+        return YELLOW
+    if clean in POWER_WORDS:
+        return RED
+    return None
+
+
+def build_ass(words: list[Word], size: tuple[int, int], vertical: bool, font: str) -> str:
+    w, h = size
+    fontsize, margin_v, per_line = (96, 560, 3) if vertical else (74, 110, 4)
+    header = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {w}
+PlayResY: {h}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,{font},{fontsize},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,{7 if vertical else 6},3,2,60,60,{margin_v},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    # group into chunks of 2-4 words, breaking on long pauses
+    chunks: list[list[Word]] = []
+    for word in words:
+        if not chunks or len(chunks[-1]) >= per_line or word.start - chunks[-1][-1].end > 0.6:
+            chunks.append([])
+        chunks[-1].append(word)
+
+    events = []
+    for ci, chunk in enumerate(chunks):
+        next_start = chunks[ci + 1][0].start if ci + 1 < len(chunks) else chunk[-1].end + 0.5
+        chunk_end = min(chunk[-1].end + 0.25, next_start)
+        for wi, active in enumerate(chunk):
+            start = active.start
+            end = chunk[wi + 1].start if wi + 1 < len(chunk) else chunk_end
+            parts = []
+            for word in chunk:
+                text = re.sub(r"[{}\\]", "", word.text).upper()
+                color = word_color(word.text) or WHITE
+                if word is active:
+                    parts.append(f"{{\\c{color}\\fscx118\\fscy118}}{text}{{\\c{WHITE}\\fscx100\\fscy100}}")
+                else:
+                    parts.append(f"{{\\c{color}}}{text}{{\\c{WHITE}}}")
+            events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(max(end, start + 0.05))},Cap,,0,0,0,,{' '.join(parts)}")
+    return header + "\n".join(events) + "\n"
+
+
+# --------------------------------------------------------------------------------------
+# 5. SFX (your files in assets/sfx override the built-in synthesized ones)
+# --------------------------------------------------------------------------------------
+
+SR = 48000
+
+
+def _noise(n: int, rng: np.random.Generator) -> np.ndarray:
+    return rng.standard_normal(n).astype(np.float32)
+
+
+def _smooth(x: np.ndarray, k: int) -> np.ndarray:
+    return np.convolve(x, np.ones(k, dtype=np.float32) / k, mode="same")
+
+
+def synth_sfx(kind: str) -> np.ndarray:
+    rng = np.random.default_rng(sum(map(ord, kind)))
+    if kind == "paper_flip":
+        n = int(0.38 * SR)
+        t = np.arange(n) / SR
+        sig = np.diff(_noise(n + 1, rng))  # bright, papery noise
+        env = np.exp(-t * 14) * (1 + 0.8 * np.sin(2 * np.pi * 26 * t) ** 2)
+        sig = sig * env
+    elif kind == "crayon_scribble":
+        n = int(0.65 * SR)
+        t = np.arange(n) / SR
+        band = _smooth(np.diff(_noise(n + 1, rng)), 6)
+        strokes = np.abs(np.sin(2 * np.pi * 9 * t)) ** 1.5
+        sig = band * strokes * np.minimum(1, t * 20) * np.minimum(1, (0.65 - t) * 10)
+    elif kind == "cash_register":
+        n = int(1.2 * SR)
+        t = np.arange(n) / SR
+        sig = sum(np.sin(2 * np.pi * f * t) * a for f, a in ((2093, 1.0), (2637, 0.6), (3136, 0.4), (4186, 0.2)))
+        sig = sig * np.exp(-t * 4)
+        click = np.zeros(n, dtype=np.float32)
+        click[: int(0.03 * SR)] = _noise(int(0.03 * SR), rng) * np.linspace(1, 0, int(0.03 * SR))
+        sig = sig + click * 0.8
+    elif kind == "bass_thud":
+        n = int(0.9 * SR)
+        t = np.arange(n) / SR
+        freq = 45 + 50 * np.exp(-t * 12)
+        sig = np.sin(2 * np.pi * np.cumsum(freq) / SR) * np.exp(-t * 5)
+        sig = sig + _smooth(_noise(n, rng), 40) * np.exp(-t * 30) * 0.6
+    else:
+        return np.zeros(1, dtype=np.float32)
+    sig = np.asarray(sig, dtype=np.float32)
+    return sig / (np.max(np.abs(sig)) + 1e-9)
+
+
+def load_sfx(cfg: Config, kind: str) -> np.ndarray:
+    for ext in ("wav", "mp3", "ogg", "m4a"):
+        path = cfg.assets_dir / "sfx" / f"{kind}.{ext}"
+        if path.exists():
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                                 capture_output=True).stdout
+            sig = np.frombuffer(raw, dtype=np.float32)
+            if sig.size:
+                return sig / (np.max(np.abs(sig)) + 1e-9)
+    return synth_sfx(kind)
+
+
+def write_wav(path: Path, mono: np.ndarray) -> None:
+    pcm = (np.clip(mono, -1, 1) * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(SR)
+        wf.writeframes(pcm.tobytes())
+
+
+# --------------------------------------------------------------------------------------
+# 6. Video assembly (ffmpeg)
+# --------------------------------------------------------------------------------------
+
+
+@dataclass
+class Segment:
+    index: int
+    narration: str
+    image: Path
+    audio: Path
+    words: list[Word]
+    duration: float
+    sfx: str = "none"
+    chapter: Optional[str] = None
+    start: float = 0.0
+
+
+KEN_BURNS = [  # (zoom, x, y) expressions for ffmpeg zoompan; {n} = total frames
+    ("1+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),           # slow zoom in
+    ("1.12-0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),        # slow zoom out
+    ("1.10", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),                  # pan right
+    ("1.10", "(iw-iw/zoom)*(1-on/{n})", "ih/2-(ih/zoom/2)"),              # pan left
+    ("1.10", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*(1-on/{n})"),              # pan up
+    ("1.04+0.08*on/{n}", "(iw-iw/zoom)*0.3", "(ih-ih/zoom)*0.3"),         # drift into upper-left third
+]
+
+
+def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> Path:
+    w, h = size
+    n = max(1, round(seg.duration * fps))
+    z, x, y = (e.format(n=n) for e in KEN_BURNS[seg.index % len(KEN_BURNS)])
+    up_w, up_h = w * 2, h * 2  # upscale first so zoompan's integer rounding doesn't jitter
+    vf = (f"scale={up_w}:{up_h}:force_original_aspect_ratio=increase,crop={up_w}:{up_h},"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={w}x{h}:fps={fps},format=yuv420p")
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(seg.image), "-vf", vf, "-frames:v", str(n), "-r", str(fps),
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)], what=f"segment {seg.index}")
+    return out
+
+
+def pick_music(cfg: Config) -> Optional[Path]:
+    music_dir = cfg.assets_dir / "music"
+    tracks = [p for p in music_dir.glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")] if music_dir.exists() else []
+    if not tracks:
+        log.warning("No music in %s, rendering without background music", music_dir)
+        return None
+    return random.choice(tracks)
+
+
+def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: bool, mock: bool) -> tuple[Path, list[Segment]]:
+    size = (1080, 1920) if vertical else (1920, 1080)
+    aspect = "9:16" if vertical else "16:9"
+    work = cfg.tmp / name
+    work.mkdir(parents=True, exist_ok=True)
+    fps = cfg.fps
+
+    log.info("[%s] Generating %d images", name, len(scenes))
+    with ThreadPoolExecutor(max_workers=cfg.image_workers) as ex:
+        images = list(ex.map(
+            lambda i_s: generate_image(client, cfg, i_s[1]["image_prompt"], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock),
+            enumerate(scenes)))
+
+    log.info("[%s] Synthesizing narration", name)
+    with ThreadPoolExecutor(max_workers=int(env("TTS_WORKERS", "2"))) as ex:
+        tts = list(ex.map(lambda i_s: synthesize(cfg, i_s[1]["narration"], work / f"vo_{i_s[0]:04d}.mp3"), enumerate(scenes)))
+
+    gap = 0.35
+    segments: list[Segment] = []
+    t = 0.0
+    for i, (scene, image, (words, dur)) in enumerate(zip(scenes, images, tts)):
+        seg_dur = dur + (1.2 if i == len(scenes) - 1 else gap)
+        seg_dur = round(seg_dur * fps) / fps  # frame-exact so audio and video never drift
+        segments.append(Segment(i, scene["narration"], image, work / f"vo_{i:04d}.mp3",
+                                [Word(wd.text, wd.start + t, wd.end + t) for wd in words],
+                                seg_dur, scene.get("sfx", "none"), scene.get("chapter"), t))
+        t += seg_dur
+    total = t
+    log.info("[%s] Runtime %.1fs across %d scenes", name, total, len(segments))
+
+    # narration track: pad every clip to its exact segment length, then concatenate
+    concat_audio = work / "audio_list.txt"
+    with open(concat_audio, "w") as fh:
+        for seg in segments:
+            padded = work / f"vo_{seg.index:04d}.wav"
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(seg.audio), "-af", "apad", "-t", f"{seg.duration:.4f}",
+                 "-ar", str(SR), "-ac", "2", str(padded)], what="pad audio")
+            fh.write(f"file '{padded.name}'\n")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", concat_audio.name, "-c", "copy", "narration.wav"],
+        cwd=work, what="concat narration")
+
+    log.info("[%s] Rendering Ken Burns segments", name)
+    with ThreadPoolExecutor(max_workers=cfg.render_workers) as ex:
+        clips = list(ex.map(lambda s: render_segment(s, work / f"seg_{s.index:04d}.mp4", size, fps), segments))
+    with open(work / "video_list.txt", "w") as fh:
+        fh.writelines(f"file '{c.name}'\n" for c in clips)
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", "video_list.txt", "-c", "copy", "silent.mp4"],
+        cwd=work, what="concat video")
+
+    # SFX track: one hit at the scene cut, at most one every 4 seconds
+    sfx_track = np.zeros(int(total * SR) + SR, dtype=np.float32)
+    gain = 10 ** (cfg.sfx_db / 20)
+    cache: dict[str, np.ndarray] = {}
+    last_hit = -99.0
+    for seg in segments:
+        kind = seg.sfx if seg.sfx in SFX_KINDS else None
+        if vertical and seg.index == 0:
+            kind = kind or "bass_thud"
+        if not kind or seg.start - last_hit < 4:
+            continue
+        sig = cache.setdefault(kind, load_sfx(cfg, kind)) * gain
+        start = int(max(0, seg.start - 0.05) * SR)
+        end = min(len(sfx_track), start + len(sig))
+        sfx_track[start:end] += sig[: end - start]
+        last_hit = seg.start
+    write_wav(work / "sfx.wav", sfx_track)
+
+    all_words = [wd for seg in segments for wd in seg.words]
+    (work / "captions.ass").write_text(build_ass(all_words, size, vertical, cfg.caption_font), encoding="utf-8")
+
+    cfg.out.mkdir(parents=True, exist_ok=True)
+    final = cfg.out / f"{name}.mp4"
+    music = pick_music(cfg)
+    inputs = ["-i", "silent.mp4", "-i", "narration.wav", "-i", "sfx.wav"]
+    fmt = f"aformat=sample_rates={SR}:channel_layouts=stereo"
+    filters = [f"[1:a]{fmt}[nar]", f"[2:a]{fmt}[sfx]"]
+    mix_inputs = "[nar][sfx]"
+    if music:
+        inputs += ["-stream_loop", "-1", "-i", str(music.resolve())]
+        filters.append(f"[3:a]{fmt},volume={cfg.music_db}dB,afade=t=in:d=2,afade=t=out:st={max(0, total - 3):.2f}:d=3[mus]")
+        mix_inputs += "[mus]"
+    n_mix = mix_inputs.count("[")
+    filters.append(f"{mix_inputs}amix=inputs={n_mix}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,{fmt}[aout]")
+    fonts_dir = env("FONTS_DIR", "/usr/share/fonts")
+    sub = "subtitles=captions.ass" + (f":fontsdir={fonts_dir}" if Path(fonts_dir).exists() else "")
+    filters.append(f"[0:v]{sub}[vout]")
+
+    log.info("[%s] Final mix + captions", name)
+    run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filters),
+         "-map", "[vout]", "-map", "[aout]", "-t", f"{total:.3f}",
+         "-c:v", "libx264", "-preset", env("X264_PRESET", "faster"), "-crf", "20", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final.resolve())],
+        cwd=work, what="final render")
+    log.info("[%s] Done: %s (%.1f MB)", name, final, final.stat().st_size / 1e6)
+    return final, segments
+
+
+def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
+    lf = script["long_form"]
+    base = generate_image(client, cfg, lf["thumbnail_prompt"] + ", absolutely no text or letters in the image",
+                          "16:9", cfg.tmp / "thumb_base.raw", (1280, 720), mock)
+    img = ImageOps.fit(Image.open(base).convert("RGB"), (1280, 720))
+    draw = ImageDraw.Draw(img)
+    words = (lf.get("thumbnail_text") or "").upper().split()[:3]
+    font_path = find_font_file()
+    if words and font_path:
+        size = 190
+        while size > 60:
+            font = ImageFont.truetype(font_path, size)
+            if max(draw.textlength(wd, font=font) for wd in words) <= 560 and size * len(words) * 1.05 <= 640:
+                break
+            size -= 8
+        y = 40
+        for i, word in enumerate(words):
+            fill = "#FF4D4D" if i == len(words) - 1 else "#111111"
+            draw.text((52, y + 6), word, font=font, fill="#3A3A3A")
+            draw.text((44, y), word, font=font, fill=fill, stroke_width=12, stroke_fill="#FFFFFF")
+            y += int(size * 1.05)
+    out = cfg.out / "thumbnail.jpg"
+    cfg.out.mkdir(parents=True, exist_ok=True)
+    quality = 92
+    img.save(out, "JPEG", quality=quality)
+    while out.stat().st_size > 1_900_000 and quality > 50:
+        quality -= 10
+        img.save(out, "JPEG", quality=quality)
+    return out
+
+
+# --------------------------------------------------------------------------------------
+# 7. YouTube upload
+# --------------------------------------------------------------------------------------
+
+YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"]
+
+
+def youtube_client():
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not env(k)]
+    if missing:
+        raise RuntimeError(f"Missing YouTube secrets: {', '.join(missing)}")
+    creds = Credentials(None, refresh_token=env("YT_REFRESH_TOKEN"), client_id=env("YT_CLIENT_ID"),
+                        client_secret=env("YT_CLIENT_SECRET"), token_uri="https://oauth2.googleapis.com/token",
+                        scopes=YT_SCOPES)
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def clean_tags(tags: list[str]) -> list[str]:
+    out, total = [], 0
+    for tag in tags:
+        tag = re.sub(r"[<>,#\"]", "", tag).strip()
+        if tag and total + len(tag) + 3 <= 450:
+            out.append(tag)
+            total += len(tag) + 3
+    return out
+
+
+def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags: list[str],
+                 thumbnail: Optional[Path] = None) -> str:
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+
+    body = {
+        "snippet": {
+            "title": re.sub(r"[<>]", "", title)[:100],
+            "description": re.sub(r"[<>]", "", description)[:4900],
+            "tags": clean_tags(tags),
+            "categoryId": "27",  # Education
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
+        },
+        "status": {
+            "privacyStatus": cfg.privacy,
+            "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": True,  # AI-generated voice + images disclosure
+            "embeddable": True,
+        },
+    }
+    media = MediaFileUpload(str(path), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    request = yt.videos().insert(part="snippet,status", body=body, media_body=media,
+                                 notifySubscribers=cfg.privacy == "public")
+    response, errors = None, 0
+    while response is None:
+        try:
+            status, response = request.next_chunk()
+            if status:
+                log.info("Uploading %s: %d%%", path.name, int(status.progress() * 100))
+        except HttpError as exc:
+            if exc.resp.status in (500, 502, 503, 504) and errors < 8:
+                errors += 1
+                time.sleep(min(2 ** errors, 60))
+                continue
+            raise
+        except (ConnectionError, TimeoutError, OSError) as exc:
+            if errors < 8:
+                errors += 1
+                log.warning("Upload connection error (%s), retrying", exc)
+                time.sleep(min(2 ** errors, 60))
+                continue
+            raise
+    video_id = response["id"]
+    log.info("Uploaded %s -> https://youtu.be/%s (%s)", path.name, video_id, cfg.privacy)
+    if thumbnail:
+        try:
+            yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumbnail), mimetype="image/jpeg")).execute()
+            log.info("Thumbnail set")
+        except HttpError as exc:
+            log.warning("Thumbnail upload failed (is the channel phone-verified?): %s", exc)
+    return video_id
+
+
+# --------------------------------------------------------------------------------------
+# Producers
+# --------------------------------------------------------------------------------------
+
+
+def cap_scenes(scenes: list[dict], cap: int) -> list[dict]:
+    """Merge neighbouring scenes so we never generate more than `cap` images."""
+    if cap <= 0 or len(scenes) <= cap:
+        return scenes
+    groups = np.array_split(np.arange(len(scenes)), cap)
+    merged = []
+    for i, group in enumerate(groups):
+        first = scenes[int(group[0])]
+        merged.append({**first, "scene_number": i + 1,
+                       "narration": " ".join(scenes[int(j)]["narration"] for j in group),
+                       "sfx": next((scenes[int(j)].get("sfx") for j in group if scenes[int(j)].get("sfx") in SFX_KINDS), "none")})
+    log.info("Capped %d scenes to %d images", len(scenes), len(merged))
+    return merged
+
+
+def chapter_block(segments: list[Segment]) -> str:
+    marks: list[tuple[float, str]] = []
+    for seg in segments:
+        if seg.chapter and (not marks or marks[-1][1] != seg.chapter):
+            marks.append((seg.start, seg.chapter))
+    if not marks:
+        return ""
+    marks[0] = (0.0, marks[0][1])
+    kept = [marks[0]]
+    for mark in marks[1:]:  # YouTube needs chapters at least 10 seconds apart
+        if mark[0] - kept[-1][0] >= 10:
+            kept.append(mark)
+    marks = kept
+    if len(marks) < 3:  # YouTube needs at least 3 chapters
+        return ""
+    return "⏱️ CHAPTERS\n" + "\n".join(f"{fmt_ts(t)} {title}" for t, title in marks)
+
+
+def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict:
+    lf = script["long_form"]
+    scenes = cap_scenes(lf["scenes"], cfg.max_scenes)
+    video, segments = render_video(client, cfg, scenes, "long_form", vertical=False, mock=mock)
+    thumb = make_thumbnail(client, cfg, script, mock)
+    hashtags = " ".join(lf.get("hashtags") or ["#finance", "#ai", "#explained"])
+    description = "\n\n".join(filter(None, [
+        lf["description"].strip(), chapter_block(segments),
+        f"🖍️ More explainers: {cfg.channel_url}", DISCLAIMER, hashtags]))
+    result = {"file": str(video), "thumbnail": str(thumb), "title": lf["title"], "description": description}
+    if yt:
+        result["video_id"] = upload_video(yt, cfg, video, lf["title"], description, lf.get("tags", []), thumb)
+    return result
+
+
+def produce_shorts(client, cfg: Config, script: dict, mock: bool, yt) -> list[dict]:
+    results = []
+    for i, short in enumerate(script.get("shorts", [])[: cfg.num_shorts], start=1):
+        try:
+            scenes = cap_scenes(short["scenes"], cfg.short_max_scenes)
+            video, segments = render_video(client, cfg, scenes, f"short_{i}", vertical=True, mock=mock)
+            runtime = segments[-1].start + segments[-1].duration
+            if runtime > 59:
+                log.warning("Short %d runs %.0fs (over a minute)", i, runtime)
+            title = short["title"] if "#shorts" in short["title"].lower() else f"{short['title']} #shorts"
+            description = "\n\n".join([short.get("description", ""), f"Full explainers: {cfg.channel_url}",
+                                       "Educational only, not financial advice.", "#shorts #ai #finance"])
+            result = {"file": str(video), "title": title}
+            if yt:
+                result["video_id"] = upload_video(yt, cfg, video, title, description,
+                                                  script["long_form"].get("tags", [])[:10] + ["shorts"])
+            results.append(result)
+        except Exception as exc:  # noqa: BLE001 - one bad short shouldn't kill the others
+            log.exception("Short %d failed: %s", i, exc)
+            results.append({"error": str(exc)})
+    return results
+
+
+# --------------------------------------------------------------------------------------
+# Entry point
+# --------------------------------------------------------------------------------------
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Beyond Explained daily video pipeline")
+    parser.add_argument("--mode", choices=["PLAN", "LONG_FORM", "SHORTS", "ALL"], default=env("MODE", "ALL"))
+    parser.add_argument("--script", help="Use an existing script JSON instead of planning a new one")
+    parser.add_argument("--script-out", help="Write the script JSON here")
+    parser.add_argument("--mock", action="store_true", help="No Gemini/Imagen calls: placeholder images + mock script")
+    parser.add_argument("--no-upload", action="store_true", help="Render only, never upload")
+    args = parser.parse_args()
+
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stdout)
+    cfg = Config()
+    if args.no_upload or args.mock:
+        cfg.upload = False
+    for tool in ("ffmpeg", "ffprobe"):
+        if args.mode != "PLAN" and not shutil.which(tool):
+            log.error("%s is not installed", tool)
+            return 1
+
+    cfg.tmp.mkdir(parents=True, exist_ok=True)
+    ok = False
+    try:
+        client = None if args.mock else gemini_client()
+        if args.script and Path(args.script).exists():
+            script = json.loads(Path(args.script).read_text())
+            log.info("Loaded script: %s", script.get("topic"))
+        elif args.mock:
+            script = mock_script()
+        else:
+            script = plan_script(client, cfg)
+        if args.script_out:
+            Path(args.script_out).parent.mkdir(parents=True, exist_ok=True)
+            Path(args.script_out).write_text(json.dumps(script, indent=2, ensure_ascii=False))
+            log.info("Script written to %s", args.script_out)
+        if args.mode == "PLAN":
+            ok = True
+            return 0
+
+        yt = youtube_client() if cfg.upload else None
+        summary: dict[str, Any] = {"topic": script.get("topic"), "privacy": cfg.privacy if yt else "not uploaded"}
+        failed = False
+        if args.mode in ("LONG_FORM", "ALL"):
+            try:
+                summary["long_form"] = produce_long_form(client, cfg, script, args.mock, yt)
+            except Exception as exc:  # noqa: BLE001
+                log.exception("Long-form failed: %s", exc)
+                summary["long_form"] = {"error": str(exc)}
+                failed = True
+        if args.mode in ("SHORTS", "ALL"):
+            summary["shorts"] = produce_shorts(client, cfg, script, args.mock, yt)
+            failed = failed or any("error" in s for s in summary["shorts"])
+        cfg.out.mkdir(parents=True, exist_ok=True)
+        (cfg.out / f"summary_{args.mode.lower()}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False))
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+        ok = not failed
+        return 0 if ok else 1
+    except Exception as exc:  # noqa: BLE001
+        log.exception("Pipeline failed: %s", exc)
+        return 1
+    finally:
+        shutil.rmtree(cfg.tmp, ignore_errors=True)
+        if ok and cfg.upload:
+            shutil.rmtree(cfg.out, ignore_errors=True)  # uploaded, so nothing worth keeping
+            log.info("Work directory wiped")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

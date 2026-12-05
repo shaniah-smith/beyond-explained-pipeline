@@ -1,0 +1,125 @@
+name: Daily Beyond Explained Pipeline
+
+on:
+  schedule:
+    - cron: "0 13 * * *" # 13:00 UTC every day (8 AM US Eastern in winter, 9 AM in summer)
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube (untick for a test render you can download)"
+        type: boolean
+        default: true
+      privacy:
+        description: "YouTube privacy for this run"
+        type: choice
+        options: [private, unlisted, public]
+        default: private
+      mock:
+        description: "Free mock run (no Gemini/Imagen calls, placeholder images)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  WORK_DIR: /tmp/pipeline
+  PYTHONUNBUFFERED: "1"
+  # Scheduled runs always upload; manual runs follow the checkbox
+  UPLOAD_TO_YOUTUBE: ${{ github.event_name == 'schedule' && 'true' || inputs.upload }}
+  UPLOAD_PRIVACY: ${{ inputs.privacy || vars.UPLOAD_PRIVACY || 'private' }}
+  MOCK_FLAG: ${{ inputs.mock && '--mock' || '' }}
+  # Optional overrides: set these under Settings > Secrets and variables > Actions > Variables
+  GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+  GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+  MAX_SCENES: ${{ vars.MAX_SCENES }}
+  NUM_SHORTS: ${{ vars.NUM_SHORTS }}
+  TTS_VOICE: ${{ vars.TTS_VOICE }}
+
+jobs:
+  plan:
+    name: Pick topic + write script
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Generate script JSON with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python main.py --mode PLAN --script-out "$WORK_DIR/script.json" $MOCK_FLAG
+
+      - name: Save script for the render jobs
+        uses: actions/upload-artifact@v4
+        with:
+          name: script
+          path: /tmp/pipeline/script.json
+          retention-days: 7
+
+  render:
+    name: Render + upload (${{ matrix.mode }})
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [LONG_FORM, SHORTS]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg + fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core
+          fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i -m 3 montserrat || echo "Montserrat not found, captions will use a fallback font"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Download script
+        uses: actions/download-artifact@v4
+        with:
+          name: script
+          path: /tmp/pipeline
+
+      - name: Render and upload
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python main.py --mode ${{ matrix.mode }} --script "$WORK_DIR/script.json" $MOCK_FLAG
+
+      # Test runs (upload unticked) and failed uploads: keep the videos as a downloadable artifact for 3 days
+      - name: Keep videos for download
+        if: always() && (env.UPLOAD_TO_YOUTUBE != 'true' || failure())
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ matrix.mode }}
+          path: /tmp/pipeline/out/
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Wipe work directory
+        if: always()
+        run: rm -rf /tmp/pipeline
