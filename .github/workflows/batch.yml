@@ -1,0 +1,113 @@
+name: Batch (launch the channel)
+
+# One-off bulk run: each slot writes and renders 1 long video + N Shorts in its own topic lane, then uploads them.
+# Uploads go up PRIVATE so you can review in YouTube Studio first. Every video is also kept as a downloadable
+# artifact for 7 days, in case the YouTube daily upload quota runs out partway.
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube"
+        type: boolean
+        default: true
+      shorts_per_slot:
+        description: "Shorts per slot (5 slots)"
+        default: "5"
+      long_minutes:
+        description: "Long video length in minutes"
+        default: "15"
+
+permissions:
+  contents: read
+
+env:
+  WORK_DIR: /tmp/pipeline
+  PYTHONUNBUFFERED: "1"
+  UPLOAD_TO_YOUTUBE: ${{ inputs.upload }}
+  UPLOAD_PRIVACY: private
+  MAKE_LONG_FORM: "true"
+  NUM_SHORTS: ${{ inputs.shorts_per_slot }}
+  LONG_FORM_MINUTES: ${{ inputs.long_minutes }}
+  MAX_SCENES: "120"
+  GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+  IMAGE_MODE: ${{ vars.IMAGE_MODE }}
+  TTS_VOICE: ${{ vars.TTS_VOICE }}
+  TTS_RATE: ${{ vars.TTS_RATE }}
+
+jobs:
+  slot:
+    name: Slot ${{ matrix.slot }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - slot: 1
+            focus: "everyday science, engineering and how ordinary things secretly work"
+          - slot: 2
+            focus: "history, ancient mysteries, wars, heists and famous crimes"
+          - slot: 3
+            focus: "money, business, famous companies and billionaires (how they really make money, rise and fall)"
+          - slot: 4
+            focus: "psychology, the human body, health myths and strange things your brain does"
+          - slot: 5
+            focus: "technology, AI, space, aviation, nature and extreme places on Earth"
+    env:
+      TOPIC_FOCUS: ${{ matrix.focus }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg, fonts, EGL
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1
+          fc-cache -f
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Stagger slots (stay under Gemini free-tier rate limits)
+        run: sleep $(( (${{ matrix.slot }} - 1) * 75 ))
+
+      - name: Write scripts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python main.py --mode PLAN --script-out "$WORK_DIR/script.json"
+
+      - name: Render + upload Shorts
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python main.py --mode SHORTS --script "$WORK_DIR/script.json"
+
+      - name: Render + upload long video
+        if: always()
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python main.py --mode LONG_FORM --script "$WORK_DIR/script.json"
+
+      - name: Keep videos for download
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: slot-${{ matrix.slot }}
+          path: |
+            /tmp/pipeline/out/
+            /tmp/pipeline/script.json
+          retention-days: 7
+          if-no-files-found: ignore

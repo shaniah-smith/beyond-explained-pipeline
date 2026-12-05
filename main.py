@@ -467,13 +467,20 @@ def _staging(sc) -> dict:
             "actors": [a.model_dump() for a in sc.actors], "speaker": sc.speaker.strip()}
 
 
+def focus_line() -> str:
+    """Batch runs give each job its own lane (TOPIC_FOCUS) so parallel jobs never pick the same topics."""
+    focus = env("TOPIC_FOCUS")
+    return (f"THIS BATCH'S LANE: every topic you pick must come from: {focus}. Stay strictly inside this lane.\n"
+            if focus else "")
+
+
 def plan_shorts(client, cfg: Config, today: str, headlines: str, avoid: list[str]) -> list[dict]:
     plan: ShortsPlan = gemini_json(client, cfg, f"""Today is {today}.
 Trending headlines right now (use them for timely hooks when a strong curiosity question fits, otherwise ignore):
 {headlines}
 
 Titles already on the channel (never repeat these topics): {json.dumps(avoid) if avoid else '(none yet)'}
-
+{focus_line()}
 Write {cfg.num_shorts} YouTube Shorts. Each answers ONE question millions of people are curious about, the kind that
 gets 10M+ views: "Why perfect railroads don't work", "How a mirror rigged a horse race", "Why cashiers keep winning
 the lottery", "The instinct that makes you crash", "Why astronauts can't flush in space". Mix categories across the
@@ -557,7 +564,7 @@ def plan_script(client, cfg: Config) -> dict:
 {headlines}
 
 Titles already on the channel (do not repeat): {json.dumps(avoid) if avoid else '(none yet)'}
-
+{focus_line()}
 Pick ONE subject for a long "Explained Like You're 5" or "How They Did It" story video: a company, person, invention,
 scandal or event that is in the news right now or that huge numbers of people are curious about (examples of the
 format: "NVIDIA Explained Like You're 5", "How Steve Jobs Actually Built Apple", "Why The Richest Company in History
