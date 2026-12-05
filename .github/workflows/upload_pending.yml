@@ -4,7 +4,7 @@ name: Upload queued videos
 # the channel are skipped. Artifacts last 30 days.
 on:
   schedule:
-    - cron: "10 */3 * * *" # every 3 hours: YouTube's upload limit frees up on a rolling 24 hours, so catch it early
+    - cron: "23 */2 * * *" # every 2 hours: YouTube's upload limit frees up on a rolling 24 hours, so catch it early
   workflow_dispatch:
     inputs:
       run_id:
