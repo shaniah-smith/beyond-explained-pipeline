@@ -3,15 +3,17 @@ name: Upload queued videos
 # Uploads videos a batch run rendered but couldn't upload (YouTube daily limit). Safe to re-run: titles already on
 # the channel are skipped. Artifacts last 7 days.
 on:
+  schedule:
+    - cron: "10 8 * * *" # just after YouTube's daily quota resets (midnight Pacific)
   workflow_dispatch:
     inputs:
       run_id:
-        description: "Batch run ID (the number in the run's URL)"
-        required: true
+        description: "Batch run ID (the number in the run's URL); empty = latest batch run"
+        required: false
 
 permissions:
   contents: read
-  actions: read
+  actions: write # to re-enable the daily pipeline once the queue is empty
 
 jobs:
   upload:
@@ -29,9 +31,21 @@ jobs:
       - run: |
           sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1)
           pip install -r requirements.txt
+      - name: Find the batch run
+        id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT: ${{ inputs.run_id }}
+        run: |
+          id="$INPUT"
+          if [ -z "$id" ]; then
+            id=$(gh run list -R "$GITHUB_REPOSITORY" -w batch.yml -L 1 --json databaseId -q '.[0].databaseId')
+          fi
+          echo "Using batch run $id"
+          echo "id=$id" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          run-id: ${{ inputs.run_id }}
+          run-id: ${{ steps.run.outputs.id }}
           github-token: ${{ github.token }}
           pattern: slot-*
           path: /tmp/queued
@@ -41,3 +55,10 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python main.py --mode UPLOAD_PENDING --script /tmp/queued
+      # Queue empty: the daily pipeline was paused while the queue used YouTube's upload quota; turn it back on
+      - name: Resume the daily pipeline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow enable daily_pipeline.yml -R "$GITHUB_REPOSITORY"
+          gh workflow disable upload_pending.yml -R "$GITHUB_REPOSITORY"  # nothing left to upload
