@@ -1117,8 +1117,14 @@ def pick_music(cfg: Config) -> Optional[Path]:
     music_dir = cfg.assets_dir / "music"
     tracks = [p for p in music_dir.glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")] if music_dir.exists() else []
     if not tracks:
-        log.warning("No music in %s, rendering without background music", music_dir)
-        return None
+        if not env_bool("SYNTH_MUSIC", True):
+            log.warning("No music in %s, rendering without background music", music_dir)
+            return None
+        import music
+        out = cfg.tmp / f"music_{random.randrange(10**6)}.wav"
+        cfg.tmp.mkdir(parents=True, exist_ok=True)
+        log.info("No music files in %s: using an original synthesized track", music_dir)
+        return music.make_track(out, seconds=64, seed=random.randrange(10**6))
     return random.choice(tracks)
 
 

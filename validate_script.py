@@ -7,6 +7,8 @@ import cast
 import drawn
 import story
 
+PROPS = {"none", "money", "phone", "paper", "coffee", "briefcase", "magnifier", "food", "wrench", "box", "trophy",
+         "laptop"}
 SFX = {"bass_thud", "paper_flip", "cash_register", "crayon_scribble", "none"}
 CHAR_ENUMS = {"skin": set(cast.SKIN), "hair": set(story.HAIRS), "hair_color": set(cast.HAIR),
               "outfit": set(story.OUTFITS), "hat": set(story.HATS)}
@@ -45,6 +47,8 @@ def check_scene(where, sc, names, errs):
         errs.append(f"{where}: sfx {sc.get('sfx')!r}")
     if re.search(r"[0-9%$#&@*\[\](){}<>]", sc.get("narration", "")):
         errs.append(f"{where}: narration has digits/symbols (write numbers as words): {sc['narration'][:60]}")
+    if len(str(sc.get("popup", "")).split()) > 4 or len(str(sc.get("popup", ""))) > 18:
+        errs.append(f"{where}: popup must be 1-4 words, max 18 chars: {sc.get('popup')!r}")
     acts = sc.get("actors") or []
     if not 1 <= len(acts) <= 3:
         errs.append(f"{where}: needs 1-3 actors")
@@ -55,6 +59,8 @@ def check_scene(where, sc, names, errs):
             errs.append(f"{where}: pose {a.get('pose')!r}")
         if a.get("expression") not in story.EXPRESSIONS:
             errs.append(f"{where}: expression {a.get('expression')!r}")
+        if a.get("prop", "none") not in PROPS:
+            errs.append(f"{where}: prop {a.get('prop')!r} not in {sorted(PROPS)}")
         if a.get("position") not in story.POSITIONS:
             errs.append(f"{where}: position {a.get('position')!r}")
     if len({a.get("position") for a in acts}) != len(acts):

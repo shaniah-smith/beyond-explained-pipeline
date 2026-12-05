@@ -215,6 +215,10 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
     bg = load_background(background, scene.get("setting", ""), size, scene.get("background") or scene.get("setting", ""))
     indoor = scene.get("setting", "") in scenery.INDOOR
     sign = (scene.get("card_text") or "").strip() if indoor and scene.get("sign", True) else ""
+    popup = (scene.get("popup") or "").strip().upper()[:18]
+    if popup and vertical:
+        sign = ""  # one big graphic at a time on the narrow screen
+    slam_at = 0.08  # lands with the scene-cut bass hit
     src = _cover_rect(bg.width(), bg.height(), w, h)
     n = max(1, round(duration * fps))
     floor = h * (0.93 if not vertical else 0.78)
@@ -267,6 +271,9 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
             fx = fx0 + (fx1 - fx0) * p
             fy = fy0 + (fy1 - fy0) * p
             canvas.save()
+            if popup and slam_at <= t < slam_at + 0.3:  # screen shake as the pop-up lands
+                amp = (1 - (t - slam_at) / 0.3) * h * 0.012
+                canvas.translate(math.sin(t * 95) * amp, math.cos(t * 77) * amp)
             # camera: zoom about the focus point, clamped so we never show outside the frame
             cx = min(max(fx * w, w / (2 * z)), w - w / (2 * z))
             cy = min(max(fy * h, h / (2 * z)), h - h / (2 * z))
@@ -299,10 +306,14 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
                 sh.addOval(skia.Rect(x * w - char_h * 0.17, floor - char_h * 0.02, x * w + char_h * 0.17,
                                      floor + char_h * 0.025))
                 canvas.drawPath(sh, _paint(0x33000000))
+                prop = (actor.get("prop") or "none").lower()
                 cast.draw_character(canvas, look, Pose(expr if mouth == 0 or expr != "neutral" else "talk", arms,
-                                                       facing, blink, mouth),
+                                                       facing, blink, mouth, prop),
                                     x * w, floor + bob, char_h * pop)
+                draw_emote(canvas, expr, x * w, floor + bob, char_h * pop, facing, t)
             canvas.restore()
+            if popup and t >= slam_at:
+                draw_popup(canvas, popup, w, h, min(1.0, (t - slam_at) / 0.16), t)
             img = surf.makeImageSnapshot()
             proc.stdin.write(img.toarray(colorType=skia.ColorType.kRGBA_8888_ColorType).tobytes())
     finally:
@@ -311,3 +322,74 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
     if rc != 0:
         raise RuntimeError(f"ffmpeg failed rendering story scene {out.name} (exit {rc})")
     return out
+
+
+def _outlined_text(c, text, x, y, font, fill, stroke, sw):
+    o = skia.Paint(AntiAlias=True, Color=stroke, Style=skia.Paint.kStroke_Style, StrokeWidth=sw,
+                   StrokeJoin=skia.Paint.kRound_Join)
+    c.drawString(text, x, y, font, o)
+    c.drawString(text, x, y, font, skia.Paint(AntiAlias=True, Color=fill))
+
+
+def draw_emote(c: skia.Canvas, expr: str, x: float, feet: float, height: float, facing: int, t: float) -> None:
+    """Reaction marks above the head: ! when shocked, ? when thinking, a sweat drop when worried, steam when angry."""
+    k = height / 1000
+    pop = min(1.0, t / 0.22)
+    scale = pop * (1 + 0.25 * math.sin(pop * math.pi))  # quick overshoot
+    if scale <= 0:
+        return
+    hx, hy = x + facing * 150 * k, feet - 1120 * k + math.sin(t * 6) * 6 * k
+    c.save()
+    c.translate(hx, hy)
+    c.scale(scale, scale)
+    if expr in ("shocked", "thinking"):
+        mark, col = ("!", cast.rgb("#E5533D")) if expr == "shocked" else ("?", cast.rgb("#3B7DD8"))
+        font = skia.Font(sign_typeface(), 200 * k)
+        tw = font.measureText(mark)
+        _outlined_text(c, mark, -tw / 2, 70 * k, font, col, 0xFFFFFFFF, 26 * k)
+        o = skia.Paint(AntiAlias=True, Color=cast.INK, Style=skia.Paint.kStroke_Style, StrokeWidth=7 * k)
+        c.drawString(mark, -tw / 2, 70 * k, font, o)
+    elif expr == "worried":
+        d = skia.Path()
+        d.moveTo(-facing * 60 * k, 60 * k)
+        d.quadTo(-facing * 100 * k, 140 * k, -facing * 60 * k, 160 * k)
+        d.quadTo(-facing * 20 * k, 140 * k, -facing * 60 * k, 60 * k)
+        c.drawPath(d, _paint(cast.rgb("#8FD3F4"))); c.drawPath(d, _paint(cast.INK, 6 * k))
+    elif expr == "angry":
+        for i, (dx, dy) in enumerate(((-90, 40), (90, 20))):
+            r = (40 + 10 * math.sin(t * 8 + i)) * k
+            c.drawCircle(dx * k, dy * k - (t * 60 % 40) * k, r, _paint(0xCCFFFFFF))
+            c.drawCircle(dx * k, dy * k - (t * 60 % 40) * k, r, _paint(cast.INK, 6 * k))
+    c.restore()
+
+
+def draw_popup(c: skia.Canvas, text: str, w: int, h: int, p: float, t: float) -> None:
+    """Big slam-in graphic for reveals ("$50,000,000", "BANKRUPT"): tilted yellow badge with a heavy outline."""
+    vertical = h > w
+    size = (h * 0.11) if not vertical else (w * 0.13)
+    font = skia.Font(sign_typeface(), size)
+    tw = font.measureText(text)
+    max_w = w * 0.8
+    if tw > max_w:
+        size *= max_w / tw
+        font = skia.Font(sign_typeface(), size)
+        tw = font.measureText(text)
+    cx, cy = w / 2, h * (0.14 if not vertical else 0.155)
+    scale = 1 + 1.4 * (1 - p) ** 2
+    bw, bh = tw + size * 0.9, size * 1.45
+    ow = max(6, size * 0.09)
+    c.save()
+    c.translate(cx, cy)
+    c.rotate(-4 + math.sin(t * 2.2) * 0.8)
+    c.scale(scale, scale)
+    alpha = int(255 * min(1.0, p * 1.5))
+    shadow = skia.Path(); shadow.addRRect(skia.RRect.MakeRectXY(skia.Rect(-bw / 2 + ow, -bh / 2 + ow * 1.6,
+                                                                          bw / 2 + ow, bh / 2 + ow * 1.6), 18, 18))
+    c.drawPath(shadow, _paint((alpha // 3) << 24))
+    badge = skia.Path(); badge.addRRect(skia.RRect.MakeRectXY(skia.Rect(-bw / 2, -bh / 2, bw / 2, bh / 2), 18, 18))
+    c.drawPath(badge, _paint((alpha << 24) | 0xFFD23F))
+    c.drawPath(badge, _paint((alpha << 24) | 0x2B2B2B, ow))
+    red = any(ch.isdigit() for ch in text) or text.startswith(("-", "$"))
+    _outlined_text(c, text, -tw / 2, size * 0.36, font, (alpha << 24) | (0xD7263D if red else 0x2B2B2B),
+                   (alpha << 24) | 0xFFFFFF, size * 0.14)
+    c.restore()

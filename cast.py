@@ -58,6 +58,7 @@ class Pose:
     facing: int = 1              # 1 = pointing/looking right, -1 = left
     blink: bool = False
     mouth_open: float = 0.0      # 0..1 for lip-sync
+    prop: str = "none"           # held in the near hand: money, phone, paper, coffee, briefcase, magnifier, ...
 
 
 def _paint(color: int, stroke: float = 0, cap=skia.Paint.kRound_Cap) -> skia.Paint:
@@ -440,6 +441,8 @@ def draw_bean(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, height
         hx, hy2 = near[-1]
         c.drawLine(hx + 18, hy2 - 3, hx + 62, hy2 - 6, _paint(INK, 26))
         c.drawLine(hx + 18, hy2 - 3, hx + 62, hy2 - 6, _paint(skin, 12))
+    if pose.prop and pose.prop != "none":
+        draw_prop(c, pose.prop, *near[-1])
     _fill_outline(c, _circle(*near[-1], 32), skin, 7)
     c.restore()
 
@@ -504,3 +507,58 @@ def _outfit_details(c: skia.Canvas, look: Look, top: int) -> None:
         c.drawPath(col, ink(7))
         for by in (-600, -530, -460):
             c.drawCircle(0, by, 7, _paint(shade(top, 0.6)))
+
+
+def draw_prop(c: skia.Canvas, prop: str, hx: float, hy: float) -> None:
+    """A held object centred just in front of the hand (character units, drawn before the hand so fingers overlap)."""
+    x, y = hx + 30, hy
+    fo = lambda path, col, w=7: _fill_outline(c, path, rgb(col), w)  # noqa: E731
+    if prop == "money":
+        for i in range(3):
+            fo(_rrect(x - 20 + i * 8, y - 70 - i * 14, x + 120 + i * 8, y - 5 - i * 14, 8), "#7CC47F", 6)
+        c.drawCircle(x + 66, y - 66, 18, _paint(rgb("#4E9A5B"), 6))
+        c.drawLine(x + 66, y - 82, x + 66, y - 50, _paint(rgb("#4E9A5B"), 6))
+    elif prop == "phone":
+        fo(_rrect(x - 10, y - 120, x + 60, y + 10, 14), "#2F3B4C")
+        c.drawPath(_rrect(x - 2, y - 108, x + 52, y - 4, 6), _paint(rgb("#7FB8E6")))
+    elif prop == "paper":
+        p = skia.Path(); p.moveTo(x - 10, y - 140); p.lineTo(x + 90, y - 150); p.lineTo(x + 100, y + 10)
+        p.lineTo(x, y + 20); p.close()
+        fo(p, "#FBFAF5")
+        for i in range(4):
+            c.drawLine(x + 10, y - 110 + i * 30, x + 80, y - 117 + i * 30, _paint(rgb("#B9B2A0"), 6))
+    elif prop == "coffee":
+        fo(_rrect(x - 5, y - 80, x + 60, y + 15, 10), "#FFFFFF")
+        c.drawPath(_rrect(x - 5, y - 50, x + 60, y - 20, 0), _paint(rgb("#C46A45")))
+        fo(_rrect(x - 12, y - 96, x + 67, y - 78, 8), "#5B3A26", 6)
+    elif prop == "briefcase":
+        fo(_rrect(x - 40, y + 10, x + 120, y + 120, 12), "#7A5236")
+        c.drawPath(_rrect(x + 10, y - 10, x + 70, y + 14, 10), _paint(INK, 9))
+        c.drawLine(x - 40, y + 50, x + 120, y + 50, _paint(INK, 6))
+    elif prop == "magnifier":
+        c.drawLine(x - 10, y + 10, x + 60, y - 60, _paint(rgb("#6B4A33"), 22))
+        c.drawCircle(x + 95, y - 95, 50, _paint(0x88CFE8FF))
+        c.drawCircle(x + 95, y - 95, 50, _paint(INK, 12))
+    elif prop == "food":  # burger
+        fo(_rrect(x - 10, y - 30, x + 110, y + 5, 14), "#D9A05B")
+        c.drawPath(_rrect(x - 14, y - 52, x + 114, y - 30, 8), _paint(rgb("#6B3B22")))
+        c.drawPath(_rrect(x - 14, y - 62, x + 114, y - 50, 6), _paint(rgb("#6FBF73")))
+        p = skia.Path(); p.addArc(skia.Rect(x - 10, y - 130, x + 110, y - 30), 180, 180); p.close()
+        fo(p, "#E2A65A")
+    elif prop == "wrench":
+        c.drawLine(x - 10, y + 20, x + 90, y - 90, _paint(INK, 34))
+        c.drawLine(x - 10, y + 20, x + 90, y - 90, _paint(rgb("#B9C0C8"), 20))
+        c.drawCircle(x + 100, y - 100, 30, _paint(rgb("#B9C0C8"))); c.drawCircle(x + 100, y - 100, 30, _paint(INK, 7))
+    elif prop == "box":
+        fo(_rrect(x - 30, y - 110, x + 120, y + 10, 4), "#C08A55")
+        c.drawLine(x + 45, y - 110, x + 45, y - 60, _paint(rgb("#E9D8B4"), 18))
+    elif prop == "trophy":
+        p = skia.Path(); p.moveTo(x - 10, y - 160); p.lineTo(x + 110, y - 160); p.quadTo(x + 105, y - 60, x + 50, y - 50)
+        p.quadTo(x - 5, y - 60, x - 10, y - 160); p.close()
+        fo(p, "#F2C14E")
+        fo(_rrect(x + 35, y - 55, x + 65, y - 15, 4), "#F2C14E", 6)
+        fo(_rrect(x + 5, y - 20, x + 95, y + 10, 6), "#7A5236", 6)
+    elif prop == "laptop":
+        fo(_rrect(x - 40, y - 150, x + 120, y - 40, 8), "#3B4552")
+        c.drawPath(_rrect(x - 28, y - 138, x + 108, y - 52, 4), _paint(rgb("#7FB8E6")))
+        fo(_rrect(x - 60, y - 40, x + 140, y - 18, 6), "#9AA3AE", 6)
