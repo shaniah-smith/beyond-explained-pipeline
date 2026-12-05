@@ -15,9 +15,13 @@ on:
         options: [private, unlisted, public]
         default: private
       mock:
-        description: "Free mock run (no Gemini/Imagen calls, placeholder images)"
+        description: "Free mock run (no Gemini calls, built-in test script)"
         type: boolean
         default: false
+      long_form:
+        description: "Also make the long video (scheduled runs make one every 3rd day)"
+        type: boolean
+        default: true
 
 concurrency:
   group: daily-pipeline
@@ -36,6 +40,7 @@ env:
   # Optional overrides: set these under Settings > Secrets and variables > Actions > Variables
   GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
   GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+  IMAGE_MODE: ${{ vars.IMAGE_MODE }} # empty = drawn (free); "gemini" = AI images (needs paid credit)
   MAX_SCENES: ${{ vars.MAX_SCENES }}
   NUM_SHORTS: ${{ vars.NUM_SHORTS }}
   TTS_VOICE: ${{ vars.TTS_VOICE }}
@@ -45,8 +50,28 @@ jobs:
     name: Pick topic + write script
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    outputs:
+      make_long: ${{ steps.lineup.outputs.make_long }}
     steps:
       - uses: actions/checkout@v4
+
+      # Shorts every day; the long video only every LONG_FORM_EVERY_DAYS days (default 3) on scheduled runs
+      - name: Decide today's lineup
+        id: lineup
+        env:
+          EVERY: ${{ vars.LONG_FORM_EVERY_DAYS || '3' }}
+          EVENT: ${{ github.event_name }}
+          MANUAL_LONG: ${{ inputs.long_form }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            day=$((10#$(date -u +%j)))
+            if [ $((day % EVERY)) -eq 0 ]; then long=true; else long=false; fi
+          else
+            long="${MANUAL_LONG:-true}"
+          fi
+          echo "Long video today: $long"
+          echo "make_long=$long" >> "$GITHUB_OUTPUT"
+          echo "MAKE_LONG_FORM=$long" >> "$GITHUB_ENV"
 
       - uses: actions/setup-python@v5
         with:
@@ -73,6 +98,8 @@ jobs:
     needs: plan
     runs-on: ubuntu-24.04
     timeout-minutes: 300
+    env:
+      MAKE_LONG_FORM: ${{ needs.plan.outputs.make_long }}
     strategy:
       fail-fast: false
       matrix:

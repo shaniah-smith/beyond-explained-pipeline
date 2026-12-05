@@ -4,11 +4,11 @@ Everything runs on GitHub's servers. You only use a web browser: GitHub, Google 
 
 **What happens every day at 13:00 UTC:**
 1. Google News headlines are pulled in.
-2. Gemini picks the topic and writes the script.
-3. Imagen draws the crayon scenes.
+2. Gemini picks the topic and writes the script (free tier).
+3. The pipeline draws the crayon scenes itself (free, no image API).
 4. edge-tts reads the narration.
 5. ffmpeg edits the video.
-6. One long video and 3 Shorts are uploaded to YouTube as **private**, so you can review them before publishing.
+6. 3 Shorts every day, plus one long video every 3rd day, are uploaded to YouTube as **private**, so you can review them before publishing.
 7. Everything on the GitHub server is deleted.
 
 ---
@@ -30,10 +30,11 @@ Everything runs on GitHub's servers. You only use a web browser: GitHub, Google 
 
 1. Go to **aistudio.google.com** and sign in.
 2. Click **Get API key** (left menu) → **Create API key** → pick or create a Google Cloud project (for example `beyond-explained`). Copy the key and keep it in a password manager.
-3. Click **Set up billing** next to the key. **Imagen image generation isn't on the free tier.**
-   - Each day the pipeline makes about 120 images for the long video, about 30 for the Shorts, and 1 thumbnail.
-   - Check current prices at **ai.google.dev/pricing**. Set a budget alert in **Cloud Console → Billing → Budgets & alerts**.
-   - To spend less, set the repo variable `MAX_SCENES` to `60` (see Step 4). Each image then stays on screen about twice as long.
+3. **Don't set up billing** if you want to stay free. The default setup only uses Gemini's free tier for writing.
+   Turning billing on ends the free tier and Gemini then needs prepaid credit.
+   - Optional, paid: AI-drawn pictures instead of the built-in crayon cards. Buy Gemini API credit, then set the repo
+     variable `IMAGE_MODE` to `gemini`. Each image costs about $0.067 (check **ai.google.dev/pricing**), so a full
+     long video plus 3 Shorts is roughly $10 a day.
 
 ## Step 3: Allow YouTube uploads (Google Cloud Console)
 
@@ -76,7 +77,9 @@ Optional settings go in the **Variables** tab on the same page:
 | `MAX_SCENES` | `120` | Max images in the long video (lower = cheaper) |
 | `NUM_SHORTS` | `3` | Shorts per day |
 | `GEMINI_TEXT_MODEL` | `gemini-3.8-flash` | Change when Google releases newer models |
-| `GEMINI_IMAGE_MODEL` | `gemini-3.1-flash-image` | Image model ID (Imagen or Gemini image) |
+| `IMAGE_MODE` | `drawn` | `drawn` = free crayon cards, `gemini` = AI images (paid) |
+| `LONG_FORM_EVERY_DAYS` | `3` | Scheduled runs make a long video every N days (Shorts every day) |
+| `GEMINI_IMAGE_MODEL` | `gemini-3.1-flash-image` | Image model when `IMAGE_MODE` is `gemini` |
 | `TTS_VOICE` | `en-US-AndrewMultilingualNeural` | Any edge-tts voice |
 
 ## Step 5: Test, then go live
@@ -106,5 +109,5 @@ Optional settings go in the **Variables** tab on the same page:
 | `invalid_grant` when uploading | Your refresh token expired or was revoked. Check the consent screen says **In production**, then redo Step 3.4 and update `YT_REFRESH_TOKEN`. |
 | `quotaExceeded` | You hit the daily YouTube quota. Lower `NUM_SHORTS` or wait for the reset (midnight Pacific). |
 | Thumbnail warning in the log | Verify the channel at youtube.com/verify. |
-| Images are plain cards with text | Imagen failed (billing off, wrong model name, or safety filter). Search the log for "image" warnings. |
+| 402 "prepayment credits are depleted" | Billing is on for that project but it has no Gemini credit. Use a key from a project without billing (free tier) or buy credit. |
 | Run takes over 5 hours | Lower `MAX_SCENES` or set the variable `X264_PRESET` to `veryfast`. |

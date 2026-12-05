@@ -3,7 +3,7 @@
 Beyond Explained: daily faceless explainer pipeline (cloud-only).
 
   Google News RSS -> Gemini (topic, research, script JSON)
-  -> Imagen / Gemini image (crayon scenes + thumbnail)
+  -> crayon scenes: drawn locally for free (IMAGE_MODE=drawn, default) or Gemini image (IMAGE_MODE=gemini, paid)
   -> edge-tts (narration + word timestamps)
   -> ffmpeg (Ken Burns motion, word-by-word captions, music, SFX)
   -> YouTube Data API v3 (upload, thumbnail, metadata)
@@ -45,6 +45,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pydantic import BaseModel
 
+import drawn
+
 log = logging.getLogger("pipeline")
 T = TypeVar("T")
 
@@ -72,6 +74,10 @@ class Config:
     text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.8-flash"))
     image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"))
     fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-nano-banana-2.1"))
+    # drawn = free crayon cards drawn by Pillow; gemini = AI images (needs paid Gemini API credit)
+    image_mode: str = field(default_factory=lambda: (env("IMAGE_MODE", "drawn") or "drawn").lower())
+    # false on "Shorts only" days: skips writing and rendering the long video (saves free-tier calls)
+    make_long_form: bool = field(default_factory=lambda: env_bool("MAKE_LONG_FORM", True))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
 
     voice: str = field(default_factory=lambda: env("TTS_VOICE", "en-US-AndrewMultilingualNeural"))
@@ -213,6 +219,8 @@ class ChapterPlan(BaseModel):
 class ShortScene(BaseModel):
     narration: str
     image_prompt: str
+    card_text: str
+    icon: str
 
 
 class ShortPlan(BaseModel):
@@ -228,6 +236,7 @@ class VideoPlan(BaseModel):
     tags: list[str]
     thumbnail_prompt: str
     thumbnail_text: str
+    thumbnail_icon: str
     chapters: list[ChapterPlan]
     shorts: list[ShortPlan]
 
@@ -236,6 +245,8 @@ class Scene(BaseModel):
     scene_number: int
     narration: str
     image_prompt: str
+    card_text: str
+    icon: str
     sfx: str
 
 
@@ -265,6 +276,9 @@ ACCURACY RULES (critical):
 - Attribute fresh news figures ("reportedly", "according to reports").
 - Educational only. Never tell the viewer to buy or sell a specific investment. Practical takeaways are general
   (understand what you own, check your bill, compare rates, talk to a licensed professional).
+
+ON-SCREEN CARDS: every scene also gets card_text (2 to 5 punchy words shown big on screen, the key idea or number of
+that moment, numbers as digits like "$50B" or "20%", no full sentences) and icon (exactly one of: {', '.join(drawn.ICONS)}).
 
 TTS RULES for every narration field: plain spoken English, numbers written as words ("fifty billion dollars",
 "twenty percent"), no symbols, no emojis, no stage directions, no brackets."""
@@ -387,6 +401,7 @@ LONG FORM
 - tags: 20 high-RPM search tags, no '#'.
 - thumbnail_prompt: a bold, high-contrast crayon caricature or diagram, no text in the image.
 - thumbnail_text: exactly 2 punchy words (shown in chunky crayon text, added separately).
+- thumbnail_icon: the one icon that best sells the thumbnail.
 - chapters: exactly 6, in this order, with target_words that sum to about {total_words}:
   1. The hook (relatable question or shocking stat, promise the answer by the end) ~6%
   2. Explained like you're 5 (one simple physical metaphor, zero jargon) ~18%
@@ -399,11 +414,14 @@ LONG FORM
 SHORTS: {cfg.num_shorts} different "did you know / here's why" moments, each about 45 seconds (105-115 words) split into
 8-11 scenes of 3-5 seconds. Scene 1 is a 2-second shock hook. The last line must loop seamlessly back into the first
 line. Title under 70 characters ending with "#shorts". description: one sentence.
-Shorts image_prompt: vertical 9:16 composition, one big simple metaphor, the house crayon style.""", VideoPlan)
+Shorts image_prompt: vertical 9:16 composition, one big simple metaphor, the house crayon style.
+Every Shorts scene also needs card_text and icon.""", VideoPlan)
 
     scenes: list[dict] = []
     previous_tail = ""
-    for idx, chapter in enumerate(plan.chapters, start=1):
+    if not cfg.make_long_form:
+        log.info("Shorts-only day: skipping the long-form script")
+    for idx, chapter in enumerate(plan.chapters if cfg.make_long_form else [], start=1):
         n_scenes = max(3, round(chapter.target_words / 15))
         chunk: ChapterScenes = gemini_json(client, cfg, f"""{context}
 
@@ -416,7 +434,7 @@ Previous lines (continue naturally from these, do not repeat them): {previous_ta
 
 Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is ONE natural
 spoken sentence of 12-18 words (5-7 seconds). Each scene gets its own image_prompt showing that exact moment as a
-witty crayon visual metaphor (composition 16:9). sfx is one of: crayon_scribble, paper_flip, cash_register,
+witty crayon visual metaphor (composition 16:9), plus card_text and icon. sfx is one of: crayon_scribble, paper_flip, cash_register,
 bass_thud, none. Use sfx sparingly (about 1 in 4 scenes): paper_flip on topic shifts, cash_register on money
 moments, bass_thud on shocking reveals, crayon_scribble when something gets drawn or circled.
 {'Drop a retention loop about every 90 seconds ("And that is just the surface. Wait until you see...").' if idx in (2, 3, 4, 5) else ''}
@@ -426,6 +444,8 @@ moments, bass_thud on shocking reveals, crayon_scribble when something gets draw
                 "scene_number": len(scenes) + 1,
                 "narration": scene.narration.strip(),
                 "image_prompt": styled(scene.image_prompt),
+                "card_text": scene.card_text.strip(),
+                "icon": scene.icon.strip().lower(),
                 "sfx": scene.sfx if scene.sfx in SFX_KINDS else "none",
                 "chapter": chapter.title,
             })
@@ -444,6 +464,7 @@ moments, bass_thud on shocking reveals, crayon_scribble when something gets draw
             "tags": plan.tags,
             "thumbnail_prompt": styled(plan.thumbnail_prompt) + " --ar 16:9",
             "thumbnail_text": plan.thumbnail_text,
+            "thumbnail_icon": plan.thumbnail_icon.strip().lower(),
             "chapters": [c.title for c in plan.chapters],
             "scenes": scenes,
         },
@@ -451,7 +472,8 @@ moments, bass_thud on shocking reveals, crayon_scribble when something gets draw
             {
                 "title": s.title[:100],
                 "description": s.description,
-                "scenes": [{"narration": sc.narration.strip(), "image_prompt": styled(sc.image_prompt)} for sc in s.scenes],
+                "scenes": [{"narration": sc.narration.strip(), "image_prompt": styled(sc.image_prompt),
+                            "card_text": sc.card_text.strip(), "icon": sc.icon.strip().lower()} for sc in s.scenes],
             }
             for s in plan.shorts[: cfg.num_shorts]
         ],
@@ -516,7 +538,24 @@ def placeholder_image(text: str, out: Path, size: tuple[int, int]) -> Path:
     return out
 
 
-def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
+def drawn_card(scene: dict, size: tuple[int, int], out: Path) -> Path:
+    """Free crayon card from the scene's card_text + icon (guessed from the narration when missing)."""
+    narration = scene.get("narration", "")
+    text = scene.get("card_text") or drawn.guess_card_text(narration)
+    icon = scene.get("icon") if scene.get("icon") in drawn.ICONS else drawn.guess_icon(f"{text} {narration}")
+    drawn.set_font_path(find_font_file())
+    return drawn.draw_scene(text, icon, size, out.with_suffix(".png"), seed=narration)
+
+
+def scene_image(client, cfg: Config, scene: dict, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
+    if cfg.image_mode != "gemini" or mock or client is None:
+        return drawn_card(scene, size, out)
+    return generate_image(client, cfg, scene["image_prompt"], aspect, out, size, mock,
+                          fallback=lambda: drawn_card(scene, size, out))
+
+
+def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, size: tuple[int, int], mock: bool,
+                   fallback: Optional[Callable[[], Path]] = None) -> Path:
     if mock or client is None:
         return placeholder_image(prompt, out.with_suffix(".png"), size)
     from google.genai import types
@@ -560,8 +599,8 @@ def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, siz
             return out.with_suffix(".png")
         except Exception as exc:  # noqa: BLE001
             log.warning("%s gave up on %s: %s", name, out.name, exc)
-    log.error("All image models failed for %s, using a placeholder card", out.name)
-    return placeholder_image(prompt, out.with_suffix(".png"), size)
+    log.error("All image models failed for %s, using a drawn card instead", out.name)
+    return fallback() if fallback else placeholder_image(prompt, out.with_suffix(".png"), size)
 
 
 # --------------------------------------------------------------------------------------
@@ -813,7 +852,7 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
     log.info("[%s] Generating %d images", name, len(scenes))
     with ThreadPoolExecutor(max_workers=cfg.image_workers) as ex:
         images = list(ex.map(
-            lambda i_s: generate_image(client, cfg, i_s[1]["image_prompt"], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock),
+            lambda i_s: scene_image(client, cfg, i_s[1], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock),
             enumerate(scenes)))
 
     log.info("[%s] Synthesizing narration", name)
@@ -902,8 +941,16 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
 
 def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
     lf = script["long_form"]
-    base = generate_image(client, cfg, lf["thumbnail_prompt"] + ", absolutely no text or letters in the image",
-                          "16:9", cfg.tmp / "thumb_base.raw", (1280, 720), mock)
+    if cfg.image_mode != "gemini" or mock or client is None:
+        icon = lf.get("thumbnail_icon")
+        if icon not in drawn.ICONS:
+            icon = drawn.guess_icon(f"{lf.get('thumbnail_text', '')} {lf.get('title', '')}")
+        drawn.set_font_path(find_font_file())
+        base = drawn.draw_scene("", icon, (1280, 720), cfg.tmp / "thumb_base.png", seed=lf.get("title", ""),
+                                layout="thumb")
+    else:
+        base = generate_image(client, cfg, lf["thumbnail_prompt"] + ", absolutely no text or letters in the image",
+                              "16:9", cfg.tmp / "thumb_base.raw", (1280, 720), mock)
     img = ImageOps.fit(Image.open(base).convert("RGB"), (1280, 720))
     draw = ImageDraw.Draw(img)
     words = (lf.get("thumbnail_text") or "").upper().split()[:3]
@@ -1055,6 +1102,9 @@ def chapter_block(segments: list[Segment]) -> str:
 
 def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict:
     lf = script["long_form"]
+    if not cfg.make_long_form or not lf.get("scenes"):
+        log.info("No long-form video today (Shorts-only day)")
+        return {"skipped": "shorts-only day"}
     scenes = cap_scenes(lf["scenes"], cfg.max_scenes)
     video, segments = render_video(client, cfg, scenes, "long_form", vertical=False, mock=mock)
     thumb = make_thumbnail(client, cfg, script, mock)
@@ -1119,7 +1169,11 @@ def check_credentials(cfg: Config) -> int:
                       cfg.text_model, working_text)
         tmp = Path(env("WORK_DIR", "/tmp/pipeline")) / "check"
         tmp.mkdir(parents=True, exist_ok=True)
-        for model in (cfg.image_model, cfg.fallback_image_model):
+        if cfg.image_mode != "gemini":
+            drawn_card({"narration": "Fifty billion dollars", "card_text": "$50B", "icon": "money"},
+                       (640, 360), tmp / "drawn.raw")
+            log.info("Images: drawn locally for free (IMAGE_MODE=%s), no image API needed", cfg.image_mode)
+        for model in ((cfg.image_model, cfg.fallback_image_model) if cfg.image_mode == "gemini" else ()):
             try:
                 cfg_one = Config()
                 cfg_one.image_model = model
