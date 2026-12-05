@@ -15,6 +15,7 @@ from typing import Any, Optional
 import skia
 
 import cast
+import scenery
 from cast import Look, Pose, _paint, rgb, shade
 
 log = logging.getLogger("pipeline")
@@ -146,107 +147,26 @@ INDOOR = {  # wall, wall trim, floor
 
 
 def coded_background(setting: str, size: tuple[int, int], seed: str) -> skia.Image:
-    """Clean flat backdrop drawn in code: the free fallback when no FLUX token is set."""
+    """Furnished cartoon backdrop drawn in code: the free fallback when no FLUX token is set."""
     w, h = size
-    rng = random.Random(seed)
     surf = skia.Surface(w, h)
-    c = surf.getCanvas()
-    floor_y = h * (0.66 if h < w else 0.6)
-    setting = setting if setting in SETTINGS else "outdoors_grass"
-    if setting in ("space", "night_city"):
-        _grad(c, skia.Rect(0, 0, w, h), rgb("#0E1630"), rgb("#2A3A6B"))
-        for _ in range(140):
-            c.drawCircle(rng.uniform(0, w), rng.uniform(0, floor_y), rng.uniform(1, 3.2), _paint(0xDDFFFFFF))
-        if setting == "space":
-            c.drawCircle(w * 0.78, h * 0.25, min(w, h) * 0.16, _paint(rgb("#4F86C6")))
-            c.drawCircle(w * 0.74, h * 0.22, min(w, h) * 0.05, _paint(rgb("#6FBF73")))
-            c.drawCircle(w * 0.78, h * 0.25, min(w, h) * 0.16, _paint(cast.INK, 6))
-            _box(c, -10, floor_y, w + 10, h + 10, rgb("#C9CED6"))
-            for i in range(8):
-                x = i * w / 7
-                c.drawLine(x, floor_y, x + (x - w / 2) * 0.6, h, _paint(rgb("#AEB4BE"), 5))
-        else:
-            for i in range(9):
-                bw = w / 9
-                top = floor_y - rng.uniform(0.25, 0.6) * floor_y
-                _box(c, i * bw, top, (i + 1) * bw - 6, floor_y, rgb("#24304F"), 5)
-                for _ in range(10):
-                    wx = rng.uniform(i * bw + 10, (i + 1) * bw - 30)
-                    wy = rng.uniform(top + 10, floor_y - 30)
-                    c.drawRect(skia.Rect(wx, wy, wx + 14, wy + 18), _paint(rgb("#F6D46B")))
-            _box(c, -10, floor_y, w + 10, h + 10, rgb("#3B4252"))
-    elif setting in OUTDOOR:
-        st, sb, gt, gb = (rgb(x) for x in OUTDOOR[setting])
-        _grad(c, skia.Rect(0, 0, w, floor_y), st, sb)
-        for _ in range(3):
-            _cloud(c, rng.uniform(0, w * 0.85), rng.uniform(h * 0.05, floor_y * 0.4), rng.uniform(0.8, 1.4))
-        if setting == "desert":
-            _poly(c, [(0, floor_y), (w * 0.1, floor_y * 0.7), (w * 0.3, floor_y * 0.68), (w * 0.4, floor_y)],
-                  rgb("#C9714A"))
-            _poly(c, [(w * 0.6, floor_y), (w * 0.7, floor_y * 0.74), (w * 0.9, floor_y * 0.72), (w, floor_y * 0.8),
-                      (w, floor_y)], rgb("#B5603E"))
-        elif setting == "city_street":
-            for i in range(7):
-                bw = w / 7
-                top = floor_y * rng.uniform(0.25, 0.55)
-                col = rgb(rng.choice(["#E7C9A9", "#C9D6E3", "#E3B9A0", "#D6D0C4", "#B9C9B0"]))
-                _box(c, i * bw + 4, top, (i + 1) * bw - 4, floor_y, col, 5)
-                for r_ in range(int((floor_y - top) // 90)):
-                    for k in range(2):
-                        x0 = i * bw + 20 + k * (bw / 2 - 6)
-                        y0 = top + 25 + r_ * 90
-                        _box(c, x0, y0, x0 + bw / 2 - 40, y0 + 50, rgb("#BFE3F5"), 4)
-        elif setting == "forest" or setting == "outdoors_grass":
-            for i in range(6 if setting == "forest" else 3):
-                x = rng.uniform(0, w)
-                s = rng.uniform(0.7, 1.2) * h / 1080
-                _box(c, x - 14 * s, floor_y - 120 * s, x + 14 * s, floor_y + 4, rgb("#7A5235"), 5)
-                tree = skia.Path()
-                tree.addCircle(x, floor_y - 190 * s, 90 * s)
-                tree.addCircle(x - 60 * s, floor_y - 140 * s, 60 * s)
-                tree.addCircle(x + 60 * s, floor_y - 140 * s, 60 * s)
-                tree = skia.Op(tree, skia.Path(), skia.PathOp.kUnion_PathOp) or tree
-                c.drawPath(tree, _paint(rgb("#4E9A5B")))
-                c.drawPath(tree, _paint(cast.INK, 5))
-        elif setting == "castle":
-            _box(c, w * 0.15, floor_y * 0.35, w * 0.85, floor_y, rgb("#A7A29A"), 6)
-            for i in range(9):
-                x = w * 0.15 + i * (w * 0.7 / 8.5)
-                _box(c, x, floor_y * 0.3, x + w * 0.04, floor_y * 0.36, rgb("#A7A29A"), 5)
-            _box(c, w * 0.45, floor_y * 0.62, w * 0.55, floor_y, rgb("#5A4632"), 6, 30)
-        elif setting == "beach":
-            _box(c, -10, floor_y * 0.82, w + 10, floor_y + 2, rgb("#4FA3D9"), 0)
-        _grad(c, skia.Rect(0, floor_y, w, h), gt, gb)
-        c.drawLine(0, floor_y, w, floor_y, _paint(cast.INK, 6))
-    else:
-        wall, trim, floor = (rgb(x) for x in INDOOR[setting])
-        _box(c, -10, -10, w + 10, floor_y, wall, 0)
-        _box(c, -10, floor_y - 24, w + 10, floor_y, trim, 5)
-        _grad(c, skia.Rect(0, floor_y, w, h), floor, shade(floor, 0.85))
-        c.drawLine(0, floor_y, w, floor_y, _paint(cast.INK, 6))
-        # window + a few setting props
-        wx = w * rng.choice([0.12, 0.62])
-        _box(c, wx, floor_y * 0.22, wx + w * 0.24, floor_y * 0.62, rgb("#BFE3F5"), 7, 8)
-        c.drawLine(wx + w * 0.12, floor_y * 0.22, wx + w * 0.12, floor_y * 0.62, _paint(cast.INK, 6))
-        if setting in ("office", "classroom", "lab", "courtroom"):
-            dx = w * (0.62 if wx < w * 0.5 else 0.08)
-            _box(c, dx, floor_y * 0.85, dx + w * 0.3, floor_y * 0.92, rgb("#9B6B43"), 6, 6)
-            if setting == "classroom":
-                _box(c, w * 0.32, floor_y * 0.2, w * 0.6, floor_y * 0.55, rgb("#2F5D50"), 8, 6)
-            if setting == "lab":
-                for k in range(3):
-                    fx = dx + 40 + k * 90
-                    _box(c, fx, floor_y * 0.72, fx + 40, floor_y * 0.85, rgb(rng.choice(["#7FD1AE", "#F2A65A", "#8FB3F2"])), 5, 10)
-        elif setting in ("kitchen", "store", "factory", "hospital", "home"):
-            col = {"kitchen": "#D7DEE3", "store": "#C98E5A", "factory": "#7F8790", "hospital": "#FFFFFF",
-                   "home": "#C77D5A"}[setting]
-            cx = w * (0.55 if wx < w * 0.5 else 0.05)
-            _box(c, cx, floor_y * 0.7, cx + w * 0.4, floor_y, rgb(col), 6, 8)
-            if setting == "store":
-                for k in range(4):
-                    _box(c, cx + 20 + k * w * 0.09, floor_y * 0.6, cx + 20 + k * w * 0.09 + w * 0.06, floor_y * 0.7,
-                         rgb(rng.choice(["#E5533D", "#F2C14E", "#4FA3D9", "#6FBF73"])), 5, 6)
+    scenery.draw_backdrop(surf.getCanvas(), setting if setting in SETTINGS else "outdoors_grass", w, h, seed)
     return surf.makeImageSnapshot()
+
+
+_TYPEFACE = None
+
+
+def sign_typeface():
+    global _TYPEFACE
+    if _TYPEFACE is None:
+        for name in ("Montserrat", "Arial Black", "DejaVu Sans", "Helvetica"):
+            tf = skia.Typeface(name, skia.FontStyle.Bold())
+            if tf is not None and tf.getFamilyName().lower().startswith(name.lower().split()[0]):
+                _TYPEFACE = tf
+                break
+        _TYPEFACE = _TYPEFACE or skia.Typeface("", skia.FontStyle.Bold())
+    return _TYPEFACE
 
 
 def load_background(path: Optional[Path], setting: str, size: tuple[int, int], seed: str) -> skia.Image:
@@ -269,7 +189,7 @@ def _cover_rect(img_w: int, img_h: int, w: int, h: int) -> skia.Rect:
     return skia.Rect.MakeXYWH((img_w - sw) / 2, (img_h - sh) / 2, sw, sh)
 
 
-def _shots(n: int, shots: int, focus: list[tuple[float, float]], index: int) -> list[tuple[int, int, tuple]]:
+def _shots(n: int, shots: int, focus: list[tuple[float, float]], index: int, vertical: bool = False) -> list[tuple[int, int, tuple]]:
     """Plan hard-cut shots: wide first, then close-ups on the actors (zoom, fx, fy start/end)."""
     out = []
     bounds = [round(n * (k + 1) / shots) for k in range(shots)]
@@ -279,7 +199,7 @@ def _shots(n: int, shots: int, focus: list[tuple[float, float]], index: int) -> 
             cam = (1.0, 1.06, 0.5, 0.5, 0.5, 0.5)
         else:
             fx, fy = focus[(index + k) % len(focus)] if focus else (0.5, 0.45)
-            z = 1.45 if k % 2 else 1.25
+            z = (1.45 if k % 2 else 1.25) if not vertical else (1.22 if k % 2 else 1.12)
             cam = (z, z + 0.06, fx, fx + 0.01, fy, fy)
         out.append((a, b, cam))
         a = b
@@ -291,11 +211,14 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
                   ffmpeg: str = "ffmpeg", framing: Optional[tuple[float, float]] = None) -> Path:
     w, h = size
     vertical = h > w
-    bg = load_background(background, scene.get("setting", ""), size, scene.get("narration", ""))
+    # seed on the place description so every scene in the same location gets the identical room
+    bg = load_background(background, scene.get("setting", ""), size, scene.get("background") or scene.get("setting", ""))
+    indoor = scene.get("setting", "") in scenery.INDOOR
+    sign = (scene.get("card_text") or "").strip() if indoor and scene.get("sign", True) else ""
     src = _cover_rect(bg.width(), bg.height(), w, h)
     n = max(1, round(duration * fps))
-    floor = h * (0.93 if not vertical else 0.74)
-    char_h = h * (0.62 if not vertical else 0.33)
+    floor = h * (0.93 if not vertical else 0.78)
+    char_h = h * (0.64 if not vertical else 0.41)
     if framing:  # (floor, character height) as fractions of frame height, e.g. a big waist-up thumbnail
         floor, char_h = h * framing[0], h * framing[1]
     actors = [a for a in (scene.get("actors") or []) if a.get("name", "").lower() in cast_looks][:3]
@@ -315,8 +238,8 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
     speaker = (scene.get("speaker") or "").lower()
     rng = random.Random(scene.get("narration", ""))
     phases = {a["name"].lower(): rng.uniform(0, 3) for a, _ in placed}
-    focus = [(x, (floor - char_h * 0.62) / h) for _, x in placed]
-    shots = _shots(n, max(1, min(4, round(duration / 2.8))) if duration > 3.6 else 1, focus, index)
+    focus = [(x, (floor - char_h * (0.62 if not vertical else 0.38)) / h) for _, x in placed]
+    shots = _shots(n, max(1, min(4, round(duration / 2.8))) if duration > 3.6 else 1, focus, index, vertical)
     word_spans = [(wd.start, wd.end) for wd in words]
 
     def talking(t: float) -> float:
@@ -351,6 +274,8 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
             canvas.scale(z, z)
             canvas.translate(-cx, -cy)
             canvas.drawImageRect(bg, src, skia.Rect(0, 0, w, h), sampling, paint_img)
+            if sign:
+                scenery.wall_sign(canvas, sign, w, h, sign_typeface())
             # soft ground shadow + characters (moving "on twos" like hand animation)
             tq = math.floor(t * 12) / 12
             for actor, x in placed:

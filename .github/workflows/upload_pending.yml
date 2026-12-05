@@ -22,6 +22,7 @@ jobs:
     env:
       UPLOAD_TO_YOUTUBE: "true"
       UPLOAD_PRIVACY: private
+      SCHEDULE_PUBLISH: ${{ vars.SCHEDULE_PUBLISH }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

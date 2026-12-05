@@ -904,7 +904,7 @@ def build_ass(words: list[Word], size: tuple[int, int], vertical: bool, font: st
     w, h = size
     fontsize, margin_v, per_line = (96, 560, 3) if vertical else (74, 110, 4)
     if high and vertical:  # story Shorts: captions sit in the open sky above the cast, never over faces
-        margin_v = 1290
+        margin_v = 1420
     max_chars = 15 if vertical else 30
     header = f"""[Script Info]
 ScriptType: v4.00+
@@ -1348,6 +1348,23 @@ def clean_tags(tags: list[str]) -> list[str]:
     return out
 
 
+def publish_time(title: str) -> Optional[str]:
+    """Scheduled public time for this title from SCHEDULE_FILE (only when SCHEDULE_PUBLISH=true), if still ahead."""
+    if not env_bool("SCHEDULE_PUBLISH", False):
+        return None
+    path = Path(env("SCHEDULE_FILE", str(Path(__file__).resolve().parent / "scripts/batch/schedule.json")))
+    if not path.exists():
+        return None
+    key = re.sub(r"\s*#shorts\s*$", "", title, flags=re.I).strip().lower()
+    when = {k.strip().lower(): v for k, v in json.loads(path.read_text()).items()}.get(key)
+    if not when:
+        return None
+    if dt.datetime.fromisoformat(when.replace("Z", "+00:00")) <= dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30):
+        log.warning("Scheduled time for '%s' has passed; uploading as private for you to publish", title)
+        return None
+    return when
+
+
 def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags: list[str],
                  thumbnail: Optional[Path] = None) -> str:
     from googleapiclient.errors import HttpError
@@ -1363,7 +1380,8 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
             "defaultAudioLanguage": "en",
         },
         "status": {
-            "privacyStatus": cfg.privacy,
+            "privacyStatus": "private" if publish_time(title) else cfg.privacy,
+            **({"publishAt": publish_time(title)} if publish_time(title) else {}),
             "selfDeclaredMadeForKids": False,
             "containsSyntheticMedia": True,  # AI-generated voice + images disclosure
             "embeddable": True,
@@ -1392,7 +1410,8 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
                 continue
             raise
     video_id = response["id"]
-    log.info("Uploaded %s -> https://youtu.be/%s (%s)", path.name, video_id, cfg.privacy)
+    log.info("Uploaded %s -> https://youtu.be/%s (%s)", path.name, video_id,
+             f"goes public {publish_time(title)}" if publish_time(title) else cfg.privacy)
     if thumbnail:
         try:
             yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumbnail), mimetype="image/jpeg")).execute()
@@ -1422,7 +1441,9 @@ def upload_pending(cfg: Config, root: Path) -> int:
     yt = youtube_client()
     have = {t.strip().lower() for t in recent_titles(200)}
     done = failed = 0
-    for meta_path in sorted(root.rglob("pending/*.json")):
+    queued = sorted(root.rglob("pending/*.json"),  # earliest scheduled first, so nothing misses its slot
+                    key=lambda p_: publish_time(json.loads(p_.read_text())["title"]) or "9999")
+    for meta_path in queued:
         meta = json.loads(meta_path.read_text())
         if meta["title"].strip().lower() in have:
             log.info("Already on the channel, skipping: %s", meta["title"])

@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
       shorts_per_slot:
-        description: "Shorts per slot (5 slots)"
+        description: "Shorts per slot (6 slots)"
         default: "5"
       long_minutes:
         description: "Long video length in minutes"
@@ -33,6 +33,7 @@ env:
   IMAGE_MODE: ${{ vars.IMAGE_MODE }}
   TTS_VOICE: ${{ vars.TTS_VOICE }}
   TTS_RATE: ${{ vars.TTS_RATE }}
+  SCHEDULE_PUBLISH: ${{ vars.SCHEDULE_PUBLISH }} # true = each video goes public at its time in scripts/batch/schedule.json
 
 jobs:
   slot:
@@ -53,6 +54,8 @@ jobs:
             focus: "psychology, the human body, health myths and strange things your brain does"
           - slot: 5
             focus: "technology, AI, space, aviation, nature and extreme places on Earth"
+          - slot: 6
+            focus: "food, animals, sports, pop culture, brand origins, travel and strange laws"
     env:
       TOPIC_FOCUS: ${{ matrix.focus }}
     steps:

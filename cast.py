@@ -8,6 +8,7 @@ frame of every video draws that person the same way. Poses and expressions are p
 from __future__ import annotations
 
 import math
+import os
 from dataclasses import dataclass, field
 from typing import Optional
 
@@ -114,8 +115,14 @@ def arm_points(side: int, angles: tuple[float, float]) -> list[tuple[float, floa
     return [(sx, sy), (ex, ey), (ex + 140 * math.sin(a2), ey + 140 * math.cos(a2))]
 
 
+STYLE = os.environ.get("CAST_STYLE", "bean")  # bean = round body, stick limbs (default); classic = blocky
+SHADED = True
+
+
 def draw_character(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, height: float) -> None:
     """Draw a character standing with feet at (x, y), `height` pixels tall."""
+    if STYLE == "bean":
+        return draw_bean(c, look, pose, x, y, height)
     s = height / 1000.0
     c.save()
     c.translate(x, y)
@@ -202,6 +209,20 @@ def draw_character(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, h
     # --- neck + head
     c.drawPath(_rrect(-38, -700, 38, -630, 14), _paint(shade(skin, 0.9)))
     hy, hr = -830, 175
+    _draw_head(c, look, pose, skin, hair, hy, hr)
+
+    # --- near arm (in front)
+    near_pts = arm_points(1, ARM_POSES.get(pose.arms, ARM_POSES["idle"])[0])
+    _limb(c, near_pts, 74, sleeve)
+    _fill_outline(c, _circle(*near_pts[-1], 38), skin, 8)
+    if pose.arms == "point":
+        hx, hy2 = near_pts[-1]
+        c.drawLine(hx + 20, hy2 - 4, hx + 70, hy2 - 8, _paint(INK, 30))
+        c.drawLine(hx + 20, hy2 - 4, hx + 70, hy2 - 8, _paint(skin, 16))
+    c.restore()
+
+def _draw_head(c: skia.Canvas, look: Look, pose: Pose, skin: int, hair: int, hy: float, hr: float) -> None:
+    """Hair, ears, face, expression and hat, centred on (0, hy) with radius hr (character units)."""
     if look.hair in ("long", "bun", "ponytail") or look.outfit == "astronaut":
         back = skia.Path()
         if look.outfit == "astronaut":
@@ -217,7 +238,14 @@ def draw_character(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, h
             _fill_outline(c, pt, hair)
     for ex in (-hr + 4, hr - 4):  # ears
         _fill_outline(c, _circle(ex, hy + 10, 34), shade(skin, 0.95), 8)
-    _fill_outline(c, _circle(0, hy, hr), skin)
+    face = _circle(0, hy, hr)
+    c.drawPath(face, _paint(skin))
+    if SHADED:  # soft cel shading: darker crescent on the back of the head
+        c.save(); c.clipPath(face, doAntiAlias=True)
+        c.drawPath(_circle(-hr * 0.55, hy + hr * 0.25, hr * 0.95), _paint(shade(skin, 0.9)))
+        c.drawPath(_circle(hr * 0.12, hy - hr * 0.05, hr * 0.98), _paint(skin))
+        c.restore()
+    c.drawPath(face, _paint(INK, 9))
 
     # hair on top
     if look.hair == "short":
@@ -337,12 +365,142 @@ def draw_character(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, h
         glare = skia.Path(); glare.addArc(skia.Rect(-hr - 30, hy - hr - 30, hr + 30, hy + hr + 30), 200, 50)
         c.drawPath(glare, _paint(0xAAFFFFFF, 14))
 
-    # --- near arm (in front)
-    near_pts = arm_points(1, ARM_POSES.get(pose.arms, ARM_POSES["idle"])[0])
-    _limb(c, near_pts, 74, sleeve)
-    _fill_outline(c, _circle(*near_pts[-1], 38), skin, 8)
-    if pose.arms == "point":
-        hx, hy2 = near_pts[-1]
-        c.drawLine(hx + 20, hy2 - 4, hx + 70, hy2 - 8, _paint(INK, 30))
-        c.drawLine(hx + 20, hy2 - 4, hx + 70, hy2 - 8, _paint(skin, 16))
+
+def _egg(top: float = -705, bottom: float = -290, w: float = 170) -> skia.Path:
+    p = skia.Path()
+    p.moveTo(0, top)
+    p.cubicTo(w * 0.68, top, w * 1.01, top + 145, w, top + 275)
+    p.cubicTo(w * 0.99, bottom - 30, w * 0.6, bottom, 0, bottom)
+    p.cubicTo(-w * 0.6, bottom, -w * 0.99, bottom - 30, -w, top + 275)
+    p.cubicTo(-w * 1.01, top + 145, -w * 0.68, top, 0, top)
+    return p
+
+
+def _bean_arm(side: int, angles) -> list[tuple[float, float]]:
+    sx, sy = side * 120, -590
+    a1, a2 = (math.radians(a) for a in angles)
+    ex, ey = sx + 145 * math.sin(a1), sy + 145 * math.cos(a1)
+    return [(sx, sy), (ex, ey), (ex + 135 * math.sin(a2), ey + 135 * math.cos(a2))]
+
+
+def _stick(c, pts, w=15):
+    path = skia.Path()
+    path.moveTo(*pts[0])
+    for q in pts[1:]:
+        path.lineTo(*q)
+    c.drawPath(path, _paint(INK, w))
+
+
+def draw_bean(c: skia.Canvas, look: Look, pose: Pose, x: float, y: float, height: float) -> None:
+    """Round 'bean' body with stick arms and legs, ball hands, big shaded head."""
+    s = height / 1000.0
+    c.save()
+    c.translate(x, y)
+    c.scale(s * pose.facing, s)
+    skin = rgb(SKIN.get(look.skin, look.skin))
+    hair = rgb(HAIR.get(look.hair_color, look.hair_color))
+    top = rgb(look.top)
+    if look.outfit == "astronaut":
+        top = rgb("#F2F2F0")
+    if look.outfit == "labcoat":
+        top = rgb("#FAFAFA")
+    arms = ARM_POSES.get(pose.arms, ARM_POSES["idle"])
+
+    # legs: thin sticks with little feet pointing the way they face
+    for lx in (-50, 50):
+        _stick(c, [(lx, -320), (lx + 3, -14), (lx + 42, -14)], 16)
+
+    # far arm behind the body
+    far = _bean_arm(-1, arms[1])
+    _stick(c, far)
+    _fill_outline(c, _circle(*far[-1], 30), shade(skin, 0.93), 7)
+
+    # torso with soft shading
+    body = _egg()
+    c.drawPath(body, _paint(shade(top, 0.84)))
+    c.save()
+    c.clipPath(body, doAntiAlias=True)
+    lit = skia.Path()
+    lit.addOval(skia.Rect(-140, -720, 200, -320))
+    c.drawPath(lit, _paint(top))
+    _outfit_details(c, look, top)
+    hl = skia.Path()
+    hl.addOval(skia.Rect(40, -660, 120, -560))
+    c.drawPath(hl, _paint(0x1FFFFFFF))
     c.restore()
+    c.drawPath(body, _paint(INK, 9))
+
+    # head overlaps the top of the body (no neck), like most cartoon explainers
+    _draw_head(c, look, pose, skin, hair, -870, 190)
+
+    # near arm in front
+    near = _bean_arm(1, arms[0])
+    _stick(c, near)
+    if pose.arms == "point":
+        hx, hy2 = near[-1]
+        c.drawLine(hx + 18, hy2 - 3, hx + 62, hy2 - 6, _paint(INK, 26))
+        c.drawLine(hx + 18, hy2 - 3, hx + 62, hy2 - 6, _paint(skin, 12))
+    _fill_outline(c, _circle(*near[-1], 32), skin, 7)
+    c.restore()
+
+
+def _outfit_details(c: skia.Canvas, look: Look, top: int) -> None:
+    """Clothing details drawn inside the (already clipped) bean torso."""
+    o = look.outfit
+    ink = lambda w: _paint(INK, w)  # noqa: E731
+    if o == "suit":
+        v = skia.Path(); v.moveTo(-62, -720); v.lineTo(0, -560); v.lineTo(62, -720); v.close()
+        c.drawPath(v, _paint(rgb("#F4F4F2")))
+        tie = skia.Path()
+        tie.moveTo(-13, -690); tie.lineTo(13, -690); tie.lineTo(20, -575); tie.lineTo(0, -545); tie.lineTo(-20, -575)
+        tie.close()
+        _fill_outline(c, tie, rgb("#B8322A"), 5)
+        for sx in (-1, 1):
+            c.drawLine(sx * 78, -705, sx * 18, -545, ink(7))
+        c.drawLine(0, -545, 0, -280, ink(6))
+        c.drawCircle(-22, -470, 7, _paint(INK)); c.drawCircle(-22, -400, 7, _paint(INK))
+    elif o == "labcoat":
+        c.drawPath(_rrect(-48, -720, 48, -280, 0), _paint(rgb(look.bottom if look.bottom else "#4C7BD9")))
+        for sx in (-1, 1):
+            c.drawLine(sx * 90, -705, sx * 48, -560, ink(7))
+            c.drawLine(sx * 48, -560, sx * 48, -280, ink(6))
+        c.drawPath(_rrect(70, -470, 130, -420, 8), ink(5))
+    elif o == "scrubs":
+        v = skia.Path(); v.moveTo(-55, -705); v.lineTo(0, -610); v.lineTo(55, -705)
+        c.drawPath(v, ink(8))
+        c.drawPath(_rrect(-115, -500, -45, -440, 10), ink(6))
+    elif o == "apron":
+        ap = _rrect(-110, -610, 110, -250, 40)
+        _fill_outline(c, ap, rgb("#F4F1EA"), 6)
+        c.drawPath(_rrect(-60, -470, 60, -400, 10), ink(5))
+        for sx in (-1, 1):
+            c.drawLine(sx * 85, -610, sx * 120, -720, ink(6))
+    elif o == "vest":
+        for sx in (-1, 1):
+            x0, x1 = (-200, -55) if sx < 0 else (55, 200)
+            _fill_outline(c, _rrect(x0, -730, x1, -260, 30), rgb("#FF8A1E"), 6)
+            for yy in (-500, -430):
+                c.drawLine(x0 + 10, yy, x1 - 10, yy, _paint(rgb("#ECECEC"), 18))
+    elif o == "astronaut":
+        _fill_outline(c, _rrect(-70, -600, 70, -500, 16), rgb("#2E5AAC"), 6)
+        c.drawCircle(-30, -550, 12, _paint(rgb("#E5533D"))); c.drawCircle(10, -550, 12, _paint(rgb("#F2C14E")))
+        c.drawLine(-170, -380, 170, -380, _paint(shade(top, 0.8), 22))
+    elif o == "hoodie":
+        _fill_outline(c, _rrect(-90, -430, 90, -340, 24), shade(top, 0.92), 6)
+        c.drawLine(-28, -700, -32, -600, _paint(0xFFFFFFFF, 9))
+        c.drawLine(28, -700, 32, -600, _paint(0xFFFFFFFF, 9))
+        hood = skia.Path(); hood.moveTo(-110, -705); hood.quadTo(0, -620, 110, -705)
+        c.drawPath(hood, ink(7))
+    elif o == "uniform":
+        for by in (-620, -540, -460, -380):
+            c.drawCircle(0, by, 11, _paint(rgb("#E8C547")))
+            c.drawCircle(0, by, 11, ink(4))
+        c.drawLine(-180, -350, 180, -350, _paint(shade(top, 0.7), 26))
+        star = _circle(85, -590, 24)
+        _fill_outline(c, star, rgb("#E8C547"), 5)
+    else:  # shirt: collar + buttons
+        col = skia.Path(); col.moveTo(-58, -702); col.lineTo(-18, -650); col.lineTo(0, -690); col.lineTo(18, -650)
+        col.lineTo(58, -702)
+        c.drawPath(col, ink(7))
+        for by in (-600, -530, -460):
+            c.drawCircle(0, by, 7, _paint(shade(top, 0.6)))
