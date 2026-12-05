@@ -74,8 +74,10 @@ class Config:
     text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.8-flash"))
     image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"))
     fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-nano-banana-2.1"))
-    # drawn = free crayon cards drawn by Pillow; gemini = AI images (needs paid Gemini API credit)
-    image_mode: str = field(default_factory=lambda: (env("IMAGE_MODE", "drawn") or "drawn").lower())
+    # gemini = AI cartoon story scenes (needs Gemini API credit, ideally via GEMINI_IMAGE_API_KEY);
+    # drawn = free crayon cards drawn by Pillow. Default: gemini when an image key is set.
+    image_mode: str = field(default_factory=lambda: (env("IMAGE_MODE") or (
+        "gemini" if env("GEMINI_IMAGE_API_KEY") else "drawn")).lower())
     # false on "Shorts only" days: skips writing and rendering the long video (saves free-tier calls)
     make_long_form: bool = field(default_factory=lambda: env_bool("MAKE_LONG_FORM", True))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
@@ -84,8 +86,8 @@ class Config:
     tts_rate: str = field(default_factory=lambda: env("TTS_RATE", "+6%"))
 
     long_minutes: int = field(default_factory=lambda: int(env("LONG_FORM_MINUTES", "12")))
-    max_scenes: int = field(default_factory=lambda: int(env("MAX_SCENES", "120")))
-    short_max_scenes: int = field(default_factory=lambda: int(env("SHORT_MAX_SCENES", "12")))
+    max_scenes: int = field(default_factory=lambda: int(env("MAX_SCENES", "70")))
+    short_max_scenes: int = field(default_factory=lambda: int(env("SHORT_MAX_SCENES", "10")))
     num_shorts: int = field(default_factory=lambda: int(env("NUM_SHORTS", "3")))
     fps: int = field(default_factory=lambda: int(env("FPS", "30")))
     image_workers: int = field(default_factory=lambda: int(env("IMAGE_WORKERS", "3")))
@@ -108,22 +110,26 @@ class Config:
 
 
 STYLE_ANCHOR = (
-    "hand-drawn colored wax crayon and pastel illustration on textured cream sketchpad paper (#F8F5EE), "
-    "witty editorial cartoon style, rough waxy crayon outlines, vibrant primary crayon colors "
-    "(red, yellow, blue, green), minimalist clean paper background, flat 2D illustration, "
-    "no 3D, no shading gradients, no photorealism"
+    "STYLE: polished flat 2D cartoon illustration like a modern animated YouTube explainer. Simple characters with "
+    "big round heads, small black dot eyes, simple expressive eyebrows and mouths, short necks, clean bold dark "
+    "outlines, flat soft colors with light cel shading. Detailed, believable real-world background (rooms, streets, "
+    "landscapes, factories, labs, historical settings) drawn in the same clean cartoon style. Cinematic framing, "
+    "clear focal point, warm natural lighting, rich but harmonious colors. Absolutely no text, letters, numbers, "
+    "logos, watermarks, speech bubbles or captions in the image. Not photorealistic, not 3D, not anime, not crayon"
 )
 
 DISCLAIMER = (
-    "⚠️ This video is for educational and entertainment purposes only and is not financial, "
-    "investment, tax or legal advice. We are not licensed financial advisors. News figures reflect "
-    "reporting at the time of production and may change. Do your own research and talk to a licensed "
-    "professional before making financial decisions."
+    "This video is for educational and entertainment purposes only. It is not financial, medical or legal advice. "
+    "Figures reflect reporting at the time of production. Illustrations are cartoon dramatizations."
 )
 
 SFX_KINDS = ("crayon_scribble", "paper_flip", "cash_register", "bass_thud")
 
 NEWS_FEEDS = [
+    "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
     "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
     "https://news.google.com/rss/search?q=artificial+intelligence+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -173,9 +179,9 @@ def fmt_ts(seconds: float) -> str:
 def styled(prompt: str) -> str:
     """Strip Midjourney flags and force the house style onto every image prompt."""
     prompt = re.sub(r"--\w+\s+\S+", "", prompt).strip().rstrip(",. ")
-    if "no photorealism" not in prompt.lower():
-        prompt = f"{prompt}, {STYLE_ANCHOR}"
-    return prompt + ". Any written labels must be 1 to 3 short, correctly spelled words."
+    if "STYLE: polished flat 2D cartoon" not in prompt:
+        prompt = f"{prompt}. {STYLE_ANCHOR}"
+    return prompt
 
 
 def find_font_file() -> Optional[str]:
@@ -216,18 +222,30 @@ class ChapterPlan(BaseModel):
     target_words: int
 
 
+class Character(BaseModel):
+    name: str
+    look: str
+
+
 class ShortScene(BaseModel):
     narration: str
     image_prompt: str
+    characters: list[str]
     card_text: str
     icon: str
-    host_mood: str
+    sfx: str
 
 
 class ShortPlan(BaseModel):
     title: str
     description: str
+    tags: list[str]
+    characters: list[Character]
     scenes: list[ShortScene]
+
+
+class ShortsPlan(BaseModel):
+    shorts: list[ShortPlan]
 
 
 class VideoPlan(BaseModel):
@@ -238,17 +256,17 @@ class VideoPlan(BaseModel):
     thumbnail_prompt: str
     thumbnail_text: str
     thumbnail_icon: str
+    characters: list[Character]
     chapters: list[ChapterPlan]
-    shorts: list[ShortPlan]
 
 
 class Scene(BaseModel):
     scene_number: int
     narration: str
     image_prompt: str
+    characters: list[str]
     card_text: str
     icon: str
-    host_mood: str
     sfx: str
 
 
@@ -260,30 +278,33 @@ class ChapterScenes(BaseModel):
 # 1. Trend + script engine (Gemini)
 # --------------------------------------------------------------------------------------
 
-SYSTEM_PROMPT = f"""You are the autonomous Creative Director and head writer for "{{channel}}", a faceless YouTube
-explainer channel about finance, AI and technology. Tagline: big finance and tech, drawn small.
+SYSTEM_PROMPT = f"""You are the head writer and director of "{{channel}}", a faceless animated YouTube channel that answers
+the questions everybody secretly wants answered. Format: cartoon STORIES, not lectures. Every video follows a character
+through a situation, so the viewer learns the answer by watching what happens to them.
 
-VOICE: sharp, curious, conversational, slightly dramatic, radically simple. Explain billion-dollar mechanics like you
-are sketching on a diner napkin for a smart friend. Every topic is framed around a hidden mechanism
-("How X secretly...", "Why X is actually...", "X explained like you're 5", "What nobody tells you about X").
+WRITING (this is what makes videos go viral):
+- Open with the strangest, most specific fact or image in the first 2 seconds, then the question it raises.
+- Tell it as a story: a person (a railroad worker, a medieval guard, a cashier, a scientist, a CEO) wants something,
+  hits a problem, and the twist is the answer. Use "he", "she", "they", concrete actions and sensory details.
+- Short spoken sentences. One idea per sentence. Plain words a 12-year-old knows. Mild humor and personality.
+- Build tension, then pay it off with a satisfying "so that's why" reveal. No filler, no "in this video".
+- Accuracy: only real, well-established facts. Illustrative characters may be unnamed composites ("a worker"),
+  but never invent events, numbers, quotes or studies, and never claim a made-up story really happened.
+  Attribute fresh news ("reportedly"). Never give personal financial, medical or legal advice.
 
-VISUAL STYLE for every image prompt: {STYLE_ANCHOR}. Use one concrete, funny visual metaphor per scene
-(e.g. an AI data center drawn as a giant thirsty monster drinking a town's power lines). Never 3D, never photorealistic.
-Never imitate a real channel's branding, a real person's likeness or a company logo; draw companies as simple
-generic characters or buildings with a short label.
+VISUALS: every scene has an image_prompt describing ONE illustrated cartoon frame: who is in it (use the character
+names), what they are doing, their facial expression, the setting, and the camera framing (wide establishing shot,
+medium shot, close-up on a face or object, over-the-shoulder, bird's-eye). Vary framing scene to scene like a film.
+Show the idea literally and dramatically. No text, numbers or logos inside images. Never depict a real person's
+likeness or a real company logo: real people become generic cartoon characters described by role.
+{STYLE_ANCHOR}
 
-ACCURACY RULES (critical):
-- Only state specific numbers, dates or events that appear in the provided headlines or research notes, or that are
-  widely established. Never invent statistics, quotes or sources.
-- Attribute fresh news figures ("reportedly", "according to reports").
-- Educational only. Never tell the viewer to buy or sell a specific investment. Practical takeaways are general
-  (understand what you own, check your bill, compare rates, talk to a licensed professional).
+characters: define every recurring character once with a precise, fixed visual description (age, hair, skin tone,
+clothing colors, one distinctive item) so every frame draws them identically. Each scene lists which named
+characters appear in it.
 
-ON-SCREEN CARDS: every scene also gets card_text (2 to 5 punchy words shown big on screen, the key idea or number of
-that moment, numbers as digits like "$50B" or "20%", no full sentences), icon (exactly one of: {', '.join(drawn.ICONS)})
-and host_mood: how Bex, the channel's cartoon host who stands beside every card, reacts to that line (exactly one of:
-{', '.join(drawn.HOST_MOODS)}). Vary it with the story: "explain" for walkthroughs, "shocked" for big reveals,
-"worried" for risks, "thinking" for questions, "smug" for clever twists, "excited" for wins, "sad" for losses.
+Fallback cards (only used if images fail): card_text is 2-5 punchy words, icon is exactly one of:
+{', '.join(drawn.ICONS)}.
 
 TTS RULES for every narration field: plain spoken English, numbers written as words ("fifty billion dollars",
 "twenty percent"), no symbols, no emojis, no stage directions, no brackets."""
@@ -322,6 +343,14 @@ def gemini_client():
     if not key:
         raise RuntimeError("GEMINI_API_KEY is not set")
     return genai.Client(api_key=key)
+
+
+def image_client():
+    """Images can use a separate key (a project with prepaid credit) so text stays on the free tier."""
+    from google import genai
+
+    key = env("GEMINI_IMAGE_API_KEY") or env("GEMINI_API_KEY") or env("GOOGLE_API_KEY")
+    return genai.Client(api_key=key) if key else None
 
 
 def gemini_json(client, cfg: Config, prompt: str, schema: type[BaseModel], temperature: float = 0.9) -> Any:
@@ -372,19 +401,88 @@ def gemini_research(client, cfg: Config, pick: TopicPick) -> str:
         return ""
 
 
+def recent_titles(limit: int = 60) -> list[str]:
+    """Titles already on the channel, so we never repeat a topic. Empty if YouTube secrets are missing."""
+    try:
+        yt = youtube_client()
+        ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+        uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+        items = yt.playlistItems().list(part="snippet", playlistId=uploads, maxResults=min(50, limit)).execute()
+        titles = [it["snippet"]["title"] for it in items.get("items", [])]
+        log.info("Found %d existing channel titles to avoid", len(titles))
+        return titles
+    except Exception as exc:  # noqa: BLE001 - nice to have
+        log.info("Could not read existing titles (%s)", str(exc)[:100])
+        return []
+
+
+def _characters(chars) -> list[dict]:
+    return [{"name": c.name.strip(), "look": c.look.strip()} for c in chars if c.name.strip()]
+
+
+def plan_shorts(client, cfg: Config, today: str, headlines: str, avoid: list[str]) -> list[dict]:
+    plan: ShortsPlan = gemini_json(client, cfg, f"""Today is {today}.
+Trending headlines right now (use them for timely hooks when a strong curiosity question fits, otherwise ignore):
+{headlines}
+
+Titles already on the channel (never repeat these topics): {json.dumps(avoid) if avoid else '(none yet)'}
+
+Write {cfg.num_shorts} YouTube Shorts. Each answers ONE question millions of people are curious about, the kind that
+gets 10M+ views: "Why perfect railroads don't work", "How a mirror rigged a horse race", "Why cashiers keep winning
+the lottery", "The instinct that makes you crash", "Why astronauts can't flush in space". Mix categories across the
+{cfg.num_shorts}: everyday science, engineering, history, psychology, money and business, the human body, crime and
+heists, nature, technology. At most one may hook into a trending headline. All facts must be true and well known.
+
+For each Short:
+- title: under 50 characters, a curiosity statement or "Why/How" question, no hashtags, no clickbait lies.
+- description: one curious sentence.
+- tags: 8 search tags.
+- characters: 1-3 recurring characters with fixed looks.
+- scenes: exactly 9 scenes, 125-145 spoken words total (about 50-55 seconds). Each scene's narration is 1-2 short
+  sentences (13-17 words). Scene 1 is the hook: the most surprising fact or image, under 8 words, then the story
+  starts in scene 2. The final scene delivers the payoff and its last words loop naturally into scene 1.
+- every scene: image_prompt (vertical 9:16 composition, subject large in the frame), characters, card_text, icon,
+  sfx (one of: bass_thud, paper_flip, cash_register, crayon_scribble, none; bass_thud on the hook and big reveals,
+  mostly none).""", ShortsPlan, temperature=1.0)
+    shorts = []
+    for sp in plan.shorts[: cfg.num_shorts]:
+        shorts.append({
+            "title": sp.title.strip()[:90],
+            "description": sp.description.strip(),
+            "tags": sp.tags,
+            "characters": _characters(sp.characters),
+            "scenes": [{"narration": sc.narration.strip(), "image_prompt": sc.image_prompt.strip(),
+                        "characters": sc.characters, "card_text": sc.card_text.strip(),
+                        "icon": sc.icon.strip().lower(),
+                        "sfx": sc.sfx if sc.sfx in SFX_KINDS else "none"} for sc in sp.scenes],
+        })
+        log.info("Short planned: %s", sp.title)
+    return shorts
+
+
 def plan_script(client, cfg: Config) -> dict:
     today = dt.date.today().strftime("%A, %B %d, %Y")
     headlines = "\n".join(fetch_headlines())
+    avoid = recent_titles()
+    shorts = plan_shorts(client, cfg, today, headlines, avoid)
+    script: dict[str, Any] = {"topic": shorts[0]["title"] if shorts else "",
+                              "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+                              "long_form": {"scenes": []}, "shorts": shorts}
+    if not cfg.make_long_form:
+        log.info("Shorts-only day: skipping the long-form script")
+        return script
 
-    pick: TopicPick = gemini_json(client, cfg, f"""Today is {today}. Here are today's live Google News headlines:
+    pick: TopicPick = gemini_json(client, cfg, f"""Today is {today}. Live headlines:
 {headlines}
 
-Pick the ONE topic with the biggest "dinner table curiosity gap": a finance, AI or tech story people are hearing about
-right now but don't understand how it works or why it hits their wallet. It must have high advertiser appeal
-(personal finance, AI, big tech, markets, consumer money) and strong crayon visual-metaphor potential.
-Return the topic, the hidden-mechanism angle, why it matters now, and the headlines you based it on.""", TopicPick)
-    log.info("Topic: %s", pick.topic)
+Titles already on the channel (do not repeat): {json.dumps(avoid) if avoid else '(none yet)'}
 
+Pick ONE subject for a long "Explained Like You're 5" or "How They Did It" story video: a company, person, invention,
+scandal or event that is in the news right now or that huge numbers of people are curious about (examples of the
+format: "NVIDIA Explained Like You're 5", "How Steve Jobs Actually Built Apple", "Why The Richest Company in History
+Went Bankrupt", "The First Big Victim of the AI Bubble"). It needs a dramatic arc (humble start, big bet, twist,
+consequences). Return the topic, the story angle, why it matters now, and any headlines you used.""", TopicPick)
+    log.info("Long-form topic: %s", pick.topic)
     research = gemini_research(client, cfg, pick)
     total_words = cfg.long_minutes * 150
     context = f"""Today is {today}.
@@ -393,98 +491,76 @@ ANGLE: {pick.angle}
 WHY NOW: {pick.why_now}
 HEADLINES USED: {'; '.join(pick.source_headlines)}
 RESEARCH NOTES:
-{research or '(none, so rely only on the headlines and widely established facts)'}"""
+{research or '(none, so rely only on widely established facts)'}"""
 
     plan: VideoPlan = gemini_json(client, cfg, f"""{context}
 
-Plan a {cfg.long_minutes}-minute long-form explainer (about {total_words} spoken words total) plus {cfg.num_shorts}
-self-contained YouTube Shorts.
-
-LONG FORM
-- title: high-CTR, under 55 characters, front-loaded with curiosity or a number. Also give 4 alt_titles.
-- description: a 2-sentence curiosity hook (no chapters, no hashtags, no disclaimer; those are added later).
-- tags: 20 high-RPM search tags, no '#'.
-- thumbnail_prompt: a bold, high-contrast crayon caricature or diagram, no text in the image.
-- thumbnail_text: exactly 2 punchy words (shown in chunky crayon text, added separately).
-- thumbnail_icon: the one icon that best sells the thumbnail.
-- chapters: exactly 6, in this order, with target_words that sum to about {total_words}:
-  1. The hook (relatable question or shocking stat, promise the answer by the end) ~6%
-  2. Explained like you're 5 (one simple physical metaphor, zero jargon) ~18%
-  3. How it actually works, part 1 (the hidden engine, money trail) ~16%
-  4. How it actually works, part 2 (the part nobody talks about) ~16%
-  5. The real why, and who wins and who loses (jobs, data, bank accounts) ~28%
-  6. The takeaway (one practical, general how-to step) and a bridge to a related next video ~16%
-  Each chapter gets 4-8 concrete beats.
-
-SHORTS: {cfg.num_shorts} different "did you know / here's why" moments, each about 45 seconds (105-115 words) split into
-8-11 scenes of 3-5 seconds. Scene 1 is a 2-second shock hook. The last line must loop seamlessly back into the first
-line. Title under 70 characters ending with "#shorts". description: one sentence.
-Shorts image_prompt: vertical 9:16 composition, one big simple metaphor, the house crayon style.
-Every Shorts scene also needs card_text, icon and host_mood.""", VideoPlan)
+Plan a {cfg.long_minutes}-minute animated story video (about {total_words} spoken words).
+- title: under 60 characters in a proven format ("X Explained Like You're 5", "How X Actually Did Y",
+  "X: The Richest ... (And How He Did It)", "Why X Went Bankrupt"). Also 4 alt_titles.
+- description: a 2-sentence curiosity hook. tags: 20 search tags, no '#'.
+- thumbnail_prompt: one dramatic cartoon moment with a big readable facial expression, no text.
+- thumbnail_text: 2-3 punchy words. thumbnail_icon: one fallback icon.
+- characters: the 2-5 main characters (real people as generic cartoon characters described by role and look).
+- chapters: exactly 6 with target_words summing to about {total_words}:
+  1. Cold open: drop into the most dramatic moment, then rewind ("But to understand how we got here...") ~7%
+  2. The humble beginning, explained like you're 5 with one simple everyday analogy ~17%
+  3. The big bet or breakthrough, and how it actually works ~18%
+  4. The twist nobody saw coming ~18%
+  5. The consequences: who won, who lost, what it means for ordinary people ~25%
+  6. Where it goes next, the lesson, and a question for the comments ~15%
+  Each chapter gets 4-8 concrete story beats.""", VideoPlan)
 
     scenes: list[dict] = []
     previous_tail = ""
-    if not cfg.make_long_form:
-        log.info("Shorts-only day: skipping the long-form script")
-    for idx, chapter in enumerate(plan.chapters if cfg.make_long_form else [], start=1):
-        n_scenes = max(3, round(chapter.target_words / 15))
+    for idx, chapter in enumerate(plan.chapters, start=1):
+        n_scenes = max(3, round(chapter.target_words / 26))
         chunk: ChapterScenes = gemini_json(client, cfg, f"""{context}
 
 VIDEO TITLE: {plan.title}
+CHARACTERS: {json.dumps(_characters(plan.characters))}
 FULL CHAPTER PLAN: {' | '.join(f'{i}. {c.title}' for i, c in enumerate(plan.chapters, 1))}
 
 Write chapter {idx} of 6: "{chapter.title}". Purpose: {chapter.purpose}
-Beats to cover, in order: {json.dumps(chapter.beats)}
-Previous lines (continue naturally from these, do not repeat them): {previous_tail or '(this is the opening)'}
+Beats, in order: {json.dumps(chapter.beats)}
+Previous lines (continue naturally, do not repeat): {previous_tail or '(this is the opening)'}
 
-Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is ONE natural
-spoken sentence of 12-18 words (5-7 seconds). Each scene gets its own image_prompt showing that exact moment as a
-witty crayon visual metaphor (composition 16:9), plus card_text, icon and host_mood. sfx is one of: crayon_scribble, paper_flip, cash_register,
-bass_thud, none. Use sfx sparingly (about 1 in 4 scenes): paper_flip on topic shifts, cash_register on money
-moments, bass_thud on shocking reveals, crayon_scribble when something gets drawn or circled.
-{'Drop a retention loop about every 90 seconds ("And that is just the surface. Wait until you see...").' if idx in (2, 3, 4, 5) else ''}
-{'End with the general takeaway, a reminder that this is educational and not financial advice, and a bridge into a related next video on the channel.' if idx == 6 else ''}""", ChapterScenes, temperature=0.85)
+Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is 2 short spoken
+sentences (22-30 words). Each scene gets an image_prompt for one cinematic cartoon frame (16:9) of that exact moment,
+the characters in it, card_text, icon, and sfx (bass_thud on reveals, paper_flip on time jumps, cash_register on money
+moments, otherwise none; about 1 in 5 scenes).
+{'End with the lesson and a question viewers will want to answer in the comments.' if idx == 6 else ''}""",
+                                         ChapterScenes, temperature=0.85)
         for scene in chunk.scenes:
             scenes.append({
                 "scene_number": len(scenes) + 1,
                 "narration": scene.narration.strip(),
-                "image_prompt": styled(scene.image_prompt),
+                "image_prompt": scene.image_prompt.strip(),
+                "characters": scene.characters,
                 "card_text": scene.card_text.strip(),
                 "icon": scene.icon.strip().lower(),
-                "host_mood": scene.host_mood.strip().lower(),
                 "sfx": scene.sfx if scene.sfx in SFX_KINDS else "none",
                 "chapter": chapter.title,
             })
         previous_tail = " ".join(s["narration"] for s in scenes[-2:])
         log.info("Chapter %d/6 '%s': %d scenes", idx, chapter.title, len(chunk.scenes))
 
-    return {
-        "topic": pick.topic,
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "source_headlines": pick.source_headlines,
-        "long_form": {
-            "title": plan.title[:100],
-            "alt_titles": plan.alt_titles,
-            "description": plan.description,
-            "hashtags": ["#finance", "#ai", "#explained"],
-            "tags": plan.tags,
-            "thumbnail_prompt": styled(plan.thumbnail_prompt) + " --ar 16:9",
-            "thumbnail_text": plan.thumbnail_text,
-            "thumbnail_icon": plan.thumbnail_icon.strip().lower(),
-            "chapters": [c.title for c in plan.chapters],
-            "scenes": scenes,
-        },
-        "shorts": [
-            {
-                "title": s.title[:100],
-                "description": s.description,
-                "scenes": [{"narration": sc.narration.strip(), "image_prompt": styled(sc.image_prompt),
-                            "card_text": sc.card_text.strip(), "icon": sc.icon.strip().lower(),
-                            "host_mood": sc.host_mood.strip().lower()} for sc in s.scenes],
-            }
-            for s in plan.shorts[: cfg.num_shorts]
-        ],
+    script["topic"] = pick.topic
+    script["source_headlines"] = pick.source_headlines
+    script["long_form"] = {
+        "title": plan.title[:100],
+        "alt_titles": plan.alt_titles,
+        "description": plan.description,
+        "hashtags": ["#explained", "#storytime", "#animation"],
+        "tags": plan.tags,
+        "thumbnail_prompt": plan.thumbnail_prompt,
+        "thumbnail_text": plan.thumbnail_text,
+        "thumbnail_icon": plan.thumbnail_icon.strip().lower(),
+        "characters": _characters(plan.characters),
+        "chapters": [c.title for c in plan.chapters],
+        "scenes": scenes,
     }
+    return script
 
 
 def mock_script() -> dict:
@@ -513,7 +589,8 @@ def mock_script() -> dict:
         "shorts": [{
             "title": "MOCK: AI chips go bad like milk #shorts",
             "description": "Test short.",
-            "scenes": [{"narration": n, "image_prompt": n} for n in (
+            "characters": [{"name": "Sam", "look": "young cashier, curly black hair, green apron"}],
+            "scenes": [{"narration": n, "image_prompt": n, "characters": ["Sam"]} for n in (
                 "This thirty thousand dollar chip has an expiration date.",
                 "A building lasts fifty years, but an AI chip is more like milk.",
                 "Every year a faster chip arrives and the old one loses value.",
@@ -566,15 +643,39 @@ def drawn_card(scene: dict, size: tuple[int, int], out: Path) -> Path:
                             mood=spec["mood"])
 
 
-def scene_image(client, cfg: Config, scene: dict, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
+def character_refs(client, cfg: Config, characters: list[dict], work: Path, mock: bool) -> dict[str, bytes]:
+    """One reference drawing per character, fed into every scene so they look identical in every frame."""
+    refs: dict[str, bytes] = {}
+    if cfg.image_mode != "gemini" or mock or client is None:
+        return refs
+    for i, ch in enumerate(characters[:4]):
+        out = work / f"char_{i}.raw"
+        prompt = (f"Character reference sheet: {ch['name']}, {ch['look']}. Full body, standing, front view, neutral "
+                  "friendly expression, plain light grey background, nothing else in the frame")
+        path = generate_image(client, cfg, prompt, "1:1", out, (1024, 1024), mock, fallback=lambda: None)
+        if path and Path(path).exists():
+            refs[ch["name"].lower()] = Path(path).read_bytes()
+    log.info("Character references ready: %s", ", ".join(refs) or "none")
+    return refs
+
+
+def scene_image(client, cfg: Config, scene: dict, aspect: str, out: Path, size: tuple[int, int], mock: bool,
+                refs: Optional[dict[str, bytes]] = None) -> Path:
     if cfg.image_mode != "gemini" or mock or client is None:
         return drawn_card(scene, size, out)
-    return generate_image(client, cfg, scene["image_prompt"], aspect, out, size, mock,
-                          fallback=lambda: drawn_card(scene, size, out))
+    names = [n.lower() for n in scene.get("characters") or []]
+    use = [(n, refs[n]) for n in names if refs and n in refs]
+    prompt = scene["image_prompt"]
+    if use:
+        prompt = (f"Draw this scene: {prompt}. The reference images show the characters "
+                  f"{', '.join(n.title() for n, _ in use)}; keep their faces, hair, skin tone and clothing exactly the "
+                  "same, but give them the pose and expression this scene needs")
+    return generate_image(client, cfg, prompt, aspect, out, size, mock,
+                          fallback=lambda: drawn_card(scene, size, out), refs=[b for _, b in use])
 
 
 def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, size: tuple[int, int], mock: bool,
-                   fallback: Optional[Callable[[], Path]] = None) -> Path:
+                   fallback: Optional[Callable[[], Path]] = None, refs: Optional[list[bytes]] = None) -> Path:
     if mock or client is None:
         return placeholder_image(prompt, out.with_suffix(".png"), size)
     from google.genai import types
@@ -597,9 +698,10 @@ def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, siz
                 kwargs["image_config"] = types.ImageConfig(aspect_ratio=aspect)
             except (AttributeError, TypeError):
                 pass
+            contents: list[Any] = [types.Part.from_bytes(data=b, mime_type="image/png") for b in (refs or [])]
+            contents.append(f"{full_prompt}. Aspect ratio {aspect}.")
             resp = client.models.generate_content(
-                model=model, contents=f"{full_prompt}. Aspect ratio {aspect}.",
-                config=types.GenerateContentConfig(**kwargs),
+                model=model, contents=contents, config=types.GenerateContentConfig(**kwargs),
             )
             for part in resp.candidates[0].content.parts:
                 if getattr(part, "inline_data", None) and part.inline_data.data:
@@ -607,7 +709,7 @@ def generate_image(client, cfg: Config, prompt: str, aspect: str, out: Path, siz
                     return
             raise RuntimeError("no image part in response")
 
-        return imagen if model.startswith("imagen") else gemini_image
+        return imagen if model.startswith("imagen") and not refs else gemini_image
 
     for name, attempts in ((cfg.image_model, 3), (cfg.fallback_image_model, 2)):
         fn = make_with(name)
@@ -841,6 +943,40 @@ KEN_BURNS = [  # (zoom, x, y) expressions for ffmpeg zoompan; {n} = total frames
 ]
 
 
+# Shots cut from one image like a film editor would: (zoom start, zoom end, focus x start, x end, y start, y end)
+SHOTS = [
+    (1.00, 1.07, 0.5, 0.5, 0.5, 0.5),      # wide, slow push in
+    (1.45, 1.55, 0.30, 0.34, 0.35, 0.38),  # close-up, left subject
+    (1.40, 1.50, 0.70, 0.66, 0.38, 0.40),  # close-up, right subject
+    (1.30, 1.22, 0.5, 0.5, 0.62, 0.58),    # medium on the lower half, slow pull out
+    (1.55, 1.62, 0.5, 0.5, 0.30, 0.33),    # tight on faces (upper middle)
+]
+
+
+def multi_shot(n: int, index: int, shots: int) -> tuple[str, str, str]:
+    """zoompan expressions that hard-cut between `shots` framings of the same image (cuts every ~2.5-3.5 s)."""
+    order = [0] + [1 + (index + k) % (len(SHOTS) - 1) for k in range(shots - 1)]
+    bounds = [round(n * (k + 1) / shots) for k in range(shots)]
+    zs, xs, ys = [], [], []
+    a = 0
+    for k, b in zip(order, bounds):
+        z0, z1, fx0, fx1, fy0, fy1 = SHOTS[k]
+        span = max(1, b - a)
+        p = f"((on-{a})/{span})"
+        zs.append((b, f"({z0}+({z1 - z0:.3f})*{p})"))
+        xs.append((b, f"(iw-iw/zoom)*({fx0}+({fx1 - fx0:.3f})*{p})"))
+        ys.append((b, f"(ih-ih/zoom)*({fy0}+({fy1 - fy0:.3f})*{p})"))
+        a = b
+
+    def chain(parts: list[tuple[int, str]]) -> str:
+        expr = parts[-1][1]
+        for b, e in reversed(parts[:-1]):
+            expr = f"if(lt(on,{b}),{e},{expr})"
+        return expr
+
+    return chain(zs), chain(xs), chain(ys)
+
+
 def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> Path:
     if seg.card:
         try:
@@ -851,9 +987,12 @@ def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> 
             log.warning("Animation failed for segment %d, using a still: %s", seg.index, exc)
     w, h = size
     n = max(1, round(seg.duration * fps))
-    z, x, y = (e.format(n=n) for e in KEN_BURNS[seg.index % len(KEN_BURNS)])
+    if env_bool("MULTI_SHOT", True) and seg.duration > 3.6:
+        z, x, y = multi_shot(n, seg.index, max(2, min(4, round(seg.duration / 2.8))))
+    else:
+        z, x, y = (e.format(n=n) for e in KEN_BURNS[seg.index % len(KEN_BURNS)])
     up_w, up_h = w * 2, h * 2  # upscale first so zoompan's integer rounding doesn't jitter
-    vf = (f"scale={up_w}:{up_h}:force_original_aspect_ratio=increase,crop={up_w}:{up_h},"
+    vf = (f"scale={up_w}:{up_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={up_w}:{up_h},"
           f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={w}x{h}:fps={fps},format=yuv420p")
     run(["ffmpeg", "-y", "-v", "error", "-i", str(seg.image), "-vf", vf, "-frames:v", str(n), "-r", str(fps),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)], what=f"segment {seg.index}")
@@ -869,17 +1008,19 @@ def pick_music(cfg: Config) -> Optional[Path]:
     return random.choice(tracks)
 
 
-def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: bool, mock: bool) -> tuple[Path, list[Segment]]:
+def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: bool, mock: bool,
+                 characters: Optional[list[dict]] = None) -> tuple[Path, list[Segment]]:
     size = (1080, 1920) if vertical else (1920, 1080)
     aspect = "9:16" if vertical else "16:9"
     work = cfg.tmp / name
     work.mkdir(parents=True, exist_ok=True)
     fps = cfg.fps
 
+    refs = character_refs(client, cfg, characters or [], work, mock)
     log.info("[%s] Generating %d images", name, len(scenes))
     with ThreadPoolExecutor(max_workers=cfg.image_workers) as ex:
         images = list(ex.map(
-            lambda i_s: scene_image(client, cfg, i_s[1], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock),
+            lambda i_s: scene_image(client, cfg, i_s[1], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock, refs),
             enumerate(scenes)))
 
     log.info("[%s] Synthesizing narration", name)
@@ -1135,12 +1276,13 @@ def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict
         log.info("No long-form video today (Shorts-only day)")
         return {"skipped": "shorts-only day"}
     scenes = cap_scenes(lf["scenes"], cfg.max_scenes)
-    video, segments = render_video(client, cfg, scenes, "long_form", vertical=False, mock=mock)
+    video, segments = render_video(client, cfg, scenes, "long_form", vertical=False, mock=mock,
+                                   characters=lf.get("characters"))
     thumb = make_thumbnail(client, cfg, script, mock)
-    hashtags = " ".join(lf.get("hashtags") or ["#finance", "#ai", "#explained"])
+    hashtags = " ".join(lf.get("hashtags") or ["#explained", "#storytime", "#animation"])
     description = "\n\n".join(filter(None, [
         lf["description"].strip(), chapter_block(segments),
-        f"🖍️ More explainers: {cfg.channel_url}", DISCLAIMER, hashtags]))
+        f"More stories: {cfg.channel_url}", DISCLAIMER, hashtags]))
     result = {"file": str(video), "thumbnail": str(thumb), "title": lf["title"], "description": description}
     if yt:
         result["video_id"] = upload_video(yt, cfg, video, lf["title"], description, lf.get("tags", []), thumb)
@@ -1152,17 +1294,18 @@ def produce_shorts(client, cfg: Config, script: dict, mock: bool, yt) -> list[di
     for i, short in enumerate(script.get("shorts", [])[: cfg.num_shorts], start=1):
         try:
             scenes = cap_scenes(short["scenes"], cfg.short_max_scenes)
-            video, segments = render_video(client, cfg, scenes, f"short_{i}", vertical=True, mock=mock)
+            video, segments = render_video(client, cfg, scenes, f"short_{i}", vertical=True, mock=mock,
+                                           characters=short.get("characters"))
             runtime = segments[-1].start + segments[-1].duration
             if runtime > 59:
                 log.warning("Short %d runs %.0fs (over a minute)", i, runtime)
             title = short["title"] if "#shorts" in short["title"].lower() else f"{short['title']} #shorts"
-            description = "\n\n".join([short.get("description", ""), f"Full explainers: {cfg.channel_url}",
-                                       "Educational only, not financial advice.", "#shorts #ai #finance"])
+            description = "\n\n".join([short.get("description", ""), f"More stories: {cfg.channel_url}",
+                                       "#shorts #explained #didyouknow"])
             result = {"file": str(video), "title": title}
             if yt:
                 result["video_id"] = upload_video(yt, cfg, video, title, description,
-                                                  script["long_form"].get("tags", [])[:10] + ["shorts"])
+                                                  (short.get("tags") or [])[:12] + ["shorts"])
             results.append(result)
         except Exception as exc:  # noqa: BLE001 - one bad short shouldn't kill the others
             log.exception("Short %d failed: %s", i, exc)
@@ -1208,7 +1351,7 @@ def check_credentials(cfg: Config) -> int:
                 cfg_one.image_model = model
                 cfg_one.fallback_image_model = model
                 from google.genai import types  # noqa: F401
-                path = generate_image(client, cfg_one, "a smiling crayon piggy bank", "16:9",
+                path = generate_image(image_client(), cfg_one, "a cashier counting coins behind a counter", "16:9",
                                       tmp / f"{model}.raw", (640, 360), mock=False)
                 with Image.open(path) as im:
                     real = im.size != (640, 360)
@@ -1257,8 +1400,9 @@ def main() -> int:
     cfg.tmp.mkdir(parents=True, exist_ok=True)
     ok = False
     try:
-        render_only = bool(args.script and Path(args.script).exists()) and cfg.image_mode != "gemini"
-        client = None if args.mock or render_only else gemini_client()  # drawn renders need no API
+        render_only = bool(args.script and Path(args.script).exists())
+        client = None if args.mock or render_only else gemini_client()  # text: only needed to write scripts
+        img = image_client() if cfg.image_mode == "gemini" and not args.mock else None
         if args.script and Path(args.script).exists():
             script = json.loads(Path(args.script).read_text())
             log.info("Loaded script: %s", script.get("topic"))
@@ -1279,13 +1423,13 @@ def main() -> int:
         failed = False
         if args.mode in ("LONG_FORM", "ALL"):
             try:
-                summary["long_form"] = produce_long_form(client, cfg, script, args.mock, yt)
+                summary["long_form"] = produce_long_form(img, cfg, script, args.mock, yt)
             except Exception as exc:  # noqa: BLE001
                 log.exception("Long-form failed: %s", exc)
                 summary["long_form"] = {"error": str(exc)}
                 failed = True
         if args.mode in ("SHORTS", "ALL"):
-            summary["shorts"] = produce_shorts(client, cfg, script, args.mock, yt)
+            summary["shorts"] = produce_shorts(img, cfg, script, args.mock, yt)
             failed = failed or any("error" in s for s in summary["shorts"])
         cfg.out.mkdir(parents=True, exist_ok=True)
         (cfg.out / f"summary_{args.mode.lower()}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False))

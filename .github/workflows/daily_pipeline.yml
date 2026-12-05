@@ -40,7 +40,7 @@ env:
   # Optional overrides: set these under Settings > Secrets and variables > Actions > Variables
   GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
   GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
-  IMAGE_MODE: ${{ vars.IMAGE_MODE }} # empty = drawn (free); "gemini" = AI images (needs paid credit)
+  IMAGE_MODE: ${{ vars.IMAGE_MODE }} # empty = cartoon story images if GEMINI_IMAGE_API_KEY is set, else free drawn cards
   MAX_SCENES: ${{ vars.MAX_SCENES }}
   NUM_SHORTS: ${{ vars.NUM_SHORTS }}
   TTS_VOICE: ${{ vars.TTS_VOICE }}
@@ -87,6 +87,10 @@ jobs:
       - name: Generate script JSON with Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # read-only: lets the writer avoid topics already on the channel
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python main.py --mode PLAN --script-out "$WORK_DIR/script.json" $MOCK_FLAG
 
       - name: Save script for the render jobs
@@ -135,6 +139,7 @@ jobs:
       - name: Render and upload
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_API_KEY: ${{ secrets.GEMINI_IMAGE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
