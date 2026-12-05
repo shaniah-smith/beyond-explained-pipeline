@@ -80,7 +80,9 @@ Optional settings go in the **Variables** tab on the same page:
 | `IMAGE_MODE` | `drawn` | `drawn` = free crayon cards, `gemini` = AI images (paid) |
 | `LONG_FORM_EVERY_DAYS` | `3` | Scheduled runs make a long video every N days (Shorts every day) |
 | `GEMINI_IMAGE_MODEL` | `gemini-3.1-flash-image` | Image model when `IMAGE_MODE` is `gemini` |
-| `TTS_VOICE` | `en-US-AndrewMultilingualNeural` | Any edge-tts voice |
+| `TTS_VOICE` | `en-GB-RyanNeural` | Any edge-tts voice |
+| `TTS_RATE` | `+6%` | Narration speed |
+| `ANIMATE` | `true` | `false` = still cards with slow zoom (faster render) |
 
 ## Step 5: Test, then go live
 

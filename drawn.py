@@ -392,32 +392,125 @@ def draw_words(img: Image.Image, text: str, box: tuple[int, int, int, int], rng:
         y += size * 1.15
 
 
-def draw_scene(card_text: str, icon: str, size: tuple[int, int], out: Path, seed: str = "",
-               layout: str = "auto") -> Path:
-    """Render one crayon scene card to `out` (PNG). layout: auto | thumb (text left, icon right)."""
-    rng = random.Random(seed or card_text)
+def _layout(size: tuple[int, int], layout: str):
     w, h = size
-    img = paper(size, rng)
-    icon = icon if icon in ICON_FUNCS else "question"
-    vertical = h > w
     if layout == "thumb":
-        icon_box = (int(w * 0.55), int(h * 0.12), int(w * 0.95), int(h * 0.88))
-        text_box = None
-    elif vertical:  # captions sit around 65-72% of the height, keep that clear
-        text_box = (int(w * 0.08), int(h * 0.07), int(w * 0.92), int(h * 0.27))
-        icon_box = (int(w * 0.2), int(h * 0.29), int(w * 0.8), int(h * 0.29) + int(w * 0.6))
-    else:  # captions sit in the bottom ~25%, keep that clear
-        icon_box = (int(w * 0.07), int(h * 0.1), int(w * 0.07) + int(h * 0.62), int(h * 0.72))
-        text_box = (int(w * 0.45), int(h * 0.12), int(w * 0.93), int(h * 0.7))
-    # soft colored blob behind the icon
+        return (int(w * 0.55), int(h * 0.12), int(w * 0.95), int(h * 0.88)), None
+    if h > w:  # vertical: captions sit around 65-72% of the height, keep that clear
+        return ((int(w * 0.2), int(h * 0.29), int(w * 0.8), int(h * 0.29) + int(w * 0.6)),
+                (int(w * 0.08), int(h * 0.07), int(w * 0.92), int(h * 0.27)))
+    # horizontal: captions sit in the bottom ~25%, keep that clear
+    return ((int(w * 0.07), int(h * 0.1), int(w * 0.07) + int(h * 0.62), int(h * 0.72)),
+            (int(w * 0.45), int(h * 0.12), int(w * 0.93), int(h * 0.7)))
+
+
+def scene_layers(card_text: str, icon: str, size: tuple[int, int], seed: str = "", layout: str = "auto",
+                 variants: int = 3) -> dict:
+    """Separate RGBA layers so the animator can move them: paper background, `variants` slightly different
+    redraws of the icon (for the hand-drawn "boil" wobble), and the words."""
+    rng = random.Random(seed or card_text)
+    icon = icon if icon in ICON_FUNCS else "question"
+    icon_box, text_box = _layout(size, layout)
+    bg = paper(size, rng)
     blob = Image.new("RGBA", size, (0, 0, 0, 0))
     bx0, by0, bx1, by1 = icon_box
     pad = (bx1 - bx0) * 0.06
     ImageDraw.Draw(blob).ellipse((bx0 - pad, by0 - pad, bx1 + pad, by1 + pad), fill=rng.choice(PALETTE) + (40,))
-    img.alpha_composite(blob.filter(ImageFilter.GaussianBlur(20)))
-    ICON_FUNCS[icon](Crayon(img, icon_box, rng))
-    if text_box:
-        draw_words(img, card_text, text_box, rng)
+    bg.alpha_composite(blob.filter(ImageFilter.GaussianBlur(20)))
+    icons = []
+    for v in range(variants):
+        layer = Image.new("RGBA", size, (0, 0, 0, 0))
+        ICON_FUNCS[icon](Crayon(layer, icon_box, random.Random(f"{seed}|icon|{v}")))
+        icons.append(layer)
+    text = Image.new("RGBA", size, (0, 0, 0, 0))
+    if text_box and card_text:
+        draw_words(text, card_text, text_box, random.Random(f"{seed}|text"))
+    return {"bg": bg, "icons": icons, "text": text, "icon_box": icon_box, "text_box": text_box}
+
+
+def draw_scene(card_text: str, icon: str, size: tuple[int, int], out: Path, seed: str = "",
+               layout: str = "auto") -> Path:
+    """Render one still crayon scene card to `out` (PNG). layout: auto | thumb (text left, icon right)."""
+    lay = scene_layers(card_text, icon, size, seed, layout, variants=1)
+    img = lay["bg"]
+    img.alpha_composite(lay["icons"][0])
+    img.alpha_composite(lay["text"])
     out.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out)
+    return out
+
+
+# --------------------------------------------------------------------------------------
+# Animation: pop-in, boil, slide-up words, slow camera drift (frames piped straight into ffmpeg)
+# --------------------------------------------------------------------------------------
+
+
+def _ease_out_back(x: float) -> float:
+    c1, c3 = 1.70158, 2.70158
+    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+
+
+def _crop(layer: Image.Image) -> tuple[Image.Image, tuple[int, int]]:
+    box = layer.getbbox() or (0, 0, 1, 1)
+    return layer.crop(box), (box[0], box[1])
+
+
+def animate_scene(card_text: str, icon: str, size: tuple[int, int], duration: float, fps: int, out: Path,
+                  seed: str = "", style: int = 0, ffmpeg: str = "ffmpeg") -> Path:
+    import subprocess
+
+    w, h = size
+    lay = scene_layers(card_text, icon, size, seed)
+    icons = [_crop(layer) for layer in lay["icons"]]
+    text_img, text_pos = _crop(lay["text"])
+    bg = lay["bg"]
+    n = max(1, round(duration * fps))
+    pop, text_in, text_dur, boil_fps = 0.45, 0.22, 0.35, 8
+    zoom_in = style % 2 == 0
+    settled: dict[int, Image.Image] = {}
+
+    def compose(t: float, v: int) -> Image.Image:
+        if t >= max(pop, text_in + text_dur) and v in settled:
+            return settled[v]
+        frame = bg.copy()
+        ic, (ix, iy) = icons[v]
+        k = 1.0 if t >= pop else max(0.05, _ease_out_back(t / pop))
+        if k != 1.0:
+            sw, sh = max(1, int(ic.width * k)), max(1, int(ic.height * k))
+            scaled = ic.resize((sw, sh), Image.BILINEAR)
+            cx, cy = ix + ic.width / 2, iy + ic.height / 2
+            frame.alpha_composite(scaled, (int(cx - sw / 2), int(cy - sh / 2)))
+        else:
+            frame.alpha_composite(ic, (ix, iy))
+        p = min(1.0, max(0.0, (t - text_in) / text_dur))
+        if p > 0:
+            e = 1 - (1 - p) ** 3
+            txt = text_img
+            if p < 1:
+                txt = text_img.copy()
+                txt.putalpha(txt.getchannel("A").point(lambda a: int(a * e)))
+            frame.alpha_composite(txt, (text_pos[0], int(text_pos[1] + (1 - e) * h * 0.04)))
+        if t >= max(pop, text_in + text_dur):
+            settled[v] = frame
+        return frame
+
+    cmd = [ffmpeg, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps),
+           "-i", "-", "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+           "-pix_fmt", "yuv420p", "-an", str(out)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for i in range(n):
+            t = i / fps
+            frame = compose(t, int(t * boil_fps) % len(icons))
+            z = 1 + 0.05 * (i / n if zoom_in else 1 - i / n)  # gentle camera drift
+            if z > 1.001:
+                cw, ch = w / z, h / z
+                x0, y0 = (w - cw) / 2, (h - ch) / 2
+                frame = frame.resize((w, h), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+            proc.stdin.write(frame.convert("RGB").tobytes())
+    finally:
+        proc.stdin.close()
+        rc = proc.wait()
+    if rc != 0:
+        raise RuntimeError(f"ffmpeg failed animating {out.name} (exit {rc})")
     return out

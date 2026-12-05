@@ -80,8 +80,8 @@ class Config:
     make_long_form: bool = field(default_factory=lambda: env_bool("MAKE_LONG_FORM", True))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
 
-    voice: str = field(default_factory=lambda: env("TTS_VOICE", "en-US-AndrewMultilingualNeural"))
-    tts_rate: str = field(default_factory=lambda: env("TTS_RATE", "+4%"))
+    voice: str = field(default_factory=lambda: env("TTS_VOICE", "en-GB-RyanNeural"))
+    tts_rate: str = field(default_factory=lambda: env("TTS_RATE", "+6%"))
 
     long_minutes: int = field(default_factory=lambda: int(env("LONG_FORM_MINUTES", "12")))
     max_scenes: int = field(default_factory=lambda: int(env("MAX_SCENES", "120")))
@@ -538,13 +538,19 @@ def placeholder_image(text: str, out: Path, size: tuple[int, int]) -> Path:
     return out
 
 
-def drawn_card(scene: dict, size: tuple[int, int], out: Path) -> Path:
-    """Free crayon card from the scene's card_text + icon (guessed from the narration when missing)."""
+def card_spec(scene: dict) -> dict:
+    """card_text + icon for a drawn scene (guessed from the narration when the script has none)."""
     narration = scene.get("narration", "")
     text = scene.get("card_text") or drawn.guess_card_text(narration)
     icon = scene.get("icon") if scene.get("icon") in drawn.ICONS else drawn.guess_icon(f"{text} {narration}")
+    return {"text": text, "icon": icon, "seed": narration}
+
+
+def drawn_card(scene: dict, size: tuple[int, int], out: Path) -> Path:
+    """Free still crayon card (used as the fallback image and for CHECK)."""
+    spec = card_spec(scene)
     drawn.set_font_path(find_font_file())
-    return drawn.draw_scene(text, icon, size, out.with_suffix(".png"), seed=narration)
+    return drawn.draw_scene(spec["text"], spec["icon"], size, out.with_suffix(".png"), seed=spec["seed"])
 
 
 def scene_image(client, cfg: Config, scene: dict, aspect: str, out: Path, size: tuple[int, int], mock: bool) -> Path:
@@ -809,6 +815,7 @@ class Segment:
     sfx: str = "none"
     chapter: Optional[str] = None
     start: float = 0.0
+    card: Optional[dict] = None  # set for drawn scenes: animated instead of Ken Burns
 
 
 KEN_BURNS = [  # (zoom, x, y) expressions for ffmpeg zoompan; {n} = total frames
@@ -822,6 +829,13 @@ KEN_BURNS = [  # (zoom, x, y) expressions for ffmpeg zoompan; {n} = total frames
 
 
 def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> Path:
+    if seg.card:
+        try:
+            drawn.set_font_path(find_font_file())
+            return drawn.animate_scene(seg.card["text"], seg.card["icon"], size, seg.duration, fps, out,
+                                       seed=seg.card["seed"], style=seg.index)
+        except Exception as exc:  # noqa: BLE001 - fall back to the still card with Ken Burns
+            log.warning("Animation failed for segment %d, using a still: %s", seg.index, exc)
     w, h = size
     n = max(1, round(seg.duration * fps))
     z, x, y = (e.format(n=n) for e in KEN_BURNS[seg.index % len(KEN_BURNS)])
@@ -860,6 +874,7 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
         tts = list(ex.map(lambda i_s: synthesize(cfg, i_s[1]["narration"], work / f"vo_{i_s[0]:04d}.mp3"), enumerate(scenes)))
 
     gap = 0.35
+    animate = (cfg.image_mode != "gemini" or mock or client is None) and env_bool("ANIMATE", True)
     segments: list[Segment] = []
     t = 0.0
     for i, (scene, image, (words, dur)) in enumerate(zip(scenes, images, tts)):
@@ -867,7 +882,8 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
         seg_dur = round(seg_dur * fps) / fps  # frame-exact so audio and video never drift
         segments.append(Segment(i, scene["narration"], image, work / f"vo_{i:04d}.mp3",
                                 [Word(wd.text, wd.start + t, wd.end + t) for wd in words],
-                                seg_dur, scene.get("sfx", "none"), scene.get("chapter"), t))
+                                seg_dur, scene.get("sfx", "none"), scene.get("chapter"), t,
+                                card_spec(scene) if animate else None))
         t += seg_dur
     total = t
     log.info("[%s] Runtime %.1fs across %d scenes", name, total, len(segments))
