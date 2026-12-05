@@ -82,7 +82,9 @@ jobs:
           cache: pip
 
       - name: Install Python packages
-        run: pip install -r requirements.txt
+        run: |
+          sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1)
+          pip install -r requirements.txt
 
       - name: Generate script JSON with Gemini
         env:
@@ -117,7 +119,7 @@ jobs:
       - name: Install ffmpeg + fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1
           fc-cache -f
           ffmpeg -version | head -1
           fc-list | grep -i -m 3 montserrat || echo "Montserrat not found, captions will use a fallback font"
