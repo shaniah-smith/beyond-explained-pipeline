@@ -9,3 +9,4 @@ requests==2.34.2
 pillow==13.0.0
 numpy==2.5.5
 pydantic==2.14.4
+skia-python==144.1

@@ -45,7 +45,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pydantic import BaseModel
 
+import cast
 import drawn
+import story
 
 log = logging.getLogger("pipeline")
 T = TypeVar("T")
@@ -74,10 +76,9 @@ class Config:
     text_model: str = field(default_factory=lambda: env("GEMINI_TEXT_MODEL", "gemini-3.8-flash"))
     image_model: str = field(default_factory=lambda: env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"))
     fallback_image_model: str = field(default_factory=lambda: env("GEMINI_FALLBACK_IMAGE_MODEL", "gemini-nano-banana-2.1"))
-    # gemini = AI cartoon story scenes (needs Gemini API credit, ideally via GEMINI_IMAGE_API_KEY);
-    # drawn = free crayon cards drawn by Pillow. Default: gemini when an image key is set.
-    image_mode: str = field(default_factory=lambda: (env("IMAGE_MODE") or (
-        "gemini" if env("GEMINI_IMAGE_API_KEY") else "drawn")).lower())
+    # story = free: vector cartoon cast acting over FLUX (Cloudflare free tier) or coded backgrounds (default);
+    # gemini = AI image per scene (needs Gemini API credit); drawn = old crayon cards.
+    image_mode: str = field(default_factory=lambda: (env("IMAGE_MODE") or "story").lower())
     # false on "Shorts only" days: skips writing and rendering the long video (saves free-tier calls)
     make_long_form: bool = field(default_factory=lambda: env_bool("MAKE_LONG_FORM", True))
     use_search_grounding: bool = field(default_factory=lambda: env_bool("USE_SEARCH_GROUNDING", True))
@@ -225,11 +226,31 @@ class ChapterPlan(BaseModel):
 class Character(BaseModel):
     name: str
     look: str
+    skin: str
+    hair: str
+    hair_color: str
+    beard: bool
+    glasses: bool
+    outfit: str
+    top: str
+    bottom: str
+    hat: str
+
+
+class Actor(BaseModel):
+    name: str
+    pose: str
+    expression: str
+    position: str
 
 
 class ShortScene(BaseModel):
     narration: str
     image_prompt: str
+    setting: str
+    background: str
+    actors: list[Actor]
+    speaker: str
     characters: list[str]
     card_text: str
     icon: str
@@ -264,6 +285,10 @@ class Scene(BaseModel):
     scene_number: int
     narration: str
     image_prompt: str
+    setting: str
+    background: str
+    actors: list[Actor]
+    speaker: str
     characters: list[str]
     card_text: str
     icon: str
@@ -302,6 +327,21 @@ likeness or a real company logo: real people become generic cartoon characters d
 characters: define every recurring character once with a precise, fixed visual description (age, hair, skin tone,
 clothing colors, one distinctive item) so every frame draws them identically. Each scene lists which named
 characters appear in it.
+
+STAGING (the video is animated from these fields, so fill them carefully for EVERY scene):
+- characters: each also gets fixed cartoon attributes. skin: one of {', '.join(cast.SKIN)}. hair: one of
+  {', '.join(story.HAIRS)}. hair_color: one of {', '.join(cast.HAIR)}. beard, glasses: true/false. outfit: one of
+  {', '.join(story.OUTFITS)} (pick what the role wears: scrubs for nurses, labcoat for scientists, suit for CEOs,
+  uniform for police or soldiers, apron for cooks or cashiers, vest for workers, astronaut for space). top and bottom:
+  hex colors like #E5533D, distinct per character. hat: one of {', '.join(story.HATS)}.
+- setting: one of {', '.join(story.SETTINGS)}, the closest match to where the scene happens.
+- background: a vivid description of the PLACE only (no people, no animals, no text), e.g. "a dusty 1880s railroad
+  track crossing an empty desert at noon, telegraph poles, distant red mesas". Keep the same background text for
+  consecutive scenes in the same place so the location stays consistent.
+- actors: 1-3 characters on screen, each with pose (one of {', '.join(story.POSES)}), expression (one of
+  {', '.join(story.EXPRESSIONS)}) and position (one of {', '.join(story.POSITIONS)}). Act the moment: shocked at
+  reveals, thinking at questions, point when explaining, cheer at wins. Vary poses scene to scene.
+- speaker: the actor's name when the narration is that character talking or thinking out loud, else "narrator".
 
 Fallback cards (only used if images fail): card_text is 2-5 punchy words, icon is exactly one of:
 {', '.join(drawn.ICONS)}.
@@ -417,7 +457,14 @@ def recent_titles(limit: int = 60) -> list[str]:
 
 
 def _characters(chars) -> list[dict]:
-    return [{"name": c.name.strip(), "look": c.look.strip()} for c in chars if c.name.strip()]
+    keys = ("skin", "hair", "hair_color", "beard", "glasses", "outfit", "top", "bottom", "hat")
+    return [{"name": c.name.strip(), "look": c.look.strip(), **{k: getattr(c, k, None) for k in keys}}
+            for c in chars if c.name.strip()]
+
+
+def _staging(sc) -> dict:
+    return {"setting": sc.setting.strip().lower(), "background": sc.background.strip(),
+            "actors": [a.model_dump() for a in sc.actors], "speaker": sc.speaker.strip()}
 
 
 def plan_shorts(client, cfg: Config, today: str, headlines: str, avoid: list[str]) -> list[dict]:
@@ -441,7 +488,8 @@ For each Short:
 - scenes: exactly 9 scenes, 125-145 spoken words total (about 50-55 seconds). Each scene's narration is 1-2 short
   sentences (13-17 words). Scene 1 is the hook: the most surprising fact or image, under 8 words, then the story
   starts in scene 2. The final scene delivers the payoff and its last words loop naturally into scene 1.
-- every scene: image_prompt (vertical 9:16 composition, subject large in the frame), characters, card_text, icon,
+- every scene: image_prompt (vertical 9:16 composition, subject large in the frame), the STAGING fields
+  (setting, background, actors, speaker), characters, card_text, icon,
   sfx (one of: bass_thud, paper_flip, cash_register, crayon_scribble, none; bass_thud on the hook and big reveals,
   mostly none).""", ShortsPlan, temperature=1.0)
     shorts = []
@@ -452,7 +500,7 @@ For each Short:
             "tags": sp.tags,
             "characters": _characters(sp.characters),
             "scenes": [{"narration": sc.narration.strip(), "image_prompt": sc.image_prompt.strip(),
-                        "characters": sc.characters, "card_text": sc.card_text.strip(),
+                        **_staging(sc), "characters": sc.characters, "card_text": sc.card_text.strip(),
                         "icon": sc.icon.strip().lower(),
                         "sfx": sc.sfx if sc.sfx in SFX_KINDS else "none"} for sc in sp.scenes],
         })
@@ -558,7 +606,7 @@ Previous lines (continue naturally, do not repeat): {previous_tail or '(this is 
 
 Write exactly {n_scenes} scenes, about {chapter.target_words} words total. Each scene's narration is 2 short spoken
 sentences (22-30 words). Each scene gets an image_prompt for one cinematic cartoon frame (16:9) of that exact moment,
-the characters in it, card_text, icon, and sfx (bass_thud on reveals, paper_flip on time jumps, cash_register on money
+the STAGING fields (setting, background, actors, speaker), the characters in it, card_text, icon, and sfx (bass_thud on reveals, paper_flip on time jumps, cash_register on money
 moments, otherwise none; about 1 in 5 scenes).
 {'End with the lesson and a question viewers will want to answer in the comments.' if idx == 6 else ''}""",
                                          ChapterScenes, temperature=0.85)
@@ -567,6 +615,7 @@ moments, otherwise none; about 1 in 5 scenes).
                 "scene_number": len(scenes) + 1,
                 "narration": scene.narration.strip(),
                 "image_prompt": scene.image_prompt.strip(),
+                **_staging(scene),
                 "characters": scene.characters,
                 "card_text": scene.card_text.strip(),
                 "icon": scene.icon.strip().lower(),
@@ -595,39 +644,42 @@ moments, otherwise none; about 1 in 5 scenes).
 
 
 def mock_script() -> dict:
-    """Tiny built-in script for free test runs (no Gemini, no Imagen)."""
-    lf = [
-        ("You probably used an AI tool today without realizing who is quietly paying for it.", "bass_thud", "The hook"),
-        ("By the end of this video you will know exactly where that money comes from.", "none", "The hook"),
-        ("Imagine a lemonade stand that buys every lemon from just one farmer.", "paper_flip", "Explained like you're five"),
-        ("The farmer invests in the stand, and the stand spends that money on her lemons.", "cash_register", "Explained like you're five"),
-        ("That circle makes both businesses look huge, as long as real customers keep showing up.", "none", "How it works"),
-        ("And that is just the surface. Wait until you see how fast those lemons go bad.", "crayon_scribble", "How it works"),
+    """Tiny built-in staged script for free test runs (no Gemini, no images API)."""
+    chars = [
+        {"name": "Hank", "look": "1880s railroad worker", "skin": "tan", "hair": "short", "hair_color": "brown",
+         "beard": True, "glasses": False, "outfit": "vest", "top": "#C8553D", "bottom": "#3D4A5C", "hat": "flatcap"},
+        {"name": "Dr. Ada", "look": "engineer", "skin": "deep", "hair": "bun", "hair_color": "black",
+         "beard": False, "glasses": True, "outfit": "labcoat", "top": "#FFFFFF", "bottom": "#2F3B52", "hat": "none"},
     ]
+    desert = "a dusty railroad track crossing an empty desert at noon, telegraph poles, distant red mesas"
+    lab = "a bright engineering workshop with blueprints pinned on the wall and a workbench"
+    beats = [
+        ("Train wheels are never actually flat.", "desert", desert, [("Hank", "think", "shocked", "center")], "narrator", "bass_thud"),
+        ("In the eighteen hundreds, a worker named Hank noticed something strange about every wheel he fixed.", "desert", desert,
+         [("Hank", "point", "thinking", "left")], "narrator", "none"),
+        ("Why are these wheels shaped like cones, he wondered.", "desert", desert, [("Hank", "shrug", "worried", "center")], "Hank", "none"),
+        ("The engineer explained. On a curve, the outer wheel has to travel farther than the inner one.", "lab", lab,
+         [("Dr. Ada", "point", "talk", "left"), ("Hank", "idle", "thinking", "right")], "Dr. Ada", "paper_flip"),
+        ("The cone lets the train slide outward, so the outer wheel rolls on its wider part and covers more ground.", "lab", lab,
+         [("Dr. Ada", "hold", "happy", "left"), ("Hank", "cheer", "shocked", "right")], "narrator", "bass_thud"),
+        ("And that is why train wheels are never actually flat.", "desert", desert, [("Hank", "wave", "happy", "center")], "narrator", "none"),
+    ]
+    scenes = [{"narration": n, "image_prompt": n, "setting": st, "background": bg,
+               "actors": [{"name": a, "pose": p, "expression": e, "position": pos} for a, p, e, pos in acts],
+               "speaker": spk, "characters": [a for a, *_ in acts], "sfx": sfx} for n, st, bg, acts, spk, sfx in beats]
     return {
         "topic": "Mock run",
         "long_form": {
-            "title": "MOCK: The AI Money Merry-Go-Round",
-            "description": "A free test render of the pipeline. Nothing here is real news.",
-            "hashtags": ["#finance", "#ai", "#explained"],
-            "tags": ["test", "pipeline"],
-            "thumbnail_prompt": "a wobbly crayon merry-go-round passing a dollar bill",
-            "thumbnail_text": "MONEY CIRCLE",
-            "chapters": ["The hook", "Explained like you're five", "How it works"],
-            "scenes": [{"scene_number": i + 1, "narration": n, "image_prompt": n, "sfx": s, "chapter": c}
-                       for i, (n, s, c) in enumerate(lf)],
+            "title": "MOCK: Why Train Wheels Are Never Flat",
+            "description": "A free test render of the pipeline.",
+            "hashtags": ["#explained"], "tags": ["test", "pipeline"],
+            "thumbnail_prompt": "a shocked railroad worker", "thumbnail_text": "NOT FLAT?!",
+            "characters": chars, "chapters": ["The hook", "The answer"],
+            "scenes": [dict(sc, scene_number=i + 1, chapter="The hook" if i < 3 else "The answer")
+                       for i, sc in enumerate(scenes)],
         },
-        "shorts": [{
-            "title": "MOCK: AI chips go bad like milk #shorts",
-            "description": "Test short.",
-            "characters": [{"name": "Sam", "look": "young cashier, curly black hair, green apron"}],
-            "scenes": [{"narration": n, "image_prompt": n, "characters": ["Sam"]} for n in (
-                "This thirty thousand dollar chip has an expiration date.",
-                "A building lasts fifty years, but an AI chip is more like milk.",
-                "Every year a faster chip arrives and the old one loses value.",
-                "Which is why this thirty thousand dollar chip has an expiration date.",
-            )],
-        }],
+        "shorts": [{"title": "MOCK: Why train wheels are never flat", "description": "Test short.",
+                    "tags": ["test"], "characters": chars, "scenes": scenes}],
     }
 
 
@@ -832,9 +884,12 @@ def word_color(word: str) -> Optional[str]:
     return None
 
 
-def build_ass(words: list[Word], size: tuple[int, int], vertical: bool, font: str) -> str:
+def build_ass(words: list[Word], size: tuple[int, int], vertical: bool, font: str, high: bool = False) -> str:
     w, h = size
     fontsize, margin_v, per_line = (96, 560, 3) if vertical else (74, 110, 4)
+    if high and vertical:  # story Shorts: captions sit in the open sky above the cast, never over faces
+        margin_v = 1290
+    max_chars = 15 if vertical else 30
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -852,7 +907,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # group into chunks of 2-4 words, breaking on long pauses
     chunks: list[list[Word]] = []
     for word in words:
-        if not chunks or len(chunks[-1]) >= per_line or word.start - chunks[-1][-1].end > 0.6:
+        line_len = sum(len(x.text) + 1 for x in chunks[-1]) + len(word.text) if chunks else 0
+        if (not chunks or len(chunks[-1]) >= per_line or word.start - chunks[-1][-1].end > 0.6
+                or (chunks[-1] and line_len > max_chars)):
             chunks.append([])
         chunks[-1].append(word)
 
@@ -962,6 +1019,7 @@ class Segment:
     chapter: Optional[str] = None
     start: float = 0.0
     card: Optional[dict] = None  # set for drawn scenes: animated instead of Ken Burns
+    stage: Optional[dict] = None  # set for story scenes: {"scene", "looks"} acted out by the vector cast
 
 
 KEN_BURNS = [  # (zoom, x, y) expressions for ffmpeg zoompan; {n} = total frames
@@ -1009,6 +1067,15 @@ def multi_shot(n: int, index: int, shots: int) -> tuple[str, str, str]:
 
 
 def render_segment(seg: Segment, out: Path, size: tuple[int, int], fps: int) -> Path:
+    if seg.stage:
+        try:
+            rel = [Word(wd.text, wd.start - seg.start, wd.end - seg.start) for wd in seg.words]
+            return story.animate_scene(seg.stage["scene"], seg.stage["looks"], seg.image, size, seg.duration, fps,
+                                       out, rel, index=seg.index)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("Story render failed for segment %d, using a drawn card: %s", seg.index, exc)
+            seg.image = drawn_card({"narration": seg.narration}, size, out.with_name(f"card_{seg.index}.png"))
+            seg.card = None
     if seg.card:
         try:
             drawn.set_font_path(find_font_file())
@@ -1039,6 +1106,27 @@ def pick_music(cfg: Config) -> Optional[Path]:
     return random.choice(tracks)
 
 
+def story_backgrounds(scenes: list[dict], work: Path, mock: bool) -> list[Optional[Path]]:
+    """One FLUX background per distinct place (free Cloudflare tier); None = coded backdrop for that setting."""
+    account, token = env("CLOUDFLARE_ACCOUNT_ID"), env("CLOUDFLARE_API_TOKEN")
+    use_flux = bool(account and token) and not mock
+    log.info("Backgrounds: %s", "FLUX via Cloudflare Workers AI (free tier)" if use_flux else "coded backdrops")
+    if not use_flux:
+        return [None] * len(scenes)
+    keys = [(sc.get("background") or sc.get("setting") or "").strip() for sc in scenes]
+    unique = list(dict.fromkeys(k for k in keys if k))
+    paths: dict[str, Optional[Path]] = {}
+
+    def make(i_k):
+        i, k = i_k
+        return k, story.flux_background(k, work / f"bg_{i:03d}.png", account, token)
+
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        paths.update(ex.map(make, enumerate(unique)))
+    log.info("Backgrounds: %d/%d generated", sum(1 for v in paths.values() if v), len(unique))
+    return [paths.get(k) for k in keys]
+
+
 def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: bool, mock: bool,
                  characters: Optional[list[dict]] = None) -> tuple[Path, list[Segment]]:
     size = (1080, 1920) if vertical else (1920, 1080)
@@ -1047,12 +1135,17 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
     work.mkdir(parents=True, exist_ok=True)
     fps = cfg.fps
 
-    refs = character_refs(client, cfg, characters or [], work, mock)
-    log.info("[%s] Generating %d images", name, len(scenes))
-    with ThreadPoolExecutor(max_workers=cfg.image_workers) as ex:
-        images = list(ex.map(
-            lambda i_s: scene_image(client, cfg, i_s[1], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock, refs),
-            enumerate(scenes)))
+    looks: dict[str, Any] = {}
+    if cfg.image_mode == "story":
+        looks = {ch["name"].lower(): story.look_from(ch) for ch in (characters or []) if ch.get("name")}
+        images = story_backgrounds(scenes, work, mock)
+    else:
+        refs = character_refs(client, cfg, characters or [], work, mock)
+        log.info("[%s] Generating %d images", name, len(scenes))
+        with ThreadPoolExecutor(max_workers=cfg.image_workers) as ex:
+            images = list(ex.map(
+                lambda i_s: scene_image(client, cfg, i_s[1], aspect, work / f"img_{i_s[0]:04d}.raw", size, mock, refs),
+                enumerate(scenes)))
 
     log.info("[%s] Synthesizing narration", name)
     with ThreadPoolExecutor(max_workers=int(env("TTS_WORKERS", "2"))) as ex:
@@ -1068,7 +1161,8 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
         segments.append(Segment(i, scene["narration"], image, work / f"vo_{i:04d}.mp3",
                                 [Word(wd.text, wd.start + t, wd.end + t) for wd in words],
                                 seg_dur, scene.get("sfx", "none"), scene.get("chapter"), t,
-                                card_spec(scene) if animate else None))
+                                card_spec(scene) if animate and cfg.image_mode != "story" else None,
+                                {"scene": scene, "looks": looks} if cfg.image_mode == "story" else None))
         t += seg_dur
     total = t
     log.info("[%s] Runtime %.1fs across %d scenes", name, total, len(segments))
@@ -1111,7 +1205,8 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
     write_wav(work / "sfx.wav", sfx_track)
 
     all_words = [wd for seg in segments for wd in seg.words]
-    (work / "captions.ass").write_text(build_ass(all_words, size, vertical, cfg.caption_font), encoding="utf-8")
+    (work / "captions.ass").write_text(build_ass(all_words, size, vertical, cfg.caption_font,
+                                                     high=cfg.image_mode == "story"), encoding="utf-8")
 
     cfg.out.mkdir(parents=True, exist_ok=True)
     final = cfg.out / f"{name}.mp4"
@@ -1140,9 +1235,37 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
     return final, segments
 
 
+def story_thumbnail(cfg: Config, lf: dict, mock: bool) -> Optional[Path]:
+    """Thumbnail base = the most dramatic staged scene, re-acted with a shocked face, as a still frame."""
+    try:
+        scenes = lf.get("scenes") or []
+        if not scenes or not lf.get("characters"):
+            return None
+        scene = dict(next((s for s in scenes if s.get("sfx") == "bass_thud"), scenes[0]))
+        scene["actors"] = [dict(a, expression="shocked") for a in (scene.get("actors") or [])][:2]
+        scene["speaker"] = "narrator"
+        work = cfg.tmp / "thumb"
+        work.mkdir(parents=True, exist_ok=True)
+        bg = story_backgrounds([scene], work, mock)[0]
+        looks = {ch["name"].lower(): story.look_from(ch) for ch in lf["characters"] if ch.get("name")}
+        for a in scene["actors"]:  # push the cast to the right so the big text fits on the left
+            a["position"] = "right" if a is scene["actors"][0] else "far_right"
+        clip = story.animate_scene(scene, looks, bg, (1280, 720), 1 / cfg.fps, cfg.fps, work / "thumb.mp4", [], index=1,
+                                   framing=(1.12, 0.95))
+        out = work / "thumb_base.png"
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(clip), "-frames:v", "1", str(out)], what="thumbnail still")
+        return out
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Story thumbnail failed, using a drawn one: %s", exc)
+        return None
+
+
 def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
     lf = script["long_form"]
-    if cfg.image_mode != "gemini" or mock or client is None:
+    base = story_thumbnail(cfg, lf, mock) if cfg.image_mode == "story" else None
+    if base:
+        pass
+    elif cfg.image_mode != "gemini" or mock or client is None:
         icon = lf.get("thumbnail_icon")
         if icon not in drawn.ICONS:
             icon = drawn.guess_icon(f"{lf.get('thumbnail_text', '')} {lf.get('title', '')}")

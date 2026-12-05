@@ -36,6 +36,19 @@ Everything runs on GitHub's servers. You only use a web browser: GitHub, Google 
      variable `IMAGE_MODE` to `gemini`. Each image costs about $0.067 (check **ai.google.dev/pricing**), so a full
      long video plus 3 Shorts is roughly $10 a day.
 
+## Step 2b (optional, free): Better backgrounds with Cloudflare
+
+Videos use built-in drawn backdrops by default. For detailed AI-painted backgrounds (still free), connect Cloudflare
+Workers AI. Its free allowance is about 10,000 "neurons" a day, enough for the backgrounds of a day's videos.
+
+1. Create a free account at **dash.cloudflare.com/sign-up**.
+2. Copy your **Account ID**: in the dashboard, open **Workers AI** (or any domain overview); it's shown on the right.
+3. Go to **My Profile → API Tokens → Create Token → Workers AI** template (or Custom token with permission
+   *Account → Workers AI → Read*). Create it and copy the token.
+4. Save both as repository secrets: `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`.
+
+If the free allowance runs out or the token is missing, the pipeline quietly falls back to the drawn backdrops.
+
 ## Step 3: Allow YouTube uploads (Google Cloud Console)
 
 Use the **same project** you picked in Step 2.
@@ -77,7 +90,7 @@ Optional settings go in the **Variables** tab on the same page:
 | `MAX_SCENES` | `120` | Max images in the long video (lower = cheaper) |
 | `NUM_SHORTS` | `3` | Shorts per day |
 | `GEMINI_TEXT_MODEL` | `gemini-3.8-flash` | Change when Google releases newer models |
-| `IMAGE_MODE` | `drawn` | `drawn` = free crayon cards, `gemini` = AI images (paid) |
+| `IMAGE_MODE` | `story` | `story` = free animated cartoon cast over backgrounds, `gemini` = AI images (paid), `drawn` = crayon cards |
 | `LONG_FORM_EVERY_DAYS` | `3` | Scheduled runs make a long video every N days (Shorts every day) |
 | `GEMINI_IMAGE_MODEL` | `gemini-3.1-flash-image` | Image model when `IMAGE_MODE` is `gemini` |
 | `TTS_VOICE` | `en-GB-RyanNeural` | Any edge-tts voice |
