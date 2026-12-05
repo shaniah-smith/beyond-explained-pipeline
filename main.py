@@ -48,6 +48,7 @@ from pydantic import BaseModel
 import cast
 import drawn
 import story
+import thumbs
 
 log = logging.getLogger("pipeline")
 T = TypeVar("T")
@@ -1284,6 +1285,15 @@ def story_thumbnail(cfg: Config, lf: dict, mock: bool) -> Optional[Path]:
 
 def make_thumbnail(client, cfg: Config, script: dict, mock: bool) -> Path:
     lf = script["long_form"]
+    if cfg.image_mode == "story" and lf.get("characters"):  # bold-hook thumbnail: panicked face + glowing object
+        words = (lf.get("thumbnail_text") or lf.get("title", "")).upper().split()
+        spec = lf.get("thumb") or {"top": " ".join(words[:-1]) if len(words) > 1 else "", "red": words[-1] if words else "",
+                                    "prop": lf.get("thumbnail_icon") or "question",
+                                    "setting": next((s.get("setting") for s in lf.get("scenes") or [] if s.get("setting")), "office")}
+        try:
+            return thumbs.render(spec, story.look_from(lf["characters"][0]), cfg.out / "thumbnail.jpg", seed=lf.get("title", ""))
+        except Exception as exc:  # noqa: BLE001
+            log.warning("Hook thumbnail failed, using the scene still: %s", exc)
     base = story_thumbnail(cfg, lf, mock) if cfg.image_mode == "story" else None
     if base:
         pass
@@ -1372,9 +1382,11 @@ def publish_time(title: str) -> Optional[str]:
 
 
 def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags: list[str],
-                 thumbnail: Optional[Path] = None) -> str:
+                 thumbnail: Optional[Path] = None, schedule_key: Optional[str] = None) -> str:
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
+
+    when = publish_time(schedule_key or title)  # the schedule knows a video by the title it was rendered with
 
     body = {
         "snippet": {
@@ -1386,8 +1398,8 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
             "defaultAudioLanguage": "en",
         },
         "status": {
-            "privacyStatus": "private" if publish_time(title) else cfg.privacy,
-            **({"publishAt": publish_time(title)} if publish_time(title) else {}),
+            "privacyStatus": "private" if when else cfg.privacy,
+            **({"publishAt": when} if when else {}),
             "selfDeclaredMadeForKids": False,
             "containsSyntheticMedia": True,  # AI-generated voice + images disclosure
             "embeddable": True,
@@ -1417,7 +1429,7 @@ def upload_video(yt, cfg: Config, path: Path, title: str, description: str, tags
             raise
     video_id = response["id"]
     log.info("Uploaded %s -> https://youtu.be/%s (%s)", path.name, video_id,
-             f"goes public {publish_time(title)}" if publish_time(title) else cfg.privacy)
+             f"goes public {when}" if when else cfg.privacy)
     if thumbnail:
         try:
             yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumbnail), mimetype="image/jpeg")).execute()
@@ -1450,6 +1462,44 @@ def upload_or_queue(yt, cfg: Config, path: Path, title: str, description: str, t
         raise
 
 
+METADATA_FILE = Path(__file__).resolve().parent / "scripts" / "metadata.json"
+
+
+def _bare(title: str) -> str:
+    return re.sub(r"\s*#shorts\s*$", "", title, flags=re.I).strip().lower()
+
+
+def script_look(title: str) -> Optional[Any]:
+    """The main character's look for a pre-written long video, found by its original title."""
+    for f in sorted((Path(__file__).resolve().parent / "scripts").glob("batch*/slot-*.json")):
+        lf = json.loads(f.read_text()).get("long_form") or {}
+        if _bare(lf.get("title", "")) == _bare(title) and lf.get("characters"):
+            return story.look_from(lf["characters"][0])
+    return None
+
+
+def apply_metadata(cfg: Config, meta: dict, video: Path) -> tuple[str, str, list[str], Optional[Path]]:
+    """Upgraded title / hook / hashtags (scripts/metadata.json) and a fresh click thumbnail for a queued video."""
+    title, desc, tags = meta["title"], meta["description"], list(meta.get("tags") or [])
+    thumb = video.parent / meta["thumbnail"] if meta.get("thumbnail") else None
+    over = (json.loads(METADATA_FILE.read_text()) if METADATA_FILE.exists() else {}).get(_bare(title))
+    if not over:
+        return title, desc, tags, thumb
+    paras = desc.split("\n\n")
+    paras[0] = over["hook"]
+    if paras[-1].lstrip().startswith("#"):
+        paras[-1] = over["hashtags"]
+    else:
+        paras.append(over["hashtags"])
+    tags = [h.lstrip("#") for h in over["hashtags"].split()] + tags
+    if over.get("thumb"):
+        try:
+            thumb = thumbs.render(over["thumb"], script_look(title), video.parent / "thumbnail_v2.jpg", seed=title)
+        except Exception as exc:  # noqa: BLE001 - the old thumbnail is still fine
+            log.warning("New thumbnail failed for %s: %s", title, exc)
+    return over["title"], "\n\n".join(paras), tags, thumb
+
+
 def upload_pending(cfg: Config, root: Path) -> int:
     """Upload every queued video under root (downloaded artifacts), skipping titles already on the channel."""
     yt = youtube_client()
@@ -1472,9 +1522,12 @@ def upload_pending(cfg: Config, root: Path) -> int:
             log.info("Already on the channel, skipping: %s", meta["title"])
             continue
         video = meta_path.parent.parent / meta["file"]
-        thumb = meta_path.parent.parent / meta["thumbnail"] if meta.get("thumbnail") else None
+        title, description, tags, thumb = apply_metadata(cfg, meta, video)
+        if title.strip().lower() in have:
+            log.info("Already on the channel, skipping: %s", title)
+            continue
         try:
-            upload_video(yt, cfg, video, meta["title"], meta["description"], meta["tags"], thumb)
+            upload_video(yt, cfg, video, title, description, tags, thumb, schedule_key=meta["title"])
             done += 1
         except Exception as exc:  # noqa: BLE001
             log.error("Upload failed for %s: %s", meta["title"], str(exc)[:200])

@@ -34,7 +34,7 @@ jobs:
           python-version: "3.13"
           cache: pip
       - run: |
-          sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1)
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 fonts-montserrat >/dev/null
           pip install -r requirements.txt
       # Every batch run since BATCH_MIN_RUN (repo variable) that still has artifacts, so a second batch can queue
       # up behind the first. A title rendered twice uploads from the newest run.
