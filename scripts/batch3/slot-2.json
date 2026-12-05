@@ -1,0 +1,3993 @@
+{
+ "topic": "How Starbucks Holds Billions of Customers' Money",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "How Starbucks Quietly Holds $1.8 Billion of Customers' Money",
+  "alt_titles": [
+   "Starbucks Is a Bank That Happens to Sell Coffee",
+   "The $200 Million Starbucks Makes From Coffee Nobody Drinks",
+   "Why Starbucks Wants You to Preload Your App",
+   "Starbucks' Secret Money Machine Explained"
+  ],
+  "description": "Customers have handed Starbucks well over a billion dollars for drinks they have not ordered yet, and it pays them zero interest. Here is how a plastic gift card turned a coffee chain into something that works a lot like a bank.",
+  "hashtags": [
+   "#starbucks",
+   "#money",
+   "#business"
+  ],
+  "tags": [
+   "starbucks",
+   "starbucks gift card",
+   "starbucks app",
+   "starbucks rewards",
+   "starbucks bank",
+   "stored value card",
+   "gift card breakage",
+   "float",
+   "how starbucks makes money",
+   "starbucks balance",
+   "nestle starbucks deal",
+   "deferred revenue",
+   "loyalty programs",
+   "pricing psychology",
+   "business explained",
+   "money explained",
+   "personal finance",
+   "coffee business",
+   "animated explainer",
+   "business story"
+  ],
+  "thumbnail_prompt": "A shocked cartoon coffee lover holding a glowing phone with a coffee app, while a huge bank vault door swings open behind a coffee counter, spilling stacks of cash and coffee cups.",
+  "thumbnail_text": "A COFFEE BANK",
+  "thumbnail_icon": "bank",
+  "thumb": {
+   "top": "YOUR COFFEE MONEY.",
+   "red": "$1.8 BILLION",
+   "prop": "coffee",
+   "setting": "store",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Maya",
+    "look": "Composite everyday coffee lover with a brown ponytail in a green hoodie and jeans",
+    "skin": "tan",
+    "hair": "ponytail",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#2E7D32",
+    "bottom": "#1E3A5F",
+    "hat": "none"
+   },
+   {
+    "name": "Theo",
+    "look": "Composite friendly barista with curly black hair in a dark green apron over a white shirt",
+    "skin": "brown",
+    "hair": "curly",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "apron",
+    "top": "#00704A",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Frank",
+    "look": "Composite old school banker with grey hair and glasses in a navy three-piece suit",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#0D2C6B",
+    "bottom": "#1B1B1B",
+    "hat": "none"
+   },
+   {
+    "name": "Priya",
+    "look": "Composite corporate accountant with long black hair and glasses in a purple blazer",
+    "skin": "medium",
+    "hair": "long",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#6A1B9A",
+    "bottom": "#212121",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Bank That Sells Coffee",
+   "Plastic Cards and Free Drinks",
+   "Your Money, Their Loan",
+   "The Dollars Nobody Spends",
+   "The App That Trains You",
+   "The Seven Billion Dollar Surprise",
+   "Should You Keep a Balance?"
+  ],
+  "scenes": [
+   {
+    "narration": "Right now, millions of people have money sitting inside a coffee app. Added up, it comes to well over a billion dollars. And Starbucks pays them zero interest on it.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks shocked, holding something up with a phone, with the idea 'billions in an app' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "BILLIONS IN AN APP",
+    "icon": "phone",
+    "sfx": "bass_thud",
+    "scene_number": 1,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": "OVER $1 BILLION"
+   },
+   {
+    "narration": "That is not a glitch. It is one of the quietest, smartest money machines in modern business. And you have probably fed it yourself.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks worried, hand on chin with a phone, with the idea 'a quiet money machine' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "A QUIET MONEY MACHINE",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 2,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": ""
+   },
+   {
+    "narration": "Meet Maya, a made up coffee lover. Every Monday she tops up her Starbucks app with twenty five dollars, so ordering is one quick tap.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks smiling, holding something up with a phone, with the idea 'maya tops up' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MAYA TOPS UP",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 3,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": ""
+   },
+   {
+    "narration": "To Maya, that feels like paying for coffee. But look closer. She is handing over money today for drinks she has not ordered yet.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks neutral, standing with a phone, with the idea 'paying in advance' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "PAYING IN ADVANCE",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 4,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": "PAID IN ADVANCE"
+   },
+   {
+    "narration": "Now picture Frank, a made up old school banker. When customers hand Frank money, his bank has to pay them interest, insure their deposits and follow a mountain of rules.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks smug, hands on hips with a paper, with the idea 'how banks work' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "HOW BANKS WORK",
+    "icon": "bank",
+    "sfx": "paper_flip",
+    "scene_number": 5,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": ""
+   },
+   {
+    "narration": "Starbucks also takes in customer money up front. But it pays no interest, and those balances are not protected by bank deposit insurance the way a savings account is.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks shocked, shrugging while Maya looks talking, pointing with a phone, with the idea 'no interest at all' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Maya"
+    ],
+    "card_text": "NO INTEREST AT ALL",
+    "icon": "bank",
+    "sfx": "bass_thud",
+    "scene_number": 6,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": "ZERO INTEREST"
+   },
+   {
+    "narration": "So how much money are we talking about? According to Starbucks' own recent annual reports, the answer lands somewhere around one point seven to one point eight billion dollars.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks talking, pointing with a laptop, with the idea 'about $1.8 billion' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "ABOUT $1.8 BILLION",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 7,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": "$1.8 BILLION"
+   },
+   {
+    "narration": "That figure covers card and app balances plus rewards the company still owes customers. And back in two thousand sixteen, one analysis found the card money alone beat the deposits of many real banks.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks shocked, holding something up with a paper while Frank looks worried, hand on chin, with the idea 'bigger than banks' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Frank",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Frank"
+    ],
+    "card_text": "BIGGER THAN BANKS",
+    "icon": "bank",
+    "sfx": "paper_flip",
+    "scene_number": 8,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": "BEAT REAL BANKS"
+   },
+   {
+    "narration": "So how did a coffee chain end up holding more customer cash than plenty of banks? And what does it actually do with all that money? It started with a little plastic card.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks thoughtful, shrugging with a coffee, with the idea 'how did this happen?' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HOW DID THIS HAPPEN?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 9,
+    "chapter": "The Bank That Sells Coffee",
+    "popup": ""
+   },
+   {
+    "narration": "In November of two thousand one, Starbucks launched a reloadable gift card. You could load money onto it, swipe it at the register, then load it up again.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks smiling, holding something up with a paper, with the idea 'the card arrives' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo"
+    ],
+    "card_text": "THE CARD ARRIVES",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "scene_number": 10,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "2001"
+   },
+   {
+    "narration": "Theo, a made up barista, watched it catch on fast. Parents gave cards to teenagers. Coworkers swapped them at the office party. Grandmas tucked them into birthday envelopes.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks talking, pointing while Maya looks smiling, cheering with a paper, with the idea 'everyone got one' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo",
+     "Maya"
+    ],
+    "card_text": "EVERYONE GOT ONE",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 11,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "For Starbucks, every card was also free advertising. A friend who would never buy their own latte now had a reason to walk in and try one.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks smiling, waving with a coffee while Maya looks smiling, holding something up with a paper, with the idea 'free advertising' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "coffee"
+     },
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo",
+     "Maya"
+    ],
+    "card_text": "FREE ADVERTISING",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 12,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "Gift cards were the perfect present. Not too personal, not too cheap, and almost everyone near a Starbucks could use one.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, holding something up with a box, with the idea 'the easy gift' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE EASY GIFT",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 13,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "Then came the holidays. In the weeks after Christmas, Starbucks cards became one of the most popular gifts in America, and huge piles of new balances landed on its books.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, cheering with a paper, with the idea 'holiday rush' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HOLIDAY RUSH",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 14,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "GIFT SEASON"
+   },
+   {
+    "narration": "Here is the first twist. When somebody buys a fifty dollar gift card, Starbucks gets the fifty dollars right away. But it has not sold a single latte yet.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks talking, pointing with a money, with the idea 'cash first, coffee later' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "CASH FIRST, COFFEE LATER",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "scene_number": 15,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "CASH FIRST"
+   },
+   {
+    "narration": "Accountants have a name for that. It is not counted as sales. It sits on the books as a liability, a promise to hand over drinks later.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks neutral, holding something up with a paper, with the idea 'a promise, not a sale' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A PROMISE, NOT A SALE",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "scene_number": 16,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "A LIABILITY"
+   },
+   {
+    "narration": "Only when you actually order your drink does that promise turn into real revenue. Until then, the money just sits with Starbucks, waiting.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks smiling, holding something up with a coffee while Maya looks smiling, waving with a phone, with the idea 'when you order' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "coffee"
+     },
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo",
+     "Maya"
+    ],
+    "card_text": "WHEN YOU ORDER",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 17,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "Then, around two thousand eight, Starbucks added a loyalty program. Register your card, and you could earn perks like free refills and, eventually, free drinks.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks smiling, cheering with a coffee, with the idea 'rewards begin' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo"
+    ],
+    "card_text": "REWARDS BEGIN",
+    "icon": "coin",
+    "sfx": "none",
+    "scene_number": 18,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "FREE DRINKS"
+   },
+   {
+    "narration": "That one step mattered more than it looked. A registered card meant Starbucks knew who you were, what you ordered, and how often you came back.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks thoughtful, hand on chin with a laptop, with the idea 'now they know you' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "NOW THEY KNOW YOU",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 19,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "Next, the card moved onto your phone. By two thousand eleven you could pay with a barcode on the screen. A few years later came ordering ahead in the app.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks smiling, holding something up with a phone, with the idea 'the card goes digital' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE CARD GOES DIGITAL",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 20,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": "PAY BY PHONE"
+   },
+   {
+    "narration": "And to pay in the app, most people first loaded it with money. The gift card had quietly turned into a prepaid wallet sitting in millions of pockets.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks talking, pointing with a phone, with the idea 'a wallet in your pocket' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "A WALLET IN YOUR POCKET",
+    "icon": "phone",
+    "sfx": "bass_thud",
+    "scene_number": 21,
+    "chapter": "Plastic Cards and Free Drinks",
+    "popup": ""
+   },
+   {
+    "narration": "So let's go back to Maya's twenty five dollars. Suppose she spends it slowly, a drink here, a snack there, over two weeks.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks neutral, standing with a phone, with the idea 'maya's twenty five' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MAYA'S TWENTY FIVE",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 22,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "For those two weeks, Starbucks holds her money. Now multiply Maya by millions of customers, all topping up on different days.",
+    "image_prompt": "Cartoon frame in a city at night: Maya looks shocked, shrugging with a phone, with the idea 'multiply by millions' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MULTIPLY BY MILLIONS",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 23,
+    "chapter": "Your Money, Their Loan",
+    "popup": "x MILLIONS"
+   },
+   {
+    "narration": "As old money gets spent, new money flows in. The total balance never really empties. It just keeps rolling forward, staying well above a billion dollars.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks talking, pointing with a laptop, with the idea 'it never empties' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "IT NEVER EMPTIES",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 24,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "Insurance companies have a word for money like this. They call it float. It is cash you are holding for other people, that you get to use in the meantime.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks talking, pointing with a paper, with the idea 'this is called float' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THIS IS CALLED FLOAT",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "scene_number": 25,
+    "chapter": "Your Money, Their Loan",
+    "popup": "FLOAT"
+   },
+   {
+    "narration": "Think of it as a giant interest free loan from customers. No bank approval, no monthly payments, no interest rate. Customers even line up to give it.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks smug, hands on hips while Frank looks shocked, shrugging, with the idea 'a free loan' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Frank"
+    ],
+    "card_text": "A FREE LOAN",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "scene_number": 26,
+    "chapter": "Your Money, Their Loan",
+    "popup": "INTEREST FREE"
+   },
+   {
+    "narration": "Frank's bank would pay a lot for that deal. To attract one point eight billion in deposits, a bank might pay savings interest every single year.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks worried, hand on chin with a money, with the idea 'what banks would pay' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "WHAT BANKS WOULD PAY",
+    "icon": "bank",
+    "sfx": "none",
+    "scene_number": 27,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "When interest rates are high, that difference gets big. Even a few percent on that much money could add up to tens of millions of dollars a year.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks shocked, holding something up with a money, with the idea 'tens of millions' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "TENS OF MILLIONS",
+    "icon": "coin",
+    "sfx": "cash_register",
+    "scene_number": 28,
+    "chapter": "Your Money, Their Loan",
+    "popup": "TENS OF MILLIONS"
+   },
+   {
+    "narration": "Frank would also have to keep a slice of deposits in reserve and pay for government insurance. Starbucks skips all of that. It simply owes customers coffee.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks angry, shrugging with a paper, with the idea 'no bank rules' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "NO BANK RULES",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "scene_number": 29,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "So what does Starbucks do with the cash? Like most big companies, it can fold it into its everyday cash pile, which helps pay for stores, coffee, wages and more.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks neutral, holding something up with a briefcase, with the idea 'where the cash goes' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "WHERE THE CASH GOES",
+    "icon": "factory",
+    "sfx": "none",
+    "scene_number": 30,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "To be fair, Starbucks is not running a secret bank. It still owes every cent of those balances, and it treats them as a debt on its books.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks neutral, shrugging with a paper, with the idea 'it still owes it' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "IT STILL OWES IT",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 31,
+    "chapter": "Your Money, Their Loan",
+    "popup": "IT STILL OWES"
+   },
+   {
+    "narration": "But there is one big difference from a bank. If a bank fails, insured deposits are protected by the government. Coffee balances get no such guarantee.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks worried, pointing while Maya looks worried, hand on chin with a phone, with the idea 'no safety net' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "point",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Maya"
+    ],
+    "card_text": "NO SAFETY NET",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 32,
+    "chapter": "Your Money, Their Loan",
+    "popup": "NO GUARANTEE"
+   },
+   {
+    "narration": "For a company as big as Starbucks, that risk is small. But it shows what your app balance really is. It is not savings. It is a promise from a coffee company.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks thoughtful, holding something up with a phone, with the idea 'a promise, not savings' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "A PROMISE, NOT SAVINGS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 33,
+    "chapter": "Your Money, Their Loan",
+    "popup": ""
+   },
+   {
+    "narration": "And there is an even stranger part of this story. Some of the money people load up never gets spent at all.",
+    "image_prompt": "Cartoon frame in a city at night: Maya looks shocked, shrugging with a phone, with the idea 'never spent?' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "NEVER SPENT?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 34,
+    "chapter": "Your Money, Their Loan",
+    "popup": "NEVER SPENT"
+   },
+   {
+    "narration": "Open almost anyone's wallet or junk drawer and you will find it. A gift card with three dollars and twelve cents left on it. Too little for a drink. Too annoying to use up.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks thoughtful, holding something up with a paper, with the idea 'the forgotten card' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE FORGOTTEN CARD",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "scene_number": 35,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "$3.12 LEFT"
+   },
+   {
+    "narration": "Maya has one from her cousin's wedding. Another from an office raffle. Each has a few dollars left. She keeps meaning to use them. She never does.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks sad, shrugging with a paper, with the idea 'maya's drawer' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MAYA'S DRAWER",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 36,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "The industry has a name for that unspent money. It is called breakage. The card was bought, the money was paid, but the coffee is never collected.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks talking, pointing with a paper, with the idea 'it's called breakage' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "IT'S CALLED BREAKAGE",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 37,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "BREAKAGE"
+   },
+   {
+    "narration": "Here is the clever part. Starbucks does not wait forever. Based on years of data, it estimates how much money will probably never be redeemed.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks thoughtful, hand on chin with a laptop, with the idea 'predicting the unspent' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "PREDICTING THE UNSPENT",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 38,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "Then, bit by bit, it counts that expected leftover money as revenue. Pure income, with no coffee beans, no cups and no barista time needed.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks smug, hands on hips with a money, with the idea 'income with no coffee' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "INCOME WITH NO COFFEE",
+    "icon": "money",
+    "sfx": "cash_register",
+    "scene_number": 39,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "PURE INCOME"
+   },
+   {
+    "narration": "How much? Starbucks has reported breakage of roughly two hundred million dollars a year in recent years. That is about two hundred million dollars for drinks nobody ever drank.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks shocked, holding something up with a paper while Theo looks shocked, shrugging with a coffee, with the idea 'about $200 million' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Theo",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Theo"
+    ],
+    "card_text": "ABOUT $200 MILLION",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 40,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "$200 MILLION"
+   },
+   {
+    "narration": "To put that in perspective, at around five dollars a drink, that is something like forty million coffees a year that were paid for and simply never poured.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks shocked, shrugging with a coffee, with the idea 'millions of ghost drinks' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo"
+    ],
+    "card_text": "MILLIONS OF GHOST DRINKS",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 41,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "GHOST COFFEES"
+   },
+   {
+    "narration": "Now, Starbucks did not invent breakage, and it is completely legal. Nearly every company that sells gift cards has some.",
+    "image_prompt": "Cartoon frame in a lawmakers' hearing room: Frank looks neutral, standing with a paper, with the idea 'totally legal' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled hearing room with a raised bench, flags and rows of seats",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "TOTALLY LEGAL",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 42,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "In fact, lawmakers stepped in years ago because some gift cards used to shrink. Fees would nibble away the balance, or the card would simply expire.",
+    "image_prompt": "Cartoon frame in a lawmakers' hearing room: Frank looks angry, pointing with a paper, with the idea 'shrinking gift cards' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled hearing room with a raised bench, flags and rows of seats",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "point",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "SHRINKING GIFT CARDS",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "scene_number": 43,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "A federal law passed in two thousand nine now says most gift cards cannot expire within five years of being bought. Starbucks cards go further. They do not expire at all.",
+    "image_prompt": "Cartoon frame in a lawmakers' hearing room: Frank looks talking, holding something up with a paper while Maya looks smiling, cheering with a paper, with the idea 'no expiration' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled hearing room with a raised bench, flags and rows of seats",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Maya"
+    ],
+    "card_text": "NO EXPIRATION",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 44,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": "NEVER EXPIRES"
+   },
+   {
+    "narration": "So technically, Maya can use that three dollar balance whenever she wants, even years from now. The money is still hers. She just has to remember it.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, holding something up with a paper, with the idea 'still hers' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "STILL HERS",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 45,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "And that is the whole trick. The company does not need to take your money. It just needs you to forget about a little of it.",
+    "image_prompt": "Cartoon frame in a city at night: Maya looks worried, hand on chin with a paper, with the idea 'you just forget' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "YOU JUST FORGET",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 46,
+    "chapter": "The Dollars Nobody Spends",
+    "popup": ""
+   },
+   {
+    "narration": "Balances are only half the story. The real power is what happens inside the app every time you open it.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks neutral, holding something up with a phone, with the idea 'inside the app' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "INSIDE THE APP",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 47,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Starbucks Rewards has grown into one of the biggest loyalty programs in the food world, with over thirty million active members in the United States, by company counts.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks talking, pointing with a laptop, with the idea '30 million members' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "30 MILLION MEMBERS",
+    "icon": "person",
+    "sfx": "cash_register",
+    "scene_number": 48,
+    "chapter": "The App That Trains You",
+    "popup": "30+ MILLION"
+   },
+   {
+    "narration": "And those members matter a lot. In recent years the company has said rewards members account for more than half of spending in its American company owned stores.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks shocked, holding something up with a paper, with the idea 'more than half' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "MORE THAN HALF",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 49,
+    "chapter": "The App That Trains You",
+    "popup": "OVER HALF"
+   },
+   {
+    "narration": "Now here is a quiet nudge. For years, Starbucks has handed out extra stars when you pay with a preloaded balance instead of a regular card.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks talking, pointing while Maya looks thoughtful, holding something up with a phone, with the idea 'bonus stars' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo",
+     "Maya"
+    ],
+    "card_text": "BONUS STARS",
+    "icon": "coin",
+    "sfx": "none",
+    "scene_number": 50,
+    "chapter": "The App That Trains You",
+    "popup": "EXTRA STARS"
+   },
+   {
+    "narration": "Translation: Starbucks gives you a small reward for handing over your money early. More preloaded money means a bigger float. Everybody wins, but some win more.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks smug, hands on hips with a money, with the idea 'paid to pay early' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "PAID TO PAY EARLY",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "scene_number": 51,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Reloads also tend to come in round chunks, like ten or twenty five dollars. Drinks rarely cost round numbers. So there is almost always a little money left over.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks thoughtful, shrugging with a phone, with the idea 'always a little left' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "ALWAYS A LITTLE LEFT",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 52,
+    "chapter": "The App That Trains You",
+    "popup": "LEFTOVER CASH"
+   },
+   {
+    "narration": "That leftover balance pulls you back. You have four dollars sitting in the app, so why not grab a coffee on the way to work? Then you reload again.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks smiling, waving with a coffee, with the idea 'the comeback loop' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE COMEBACK LOOP",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 53,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Psychologists have noticed something else. Paying with prepaid money often feels less painful than handing over cash. The spending already happened days ago.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks talking, pointing with a paper, with the idea 'it feels free' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "IT FEELS FREE",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "scene_number": 54,
+    "chapter": "The App That Trains You",
+    "popup": "FEELS FREE"
+   },
+   {
+    "narration": "So that extra cake pop does not feel like five dollars leaving your pocket. It feels like a tap on a screen.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks smiling, holding something up with a food, with the idea 'just one tap' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "JUST ONE TAP",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 55,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Then there are the games. Double star days. Challenges to buy three drinks this week. Special offers that seem chosen just for you.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks smiling, cheering with a phone while Theo looks smiling, pointing with a coffee, with the idea 'star challenges' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Theo",
+      "pose": "point",
+      "expression": "happy",
+      "position": "right",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya",
+     "Theo"
+    ],
+    "card_text": "STAR CHALLENGES",
+    "icon": "coin",
+    "sfx": "cash_register",
+    "scene_number": 56,
+    "chapter": "The App That Trains You",
+    "popup": "DOUBLE STARS"
+   },
+   {
+    "narration": "Many of them are chosen just for you. Every order in the app becomes data that helps the company guess what will tempt you to come back.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks smug, hand on chin with a laptop, with the idea 'your data at work' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "YOUR DATA AT WORK",
+    "icon": "chip",
+    "sfx": "none",
+    "scene_number": 57,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Not everyone loved the changes. In two thousand sixteen, Starbucks switched from rewarding each visit to rewarding each dollar spent, and some loyal fans of small cheap orders were furious.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks angry, hands on hips with a phone, with the idea 'fans were mad' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "FANS WERE MAD",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 58,
+    "chapter": "The App That Trains You",
+    "popup": "FANS FURIOUS"
+   },
+   {
+    "narration": "But the program kept growing anyway. Because once your money, your habits and your free drink are all inside one app, leaving feels like losing something.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks worried, hand on chin with a phone, with the idea 'hard to leave' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HARD TO LEAVE",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 59,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "So Starbucks gets your cash early, your data constantly, and your visits often. But the biggest pile of money it owes is not from coffee lovers at all.",
+    "image_prompt": "Cartoon frame in a city at night: Maya looks shocked, shrugging with a phone, with the idea 'an even bigger pile' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "AN EVEN BIGGER PILE",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 60,
+    "chapter": "The App That Trains You",
+    "popup": ""
+   },
+   {
+    "narration": "Walk down a grocery store aisle and you will see Starbucks coffee beans, pods and bottled drinks. But many of those are not sold by Starbucks itself.",
+    "image_prompt": "Cartoon frame in a grocery store aisle: Maya looks thoughtful, pointing with a food, with the idea 'the grocery aisle' front and center.",
+    "setting": "store",
+    "background": "a long grocery store aisle stacked with bags of coffee beans, coffee pods and bottled drinks",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE GROCERY AISLE",
+    "icon": "globe",
+    "sfx": "none",
+    "scene_number": 61,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "In two thousand eighteen, the food giant Nestle made a deal to sell Starbucks packaged coffee in stores around the world.",
+    "image_prompt": "Cartoon frame in a grocery store aisle: Frank looks talking, holding something up with a paper, with the idea 'the nestle deal' front and center.",
+    "setting": "store",
+    "background": "a long grocery store aisle stacked with bags of coffee beans, coffee pods and bottled drinks",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "THE NESTLE DEAL",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "scene_number": 62,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "2018 DEAL"
+   },
+   {
+    "narration": "And to get those rights, Nestle paid Starbucks about seven billion dollars. Up front. In cash.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks shocked, holding something up with a money while Frank looks smiling, cheering with a briefcase, with the idea 'about $7 billion' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Frank",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Frank"
+    ],
+    "card_text": "ABOUT $7 BILLION",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "scene_number": 63,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "$7 BILLION"
+   },
+   {
+    "narration": "Here is the twist. Just like a gift card, that money arrived before the work was done. So Starbucks could not count it all as revenue right away.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks talking, pointing with a paper, with the idea 'just like a gift card' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "JUST LIKE A GIFT CARD",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 64,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "SAME TRICK"
+   },
+   {
+    "narration": "Instead, it went on the books as deferred revenue, to be counted slowly over roughly forty years, the expected life of the deal.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks neutral, holding something up with a laptop, with the idea 'counted over 40 years' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "COUNTED OVER 40 YEARS",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "scene_number": 65,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "40 YEARS"
+   },
+   {
+    "narration": "That makes it one of the largest liabilities on Starbucks' balance sheet. Bigger, by far, than all those coffee cards.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks shocked, shrugging with a paper, with the idea 'bigger than the cards' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "BIGGER THAN THE CARDS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 66,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Each year, a slice of that seven billion moves from the debt column into revenue, even though Nestle, not Starbucks, is doing most of the grocery selling.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks thoughtful, pointing with a laptop, with the idea 'a slice every year' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A SLICE EVERY YEAR",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 67,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Put the two together and you see the pattern. Customers prepay for drinks. A partner prepays for decades of grocery sales. Starbucks holds the money first.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks talking, pointing with a paper, with the idea 'money first, always' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "MONEY FIRST, ALWAYS",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 68,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "MONEY FIRST"
+   },
+   {
+    "narration": "It is a lot like a gym that collects a year of membership in January, or an airline selling tickets months before the flight. Cash now, product later.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks smug, hands on hips while Frank looks thoughtful, hand on chin, with the idea 'cash now, product later' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Frank",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Frank"
+    ],
+    "card_text": "CASH NOW, PRODUCT LATER",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 69,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "Of course, Starbucks still has to deliver. It has to keep brewing coffee and supporting the deal. But it gets to plan with that money in hand.",
+    "image_prompt": "Cartoon frame in a corporate finance office: Priya looks neutral, holding something up with a briefcase, with the idea 'still has to deliver' front and center.",
+    "setting": "office",
+    "background": "a modern corporate finance office with glass walls, spreadsheets on big monitors and a city view",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "STILL HAS TO DELIVER",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 70,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "And that is why some people joke that Starbucks is a bank that happens to sell coffee. It is an exaggeration. But it is a useful one.",
+    "image_prompt": "Cartoon frame in a city at night: Frank looks smiling, shrugging while Maya looks smiling, holding something up with a coffee, with the idea 'a bank that sells coffee' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Maya"
+    ],
+    "card_text": "A BANK THAT SELLS COFFEE",
+    "icon": "bank",
+    "sfx": "cash_register",
+    "scene_number": 71,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": "A COFFEE BANK?"
+   },
+   {
+    "narration": "So the real question is about you. Is keeping money in that app a smart move, or are you just giving away a free loan?",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks thoughtful, hand on chin with a phone, with the idea 'is it smart?' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "IS IT SMART?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 72,
+    "chapter": "The Seven Billion Dollar Surprise",
+    "popup": ""
+   },
+   {
+    "narration": "First, the good news. Your balance does not expire, and there is no monthly fee for keeping it. You also get to earn stars, and often extra stars for paying this way.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks smiling, cheering with a phone, with the idea 'the good news' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE GOOD NEWS",
+    "icon": "coin",
+    "sfx": "none",
+    "scene_number": 73,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "NO EXPIRY"
+   },
+   {
+    "narration": "If you already buy coffee there every week, a small balance is basically a convenient wallet that pays you back in free drinks.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks smiling, holding something up with a coffee while Theo looks smiling, waving, with the idea 'convenient wallet' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "coffee"
+     },
+     {
+      "name": "Theo",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya",
+     "Theo"
+    ],
+    "card_text": "CONVENIENT WALLET",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 74,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "Now the catch. That money earns no interest. If it sat in a high yield savings account instead, it could slowly grow. In the app, it just waits.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks talking, pointing with a money, with the idea 'the catch' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "THE CATCH",
+    "icon": "coin",
+    "sfx": "bass_thud",
+    "scene_number": 75,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "NO INTEREST"
+   },
+   {
+    "narration": "And inflation chips away at it. If drink prices rise while your balance sits there, those same dollars buy a little less each year.",
+    "image_prompt": "Cartoon frame in a classroom: Priya looks worried, pointing with a paper, with the idea 'inflation bites' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a chalkboard full of simple money diagrams, desks and a globe",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "INFLATION BITES",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 76,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "BUYS LESS"
+   },
+   {
+    "narration": "Then there is the habit problem. A balance sitting in your app makes it very easy to spend more, more often, than you really planned.",
+    "image_prompt": "Cartoon frame in a morning city sidewalk: Maya looks worried, holding something up with a coffee, with the idea 'the habit trap' front and center.",
+    "setting": "city_street",
+    "background": "a sunny downtown sidewalk with a corner coffee shop, commuters, crosswalk stripes and a bus stop",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE HABIT TRAP",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 77,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "Here is a simple rule many money experts like. Only load what you expect to spend soon. A week or two of coffee, not a whole season's worth.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks talking, pointing with a phone, with the idea 'load less, more often' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "LOAD LESS, MORE OFTEN",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "scene_number": 78,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "LOAD LESS"
+   },
+   {
+    "narration": "And go find those old gift cards. Many coffee apps, Starbucks included, let you add a card's leftover balance to your account, so those stray dollars finally get used.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, holding something up with a paper, with the idea 'rescue old cards' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "RESCUE OLD CARDS",
+    "icon": "money",
+    "sfx": "cash_register",
+    "scene_number": 79,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "USE IT UP"
+   },
+   {
+    "narration": "Maya tried it. She rescued three forgotten cards with almost eleven dollars between them. That is two free coffees she had already paid for.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, cheering with a coffee, with the idea 'maya's rescue' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MAYA'S RESCUE",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 80,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "TWO FREE COFFEES"
+   },
+   {
+    "narration": "Frank, our made up banker, is still a little jealous. His customers want interest. Starbucks customers are happy just to skip the line.",
+    "image_prompt": "Cartoon frame in an old-fashioned bank lobby: Frank looks sad, shrugging, with the idea 'the jealous banker' front and center.",
+    "setting": "office",
+    "background": "a grand bank lobby with marble columns, teller windows, a big round vault door and velvet ropes",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "THE JEALOUS BANKER",
+    "icon": "bank",
+    "sfx": "none",
+    "scene_number": 81,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "So here is what the story really comes down to. Starbucks sells coffee, but one of its sharpest tricks is collecting money before anyone asks for a drink.",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Theo looks neutral, holding something up with a coffee, with the idea 'the real business' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Theo",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Theo"
+    ],
+    "card_text": "THE REAL BUSINESS",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 82,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "Gift cards became prepaid wallets. Prepaid wallets became a giant pool of interest free cash. And forgotten crumbs turned into hundreds of millions in income.",
+    "image_prompt": "Cartoon frame in a city at night: Priya looks talking, pointing with a laptop, with the idea 'crumbs into millions' front and center.",
+    "setting": "night_city",
+    "background": "a glowing city skyline at night with lit office towers and neon store signs",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "CRUMBS INTO MILLIONS",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 83,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "None of it is a scam. Every dollar is still yours to spend. But every dollar you leave sitting there is working for Starbucks, not for you.",
+    "image_prompt": "Cartoon frame in a home kitchen: Maya looks thoughtful, hand on chin with a phone, with the idea 'who is it working for?' front and center.",
+    "setting": "kitchen",
+    "background": "a bright home kitchen with a drip coffee maker, a fridge covered in notes and a small table",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "WHO IS IT WORKING FOR?",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 84,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   },
+   {
+    "narration": "So next time you tap to reload, ask yourself one question. Are you buying coffee, or are you making a quiet little loan?",
+    "image_prompt": "Cartoon frame in a busy coffee shop: Maya looks thoughtful, holding something up with a phone while Theo looks smiling, holding something up with a coffee, with the idea 'coffee or a loan?' front and center.",
+    "setting": "store",
+    "background": "a bustling green-accented coffee shop with a long counter, a menu board, espresso machines and a pickup shelf full of cups",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Theo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya",
+     "Theo"
+    ],
+    "card_text": "COFFEE OR A LOAN?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 85,
+    "chapter": "Should You Keep a Balance?",
+    "popup": "COFFEE OR LOAN?"
+   },
+   {
+    "narration": "And if you have a forgotten gift card in a drawer right now, go get it. That money has been waiting long enough.",
+    "image_prompt": "Cartoon frame in a cozy living room: Maya looks smiling, waving with a paper, with the idea 'go find it' front and center.",
+    "setting": "home",
+    "background": "a cozy living room with a couch, a coffee table, a lamp and a little holiday tree in the corner",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "GO FIND IT",
+    "icon": "money",
+    "sfx": "none",
+    "scene_number": 86,
+    "chapter": "Should You Keep a Balance?",
+    "popup": ""
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Why Your Printer Is Cheap but the Ink Isn't",
+   "description": "A printer can cost less than two sets of its own ink. That is not an accident. It is a business model over a century old.",
+   "tags": [
+    "printer ink",
+    "razor and blades",
+    "why ink is expensive",
+    "hp ink",
+    "printer business",
+    "pricing tricks",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#business",
+    "#money",
+    "#printers"
+   ],
+   "characters": [
+    {
+     "name": "Dev",
+     "look": "Composite student shopper with short black hair in a red hoodie and jeans",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#C62828",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    },
+    {
+     "name": "Rosa",
+     "look": "Composite tech engineer with a dark bun and glasses in a white lab coat over a teal shirt",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#00796B",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Why can a brand new printer cost less than the ink inside it?",
+     "image_prompt": "Cartoon frame in an electronics store: Dev looks shocked, holding something up with a box, with the idea 'cheap printer?' front and center.",
+     "setting": "store",
+     "background": "a bright electronics store aisle with shelves of printers and walls of small ink cartridges with price tags",
+     "actors": [
+      {
+       "name": "Dev",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dev"
+     ],
+     "card_text": "CHEAP PRINTER?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "WAIT, WHAT?"
+    },
+    {
+     "narration": "Dev, a made up student, buys a sixty dollar printer. Months later, new ink costs nearly that much.",
+     "image_prompt": "Cartoon frame in a home office: Dev looks angry, shrugging with a paper, with the idea 'ink costs more' front and center.",
+     "setting": "office",
+     "background": "a cluttered home office with a desk, a boxy printer, stacks of paper and a lamp",
+     "actors": [
+      {
+       "name": "Dev",
+       "pose": "shrug",
+       "expression": "angry",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dev"
+     ],
+     "card_text": "INK COSTS MORE",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That is the razor and blades model. Sell the machine cheap, then profit on refills forever.",
+     "image_prompt": "Cartoon frame in a home office: Rosa looks talking, pointing with a paper, with the idea 'razor and blades' front and center.",
+     "setting": "office",
+     "background": "a cluttered home office with a desk, a boxy printer, stacks of paper and a lamp",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "RAZOR AND BLADES",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "RAZOR + BLADES"
+    },
+    {
+     "narration": "Printer makers have openly said ink and supplies drive much of their profit. The printer is the doorway.",
+     "image_prompt": "Cartoon frame in a cartridge lab: Rosa looks neutral, holding something up with a box, with the idea 'the real product' front and center.",
+     "setting": "lab",
+     "background": "a clean tech lab with microscopes, circuit boards and ink cartridges on a workbench",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "THE REAL PRODUCT",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Measured by the ounce, some cartridge ink has been priced higher than fancy perfume.",
+     "image_prompt": "Cartoon frame in an electronics store: Dev looks shocked, holding something up with a box, with the idea 'pricier than perfume' front and center.",
+     "setting": "store",
+     "background": "a bright electronics store aisle with shelves of printers and walls of small ink cartridges with price tags",
+     "actors": [
+      {
+       "name": "Dev",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dev"
+     ],
+     "card_text": "PRICIER THAN PERFUME",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "PER OUNCE"
+    },
+    {
+     "narration": "So why not buy cheap knockoff ink? Many cartridges carry tiny chips that talk to the printer.",
+     "image_prompt": "Cartoon frame in a cartridge lab: Rosa looks talking, pointing with a laptop, with the idea 'the tiny chip' front and center.",
+     "setting": "lab",
+     "background": "a clean tech lab with microscopes, circuit boards and ink cartridges on a workbench",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "THE TINY CHIP",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": "SMART CHIPS"
+    },
+    {
+     "narration": "Some printers have reportedly rejected third party cartridges after updates, sparking anger and lawsuits.",
+     "image_prompt": "Cartoon frame in a cartridge lab: Rosa looks worried, shrugging while Dev looks angry, hands on hips with a box, with the idea 'blocked cartridges' front and center.",
+     "setting": "lab",
+     "background": "a clean tech lab with microscopes, circuit boards and ink cartridges on a workbench",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Dev",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa",
+      "Dev"
+     ],
+     "card_text": "BLOCKED CARTRIDGES",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Now some brands sell ink subscriptions that charge by the page. Razor and blades on autopilot.",
+     "image_prompt": "Cartoon frame in a home office: Dev looks thoughtful, hand on chin with a laptop, with the idea 'ink on autopilot' front and center.",
+     "setting": "office",
+     "background": "a cluttered home office with a desk, a boxy printer, stacks of paper and a lamp",
+     "actors": [
+      {
+       "name": "Dev",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dev"
+     ],
+     "card_text": "INK ON AUTOPILOT",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So the printer was never the real product. You were the refill they planned on.",
+     "image_prompt": "Cartoon frame in a home office: Dev looks shocked, shrugging with a paper, with the idea 'you are the refill' front and center.",
+     "setting": "office",
+     "background": "a cluttered home office with a desk, a boxy printer, stacks of paper and a lamp",
+     "actors": [
+      {
+       "name": "Dev",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dev"
+     ],
+     "card_text": "YOU ARE THE REFILL",
+     "icon": "person",
+     "sfx": "bass_thud",
+     "popup": "THE REAL PRODUCT"
+    }
+   ]
+  },
+  {
+   "title": "Why Movie Theater Popcorn Costs So Much",
+   "description": "A bucket of popcorn costs pennies to make and a small fortune to buy. The reason is hiding in your movie ticket.",
+   "tags": [
+    "movie theater popcorn",
+    "why popcorn is expensive",
+    "movie theaters",
+    "concessions",
+    "box office",
+    "pricing tricks",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#business",
+    "#money",
+    "#movies"
+   ],
+   "characters": [
+    {
+     "name": "Jada",
+     "look": "Composite moviegoer with curly black hair in a yellow hoodie and jeans",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#F9A825",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    },
+    {
+     "name": "Sam",
+     "look": "Composite theater manager with short red hair in a burgundy vest and bow-tie style uniform",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#8E1B2E",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Victor",
+     "look": "Composite movie studio executive with slicked grey hair in a black suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#212121",
+     "bottom": "#111111",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Movie popcorn kernels cost very little. So why does a bucket cost so much?",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Jada looks shocked, holding something up with a food, with the idea 'why so pricey?' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "WHY SO PRICEY?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "FOR POPCORN?!"
+    },
+    {
+     "narration": "Here is the secret. The theater does not keep most of your ticket money.",
+     "image_prompt": "Cartoon frame in outside a cinema at night: Sam looks worried, shrugging with a paper, with the idea 'the ticket secret' front and center.",
+     "setting": "night_city",
+     "background": "a cinema entrance at night with a lit marquee, ticket booth and neon lights",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "THE TICKET SECRET",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Film studios often take around half of ticket sales, sometimes more in a big movie's opening weeks.",
+     "image_prompt": "Cartoon frame in a studio office: Victor looks smug, hands on hips with a money, with the idea 'studios take half' front and center.",
+     "setting": "office",
+     "background": "a film studio executive office with movie posters, a big desk and a city view",
+     "actors": [
+      {
+       "name": "Victor",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Victor"
+     ],
+     "card_text": "STUDIOS TAKE HALF",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "ABOUT HALF"
+    },
+    {
+     "narration": "So Sam, a made up theater manager, earns little from tickets. He needs another way.",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Sam looks worried, hand on chin, with the idea 'thin ticket profit' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "THIN TICKET PROFIT",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That way is the snack counter. Popcorn is so cheap that most of its price is profit.",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Sam looks talking, pointing with a food, with the idea 'the profit counter' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "THE PROFIT COUNTER",
+     "icon": "coin",
+     "sfx": "cash_register",
+     "popup": "HUGE MARGIN"
+    },
+    {
+     "narration": "Snacks bring in a big slice of a chain's revenue, and an even bigger slice of its profit.",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Sam looks smug, hands on hips with a food while Jada looks shocked, shrugging with a food, with the idea 'snacks pay the bills' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "left",
+       "prop": "food"
+      },
+      {
+       "name": "Jada",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam",
+      "Jada"
+     ],
+     "card_text": "SNACKS PAY THE BILLS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "And notice the sizes. A large costs just a bit more than a medium, so upgrading feels smart.",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Jada looks thoughtful, hand on chin with a food, with the idea 'the upgrade trap' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "THE UPGRADE TRAP",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "ONLY A BIT MORE"
+    },
+    {
+     "narration": "That is why many theaters ban outside food. Your snacks are their business plan.",
+     "image_prompt": "Cartoon frame in outside a cinema at night: Sam looks angry, pointing with a food, with the idea 'no outside food' front and center.",
+     "setting": "night_city",
+     "background": "a cinema entrance at night with a lit marquee, ticket booth and neon lights",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "angry",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "NO OUTSIDE FOOD",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "NO OUTSIDE FOOD"
+    },
+    {
+     "narration": "So that pricey popcorn is not just a snack. It pays for the screen.",
+     "image_prompt": "Cartoon frame in a movie theater lobby: Jada looks smiling, holding something up with a food, with the idea 'popcorn pays' front and center.",
+     "setting": "store",
+     "background": "a glowing movie theater lobby with a concession counter, a popcorn machine, posters and a red carpet",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "POPCORN PAYS",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "POPCORN PAYS"
+    }
+   ]
+  },
+  {
+   "title": "The Useless Option That Makes You Pay More",
+   "description": "A magazine offered a choice nobody wanted, and it made people spend more. This is the decoy effect.",
+   "tags": [
+    "decoy effect",
+    "decoy pricing",
+    "dan ariely",
+    "predictably irrational",
+    "pricing psychology",
+    "behavioral economics",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#psychology",
+    "#money",
+    "#pricing"
+   ],
+   "characters": [
+    {
+     "name": "Nina",
+     "look": "Composite professor with a grey bun and glasses in a mustard cardigan-style shirt",
+     "skin": "fair",
+     "hair": "bun",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#F9A825",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Omar",
+     "look": "Composite college student with spiky black hair in a blue hoodie",
+     "skin": "medium",
+     "hair": "spiky",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#1565C0",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Can an option nobody wants make people spend more? Yes, and it has a name.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Omar looks shocked, shrugging, with the idea 'the useless option' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "THE USELESS OPTION",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "NOBODY WANTS IT"
+    },
+    {
+     "narration": "Economist Dan Ariely described an old subscription offer from The Economist magazine with three choices.",
+     "image_prompt": "Cartoon frame in a magazine office: Nina looks talking, pointing with a paper, with the idea 'three choices' front and center.",
+     "setting": "office",
+     "background": "a magazine publisher's office with stacks of newspapers, a big subscription poster and desks",
+     "actors": [
+      {
+       "name": "Nina",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nina"
+     ],
+     "card_text": "THREE CHOICES",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "3 CHOICES"
+    },
+    {
+     "narration": "Web only for fifty nine dollars. Print only for one hundred twenty five. Both, also one hundred twenty five.",
+     "image_prompt": "Cartoon frame in a magazine office: Nina looks neutral, holding something up with a paper, with the idea 'spot the decoy' front and center.",
+     "setting": "office",
+     "background": "a magazine publisher's office with stacks of newspapers, a big subscription poster and desks",
+     "actors": [
+      {
+       "name": "Nina",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nina"
+     ],
+     "card_text": "SPOT THE DECOY",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Print only was a terrible deal. In Ariely's student test, nobody picked it.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Omar looks thoughtful, hand on chin with a paper, with the idea 'nobody picked it' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "NOBODY PICKED IT",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "ZERO PICKS"
+    },
+    {
+     "narration": "But its job was not to be chosen. Its job was to make the combo look like a steal.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Nina looks smug, hands on hips with a paper, with the idea 'the decoy's job' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Nina",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nina"
+     ],
+     "card_text": "THE DECOY'S JOB",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "THE DECOY"
+    },
+    {
+     "narration": "With the decoy, eighty four percent of students chose the pricey combo. Then he removed it.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Nina looks talking, pointing with a laptop while Omar looks shocked, holding something up with a paper, with the idea 'then he removed it' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Nina",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Omar",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nina",
+      "Omar"
+     ],
+     "card_text": "THEN HE REMOVED IT",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "84 PERCENT"
+    },
+    {
+     "narration": "Suddenly most picked the cheap web deal. The ignored option had been doing the selling.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Omar looks shocked, shrugging with a laptop, with the idea 'everything flipped' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "EVERYTHING FLIPPED",
+     "icon": "chart_down",
+     "sfx": "cash_register",
+     "popup": "IT FLIPPED"
+    },
+    {
+     "narration": "Look around. A medium coffee priced close to the large is often there to push you up.",
+     "image_prompt": "Cartoon frame in a coffee shop: Omar looks thoughtful, pointing with a coffee, with the idea 'decoys everywhere' front and center.",
+     "setting": "store",
+     "background": "a cozy coffee shop counter with a menu board showing small, medium and large cups",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "point",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "coffee"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "DECOYS EVERYWHERE",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "When one option looks oddly bad, it might be steering you.",
+     "image_prompt": "Cartoon frame in a coffee shop: Nina looks talking, pointing with a coffee, with the idea 'who is it for?' front and center.",
+     "setting": "store",
+     "background": "a cozy coffee shop counter with a menu board showing small, medium and large cups",
+     "actors": [
+      {
+       "name": "Nina",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "coffee"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nina"
+     ],
+     "card_text": "WHO IS IT FOR?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "IT'S A DECOY"
+    }
+   ]
+  },
+  {
+   "title": "Gyms Make Money From People Who Never Show Up",
+   "description": "Researchers checked how often gym members really go. The gap between what people pay and how much they use it is wild.",
+   "tags": [
+    "gym membership",
+    "paying not to go to the gym",
+    "behavioral economics",
+    "subscriptions",
+    "new year resolutions",
+    "pricing psychology",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#business",
+    "#money",
+    "#fitness"
+   ],
+   "characters": [
+    {
+     "name": "Kai",
+     "look": "Composite gym member with short brown hair in a grey hoodie and black joggers",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#757575",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Lena",
+     "look": "Composite economist with long red hair and glasses in a green blazer",
+     "skin": "fair",
+     "hair": "long",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": true,
+     "outfit": "suit",
+     "top": "#2E7D32",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Some gyms count on a surprising customer: the member who pays but rarely comes.",
+     "image_prompt": "Cartoon frame in a gym: Kai looks shocked, shrugging, with the idea 'the missing member' front and center.",
+     "setting": "home",
+     "background": "a bright gym with treadmills, weight racks, mirrors and a front desk",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "THE MISSING MEMBER",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "NEVER SHOWS UP"
+    },
+    {
+     "narration": "Kai, a made up optimist, signs up in January, sure he will go four times a week.",
+     "image_prompt": "Cartoon frame in a gym: Kai looks smiling, cheering with a paper, with the idea 'new year, new kai' front and center.",
+     "setting": "home",
+     "background": "a bright gym with treadmills, weight racks, mirrors and a front desk",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "NEW YEAR, NEW KAI",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "4 TIMES A WEEK"
+    },
+    {
+     "narration": "By March, his gym bag has not moved. The monthly charge keeps arriving anyway.",
+     "image_prompt": "Cartoon frame in a living room: Kai looks sad, shrugging, with the idea 'the bag in the corner' front and center.",
+     "setting": "home",
+     "background": "a cozy living room with a couch, a lamp and a gym bag tossed in the corner",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "THE BAG IN THE CORNER",
+     "icon": "clock",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Economists studied thousands of real gym members. Those on monthly plans paid around seventy dollars a month.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Lena looks talking, pointing with a paper, with the idea 'the gym study' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "THE GYM STUDY",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "$70 A MONTH"
+    },
+    {
+     "narration": "But they went only about four times a month. That is roughly seventeen dollars per visit.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Lena looks shocked, holding something up with a paper while Kai looks worried, shrugging, with the idea 'about $17 per visit' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Kai"
+     ],
+     "card_text": "ABOUT $17 PER VISIT",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "$17 PER VISIT"
+    },
+    {
+     "narration": "The same gyms sold ten visit passes for about ten dollars a visit. Most members would have saved money.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Lena looks talking, pointing with a paper, with the idea 'the cheaper option' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "THE CHEAPER OPTION",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "$10 A VISIT"
+    },
+    {
+     "narration": "Why? We overestimate our future selves. We pay for who we hope to become.",
+     "image_prompt": "Cartoon frame in a living room: Kai looks thoughtful, hand on chin, with the idea 'our future selves' front and center.",
+     "setting": "home",
+     "background": "a cozy living room with a couch, a lamp and a gym bag tossed in the corner",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "OUR FUTURE SELVES",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Some budget gyms lean into this, with cheap plans and lots of members who rarely show up.",
+     "image_prompt": "Cartoon frame in a gym: Lena looks smug, hands on hips, with the idea 'built for no shows' front and center.",
+     "setting": "home",
+     "background": "a bright gym with treadmills, weight racks, mirrors and a front desk",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "BUILT FOR NO SHOWS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So before you sign up, count your real visits. You might be paying for hope.",
+     "image_prompt": "Cartoon frame in a living room: Kai looks talking, pointing with a paper, with the idea 'count your visits' front and center.",
+     "setting": "home",
+     "background": "a cozy living room with a couch, a lamp and a gym bag tossed in the corner",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "COUNT YOUR VISITS",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "PAYING FOR HOPE"
+    }
+   ]
+  },
+  {
+   "title": "Why the Same Dress Sold Better at $39 Than $34",
+   "description": "Researchers tested the same dress at three prices. The winner was not the cheapest, and the reason is in one digit.",
+   "tags": [
+    "charm pricing",
+    "price ending in 9",
+    "pricing psychology",
+    "duncan simester",
+    "eric anderson",
+    "left digit effect",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#pricing",
+    "#money",
+    "#psychology"
+   ],
+   "characters": [
+    {
+     "name": "Grace",
+     "look": "Composite shopper with a blonde ponytail in a pink shirt and jeans",
+     "skin": "light",
+     "hair": "ponytail",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#EC407A",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    },
+    {
+     "name": "Ravi",
+     "look": "Composite marketing professor with short black hair and a beard in a navy vest",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": true,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#0D2C6B",
+     "bottom": "#424242",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The same dress was priced at thirty four dollars and at thirty nine. The pricier one won.",
+     "image_prompt": "Cartoon frame in a clothing store: Grace looks shocked, holding something up with a paper, with the idea 'same dress, more sales' front and center.",
+     "setting": "store",
+     "background": "a clothing boutique with racks of dresses, price tags and a checkout counter",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "SAME DRESS, MORE SALES",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "$39 WON?!"
+    },
+    {
+     "narration": "In a real experiment, University of Chicago and MIT researchers used a clothing catalog.",
+     "image_prompt": "Cartoon frame in a kitchen table: Ravi looks talking, pointing with a paper, with the idea 'a real experiment' front and center.",
+     "setting": "home",
+     "background": "a kitchen table covered in mail-order clothing catalogs and a cup of tea",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "A REAL EXPERIMENT",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Different copies of the catalog listed the same dress at thirty four, thirty nine or forty four dollars.",
+     "image_prompt": "Cartoon frame in a kitchen table: Ravi looks neutral, holding something up with a paper, with the idea 'three prices' front and center.",
+     "setting": "home",
+     "background": "a kitchen table covered in mail-order clothing catalogs and a cup of tea",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "THREE PRICES",
+     "icon": "money",
+     "sfx": "none",
+     "popup": "$34 $39 $44"
+    },
+    {
+     "narration": "You would expect the cheapest to win. It did not. Thirty nine dollars sold best.",
+     "image_prompt": "Cartoon frame in a kitchen table: Grace looks shocked, shrugging with a paper, with the idea 'the cheapest lost' front and center.",
+     "setting": "home",
+     "background": "a kitchen table covered in mail-order clothing catalogs and a cup of tea",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "THE CHEAPEST LOST",
+     "icon": "chart_down",
+     "sfx": "cash_register",
+     "popup": "$39 WINS"
+    },
+    {
+     "narration": "Why? Prices ending in nine whisper bargain. Our brains read them as a sale.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Ravi looks talking, pointing, with the idea 'nine means deal' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "NINE MEANS DEAL",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "NINE = DEAL"
+    },
+    {
+     "narration": "There is also the left digit effect. Thirty nine feels closer to thirty than to forty.",
+     "image_prompt": "Cartoon frame in a university lecture hall: Ravi looks talking, holding something up with a paper while Grace looks thoughtful, hand on chin, with the idea 'left digit effect' front and center.",
+     "setting": "classroom",
+     "background": "a university lecture hall with a chalkboard full of price charts and rows of desks",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Grace",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi",
+      "Grace"
+     ],
+     "card_text": "LEFT DIGIT EFFECT",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "FEELS LIKE 30"
+    },
+    {
+     "narration": "Grace, a made up shopper, swears she ignores nines. Then she grabs the nineteen ninety nine shirt.",
+     "image_prompt": "Cartoon frame in a clothing store: Grace looks smiling, holding something up with a paper, with the idea 'grace gets fooled' front and center.",
+     "setting": "store",
+     "background": "a clothing boutique with racks of dresses, price tags and a checkout counter",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "GRACE GETS FOOLED",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That is why nines are everywhere, from menus to cars. A few cents change how a price feels.",
+     "image_prompt": "Cartoon frame in a clothing store: Ravi looks smug, hands on hips with a money, with the idea 'nines everywhere' front and center.",
+     "setting": "store",
+     "background": "a clothing boutique with racks of dresses, price tags and a checkout counter",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "NINES EVERYWHERE",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "When a price ends in nine, round it up. The store is betting you will not.",
+     "image_prompt": "Cartoon frame in a clothing store: Grace looks talking, pointing with a paper, with the idea 'round it up' front and center.",
+     "setting": "store",
+     "background": "a clothing boutique with racks of dresses, price tags and a checkout counter",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "ROUND IT UP",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "ROUND IT UP"
+    }
+   ]
+  },
+  {
+   "title": "Why Games Sell Gems Instead of Taking Cash",
+   "description": "Games rarely let you pay in dollars. They make you buy coins, gems or bucks first, and that one step changes how you spend.",
+   "tags": [
+    "virtual currency",
+    "in game currency",
+    "gems",
+    "microtransactions",
+    "video game money",
+    "pricing psychology",
+    "business explained",
+    "money facts"
+   ],
+   "hashtags": [
+    "#gaming",
+    "#money",
+    "#business"
+   ],
+   "characters": [
+    {
+     "name": "Zoe",
+     "look": "Composite teen gamer with long black hair in an orange hoodie",
+     "skin": "tan",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#F57C00",
+     "bottom": "#311B92",
+     "hat": "none"
+    },
+    {
+     "name": "Max",
+     "look": "Composite game designer with spiky blonde hair and glasses in a black shirt",
+     "skin": "light",
+     "hair": "spiky",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#212121",
+     "bottom": "#455A64",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Why do so many games make you buy gems instead of charging dollars? It is not for fun.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Zoe looks shocked, holding something up with a phone, with the idea 'why not dollars?' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "WHY NOT DOLLARS?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "WHY GEMS?"
+    },
+    {
+     "narration": "Zoe, a made up gamer, wants a new outfit. It costs twelve hundred gems.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Zoe looks smiling, cheering with a phone, with the idea 'the outfit' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "THE OUTFIT",
+     "icon": "coin",
+     "sfx": "none",
+     "popup": "1,200 GEMS"
+    },
+    {
+     "narration": "But gem packs rarely match prices. She can buy one thousand gems, or twenty five hundred.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Zoe looks worried, shrugging with a phone, with the idea 'packs don't match' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "PACKS DON'T MATCH",
+     "icon": "scale",
+     "sfx": "cash_register",
+     "popup": "1,000 OR 2,500"
+    },
+    {
+     "narration": "So she buys the big pack. Now leftover gems feel like a reason to buy again.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Zoe looks thoughtful, holding something up with a phone, with the idea 'always leftovers' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "ALWAYS LEFTOVERS",
+     "icon": "coin",
+     "sfx": "none",
+     "popup": "LEFTOVERS"
+    },
+    {
+     "narration": "Max, a made up designer, explains trick two. Gems hide the real price. They do not feel like money.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Max looks talking, pointing with a laptop, with the idea 'hiding the price' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Max",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Max"
+     ],
+     "card_text": "HIDING THE PRICE",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Cash makes spending feel painful. Swap dollars for shiny gems, and that pain fades.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Max looks smug, holding something up with a laptop while Zoe looks thoughtful, hand on chin with a phone, with the idea 'the pain fades' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Max",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Zoe",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Max",
+      "Zoe"
+     ],
+     "card_text": "THE PAIN FADES",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": "NO PAIN"
+    },
+    {
+     "narration": "Bigger packs add bonus gems, nudging players to spend more up front.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Max looks smiling, cheering with a money, with the idea 'bonus gems' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Max",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Max"
+     ],
+     "card_text": "BONUS GEMS",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "+ BONUS"
+    },
+    {
+     "narration": "It is just like a coffee app balance. Money goes in early, then spending feels like tapping.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Max looks talking, pointing with a phone, with the idea 'like a coffee app' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Max",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Max"
+     ],
+     "card_text": "LIKE A COFFEE APP",
+     "icon": "phone",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So before you buy, turn gems back into dollars. The game hopes you never do the math.",
+     "image_prompt": "Cartoon frame in a gamer bedroom: Zoe looks talking, pointing with a phone, with the idea 'do the math' front and center.",
+     "setting": "home",
+     "background": "a gamer bedroom with a big screen, a console, glowing lights and posters",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "DO THE MATH",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "DO THE MATH"
+    }
+   ]
+  }
+ ]
+}

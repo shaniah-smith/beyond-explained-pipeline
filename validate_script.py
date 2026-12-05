@@ -9,6 +9,9 @@ import story
 
 PROPS = {"none", "money", "phone", "paper", "coffee", "briefcase", "magnifier", "food", "wrench", "box", "trophy",
          "laptop"}
+THUMB_PROPS = {"money", "phone", "paper", "coffee", "briefcase", "magnifier", "food", "wrench", "box", "trophy", "laptop",
+               "diamond", "candy", "radiation", "crown", "bolt", "clock", "question", "chart_down", "chart_up", "skull",
+               "key", "rocket", "brain", "flame", "lock", "coin"}
 SFX = {"bass_thud", "paper_flip", "cash_register", "crayon_scribble", "none"}
 CHAR_ENUMS = {"skin": set(cast.SKIN), "hair": set(story.HAIRS), "hair_color": set(cast.HAIR),
               "outfit": set(story.OUTFITS), "hat": set(story.HATS)}
@@ -87,6 +90,14 @@ def main(path):
         if sc.get("chapter") not in lf.get("chapters", []):
             errs.append(f"long scene {i}: chapter {sc.get('chapter')!r} not in chapters")
         total += words(sc.get("narration", ""))
+    th = lf.get("thumb")
+    if th is not None:  # optional click-thumbnail spec (thumbs.py)
+        if th.get("prop") not in THUMB_PROPS:
+            errs.append(f"thumb prop {th.get('prop')!r} not in {sorted(THUMB_PROPS)}")
+        if th.get("setting") not in story.SETTINGS:
+            errs.append(f"thumb setting {th.get('setting')!r}")
+        if len(f"{th.get('top', '')} {th.get('red', '')}") > 34 or not th.get("red"):
+            errs.append("thumb top + red must be at most 34 characters, red required")
     if len(lf.get("title", "")) > 70:
         errs.append("long title over 70 chars")
     shorts = d.get("shorts", [])
@@ -99,6 +110,8 @@ def main(path):
             w += words(sc.get("narration", ""))
         if not 115 <= w <= 155:
             errs.append(f"short {j}: {w} words (want 125-145)")
+        if sh.get("hashtags") is not None and not all(h.startswith("#") for h in sh["hashtags"]):
+            errs.append(f"short {j}: hashtags must start with #")
         if len(sh.get("title", "")) > 60:
             errs.append(f"short {j}: title over 60 chars")
         stats.append(w)

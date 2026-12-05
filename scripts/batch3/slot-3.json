@@ -1,0 +1,4056 @@
+{
+  "topic": "How Bernie Madoff Ran the Largest Ponzi Scheme in History",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How Bernie Madoff Faked $65 Billion for Decades",
+    "alt_titles": [
+      "The Largest Ponzi Scheme in History, Explained",
+      "Bernie Madoff's $65 Billion Lie Was Mostly Paper",
+      "The Man Who Warned Regulators About Madoff for Years",
+      "Why Madoff's Perfect Returns Were the Red Flag"
+    ],
+    "description": "Bernie Madoff's clients thought they had about sixty five billion dollars. Most of it never existed, and the real losses tell a very different story.",
+    "hashtags": [
+      "#madoff",
+      "#ponzischeme",
+      "#truecrime"
+    ],
+    "tags": [
+      "bernie madoff",
+      "madoff ponzi scheme",
+      "largest ponzi scheme",
+      "ponzi scheme explained",
+      "harry markopolos",
+      "irving picard",
+      "madoff 2008",
+      "financial fraud",
+      "white collar crime",
+      "wall street scandal",
+      "sec failure",
+      "feeder funds",
+      "split strike conversion",
+      "nasdaq",
+      "2008 financial crisis",
+      "fraud explained",
+      "money story",
+      "business history",
+      "animated explainer",
+      "true crime"
+    ],
+    "thumbnail_prompt": "A calm older businessman in a dark suit sitting on a towering stack of paper account statements that is crumbling into blank sheets, shocked expression, Manhattan skyline at night behind him.",
+    "thumbnail_text": "$65 BILLION LIE",
+    "thumbnail_icon": "money",
+    "thumb": {
+      "top": "ONE CONFESSION.",
+      "red": "$65 BILLION",
+      "prop": "money",
+      "setting": "office",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Madoff",
+        "look": "Real financier Bernie Madoff shown neutrally as a trim older businessman with short grey hair in a dark suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#263238",
+        "bottom": "#1B1B1B",
+        "hat": "none"
+      },
+      {
+        "name": "Mark",
+        "look": "Real Madoff son Mark Madoff shown neutrally as a younger trader with short brown hair in a blue suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#1E3A5F",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Rose",
+        "look": "Composite made up retired teacher with a grey bun, glasses and a lavender cardigan",
+        "skin": "fair",
+        "hair": "bun",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#9575CD",
+        "bottom": "#5D4037",
+        "hat": "none"
+      },
+      {
+        "name": "DiPascali",
+        "look": "Real Madoff employee Frank DiPascali shown neutrally as a middle-aged office manager with short dark hair in a vest",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#5D4037",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Markopolos",
+        "look": "Real financial analyst Harry Markopolos shown neutrally with short dark hair in a white shirt and tie",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#ECEFF1",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Picard",
+        "look": "Real court appointed trustee Irving Picard shown neutrally as an older lawyer with short white hair and glasses in a grey suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "white",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#616161",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Chin",
+        "look": "Real federal judge Denny Chin shown neutrally with short black hair and glasses in a dark suit",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#212121",
+        "bottom": "#111111",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "One Big Confession",
+      "The Wall Street Insider",
+      "Returns That Were Too Perfect",
+      "How the Machine Worked",
+      "The Man Who Did the Math",
+      "The 2008 Collapse",
+      "Paper Billions vs Real Losses"
+    ],
+    "scenes": [
+      {
+        "narration": "On a December night in two thousand eight, one of the most respected men on Wall Street sat down with his sons and told them his business was a lie.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks sad, standing still beside Mark, with the idea 'it was all a lie' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Mark",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff",
+          "Mark"
+        ],
+        "card_text": "IT WAS ALL A LIE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "One Big Confession",
+        "popup": "ALL A LIE"
+      },
+      {
+        "narration": "Not a small lie. On paper, his clients believed they held about sixty five billion dollars. Most of that money did not exist and never had.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks worried, shrugging with a paper, with the idea 'sixty five billion' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "SIXTY FIVE BILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 2,
+        "chapter": "One Big Confession",
+        "popup": "$65 BILLION"
+      },
+      {
+        "narration": "His name was Bernie Madoff. He had chaired the board of the Nasdaq stock market. Charities, celebrities and retirees trusted him with their life savings.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks smug, hands on hips, with the idea 'a wall street legend' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "A WALL STREET LEGEND",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "One Big Confession",
+        "popup": "TRUSTED"
+      },
+      {
+        "narration": "So how does one man fake tens of billions of dollars, for decades, while government regulators look right at him? And what finally made it all collapse?",
+        "image_prompt": "Cartoon frame in a Manhattan street below an oval red skyscraper: Madoff looks thoughtful, hand on chin, with the idea 'how did he do it' front and center.",
+        "setting": "city_street",
+        "background": "a Manhattan avenue at street level below a tall oval red-and-brown skyscraper with stacked tiers, yellow taxis and tall buildings",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "HOW DID HE DO IT",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 4,
+        "chapter": "One Big Confession",
+        "popup": "FOR DECADES?"
+      },
+      {
+        "narration": "And here is the twist most people get wrong. That sixty five billion dollar number was never real money. The true losses were a very different figure.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks shocked, pointing, with the idea 'the number is wrong' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE NUMBER IS WRONG",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 5,
+        "chapter": "One Big Confession",
+        "popup": "PLOT TWIST"
+      },
+      {
+        "narration": "To understand how it happened, we have to go back to a young man in New York with a few thousand dollars and a very big plan.",
+        "image_prompt": "Cartoon frame in a Manhattan street below an oval red skyscraper: Madoff looks smiling, waving, with the idea 'where it started' front and center.",
+        "setting": "city_street",
+        "background": "a Manhattan avenue at street level below a tall oval red-and-brown skyscraper with stacked tiers, yellow taxis and tall buildings",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "WHERE IT STARTED",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 6,
+        "chapter": "One Big Confession",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen sixty, Bernie Madoff opened his own trading firm. By most accounts, his starting money was about five thousand dollars, partly saved from jobs like lifeguarding.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks smiling, holding something up with a money, with the idea 'five thousand dollars' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "FIVE THOUSAND DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 7,
+        "chapter": "The Wall Street Insider",
+        "popup": "$5,000 START"
+      },
+      {
+        "narration": "His firm did something boring but useful. It was a market maker, standing in the middle of stock trades and earning a tiny slice on each one.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks talking, pointing with a phone, with the idea 'the middle man' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE MIDDLE MAN",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "The Wall Street Insider",
+        "popup": "MARKET MAKER"
+      },
+      {
+        "narration": "And Madoff was genuinely good at it. His firm grew into one of the biggest trading operations around, and it was an early adopter of computerized trading.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks smiling, cheering with a laptop, with the idea 'computers on wall street' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "COMPUTERS ON WALL STREET",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 9,
+        "chapter": "The Wall Street Insider",
+        "popup": "EARLY ADOPTER"
+      },
+      {
+        "narration": "His firm earned a reputation for fast, cheap trading, and for a time it reportedly handled a sizable share of all trading in some of the most popular stocks in America.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks smiling, pointing with a phone, with the idea 'fast and cheap' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "FAST AND CHEAP",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 10,
+        "chapter": "The Wall Street Insider",
+        "popup": "BIG VOLUME"
+      },
+      {
+        "narration": "That kind of electronic trading helped shape the Nasdaq, the computer based stock market. Madoff served as chairman of its board for several terms in the early nineteen nineties.",
+        "image_prompt": "Cartoon frame in a busy seventies trading floor: Madoff looks smug, hands on hips, with the idea 'nasdaq chairman' front and center.",
+        "setting": "office",
+        "background": "a busy nineteen-seventies stock trading floor with rows of desks, green ticker screens, telephones and papers everywhere",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "NASDAQ CHAIRMAN",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 11,
+        "chapter": "The Wall Street Insider",
+        "popup": "CHAIRMAN"
+      },
+      {
+        "narration": "So picture his reputation. Regulators asked his opinion on new rules. Industry groups wanted him on their panels. He was not some shady outsider. He was the ultimate insider.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks talking, pointing with a paper, with the idea 'the ultimate insider' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE ULTIMATE INSIDER",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "The Wall Street Insider",
+        "popup": "INSIDER"
+      },
+      {
+        "narration": "But Madoff also ran a second, much quieter business on the side. He managed money for private investors. And that is exactly where the trouble lived.",
+        "image_prompt": "Cartoon frame in a quiet locked-off office floor: Madoff looks smug, hand on chin, with the idea 'the quiet business' front and center.",
+        "setting": "office",
+        "background": "a quiet dim office floor with old computers, filing cabinets, a dot matrix printer and stacks of paper statements",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE QUIET BUSINESS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "The Wall Street Insider",
+        "popup": "SIDE BUSINESS"
+      },
+      {
+        "narration": "His company took up floors in a Manhattan skyscraper nicknamed the Lipstick Building. The legitimate trading happened upstairs. The investment business sat on a separate floor below.",
+        "image_prompt": "Cartoon frame in a Manhattan street below an oval red skyscraper: Madoff looks calm, pointing, with the idea 'the lipstick building' front and center.",
+        "setting": "city_street",
+        "background": "a Manhattan avenue at street level below a tall oval red-and-brown skyscraper with stacked tiers, yellow taxis and tall buildings",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE LIPSTICK BUILDING",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "scene_number": 14,
+        "chapter": "The Wall Street Insider",
+        "popup": "LIPSTICK BUILDING"
+      },
+      {
+        "narration": "Very few people were allowed onto that lower floor. Even many of the firm's trading employees later said they had little idea what really went on down there.",
+        "image_prompt": "Cartoon frame in a quiet locked-off office floor: DiPascali looks calm, hands on hips beside Madoff, with the idea 'the secret floor' front and center.",
+        "setting": "office",
+        "background": "a quiet dim office floor with old computers, filing cabinets, a dot matrix printer and stacks of paper statements",
+        "actors": [
+          {
+            "name": "DiPascali",
+            "pose": "hips",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "DiPascali",
+          "Madoff"
+        ],
+        "card_text": "THE SECRET FLOOR",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 15,
+        "chapter": "The Wall Street Insider",
+        "popup": "KEEP OUT"
+      },
+      {
+        "narration": "Remember that separate floor. It is about to matter a lot.",
+        "image_prompt": "Cartoon frame in a quiet locked-off office floor: DiPascali looks smug, holding something up with a paper, with the idea 'remember this floor' front and center.",
+        "setting": "office",
+        "background": "a quiet dim office floor with old computers, filing cabinets, a dot matrix printer and stacks of paper statements",
+        "actors": [
+          {
+            "name": "DiPascali",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "DiPascali"
+        ],
+        "card_text": "REMEMBER THIS FLOOR",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 16,
+        "chapter": "The Wall Street Insider",
+        "popup": ""
+      },
+      {
+        "narration": "Meet Rose, a made up retired teacher. Her friend at the country club says she knows a money manager who never seems to have a bad year.",
+        "image_prompt": "Cartoon frame in a sunny country club terrace: Rose looks smiling, holding something up with a coffee, with the idea 'a friend of a friend' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a sunny country club terrace with white umbrellas, a golf course lawn and palm trees in the background",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "A FRIEND OF A FRIEND",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": ""
+      },
+      {
+        "narration": "Rose looks at the statements. The fund gains about one percent a month, nearly every month, adding up to roughly ten to twelve percent a year.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks thoughtful, holding something up with a paper, with the idea 'one percent a month' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "ONE PERCENT A MONTH",
+        "icon": "chart_up",
+        "sfx": "paper_flip",
+        "scene_number": 18,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "1% A MONTH"
+      },
+      {
+        "narration": "That sounds nice, but not crazy. And that was the genius of it. Madoff never promised to double your money. He promised to be steady.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks smiling, hand on chin, with the idea 'steady not crazy' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "STEADY NOT CRAZY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "JUST STEADY"
+      },
+      {
+        "narration": "Real markets are not steady. They crash, they jump, they wobble. Yet Madoff's reported returns barely showed a losing month for years at a time.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks talking, pointing, with the idea 'too smooth' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "TOO SMOOTH",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "scene_number": 20,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "NO BAD MONTHS"
+      },
+      {
+        "narration": "When the stock market dropped hard, his funds still showed small gains. When it soared, his funds just kept plodding along. Smooth. Calm. Boring.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Madoff looks smug, hands on hips, with the idea 'calm in a storm' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "CALM IN A STORM",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 21,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "SMOOTH. CALM."
+      },
+      {
+        "narration": "And getting in felt exclusive. Madoff reportedly turned some people away, which only made others want in more. Rose feels lucky just to be accepted.",
+        "image_prompt": "Cartoon frame in a sunny country club terrace: Rose looks smiling, cheering, with the idea 'the exclusive club' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a sunny country club terrace with white umbrellas, a golf course lawn and palm trees in the background",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE EXCLUSIVE CLUB",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 22,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "YOU'RE IN"
+      },
+      {
+        "narration": "Over the years, the client list grew to include famous names, from Hollywood figures to the owners of a major league baseball team, plus big charities and foundations.",
+        "image_prompt": "Cartoon frame in a sunny country club terrace: Rose looks shocked, holding something up with a coffee, with the idea 'famous clients' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a sunny country club terrace with white umbrellas, a golf course lawn and palm trees in the background",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "FAMOUS CLIENTS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 23,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "BIG NAMES"
+      },
+      {
+        "narration": "He also explained very little. Clients who pushed with too many questions could be told to take their money elsewhere. So most clients simply stopped asking.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks smug, shrugging beside Rose, with the idea 'don't ask questions' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Rose",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff",
+          "Rose"
+        ],
+        "card_text": "DON'T ASK QUESTIONS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "NO QUESTIONS"
+      },
+      {
+        "narration": "Madoff said he used a strategy called split strike conversion. In plain words, buying big name stocks and using options contracts as a kind of safety net.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Madoff looks talking, pointing with a paper, with the idea 'split strike conversion' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "SPLIT STRIKE CONVERSION",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "scene_number": 25,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "THE STRATEGY"
+      },
+      {
+        "narration": "It sounds technical and safe. That was the point. A strategy most people cannot understand is a strategy most people will not question.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks thoughtful, hand on chin, with the idea 'sounds smart' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "SOUNDS SMART",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": ""
+      },
+      {
+        "narration": "Here is the problem. In his guilty plea, Madoff admitted that for years he had not actually been making those trades at all.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Madoff looks sad, standing still, with the idea 'no trades at all' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "NO TRADES AT ALL",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 27,
+        "chapter": "Returns That Were Too Perfect",
+        "popup": "ZERO TRADES"
+      },
+      {
+        "narration": "So where did all those steady returns come from? From one of the oldest tricks in the con artist's book. A Ponzi scheme.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks shocked, shrugging, with the idea 'a ponzi scheme' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "A PONZI SCHEME",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 28,
+        "chapter": "How the Machine Worked",
+        "popup": "PONZI SCHEME"
+      },
+      {
+        "narration": "Here is how it works. Rose invests one hundred thousand dollars. Madoff does not invest it in anything. It just sits in a bank account.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks smiling, holding something up with a money beside Madoff, with the idea 'where the money goes' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "right",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose",
+          "Madoff"
+        ],
+        "card_text": "WHERE THE MONEY GOES",
+        "icon": "bank",
+        "sfx": "cash_register",
+        "scene_number": 29,
+        "chapter": "How the Machine Worked",
+        "popup": "INTO THE BANK"
+      },
+      {
+        "narration": "When an older client wants to cash out, Madoff pays them using money from newer clients like Rose. The new money quietly pays the old.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Madoff looks talking, pointing with a money, with the idea 'new pays old' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "NEW PAYS OLD",
+        "icon": "money",
+        "sfx": "crayon_scribble",
+        "scene_number": 30,
+        "chapter": "How the Machine Worked",
+        "popup": "NEW PAYS OLD"
+      },
+      {
+        "narration": "As long as fresh money keeps coming in faster than people pull money out, the whole thing looks perfectly healthy from the outside.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Madoff looks smug, cheering, with the idea 'looks healthy' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "cheer",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "LOOKS HEALTHY",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 31,
+        "chapter": "How the Machine Worked",
+        "popup": ""
+      },
+      {
+        "narration": "And most clients rarely cashed out everything. They watched their balances grow on paper and left the gains to grow. That is what let the scheme last so long.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks smiling, holding something up with a paper, with the idea 'gains on paper' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "GAINS ON PAPER",
+        "icon": "chart_up",
+        "sfx": "paper_flip",
+        "scene_number": 32,
+        "chapter": "How the Machine Worked",
+        "popup": "LEAVE IT IN"
+      },
+      {
+        "narration": "And when Rose does ask for a small withdrawal, the check arrives on time, every single time. That only makes her trust the fund even more.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks smiling, holding something up with a money, with the idea 'always on time' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "ALWAYS ON TIME",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 33,
+        "chapter": "How the Machine Worked",
+        "popup": "PAID ON TIME"
+      },
+      {
+        "narration": "On that quiet floor, employees produced fake account statements. Prosecutors said trades were picked from the past, after everyone already knew how the prices had moved.",
+        "image_prompt": "Cartoon frame in a quiet locked-off office floor: DiPascali looks calm, holding something up with a paper, with the idea 'backdated trades' front and center.",
+        "setting": "office",
+        "background": "a quiet dim office floor with old computers, filing cabinets, a dot matrix printer and stacks of paper statements",
+        "actors": [
+          {
+            "name": "DiPascali",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "DiPascali"
+        ],
+        "card_text": "BACKDATED TRADES",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 34,
+        "chapter": "How the Machine Worked",
+        "popup": "FAKE TRADES"
+      },
+      {
+        "narration": "Choosing winners after the fact is easy. The statements looked flawless, because the results were chosen after the market had already moved.",
+        "image_prompt": "Cartoon frame in a quiet locked-off office floor: DiPascali looks smug, pointing with a paper, with the idea 'picking winners later' front and center.",
+        "setting": "office",
+        "background": "a quiet dim office floor with old computers, filing cabinets, a dot matrix printer and stacks of paper statements",
+        "actors": [
+          {
+            "name": "DiPascali",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "DiPascali"
+        ],
+        "card_text": "PICKING WINNERS LATER",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 35,
+        "chapter": "How the Machine Worked",
+        "popup": "TOO EASY"
+      },
+      {
+        "narration": "One key employee was Frank DiPascali. He later pleaded guilty and testified that the trades were fake, describing paperwork made up to fool auditors and regulators.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: DiPascali looks worried, standing still, with the idea 'the insider testifies' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "DiPascali",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "DiPascali"
+        ],
+        "card_text": "THE INSIDER TESTIFIES",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 36,
+        "chapter": "How the Machine Worked",
+        "popup": "PLEADED GUILTY"
+      },
+      {
+        "narration": "Then there were the feeder funds. These were investment firms that gathered money from wealthy clients around the world and handed much of it to Madoff.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks smug, holding something up with a briefcase, with the idea 'feeder funds' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "FEEDER FUNDS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "How the Machine Worked",
+        "popup": "FEEDER FUNDS"
+      },
+      {
+        "narration": "Some feeder funds earned large fees just for passing the money along. That gave them a strong reason not to dig too deep.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks smug, pointing with a money, with the idea 'fat fees' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "FAT FEES",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 38,
+        "chapter": "How the Machine Worked",
+        "popup": "BIG FEES"
+      },
+      {
+        "narration": "Through them, money poured in from banks, charities, universities and families in Europe, Asia, Latin America and far beyond.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Madoff looks smiling, cheering, with the idea 'money from everywhere' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "MONEY FROM EVERYWHERE",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 39,
+        "chapter": "How the Machine Worked",
+        "popup": "WORLDWIDE"
+      },
+      {
+        "narration": "And who checked the books? A tiny accounting firm in a suburban strip mall north of New York City, with only a handful of people working there.",
+        "image_prompt": "Cartoon frame in a small suburban strip mall: Rose looks shocked, shrugging, with the idea 'the tiny auditor' front and center.",
+        "setting": "store",
+        "background": "a small suburban strip mall with a tiny accounting office storefront between a nail salon and a pizza shop",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE TINY AUDITOR",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 40,
+        "chapter": "How the Machine Worked",
+        "popup": "STRIP MALL?"
+      },
+      {
+        "narration": "That auditor, responsible for a business that claimed billions, later pleaded guilty as well. For years, almost nobody looked closely at who was really checking the numbers.",
+        "image_prompt": "Cartoon frame in a small suburban strip mall: Rose looks worried, hand on chin, with the idea 'nobody checked' front and center.",
+        "setting": "store",
+        "background": "a small suburban strip mall with a tiny accounting office storefront between a nail salon and a pizza shop",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "NOBODY CHECKED",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "How the Machine Worked",
+        "popup": ""
+      },
+      {
+        "narration": "Another red flag. Madoff's own firm held the clients' assets. Normally an independent custodian holds investor money, so a manager cannot simply make the numbers up.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks talking, pointing, with the idea 'who holds the money' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "WHO HOLDS THE MONEY",
+        "icon": "bank",
+        "sfx": "crayon_scribble",
+        "scene_number": 42,
+        "chapter": "How the Machine Worked",
+        "popup": "RED FLAG"
+      },
+      {
+        "narration": "So the man reporting the gains was the same man holding the money. Nobody outside could easily confirm that a single trade had happened.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks smug, hands on hips with a briefcase, with the idea 'the same man' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE SAME MAN",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 43,
+        "chapter": "How the Machine Worked",
+        "popup": "SAME MAN"
+      },
+      {
+        "narration": "When exactly did the scheme start? Madoff said in court that it began in the early nineteen nineties.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Madoff looks calm, pointing, with the idea 'when did it start' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "point",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "WHEN DID IT START",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "How the Machine Worked",
+        "popup": "EARLY NINETIES?"
+      },
+      {
+        "narration": "But investigators and the court appointed trustee found signs it started much earlier, possibly in the nineteen seventies or before. Madoff's own story about the timing kept shifting.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Picard looks thoughtful, holding something up with a paper, with the idea 'much earlier' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "MUCH EARLIER",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 45,
+        "chapter": "How the Machine Worked",
+        "popup": "DECADES EARLIER"
+      },
+      {
+        "narration": "Now meet Harry Markopolos, a real financial analyst in Boston. Around the year two thousand, his bosses wanted him to build a product like Madoff's.",
+        "image_prompt": "Cartoon frame in a cramped Boston analyst office: Markopolos looks calm, holding something up with a laptop, with the idea 'the analyst' front and center.",
+        "setting": "office",
+        "background": "a cramped Boston financial analyst office with two computer monitors full of charts, a whiteboard of math and coffee cups",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "THE ANALYST",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 46,
+        "chapter": "The Man Who Did the Math",
+        "popup": ""
+      },
+      {
+        "narration": "Markopolos ran the numbers. He has said it took him only minutes to suspect something was badly wrong.",
+        "image_prompt": "Cartoon frame in a cramped Boston analyst office: Markopolos looks shocked, hand on chin with a laptop, with the idea 'minutes to suspect' front and center.",
+        "setting": "office",
+        "background": "a cramped Boston financial analyst office with two computer monitors full of charts, a whiteboard of math and coffee cups",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "MINUTES TO SUSPECT",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 47,
+        "chapter": "The Man Who Did the Math",
+        "popup": "MINUTES"
+      },
+      {
+        "narration": "His first clue was that smooth line. A strategy tied to the stock market should rise and fall with it. Madoff's line just kept going up.",
+        "image_prompt": "Cartoon frame in a cramped Boston analyst office: Markopolos looks talking, pointing, with the idea 'the smooth line' front and center.",
+        "setting": "office",
+        "background": "a cramped Boston financial analyst office with two computer monitors full of charts, a whiteboard of math and coffee cups",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "THE SMOOTH LINE",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "scene_number": 48,
+        "chapter": "The Man Who Did the Math",
+        "popup": "TOO SMOOTH"
+      },
+      {
+        "narration": "His second clue was size. Running that strategy at Madoff's scale would take far more options contracts than appeared to be trading on the main options exchange.",
+        "image_prompt": "Cartoon frame in a cramped Boston analyst office: Markopolos looks thoughtful, holding something up with a paper, with the idea 'not enough options' front and center.",
+        "setting": "office",
+        "background": "a cramped Boston financial analyst office with two computer monitors full of charts, a whiteboard of math and coffee cups",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "NOT ENOUGH OPTIONS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "The Man Who Did the Math",
+        "popup": "IMPOSSIBLE SIZE"
+      },
+      {
+        "narration": "In other words, the trades were not just suspicious. Markopolos believed they were mathematically impossible.",
+        "image_prompt": "Cartoon frame in a cramped Boston analyst office: Markopolos looks angry, hands on hips, with the idea 'impossible' front and center.",
+        "setting": "office",
+        "background": "a cramped Boston financial analyst office with two computer monitors full of charts, a whiteboard of math and coffee cups",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "IMPOSSIBLE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 50,
+        "chapter": "The Man Who Did the Math",
+        "popup": "IMPOSSIBLE"
+      },
+      {
+        "narration": "So in two thousand, he went to the Securities and Exchange Commission, the government agency that polices Wall Street, and laid out his case.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks talking, holding something up with a briefcase, with the idea 'the first warning' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "THE FIRST WARNING",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 51,
+        "chapter": "The Man Who Did the Math",
+        "popup": "WARNING ONE"
+      },
+      {
+        "narration": "He brought numbers, charts and a list of problems. To him, it looked like an open and shut case.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks talking, pointing with a paper, with the idea 'open and shut' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "OPEN AND SHUT",
+        "icon": "chart_up",
+        "sfx": "paper_flip",
+        "scene_number": 52,
+        "chapter": "The Man Who Did the Math",
+        "popup": "THE EVIDENCE"
+      },
+      {
+        "narration": "Nothing happened. So he went back again. And again. Over the next several years he kept submitting warnings.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks angry, shrugging with a paper, with the idea 'ignored' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "IGNORED",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Man Who Did the Math",
+        "popup": "AND AGAIN"
+      },
+      {
+        "narration": "In two thousand five, he sent a detailed memo with a blunt title arguing that the world's largest hedge fund was a fraud. It listed dozens of red flags.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks angry, pointing with a paper, with the idea 'dozens of red flags' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "DOZENS OF RED FLAGS",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 54,
+        "chapter": "The Man Who Did the Math",
+        "popup": "IT'S A FRAUD"
+      },
+      {
+        "narration": "The agency did look into Madoff more than once. But its staff focused on smaller issues and never checked with outside firms whether the trades were real.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Madoff looks smug, standing still, with the idea 'they looked away' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THEY LOOKED AWAY",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Man Who Did the Math",
+        "popup": "MISSED IT"
+      },
+      {
+        "narration": "A later report by the agency's own inspector general found it had received credible warnings over many years and still failed to uncover the fraud.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks sad, holding something up with a paper, with the idea 'the report' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "THE REPORT",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 56,
+        "chapter": "The Man Who Did the Math",
+        "popup": "FAILED"
+      },
+      {
+        "narration": "Markopolos later told Congress he had feared for his safety during those years. The math was right. The system just would not listen.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks worried, standing still, with the idea 'nobody listened' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "NOBODY LISTENED",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Man Who Did the Math",
+        "popup": ""
+      },
+      {
+        "narration": "So if regulators were not going to stop Bernie Madoff, what would? The answer was a global financial crisis.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Madoff looks worried, hand on chin, with the idea 'what would stop him' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "WHAT WOULD STOP HIM",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 58,
+        "chapter": "The Man Who Did the Math",
+        "popup": "WHAT NOW?"
+      },
+      {
+        "narration": "In two thousand eight, the financial world caught fire. Lehman Brothers collapsed. Stock markets plunged. Banks stopped trusting each other.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Madoff looks shocked, shrugging, with the idea 'the crash' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE CRASH",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 59,
+        "chapter": "The 2008 Collapse",
+        "popup": "MELTDOWN"
+      },
+      {
+        "narration": "Remember how a Ponzi scheme survives. New money has to come in faster than old money goes out. In a panic, that flips.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks worried, pointing, with the idea 'the flip' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE FLIP",
+        "icon": "chart_down",
+        "sfx": "crayon_scribble",
+        "scene_number": 60,
+        "chapter": "The 2008 Collapse",
+        "popup": "IT FLIPS"
+      },
+      {
+        "narration": "Scared investors everywhere rushed to pull cash from anything they could. Including from their steady, safe looking Madoff accounts.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Rose looks worried, holding something up with a phone, with the idea 'everyone wants out' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "EVERYONE WANTS OUT",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "The 2008 Collapse",
+        "popup": "CASH OUT"
+      },
+      {
+        "narration": "Rose, our made up teacher, calls to take out part of her savings to help her family. Thousands of real clients were making similar calls.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks talking, holding something up with a phone, with the idea 'the phone calls' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE PHONE CALLS",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 62,
+        "chapter": "The 2008 Collapse",
+        "popup": ""
+      },
+      {
+        "narration": "By late two thousand eight, clients had asked for about seven billion dollars back. Madoff did not have anywhere close to that much in the bank.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks shocked, holding something up with a paper, with the idea 'seven billion requested' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "SEVEN BILLION REQUESTED",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 63,
+        "chapter": "The 2008 Collapse",
+        "popup": "$7 BILLION"
+      },
+      {
+        "narration": "For a while he tried to bring in new money to plug the hole. But almost nobody was handing over fresh cash in the middle of a crisis.",
+        "image_prompt": "Cartoon frame in a wood-paneled Manhattan executive office: Madoff looks worried, holding something up with a phone, with the idea 'plugging the hole' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled Manhattan executive office at night with a big desk, a leather chair, framed certificates and city lights through tall windows",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "PLUGGING THE HOLE",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 64,
+        "chapter": "The 2008 Collapse",
+        "popup": "NO NEW MONEY"
+      },
+      {
+        "narration": "On December tenth, two thousand eight, Madoff met with his sons, Mark and Andrew, who worked on the legitimate trading side of the firm.",
+        "image_prompt": "Cartoon frame in a luxury Manhattan apartment: Madoff looks sad, standing still beside Mark, with the idea 'december tenth' front and center.",
+        "setting": "home",
+        "background": "a luxury Manhattan apartment with tall windows, white sofas, art on the walls and a grey December morning outside",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Mark",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff",
+          "Mark"
+        ],
+        "card_text": "DECEMBER TENTH",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 65,
+        "chapter": "The 2008 Collapse",
+        "popup": "DEC 10, 2008"
+      },
+      {
+        "narration": "According to the sons' account, he told them the investment business was essentially one big lie, and that he was finished.",
+        "image_prompt": "Cartoon frame in a luxury Manhattan apartment: Madoff looks sad, shrugging beside Mark, with the idea 'one big lie' front and center.",
+        "setting": "home",
+        "background": "a luxury Manhattan apartment with tall windows, white sofas, art on the walls and a grey December morning outside",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Mark",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff",
+          "Mark"
+        ],
+        "card_text": "ONE BIG LIE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 66,
+        "chapter": "The 2008 Collapse",
+        "popup": "ONE BIG LIE"
+      },
+      {
+        "narration": "According to the criminal complaint, he also said he had a few hundred million dollars left, and planned to pay it out to selected employees, family and friends.",
+        "image_prompt": "Cartoon frame in a luxury Manhattan apartment: Madoff looks sad, holding something up with a money, with the idea 'the last money' front and center.",
+        "setting": "home",
+        "background": "a luxury Manhattan apartment with tall windows, white sofas, art on the walls and a grey December morning outside",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE LAST MONEY",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The 2008 Collapse",
+        "popup": "WHAT WAS LEFT"
+      },
+      {
+        "narration": "The sons contacted lawyers, and the lawyers contacted federal authorities that same day.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Mark looks worried, holding something up with a phone, with the idea 'they turned him in' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Mark",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mark"
+        ],
+        "card_text": "THEY TURNED HIM IN",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 68,
+        "chapter": "The 2008 Collapse",
+        "popup": "REPORTED"
+      },
+      {
+        "narration": "The next morning, December eleventh, FBI agents arrived at Madoff's Manhattan apartment and asked whether there was an innocent explanation.",
+        "image_prompt": "Cartoon frame in a luxury Manhattan apartment: Madoff looks calm, standing still, with the idea 'the knock on the door' front and center.",
+        "setting": "home",
+        "background": "a luxury Manhattan apartment with tall windows, white sofas, art on the walls and a grey December morning outside",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE KNOCK ON THE DOOR",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 69,
+        "chapter": "The 2008 Collapse",
+        "popup": "FBI"
+      },
+      {
+        "narration": "According to the criminal complaint, Madoff told them there was no innocent explanation. He was arrested and charged with securities fraud.",
+        "image_prompt": "Cartoon frame in a luxury Manhattan apartment: Madoff looks sad, shrugging, with the idea 'arrested' front and center.",
+        "setting": "home",
+        "background": "a luxury Manhattan apartment with tall windows, white sofas, art on the walls and a grey December morning outside",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "ARRESTED",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 70,
+        "chapter": "The 2008 Collapse",
+        "popup": "ARRESTED"
+      },
+      {
+        "narration": "The news hit like an earthquake. One of Wall Street's most trusted names was at the center of what became known as the largest Ponzi scheme in history.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Rose looks shocked, holding something up with a paper, with the idea 'the largest ever' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE LARGEST EVER",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "The 2008 Collapse",
+        "popup": "LARGEST EVER"
+      },
+      {
+        "narration": "Around the world, clients pulled out their latest statements. The numbers still looked fine. And all of it was fiction.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks sad, holding something up with a paper, with the idea 'it was fiction' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "IT WAS FICTION",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 72,
+        "chapter": "The 2008 Collapse",
+        "popup": "ALL FICTION"
+      },
+      {
+        "narration": "So, back to that headline number. Sixty five billion dollars. Where did it actually come from?",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks thoughtful, hand on chin, with the idea 'where did it come from' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "WHERE DID IT COME FROM",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "$65 BILLION?"
+      },
+      {
+        "narration": "It was the total of all the final account statements, about sixty four point eight billion dollars. That total includes years and years of made up gains.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Picard looks talking, pointing with a paper, with the idea 'paper wealth' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "PAPER WEALTH",
+        "icon": "money",
+        "sfx": "crayon_scribble",
+        "scene_number": 74,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "$64.8 BILLION"
+      },
+      {
+        "narration": "Think about Rose again. She put in one hundred thousand dollars. Her statement says she has three hundred thousand. But two hundred thousand of that was never earned.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks shocked, holding something up with a paper, with the idea 'never earned' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "NEVER EARNED",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "NEVER REAL"
+      },
+      {
+        "narration": "So investigators focused on a different number. How much actual cash went in, minus how much came back out. That is the money people truly lost.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Picard looks thoughtful, holding something up with a paper, with the idea 'cash in minus cash out' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "CASH IN MINUS CASH OUT",
+        "icon": "scale",
+        "sfx": "crayon_scribble",
+        "scene_number": 76,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "REAL LOSSES"
+      },
+      {
+        "narration": "This was called the net investment method. Some investors fought it in court because they wanted their statement balances, but the courts upheld the trustee's approach.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Picard looks talking, pointing with a paper, with the idea 'net investment' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "NET INVESTMENT",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 77,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "COURTS AGREE"
+      },
+      {
+        "narration": "By that measure, investors lost roughly seventeen to twenty billion dollars in real principal. Still enormous. But far less than sixty five billion.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Picard looks talking, pointing, with the idea 'about twenty billion' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "ABOUT TWENTY BILLION",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 78,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "$17-20 BILLION"
+      },
+      {
+        "narration": "And here is the uncomfortable part. Some early investors had taken out more than they ever put in. Their profits had been paid with other people's money.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks worried, shrugging, with the idea 'the uncomfortable part' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE UNCOMFORTABLE PART",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 79,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "NOT THEIR MONEY"
+      },
+      {
+        "narration": "The court appointed trustee, a lawyer named Irving Picard, set out to claw money back. He sued banks, feeder funds and investors who had withdrawn fake profits.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Picard looks angry, hands on hips, with the idea 'the clawback' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "THE CLAWBACK",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 80,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "CLAWBACK"
+      },
+      {
+        "narration": "It was slow and messy, but it worked better than almost anyone expected. Over the years, the trustee recovered more than fourteen billion dollars.",
+        "image_prompt": "Cartoon frame in a law office full of case files: Picard looks smiling, cheering, with the idea 'fourteen billion back' front and center.",
+        "setting": "office",
+        "background": "a modern law office conference room piled high with boxes of case files, binders and a wall chart of money flows",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "FOURTEEN BILLION BACK",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 81,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "$14B+ RECOVERED"
+      },
+      {
+        "narration": "One major bank, JPMorgan Chase, agreed in two thousand fourteen to pay about one point seven billion dollars to resolve government claims that it missed warning signs.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Picard looks calm, holding something up with a paper, with the idea 'a bank pays up' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Picard",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Picard"
+        ],
+        "card_text": "A BANK PAYS UP",
+        "icon": "bank",
+        "sfx": "cash_register",
+        "scene_number": 82,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "$1.7 BILLION"
+      },
+      {
+        "narration": "A separate government victim fund paid out billions more. In the end, many victims got back a large share of the cash they actually put in.",
+        "image_prompt": "Cartoon frame in a cozy retiree living room: Rose looks smiling, holding something up with a money, with the idea 'money comes back' front and center.",
+        "setting": "home",
+        "background": "a cozy retiree living room with a floral sofa, family photos, a coffee table with mail and a window onto a sunny Florida street",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "MONEY COMES BACK",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 83,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "PAID BACK"
+      },
+      {
+        "narration": "That is a rare ending for a Ponzi scheme. Usually, most of the money is simply gone forever.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks thoughtful, hand on chin, with the idea 'a rare ending' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "A RARE ENDING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "RARE"
+      },
+      {
+        "narration": "As for Madoff himself, in March two thousand nine he pleaded guilty to eleven federal crimes, without ever going to trial.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Madoff looks sad, standing still, with the idea 'pleaded guilty' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "PLEADED GUILTY",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 85,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "11 CRIMES"
+      },
+      {
+        "narration": "That June, Judge Denny Chin sentenced him to one hundred fifty years in prison, the maximum possible. The judge called the crime extraordinarily evil.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Chin looks angry, pointing beside Madoff, with the idea 'one hundred fifty years' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Chin",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chin",
+          "Madoff"
+        ],
+        "card_text": "ONE HUNDRED FIFTY YEARS",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 86,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "150 YEARS"
+      },
+      {
+        "narration": "Madoff died in a federal prison in North Carolina in April two thousand twenty one, at the age of eighty two.",
+        "image_prompt": "Cartoon frame in a federal courtroom in Manhattan: Madoff looks sad, standing still, with the idea 'the end' front and center.",
+        "setting": "courtroom",
+        "background": "a federal courtroom in Manhattan with wood paneling, a raised judge's bench, a seal on the wall and packed benches",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "THE END",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": ""
+      },
+      {
+        "narration": "Several former employees were later convicted in a separate trial. And the regulator overhauled how it handles tips, while rules on custody of client money were tightened.",
+        "image_prompt": "Cartoon frame in a grey government agency office: Markopolos looks calm, hands on hips, with the idea 'what changed' front and center.",
+        "setting": "office",
+        "background": "a grey government agency office in Washington with file boxes, a long table, a flag and stacks of unread reports",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "hips",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "WHAT CHANGED",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 88,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "NEW RULES"
+      },
+      {
+        "narration": "So what is the real lesson? It was not that Madoff promised too much. It was that he promised too little, too smoothly, for too long.",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Rose looks talking, pointing, with the idea 'the real lesson' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "THE REAL LESSON",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "TOO SMOOTH"
+      },
+      {
+        "narration": "Real investing has bad months. If returns look perfectly calm in a stormy world, that calm itself is the warning sign.",
+        "image_prompt": "Cartoon frame in a stormy Wall Street at night: Rose looks thoughtful, hand on chin, with the idea 'calm is the warning' front and center.",
+        "setting": "night_city",
+        "background": "a stormy Wall Street at night with red falling stock charts on giant screens, wet streets and dark bank towers",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "CALM IS THE WARNING",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "RED FLAG"
+      },
+      {
+        "narration": "And remember the questions almost nobody asked. Who holds the money? Who checks the books? Can anyone outside confirm the trades?",
+        "image_prompt": "Cartoon frame in a simple explainer classroom: Markopolos looks talking, pointing with a paper, with the idea 'ask these questions' front and center.",
+        "setting": "classroom",
+        "background": "a bright simple classroom with a large chalkboard covered in arrows, dollar signs and circles",
+        "actors": [
+          {
+            "name": "Markopolos",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Markopolos"
+        ],
+        "card_text": "ASK THESE QUESTIONS",
+        "icon": "question",
+        "sfx": "crayon_scribble",
+        "scene_number": 91,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "ASK"
+      },
+      {
+        "narration": "Sixty five billion dollars on paper. Real losses closer to twenty billion. And one man who fooled Wall Street for decades by being boring.",
+        "image_prompt": "Cartoon frame in a Manhattan street below an oval red skyscraper: Madoff looks calm, standing still, with the idea 'paper vs real' front and center.",
+        "setting": "city_street",
+        "background": "a Manhattan avenue at street level below a tall oval red-and-brown skyscraper with stacked tiers, yellow taxis and tall buildings",
+        "actors": [
+          {
+            "name": "Madoff",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Madoff"
+        ],
+        "card_text": "PAPER VS REAL",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "scene_number": 92,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": "BORING WON"
+      },
+      {
+        "narration": "If stories like this hook you, there are plenty more wild money stories waiting on this channel.",
+        "image_prompt": "Cartoon frame in a sunny country club terrace: Rose looks smiling, waving, with the idea 'more stories' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a sunny country club terrace with white umbrellas, a golf course lawn and palm trees in the background",
+        "actors": [
+          {
+            "name": "Rose",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rose"
+        ],
+        "card_text": "MORE STORIES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 93,
+        "chapter": "Paper Billions vs Real Losses",
+        "popup": ""
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The Real Charles Ponzi Promised 50% in 45 Days",
+      "description": "The scam that carries his name started with postal coupons worth pennies.",
+      "tags": [
+        "charles ponzi",
+        "ponzi scheme",
+        "postal coupons",
+        "1920 boston",
+        "fraud history",
+        "scams explained",
+        "money history",
+        "con artist"
+      ],
+      "hashtags": [
+        "#ponzi",
+        "#scams",
+        "#history"
+      ],
+      "characters": [
+        {
+          "name": "Ponzi",
+          "look": "Real con man Charles Ponzi shown as a dapper nineteen-twenties businessman with slicked short dark hair in a pinstripe suit",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#3E2723",
+          "bottom": "#1B1B1B",
+          "hat": "none"
+        },
+        {
+          "name": "Barron",
+          "look": "Real financial journalist Clarence Barron shown as an older nineteen-twenties man with white hair and a white beard in a vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "white",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#455A64",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Before Bernie Madoff, there was the man the scam is named after. He promised fifty percent in forty five days.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties Boston street: Ponzi looks smug, hands on hips with a money, with the idea 'the original' front and center.",
+          "setting": "city_street",
+          "background": "a nineteen-twenties Boston street with brick buildings, a vintage car, a crowd outside an office door and old shop signs",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "THE ORIGINAL",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "50% IN 45 DAYS"
+        },
+        {
+          "narration": "In nineteen twenty, Charles Ponzi, an Italian immigrant in Boston, found a loophole in international postal coupons.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties office: Ponzi looks thoughtful, holding something up with a paper, with the idea 'postal coupons' front and center.",
+          "setting": "office",
+          "background": "a nineteen-twenties wood office with a rolltop desk, stacks of cash, postal coupons and a brass lamp",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "POSTAL COUPONS",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "THE LOOPHOLE"
+        },
+        {
+          "narration": "Buy the coupons cheap abroad, trade them for pricier stamps in America. A tiny, legal profit.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties office: Ponzi looks talking, pointing with a paper, with the idea 'a tiny profit' front and center.",
+          "setting": "office",
+          "background": "a nineteen-twenties wood office with a rolltop desk, stacks of cash, postal coupons and a brass lamp",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "A TINY PROFIT",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "TINY PROFIT"
+        },
+        {
+          "narration": "Ponzi promised investors huge returns. Crowds lined up outside his office, waving cash.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties Boston street: Ponzi looks smiling, cheering with a money, with the idea 'crowds of investors' front and center.",
+          "setting": "city_street",
+          "background": "a nineteen-twenties Boston street with brick buildings, a vintage car, a crowd outside an office door and old shop signs",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "CROWDS OF INVESTORS",
+          "icon": "person",
+          "sfx": "cash_register",
+          "popup": "LINES OF CASH"
+        },
+        {
+          "narration": "Within months he reportedly took in millions. But he was barely buying any coupons.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties office: Ponzi looks smug, holding something up with a money, with the idea 'where are the coupons' front and center.",
+          "setting": "office",
+          "background": "a nineteen-twenties wood office with a rolltop desk, stacks of cash, postal coupons and a brass lamp",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "WHERE ARE THE COUPONS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "MILLIONS"
+        },
+        {
+          "narration": "Instead, he paid early investors with money from newer ones. The profits were other people's cash.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties office: Ponzi looks smug, pointing with a money, with the idea 'new pays old' front and center.",
+          "setting": "office",
+          "background": "a nineteen-twenties wood office with a rolltop desk, stacks of cash, postal coupons and a brass lamp",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "NEW PAYS OLD",
+          "icon": "warning",
+          "sfx": "crayon_scribble",
+          "popup": "NEW PAYS OLD"
+        },
+        {
+          "narration": "Then a journalist did the math. Ponzi would need far more coupons than actually existed.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties newspaper office: Barron looks thoughtful, holding something up with a paper, with the idea 'the math fails' front and center.",
+          "setting": "office",
+          "background": "a nineteen-twenties newspaper office with typewriters, a printing press and piles of fresh newspapers",
+          "actors": [
+            {
+              "name": "Barron",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Barron"
+          ],
+          "card_text": "THE MATH FAILS",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": "IMPOSSIBLE"
+        },
+        {
+          "narration": "In August nineteen twenty, the scheme collapsed. Ponzi pleaded guilty to mail fraud and went to prison.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties Boston street: Ponzi looks sad, standing still, with the idea 'collapse' front and center.",
+          "setting": "city_street",
+          "background": "a nineteen-twenties Boston street with brick buildings, a vintage car, a crowd outside an office door and old shop signs",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "COLLAPSE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "GUILTY"
+        },
+        {
+          "narration": "He was later deported and died poor in Brazil. But his name became the scam itself.",
+          "image_prompt": "Cartoon frame in a nineteen-twenties Boston street: Ponzi looks sad, shrugging, with the idea 'his name lives on' front and center.",
+          "setting": "city_street",
+          "background": "a nineteen-twenties Boston street with brick buildings, a vintage car, a crowd outside an office door and old shop signs",
+          "actors": [
+            {
+              "name": "Ponzi",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ponzi"
+          ],
+          "card_text": "HIS NAME LIVES ON",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "PONZI SCHEME"
+        }
+      ]
+    },
+    {
+      "title": "The Luxury Festival That Served Cheese Sandwiches",
+      "description": "Fyre Festival sold paradise in the Bahamas. Guests got tents, and the founder got prison.",
+      "tags": [
+        "fyre festival",
+        "billy mcfarland",
+        "cheese sandwich",
+        "bahamas",
+        "influencer marketing",
+        "wire fraud",
+        "scams explained",
+        "festival fail"
+      ],
+      "hashtags": [
+        "#fyrefestival",
+        "#scams",
+        "#business"
+      ],
+      "characters": [
+        {
+          "name": "McFarland",
+          "look": "Real Fyre Festival founder Billy McFarland shown neutrally as a young entrepreneur with short brown hair in a navy hoodie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#1A237E",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Jake",
+          "look": "Composite made up festival guest with curly brown hair in a pink shirt and shorts",
+          "skin": "tan",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#F06292",
+          "bottom": "#90A4AE",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Some packages cost thousands of dollars. Guests were promised luxury villas. What they got was a cheese sandwich in a foam box.",
+          "image_prompt": "Cartoon frame in a muddy field of white tents: Jake looks shocked, holding something up with a food, with the idea 'luxury?' front and center.",
+          "setting": "beach",
+          "background": "a muddy beach lot full of white disaster relief tents, stacked mattresses, scattered luggage and grey clouds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "LUXURY?",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "THIS?!"
+        },
+        {
+          "narration": "This was the Fyre Festival, planned for April twenty seventeen on an island in the Bahamas.",
+          "image_prompt": "Cartoon frame in a Bahamas beach with yachts: McFarland looks smiling, waving, with the idea 'fyre festival' front and center.",
+          "setting": "beach",
+          "background": "a turquoise Bahamas beach with white sand, palm trees and luxury yachts in the bay",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "FYRE FESTIVAL",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "FYRE FESTIVAL"
+        },
+        {
+          "narration": "Its founder, Billy McFarland, got famous models to post the same mysterious orange tile online.",
+          "image_prompt": "Cartoon frame in a Bahamas beach with yachts: McFarland looks smug, holding something up with a phone, with the idea 'the orange tile' front and center.",
+          "setting": "beach",
+          "background": "a turquoise Bahamas beach with white sand, palm trees and luxury yachts in the bay",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "THE ORANGE TILE",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "GO VIRAL"
+        },
+        {
+          "narration": "The promo video showed yachts, beaches and supermodels. Tickets reportedly sold out fast.",
+          "image_prompt": "Cartoon frame in a Bahamas beach with yachts: McFarland looks smiling, cheering with a laptop, with the idea 'sold out' front and center.",
+          "setting": "beach",
+          "background": "a turquoise Bahamas beach with white sand, palm trees and luxury yachts in the bay",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "SOLD OUT",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "SOLD OUT"
+        },
+        {
+          "narration": "Behind the scenes, almost nothing was ready. No real housing, little food, barely any plan.",
+          "image_prompt": "Cartoon frame in a muddy field of white tents: McFarland looks worried, shrugging, with the idea 'nothing ready' front and center.",
+          "setting": "beach",
+          "background": "a muddy beach lot full of white disaster relief tents, stacked mattresses, scattered luggage and grey clouds",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "NOTHING READY",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "NO PLAN"
+        },
+        {
+          "narration": "Guests like Jake, a made up ticket buyer, landed to find disaster relief tents and chaos. The festival was cancelled.",
+          "image_prompt": "Cartoon frame in a muddy field of white tents: Jake looks angry, shrugging, with the idea 'cancelled' front and center.",
+          "setting": "beach",
+          "background": "a muddy beach lot full of white disaster relief tents, stacked mattresses, scattered luggage and grey clouds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "shrug",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "CANCELLED",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "CANCELLED"
+        },
+        {
+          "narration": "Then the bigger story came out. McFarland had lied to investors about his company's money.",
+          "image_prompt": "Cartoon frame in a federal courtroom: McFarland looks worried, standing still, with the idea 'lying to investors' front and center.",
+          "setting": "courtroom",
+          "background": "a federal courtroom in Manhattan with wood paneling, a raised bench and a seal on the wall",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "LYING TO INVESTORS",
+          "icon": "money",
+          "sfx": "paper_flip",
+          "popup": "THE REAL FRAUD"
+        },
+        {
+          "narration": "He pleaded guilty to wire fraud and was sentenced to six years in federal prison.",
+          "image_prompt": "Cartoon frame in a federal courtroom: McFarland looks sad, standing still, with the idea 'six years' front and center.",
+          "setting": "courtroom",
+          "background": "a federal courtroom in Manhattan with wood paneling, a raised bench and a seal on the wall",
+          "actors": [
+            {
+              "name": "McFarland",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "McFarland"
+          ],
+          "card_text": "SIX YEARS",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "6 YEARS"
+        },
+        {
+          "narration": "The festival that sold paradise became the most famous cheese sandwich in internet history.",
+          "image_prompt": "Cartoon frame in a muddy field of white tents: Jake looks sad, holding something up with a food, with the idea 'the sandwich' front and center.",
+          "setting": "beach",
+          "background": "a muddy beach lot full of white disaster relief tents, stacked mattresses, scattered luggage and grey clouds",
+          "actors": [
+            {
+              "name": "Jake",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jake"
+          ],
+          "card_text": "THE SANDWICH",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "PARADISE?"
+        }
+      ]
+    },
+    {
+      "title": "Catch Me If You Can Might Be the Real Con",
+      "description": "Frank Abagnale's famous story made a hit movie. Researchers say much of it does not match the records.",
+      "tags": [
+        "frank abagnale",
+        "catch me if you can",
+        "con artist",
+        "disputed story",
+        "fake pilot",
+        "fraud history",
+        "true story",
+        "scams explained"
+      ],
+      "hashtags": [
+        "#catchmeifyoucan",
+        "#conartist",
+        "#history"
+      ],
+      "characters": [
+        {
+          "name": "Abagnale",
+          "look": "Real author Frank Abagnale shown neutrally as a young man with short dark hair in a pilot-style uniform and cap",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#0D2C6B",
+          "bottom": "#0D2C6B",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "He claimed he posed as an airline pilot, a doctor and a lawyer, all before age twenty one.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties airport terminal: Abagnale looks smug, waving, with the idea 'pilot doctor lawyer' front and center.",
+          "setting": "office",
+          "background": "a nineteen-sixties airport terminal with big windows, propeller planes outside and a departures board",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "PILOT DOCTOR LAWYER",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "ALL BEFORE 21?"
+        },
+        {
+          "narration": "Frank Abagnale's story became a bestselling book and a hit movie, Catch Me If You Can.",
+          "image_prompt": "Cartoon frame in a big conference stage: Abagnale looks smiling, cheering, with the idea 'a hit movie' front and center.",
+          "setting": "office",
+          "background": "a big conference stage with spotlights, a podium and a giant blank screen",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "A HIT MOVIE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "HOLLYWOOD"
+        },
+        {
+          "narration": "For decades he told it on stage as a paid speaker on fraud.",
+          "image_prompt": "Cartoon frame in a big conference stage: Abagnale looks talking, pointing, with the idea 'on stage' front and center.",
+          "setting": "office",
+          "background": "a big conference stage with spotlights, a podium and a giant blank screen",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "ON STAGE",
+          "icon": "money",
+          "sfx": "none",
+          "popup": "PAID SPEAKER"
+        },
+        {
+          "narration": "Here is what records do show. As a young man, he passed bad checks and spent time in prison.",
+          "image_prompt": "Cartoon frame in a dusty records archive: Abagnale looks calm, standing still with a paper, with the idea 'what is true' front and center.",
+          "setting": "office",
+          "background": "a dusty records archive with tall shelves of boxes, old ledgers and a reading lamp",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "WHAT IS TRUE",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "BAD CHECKS"
+        },
+        {
+          "narration": "But researchers digging through old records found big problems with the rest of the legend.",
+          "image_prompt": "Cartoon frame in a dusty records archive: Abagnale looks worried, shrugging, with the idea 'big problems' front and center.",
+          "setting": "office",
+          "background": "a dusty records archive with tall shelves of boxes, old ledgers and a reading lamp",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "BIG PROBLEMS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "WAIT..."
+        },
+        {
+          "narration": "Some records suggest he was in prison during years he claimed to be flying as a pilot.",
+          "image_prompt": "Cartoon frame in a dusty records archive: Abagnale looks worried, hand on chin, with the idea 'in prison?' front and center.",
+          "setting": "office",
+          "background": "a dusty records archive with tall shelves of boxes, old ledgers and a reading lamp",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "IN PRISON?",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "WRONG YEARS"
+        },
+        {
+          "narration": "Others who checked found no sign of many of the famous capers at all.",
+          "image_prompt": "Cartoon frame in a dusty records archive: Abagnale looks calm, shrugging, with the idea 'no record' front and center.",
+          "setting": "office",
+          "background": "a dusty records archive with tall shelves of boxes, old ledgers and a reading lamp",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "NO RECORD",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "NO TRACE"
+        },
+        {
+          "narration": "The details remain disputed, and some of the claims may never be proven either way.",
+          "image_prompt": "Cartoon frame in a big conference stage: Abagnale looks thoughtful, hand on chin, with the idea 'still disputed' front and center.",
+          "setting": "office",
+          "background": "a big conference stage with spotlights, a podium and a giant blank screen",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "STILL DISPUTED",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "DISPUTED"
+        },
+        {
+          "narration": "So the greatest con in Catch Me If You Can may be the story itself.",
+          "image_prompt": "Cartoon frame in a big conference stage: Abagnale looks smug, standing still, with the idea 'the real con' front and center.",
+          "setting": "office",
+          "background": "a big conference stage with spotlights, a podium and a giant blank screen",
+          "actors": [
+            {
+              "name": "Abagnale",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Abagnale"
+          ],
+          "card_text": "THE REAL CON",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "THE REAL CON"
+        }
+      ]
+    },
+    {
+      "title": "The Salad Oil Tanks That Were Mostly Seawater",
+      "description": "A fraud built on fake salad oil nearly sank American Express, and helped make Warren Buffett richer.",
+      "tags": [
+        "salad oil scandal",
+        "tino de angelis",
+        "american express",
+        "warren buffett",
+        "fraud history",
+        "1963",
+        "business history",
+        "scams explained"
+      ],
+      "hashtags": [
+        "#scams",
+        "#business",
+        "#warrenbuffett"
+      ],
+      "characters": [
+        {
+          "name": "DeAngelis",
+          "look": "Real commodities trader Tino De Angelis shown neutrally as a stocky middle-aged businessman with short dark hair in a brown suit",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#6D4C41",
+          "bottom": "#3E2723",
+          "hat": "none"
+        },
+        {
+          "name": "Buffett",
+          "look": "Real investor Warren Buffett shown as a young nineteen-sixties man with short brown hair and glasses in a grey suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#757575",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen sixty three, a salad oil fraud nearly sank American Express. The oil was mostly seawater.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks smug, hands on hips, with the idea 'salad oil fraud' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "SALAD OIL FRAUD",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "SEAWATER?!"
+        },
+        {
+          "narration": "Tino De Angelis ran a vegetable oil company with giant storage tanks in Bayonne, New Jersey.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks smiling, pointing, with the idea 'giant tanks' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "GIANT TANKS",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "BIG TANKS"
+        },
+        {
+          "narration": "He borrowed millions using warehouse receipts that said his tanks were full of valuable oil.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks smug, holding something up with a paper, with the idea 'receipts for oil' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "RECEIPTS FOR OIL",
+          "icon": "money",
+          "sfx": "paper_flip",
+          "popup": "BORROWED MILLIONS"
+        },
+        {
+          "narration": "The trick? Many tanks held mostly water, with a thin layer of oil floating on top.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks smug, hand on chin, with the idea 'mostly water' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "think",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "MOSTLY WATER",
+          "icon": "question",
+          "sfx": "crayon_scribble",
+          "popup": "OIL ON TOP"
+        },
+        {
+          "narration": "When inspectors checked, they reportedly saw oil. Pipes between tanks could shift oil around to fool them.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks smug, pointing with a wrench, with the idea 'moving the oil' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "MOVING THE OIL",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "FOOLED"
+        },
+        {
+          "narration": "In late nineteen sixty three, the scheme collapsed. The missing oil was worth roughly one hundred fifty million dollars.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties tank farm in New Jersey: DeAngelis looks shocked, shrugging, with the idea 'collapse' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-sixties industrial tank farm in Bayonne, New Jersey with giant round storage tanks, pipes and ladders",
+          "actors": [
+            {
+              "name": "DeAngelis",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "DeAngelis"
+          ],
+          "card_text": "COLLAPSE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "$150 MILLION"
+        },
+        {
+          "narration": "An American Express unit had vouched for the receipts. Its stock price plunged by about half.",
+          "image_prompt": "Cartoon frame in a nineteen-sixties Wall Street office: Buffett looks thoughtful, holding something up with a paper, with the idea 'stock plunges' front and center.",
+          "setting": "office",
+          "background": "a nineteen-sixties Wall Street office with a stock ticker, a wooden desk and a city window",
+          "actors": [
+            {
+              "name": "Buffett",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Buffett"
+          ],
+          "card_text": "STOCK PLUNGES",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "DOWN HALF"
+        },
+        {
+          "narration": "De Angelis went to prison. And a young investor named Warren Buffett bought American Express shares cheap.",
+          "image_prompt": "Cartoon frame in a modest Omaha office: Buffett looks smiling, holding something up with a paper, with the idea 'buffett buys' front and center.",
+          "setting": "office",
+          "background": "a modest Omaha office with wood paneling, a desk covered in annual reports and a can of soda",
+          "actors": [
+            {
+              "name": "Buffett",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Buffett"
+          ],
+          "card_text": "BUFFETT BUYS",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "BUY"
+        },
+        {
+          "narration": "That bet became a fortune, thanks to tanks of seawater.",
+          "image_prompt": "Cartoon frame in a modest Omaha office: Buffett looks smiling, cheering, with the idea 'a fortune' front and center.",
+          "setting": "office",
+          "background": "a modest Omaha office with wood paneling, a desk covered in annual reports and a can of soda",
+          "actors": [
+            {
+              "name": "Buffett",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Buffett"
+          ],
+          "card_text": "A FORTUNE",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FORTUNE"
+        }
+      ]
+    },
+    {
+      "title": "The Fake Hitler Diaries That Fooled a Magazine",
+      "description": "A German magazine paid millions for sixty volumes of secret diaries. A paper test exposed them in days.",
+      "tags": [
+        "hitler diaries",
+        "konrad kujau",
+        "stern magazine",
+        "gerd heidemann",
+        "forgery",
+        "hoax",
+        "history explained",
+        "fraud history"
+      ],
+      "hashtags": [
+        "#forgery",
+        "#history",
+        "#hoax"
+      ],
+      "characters": [
+        {
+          "name": "Kujau",
+          "look": "Real forger Konrad Kujau shown neutrally as a middle-aged man with short brown hair and a mustache-like beard in a brown vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#795548",
+          "bottom": "#4E342E",
+          "hat": "none"
+        },
+        {
+          "name": "Heidemann",
+          "look": "Real magazine reporter Gerd Heidemann shown neutrally as a middle-aged journalist with short grey hair and glasses in a tan shirt",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#D7CCC8",
+          "bottom": "#5D4037",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen eighty three, a famous magazine announced it had found Adolf Hitler's secret diaries. Sixty volumes.",
+          "image_prompt": "Cartoon frame in a nineteen-eighties press conference room: Heidemann looks smiling, holding something up with a paper, with the idea 'secret diaries' front and center.",
+          "setting": "office",
+          "background": "a nineteen-eighties press conference room in Hamburg with camera flashes, microphones and a table stacked with black notebooks",
+          "actors": [
+            {
+              "name": "Heidemann",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Heidemann"
+          ],
+          "card_text": "SECRET DIARIES",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "60 VOLUMES"
+        },
+        {
+          "narration": "Germany's Stern magazine paid millions of marks for them, through its reporter Gerd Heidemann.",
+          "image_prompt": "Cartoon frame in a nineteen-eighties press conference room: Heidemann looks smug, holding something up with a money, with the idea 'millions paid' front and center.",
+          "setting": "office",
+          "background": "a nineteen-eighties press conference room in Hamburg with camera flashes, microphones and a table stacked with black notebooks",
+          "actors": [
+            {
+              "name": "Heidemann",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Heidemann"
+          ],
+          "card_text": "MILLIONS PAID",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "MILLIONS"
+        },
+        {
+          "narration": "The source was Konrad Kujau, a forger who claimed they were rescued from a wartime plane crash.",
+          "image_prompt": "Cartoon frame in a cluttered forger's workshop: Kujau looks smug, holding something up with a paper, with the idea 'the source' front and center.",
+          "setting": "home",
+          "background": "a cluttered forger's workshop with old inks, piles of black notebooks, a desk lamp and fake antiques",
+          "actors": [
+            {
+              "name": "Kujau",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kujau"
+          ],
+          "card_text": "THE SOURCE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "PLANE CRASH?"
+        },
+        {
+          "narration": "A famous British historian first said they looked genuine. Then he backed away.",
+          "image_prompt": "Cartoon frame in a nineteen-eighties press conference room: Heidemann looks worried, shrugging, with the idea 'expert doubts' front and center.",
+          "setting": "office",
+          "background": "a nineteen-eighties press conference room in Hamburg with camera flashes, microphones and a table stacked with black notebooks",
+          "actors": [
+            {
+              "name": "Heidemann",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Heidemann"
+          ],
+          "card_text": "EXPERT DOUBTS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "BACKED AWAY"
+        },
+        {
+          "narration": "Stern went public anyway, with a huge press conference. Big papers abroad bought publishing rights.",
+          "image_prompt": "Cartoon frame in a nineteen-eighties press conference room: Heidemann looks smiling, cheering, with the idea 'world exclusive' front and center.",
+          "setting": "office",
+          "background": "a nineteen-eighties press conference room in Hamburg with camera flashes, microphones and a table stacked with black notebooks",
+          "actors": [
+            {
+              "name": "Heidemann",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Heidemann"
+          ],
+          "card_text": "WORLD EXCLUSIVE",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "EXCLUSIVE"
+        },
+        {
+          "narration": "Then experts tested the paper. It contained a whitening chemical not used until after the war.",
+          "image_prompt": "Cartoon frame in a forensic paper lab: Heidemann looks shocked, holding something up with a paper, with the idea 'the paper test' front and center.",
+          "setting": "lab",
+          "background": "a forensic paper lab with microscopes, UV lamps and a black notebook under examination",
+          "actors": [
+            {
+              "name": "Heidemann",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Heidemann"
+          ],
+          "card_text": "THE PAPER TEST",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "POSTWAR PAPER"
+        },
+        {
+          "narration": "Within about two weeks, the diaries were declared crude fakes. Kujau had written them himself.",
+          "image_prompt": "Cartoon frame in a cluttered forger's workshop: Kujau looks smug, shrugging with a paper, with the idea 'fakes' front and center.",
+          "setting": "home",
+          "background": "a cluttered forger's workshop with old inks, piles of black notebooks, a desk lamp and fake antiques",
+          "actors": [
+            {
+              "name": "Kujau",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kujau"
+          ],
+          "card_text": "FAKES",
+          "icon": "warning",
+          "sfx": "paper_flip",
+          "popup": "FORGED"
+        },
+        {
+          "narration": "Kujau and Heidemann were both convicted and sentenced to more than four years in prison.",
+          "image_prompt": "Cartoon frame in a German courtroom: Kujau looks sad, standing still beside Heidemann, with the idea 'both convicted' front and center.",
+          "setting": "courtroom",
+          "background": "a nineteen-eighties German courtroom with wood benches and a raised bench",
+          "actors": [
+            {
+              "name": "Kujau",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Heidemann",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kujau",
+            "Heidemann"
+          ],
+          "card_text": "BOTH CONVICTED",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "CONVICTED"
+        },
+        {
+          "narration": "One of history's biggest scoops turned out to be a forger's notebook.",
+          "image_prompt": "Cartoon frame in a cluttered forger's workshop: Kujau looks smug, holding something up with a paper, with the idea 'the biggest fake' front and center.",
+          "setting": "home",
+          "background": "a cluttered forger's workshop with old inks, piles of black notebooks, a desk lamp and fake antiques",
+          "actors": [
+            {
+              "name": "Kujau",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kujau"
+          ],
+          "card_text": "THE BIGGEST FAKE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "FAKE SCOOP"
+        }
+      ]
+    },
+    {
+      "title": "How Enron Booked Profits From a Deal That Flopped",
+      "description": "Enron counted future profits on day one. Then the future never showed up.",
+      "tags": [
+        "enron",
+        "mark to market",
+        "enron scandal",
+        "jeffrey skilling",
+        "arthur andersen",
+        "accounting fraud",
+        "business history",
+        "blockbuster enron"
+      ],
+      "hashtags": [
+        "#enron",
+        "#business",
+        "#fraud"
+      ],
+      "characters": [
+        {
+          "name": "Skilling",
+          "look": "Real former Enron chief executive Jeffrey Skilling shown neutrally with short brown hair in a navy suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#0D2C6B",
+          "bottom": "#1B1B1B",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Enron reportedly booked over a hundred million dollars in profit from a deal that never really made money.",
+          "image_prompt": "Cartoon frame in a glossy Houston tower office: Skilling looks smug, hands on hips with a paper, with the idea 'profit from nothing' front and center.",
+          "setting": "office",
+          "background": "a glossy Houston skyscraper office with a giant tilted E logo shape, glass walls and stock tickers",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "PROFIT FROM NOTHING",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "PROFIT?"
+        },
+        {
+          "narration": "In the nineteen nineties, Enron was a Texas energy giant, praised as one of America's most innovative companies.",
+          "image_prompt": "Cartoon frame in a glossy Houston tower office: Skilling looks smiling, cheering, with the idea 'energy giant' front and center.",
+          "setting": "office",
+          "background": "a glossy Houston skyscraper office with a giant tilted E logo shape, glass walls and stock tickers",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "ENERGY GIANT",
+          "icon": "power",
+          "sfx": "none",
+          "popup": "INNOVATIVE"
+        },
+        {
+          "narration": "Its secret weapon was an accounting method called mark to market.",
+          "image_prompt": "Cartoon frame in a simple explainer classroom: Skilling looks talking, pointing, with the idea 'mark to market' front and center.",
+          "setting": "classroom",
+          "background": "a bright simple classroom with a chalkboard covered in arrows and future profit charts",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "MARK TO MARKET",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": "MARK TO MARKET"
+        },
+        {
+          "narration": "It let Enron count the future profits it expected from a deal right away, on day one.",
+          "image_prompt": "Cartoon frame in a simple explainer classroom: Skilling looks smug, holding something up with a money, with the idea 'future profits now' front and center.",
+          "setting": "classroom",
+          "background": "a bright simple classroom with a chalkboard covered in arrows and future profit charts",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "FUTURE PROFITS NOW",
+          "icon": "clock",
+          "sfx": "cash_register",
+          "popup": "DAY ONE"
+        },
+        {
+          "narration": "In two thousand, Enron teamed up with Blockbuster on movie streaming. The test barely got off the ground.",
+          "image_prompt": "Cartoon frame in a glossy Houston tower office: Skilling looks talking, holding something up with a laptop, with the idea 'the streaming deal' front and center.",
+          "setting": "office",
+          "background": "a glossy Houston skyscraper office with a giant tilted E logo shape, glass walls and stock tickers",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "THE STREAMING DEAL",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "BARELY STARTED"
+        },
+        {
+          "narration": "Yet that deal was used to book over a hundred million dollars in expected profit anyway.",
+          "image_prompt": "Cartoon frame in a simple explainer classroom: Skilling looks smug, pointing with a paper, with the idea 'booked anyway' front and center.",
+          "setting": "classroom",
+          "background": "a bright simple classroom with a chalkboard covered in arrows and future profit charts",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "BOOKED ANYWAY",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "BOOKED IT"
+        },
+        {
+          "narration": "Off the books partnerships hid huge debts. In late two thousand one, Enron collapsed into bankruptcy.",
+          "image_prompt": "Cartoon frame in a glossy Houston tower office: Skilling looks shocked, shrugging, with the idea 'bankrupt' front and center.",
+          "setting": "office",
+          "background": "a glossy Houston skyscraper office with a giant tilted E logo shape, glass walls and stock tickers",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "BANKRUPT",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "BANKRUPT"
+        },
+        {
+          "narration": "Thousands lost jobs and savings. Top executives were convicted, and its auditor, Arthur Andersen, fell apart.",
+          "image_prompt": "Cartoon frame in a Houston federal courtroom: Skilling looks sad, standing still, with the idea 'convicted' front and center.",
+          "setting": "courtroom",
+          "background": "a Houston federal courtroom with wood paneling, a raised bench and packed benches",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "CONVICTED",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "CONVICTED"
+        },
+        {
+          "narration": "Enron did not just fake profits. It booked a future that never arrived.",
+          "image_prompt": "Cartoon frame in a glossy Houston tower office: Skilling looks sad, standing still with a paper, with the idea 'a fake future' front and center.",
+          "setting": "office",
+          "background": "a glossy Houston skyscraper office with a giant tilted E logo shape, glass walls and stock tickers",
+          "actors": [
+            {
+              "name": "Skilling",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Skilling"
+          ],
+          "card_text": "A FAKE FUTURE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "NO FUTURE"
+        }
+      ]
+    }
+  ]
+}

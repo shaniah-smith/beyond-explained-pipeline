@@ -8,7 +8,8 @@ Long videos: 2 a week (Wed + Sat) at 2pm Eastern = 19:00 UTC; the first one goes
 Every time lands after the 08:10 UTC daily upload run, so each video is uploaded before its slot.
 Usage: python scripts/make_schedule.py 2026-12-06                      (first batch: scripts/batch)
        python scripts/make_schedule.py 2026-12-12 scripts/batch2       (later batch: added to the same
-         schedule.json; long videos carry on Wed/Sat after the last long video already scheduled)"""
+         schedule.json; Shorts start in the first free slot after the last Short already scheduled, long videos
+         carry on Wed/Sat after the last long video already scheduled)"""
 import datetime as dt
 import json
 import sys
@@ -32,10 +33,18 @@ for k in range(max(len(d["shorts"]) for d in data)):  # interleave lanes so topi
 longs = [d["long_form"]["title"] for d in data if d.get("long_form", {}).get("title")]
 
 sched = dict(existing)
-for i, t in enumerate(shorts):
-    off, hour = SHORT_SLOTS[i % len(SHORT_SLOTS)]
-    day = start + dt.timedelta(days=i // len(SHORT_SLOTS) + off)
-    sched[t] = f"{day}T{hour:02d}:00:00Z"
+taken = set(existing.values())
+last_short = max((v for v in existing.values() if not v.endswith(f"T{LONG_HOUR}:00:00Z")), default="")
+slot = 0
+for t in shorts:
+    while True:  # next free Shorts slot after the last Short already scheduled (no gaps, no double-booking)
+        off, hour = SHORT_SLOTS[slot % len(SHORT_SLOTS)]
+        when = f"{start + dt.timedelta(days=slot // len(SHORT_SLOTS) + off)}T{hour:02d}:00:00Z"
+        slot += 1
+        if when > last_short and when not in taken:
+            break
+    sched[t] = when
+    taken.add(when)
 
 old_longs = [v for k, v in existing.items() if v.endswith(f"T{LONG_HOUR}:00:00Z")]
 if old_longs:  # carry on after the last long video already scheduled

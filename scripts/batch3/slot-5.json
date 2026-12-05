@@ -1,0 +1,4110 @@
+{
+  "topic": "How the Titanic Sank in Two Hours and Forty Minutes",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "How the Titanic Sank in Just 2 Hours and 40 Minutes",
+    "alt_titles": [
+      "Titanic Had 20 Lifeboats for 2,200 People. Here's Why",
+      "The 6 Ice Warnings Titanic Ignored",
+      "The Titanic Didn't Have a Giant Gash",
+      "Titanic's Last Night, Minute by Minute"
+    ],
+    "description": "Titanic was called practically unsinkable, yet it went down in two hours and forty minutes with empty lifeboat seats and another ship in sight. Here is the chain of mistakes behind that night, minute by minute.",
+    "hashtags": [
+      "#titanic",
+      "#history",
+      "#engineering"
+    ],
+    "tags": [
+      "titanic",
+      "how the titanic sank",
+      "titanic sinking",
+      "titanic timeline",
+      "titanic lifeboats",
+      "titanic ice warnings",
+      "californian titanic",
+      "carpathia",
+      "thomas andrews",
+      "captain edward smith",
+      "frederick fleet",
+      "jack phillips",
+      "titanic binoculars",
+      "watertight compartments",
+      "solas",
+      "international ice patrol",
+      "rms olympic",
+      "robert ballard",
+      "disaster history",
+      "engineering history"
+    ],
+    "thumbnail_prompt": "A giant four-funnel ocean liner tilting bow first into a black freezing sea at night, a towering iceberg beside it, a shocked sea captain with a white beard in the foreground holding a pocket watch.",
+    "thumbnail_text": "2 HOURS 40 MIN",
+    "thumbnail_icon": "clock",
+    "thumb": {
+      "top": "ONE ICEBERG.",
+      "red": "2 HOURS 40 MIN",
+      "prop": "clock",
+      "setting": "snow",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Smith",
+        "look": "Real Titanic captain Edward Smith shown as a veteran sea captain with a neat white beard, navy uniform and peaked cap",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "white",
+        "beard": true,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#0D1B3E",
+        "bottom": "#0D1B3E",
+        "hat": "cap"
+      },
+      {
+        "name": "Andrews",
+        "look": "Real shipbuilder Thomas Andrews shown with short dark hair in a grey three-piece suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#4A5562",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Fleet",
+        "look": "Real lookout Frederick Fleet shown as a young sailor in a navy jumper and flat cap",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#1A237E",
+        "bottom": "#212121",
+        "hat": "flatcap"
+      },
+      {
+        "name": "Phillips",
+        "look": "Real wireless operator Jack Phillips shown as a young man with neat brown hair in a dark vest and white shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#37474F",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Murdoch",
+        "look": "Real first officer William Murdoch shown as a ship's officer in a navy uniform and cap",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#102A54",
+        "bottom": "#102A54",
+        "hat": "cap"
+      },
+      {
+        "name": "Nora",
+        "look": "Composite third class passenger with long red hair, a green shirt and a brown skirt",
+        "skin": "fair",
+        "hair": "long",
+        "hair_color": "red",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#2E7D32",
+        "bottom": "#5D4037",
+        "hat": "none"
+      },
+      {
+        "name": "Ballard",
+        "look": "Real ocean explorer Robert Ballard shown as a nineteen-eighties scientist with short brown hair in a khaki shirt",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#A1887F",
+        "bottom": "#37474F",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Night It Happened",
+      "The Unsinkable Ship",
+      "Six Warnings",
+      "Thirty Seven Seconds",
+      "The Doom Math",
+      "The Longest Night",
+      "Rescue and Reckoning",
+      "What Changed Forever"
+    ],
+    "scenes": [
+      {
+        "narration": "At twenty to midnight on April fourteenth, nineteen twelve, the largest moving object humans had ever built touched an iceberg. Two hours and forty minutes later, it was gone.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Fleet looks shocked, pointing, with the idea 'two hours forty minutes' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "TWO HOURS FORTY MINUTES",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "The Night It Happened",
+        "popup": "2H 40M"
+      },
+      {
+        "narration": "More than fifteen hundred people died that night. And the strangest part? There were warnings, there were empty lifeboat seats, and there was another ship nearby.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks worried, standing, with the idea 'it didn't have to happen' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Smith",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora",
+          "Smith"
+        ],
+        "card_text": "IT DIDN'T HAVE TO HAPPEN",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 2,
+        "chapter": "The Night It Happened",
+        "popup": "1,500+ LOST"
+      },
+      {
+        "narration": "So how does a ship called practically unsinkable go down in less time than it takes to watch the famous movie about it?",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks shocked, shrugging, with the idea 'practically unsinkable' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "PRACTICALLY UNSINKABLE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "The Night It Happened",
+        "popup": "HOW?!"
+      },
+      {
+        "narration": "It wasn't one mistake. It was a chain of them. Some links were steel. Some were radio messages nobody read. Some were rules written for much smaller ships.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks talking, pointing with a paper, with the idea 'a chain of mistakes' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "A CHAIN OF MISTAKES",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 4,
+        "chapter": "The Night It Happened",
+        "popup": ""
+      },
+      {
+        "narration": "Meet Nora, a made up third class passenger heading to a new life in America. Through her eyes, and the real crew's, we'll live that night minute by minute.",
+        "image_prompt": "Cartoon frame in a third class cabin: Nora looks smiling, waving, with the idea 'meet nora' front and center.",
+        "setting": "home",
+        "background": "a small plain third class cabin deep inside an ocean liner with bunk beds, white painted steel walls and a tiny porthole",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "MEET NORA",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "The Night It Happened",
+        "popup": "MADE UP"
+      },
+      {
+        "narration": "High in the lookout basket is Frederick Fleet, a real lookout. He's freezing, he's squinting into the dark, and he's doing it without binoculars.",
+        "image_prompt": "Cartoon frame in the crow's nest: Fleet looks worried, hand on chin, with the idea 'no binoculars' front and center.",
+        "setting": "night_city",
+        "background": "a tiny lookout basket high on a ship's mast at night, a black flat sea below, stars everywhere and no moon",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "NO BINOCULARS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 6,
+        "chapter": "The Night It Happened",
+        "popup": "NO BINOCULARS?"
+      },
+      {
+        "narration": "Why no binoculars? Hold that thought. First, we need to understand why almost everyone aboard believed this ship simply could not sink.",
+        "image_prompt": "Cartoon frame in the crow's nest: Fleet looks thinking hard, shrugging, with the idea 'why no binoculars' front and center.",
+        "setting": "night_city",
+        "background": "a tiny lookout basket high on a ship's mast at night, a black flat sea below, stars everywhere and no moon",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "WHY NO BINOCULARS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 7,
+        "chapter": "The Night It Happened",
+        "popup": ""
+      },
+      {
+        "narration": "Titanic was built in Belfast by the shipyard Harland and Wolff. It took about three years and thousands of workers to finish her.",
+        "image_prompt": "Cartoon frame in a Belfast shipyard: Andrews looks smug, hands on hips with a paper, with the idea 'built in belfast' front and center.",
+        "setting": "factory",
+        "background": "a giant Belfast shipyard with towering steel gantries, a huge black ship hull on the slipway and cranes against a grey sky",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "BUILT IN BELFAST",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "The Unsinkable Ship",
+        "popup": "3 YEARS"
+      },
+      {
+        "narration": "She was about eight hundred and eighty two feet long, close to three football fields end to end, and roughly as tall as a seventeen story building.",
+        "image_prompt": "Cartoon frame in a Belfast shipyard: Andrews looks talking, pointing, with the idea '882 feet long' front and center.",
+        "setting": "factory",
+        "background": "a giant Belfast shipyard with towering steel gantries, a huge black ship hull on the slipway and cranes against a grey sky",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "882 FEET LONG",
+        "icon": "factory",
+        "sfx": "bass_thud",
+        "scene_number": 9,
+        "chapter": "The Unsinkable Ship",
+        "popup": "882 FEET"
+      },
+      {
+        "narration": "Thomas Andrews, a real designer at the shipyard, knew her better than anyone. He sailed on the first voyage himself to watch for problems.",
+        "image_prompt": "Cartoon frame in a Belfast shipyard: Andrews looks smiling, holding something up with a paper, with the idea 'thomas andrews' front and center.",
+        "setting": "factory",
+        "background": "a giant Belfast shipyard with towering steel gantries, a huge black ship hull on the slipway and cranes against a grey sky",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "THOMAS ANDREWS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "Her big safety idea was compartments. The lower hull was split into sixteen watertight sections, with doors that could slam shut from a switch on the bridge.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks talking, pointing, with the idea 'sixteen compartments' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "SIXTEEN COMPARTMENTS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 11,
+        "chapter": "The Unsinkable Ship",
+        "popup": "16 SECTIONS"
+      },
+      {
+        "narration": "The math sounded reassuring. Titanic could float with any two compartments flooded, and even with the first four at the front completely full.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks smug, hands on hips, with the idea 'four can flood' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "FOUR CAN FLOOD",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "The Unsinkable Ship",
+        "popup": "4 = SAFE"
+      },
+      {
+        "narration": "Think of an ice cube tray floating in a sink. Fill one or two cups with water and the tray still floats. That was the theory, anyway.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks smiling, holding something up with a box, with the idea 'the ice cube tray' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "THE ICE CUBE TRAY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "But here's the catch. The walls between those compartments did not go all the way up. They stopped a few decks above the waterline, with no lid on top.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks worried, shrugging, with the idea 'no lid on top' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "NO LID ON TOP",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 14,
+        "chapter": "The Unsinkable Ship",
+        "popup": "NO LID"
+      },
+      {
+        "narration": "So if the bow sank low enough, water could spill over one wall into the next, like tipping that ice cube tray forward under a running tap.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks worried, pointing, with the idea 'water spills over' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "WATER SPILLS OVER",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 15,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "Why build it that way? Sealing every deck would have chopped up the grand open spaces passengers paid for. And her design met or beat the rules of the day.",
+        "image_prompt": "Cartoon frame in a grand first class lounge: Andrews looks thinking hard, hand on chin, with the idea 'met the rules' front and center.",
+        "setting": "home",
+        "background": "an elegant nineteen-tens first class lounge with carved wood panels, a grand staircase, chandeliers and a glass dome",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "MET THE RULES",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "A trade magazine described the design as practically unsinkable. Somewhere along the way, people quietly dropped the word practically.",
+        "image_prompt": "Cartoon frame in a shipping line office: Smith looks smug, holding something up with a paper, with the idea 'practically unsinkable' front and center.",
+        "setting": "office",
+        "background": "a wood paneled nineteen-tens shipping company office with ship models, maps of the Atlantic and a big desk",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "PRACTICALLY UNSINKABLE",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "scene_number": 17,
+        "chapter": "The Unsinkable Ship",
+        "popup": "PRACTICALLY"
+      },
+      {
+        "narration": "Inside, she was a floating palace. First class had a grand staircase, a swimming pool, a gym and a Turkish bath. The top suites reportedly cost over four thousand dollars.",
+        "image_prompt": "Cartoon frame in a grand first class lounge: Smith looks smiling, hands on hips, with the idea 'a floating palace' front and center.",
+        "setting": "home",
+        "background": "an elegant nineteen-tens first class lounge with carved wood panels, a grand staircase, chandeliers and a glass dome",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hips",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "A FLOATING PALACE",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 18,
+        "chapter": "The Unsinkable Ship",
+        "popup": "$4,000+"
+      },
+      {
+        "narration": "Nora's ticket cost a tiny fraction of that, and her cabin sat deep in the hull. Still, travelers said Titanic's third class beat many ships' second class.",
+        "image_prompt": "Cartoon frame in a third class cabin: Nora looks smiling, holding something up with a paper, with the idea 'third class ticket' front and center.",
+        "setting": "home",
+        "background": "a small plain third class cabin deep inside an ocean liner with bunk beds, white painted steel walls and a tiny porthole",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THIRD CLASS TICKET",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "On April tenth, Titanic left Southampton in England, stopped in France and Ireland, then turned west for New York with about two thousand two hundred people aboard.",
+        "image_prompt": "Cartoon frame in the Southampton docks: Nora looks smiling, waving, with the idea 'bound for new york' front and center.",
+        "setting": "city_street",
+        "background": "busy Southampton docks in nineteen-twelve with crowds waving, steamer trunks and a giant four-funnel liner alongside",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Smith",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora",
+          "Smith"
+        ],
+        "card_text": "BOUND FOR NEW YORK",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 20,
+        "chapter": "The Unsinkable Ship",
+        "popup": "2,200 ABOARD"
+      },
+      {
+        "narration": "Captain Edward Smith, a real veteran of the White Star Line, was in command. He had decades at sea and a reputation as a safe pair of hands.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Smith looks smug, hands on hips, with the idea 'captain edward smith' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "CAPTAIN EDWARD SMITH",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 21,
+        "chapter": "The Unsinkable Ship",
+        "popup": ""
+      },
+      {
+        "narration": "Twist number one. Titanic nearly crashed before she even left port. Her wake yanked a moored liner called New York loose, and they missed by only a few feet.",
+        "image_prompt": "Cartoon frame in the Southampton docks: Smith looks shocked, pointing, with the idea 'a near miss in port' front and center.",
+        "setting": "city_street",
+        "background": "busy Southampton docks in nineteen-twelve with crowds waving, steamer trunks and a giant four-funnel liner alongside",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "A NEAR MISS IN PORT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 22,
+        "chapter": "The Unsinkable Ship",
+        "popup": "FEET AWAY"
+      },
+      {
+        "narration": "Sunday, April fourteenth. The sea was strangely calm and the sky was clear. In the wireless room, the messages kept coming about one thing. Ice.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks worried, holding something up with a paper, with the idea 'ice ahead' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "ICE AHEAD",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 23,
+        "chapter": "Six Warnings",
+        "popup": "ICE"
+      },
+      {
+        "narration": "Jack Phillips, a real wireless operator, ran the radio with his junior, Harold Bride. They worked for the Marconi company, not for the ship.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks calm, standing, with the idea 'jack phillips' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "JACK PHILLIPS",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "Six Warnings",
+        "popup": ""
+      },
+      {
+        "narration": "Worse, the radio had broken down the day before. They fixed it, but now they were buried under a mountain of paid passenger telegrams.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks worried, shrugging with a paper, with the idea 'the backlog' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "THE BACKLOG",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 25,
+        "chapter": "Six Warnings",
+        "popup": "BACKLOG"
+      },
+      {
+        "narration": "Through the day, roughly six ice warnings reached Titanic from other ships. Some made it to the bridge. Captain Smith even handed one to the line's chairman.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Smith looks thinking hard, holding something up with a paper, with the idea 'six ice warnings' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "SIX ICE WARNINGS",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 26,
+        "chapter": "Six Warnings",
+        "popup": "6 WARNINGS"
+      },
+      {
+        "narration": "That chairman, Bruce Ismay, reportedly kept the message in his pocket for hours before it was posted on the bridge for the officers to see.",
+        "image_prompt": "Cartoon frame in a grand first class lounge: Smith looks worried, hand on chin, with the idea 'in a pocket' front and center.",
+        "setting": "home",
+        "background": "an elegant nineteen-tens first class lounge with carved wood panels, a grand staircase, chandeliers and a glass dome",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "IN A POCKET",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "Six Warnings",
+        "popup": ""
+      },
+      {
+        "narration": "The ship kept her speed at about twenty two knots, close to her maximum, racing through the dark toward the ice those messages described.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Murdoch looks calm, pointing, with the idea '22 knots' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "22 KNOTS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 28,
+        "chapter": "Six Warnings",
+        "popup": "FULL SPEED"
+      },
+      {
+        "narration": "At about nine forty at night, a ship called Mesaba sent a warning of heavy pack ice and large icebergs right in Titanic's path.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks calm, holding something up with a paper, with the idea 'the mesaba warning' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "THE MESABA WARNING",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "scene_number": 29,
+        "chapter": "Six Warnings",
+        "popup": ""
+      },
+      {
+        "narration": "That message never reached the bridge. Phillips was alone and swamped, and it reportedly sat beside him while he kept tapping out passenger telegrams.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks worried, hand on chin with a paper, with the idea 'never delivered' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "NEVER DELIVERED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 30,
+        "chapter": "Six Warnings",
+        "popup": "NEVER SENT UP"
+      },
+      {
+        "narration": "Then, around eleven, a nearby ship called Californian radioed that it had stopped for the night because it was completely surrounded by ice.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks shocked, standing, with the idea 'surrounded by ice' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "SURROUNDED BY ICE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 31,
+        "chapter": "Six Warnings",
+        "popup": ""
+      },
+      {
+        "narration": "The signal was so close it blasted Phillips's headphones. He reportedly told the other operator to shut up, because he was busy sending messages to shore.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks angry, pointing, with the idea 'shut up, i'm busy' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "SHUT UP, I'M BUSY",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 32,
+        "chapter": "Six Warnings",
+        "popup": "SHUT UP"
+      },
+      {
+        "narration": "The Californian's operator listened a little longer, then switched off his radio and went to bed. Remember that ship. It's about to matter enormously.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks calm, standing, with the idea 'radio off' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "RADIO OFF",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "Six Warnings",
+        "popup": "RADIO OFF"
+      },
+      {
+        "narration": "Outside, the temperature had dropped to about freezing. There was no moon. And that calm, glassy sea, beautiful as it was, hid a deadly problem.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Fleet looks worried, hand on chin, with the idea 'a deadly calm' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "A DEADLY CALM",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 34,
+        "chapter": "Six Warnings",
+        "popup": ""
+      },
+      {
+        "narration": "Normally, waves break against an iceberg and make a ring of white foam you can spot from far away. That night, there were no waves at all.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Fleet looks thinking hard, pointing, with the idea 'no waves, no foam' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "NO WAVES, NO FOAM",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 35,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "NO FOAM"
+      },
+      {
+        "narration": "Without moonlight or foam, an iceberg was a black shape on black water. Some researchers think a haze on the horizon made it even harder to see.",
+        "image_prompt": "Cartoon frame in the crow's nest: Fleet looks worried, hand on chin, with the idea 'black on black' front and center.",
+        "setting": "night_city",
+        "background": "a tiny lookout basket high on a ship's mast at night, a black flat sea below, stars everywhere and no moon",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "BLACK ON BLACK",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 36,
+        "chapter": "Thirty Seven Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Now, those binoculars. They existed, but they were reportedly locked away, and the key had left with an officer removed from the crew at the last minute.",
+        "image_prompt": "Cartoon frame in the crow's nest: Fleet looks angry, shrugging, with the idea 'the missing key' front and center.",
+        "setting": "night_city",
+        "background": "a tiny lookout basket high on a ship's mast at night, a black flat sea below, stars everywhere and no moon",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "THE MISSING KEY",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 37,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "WRONG POCKET"
+      },
+      {
+        "narration": "Would binoculars have saved the ship? Fleet later told the inquiry they might have given enough time to get out of the way. Nobody can know for sure.",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Fleet looks thinking hard, shrugging, with the idea 'would it have mattered' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "WOULD IT HAVE MATTERED",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 38,
+        "chapter": "Thirty Seven Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "At about eleven forty, Fleet saw it. A dark mass dead ahead. He rang the warning bell three times and grabbed the telephone to the bridge.",
+        "image_prompt": "Cartoon frame in the crow's nest: Fleet looks shocked, pointing with a phone, with the idea 'iceberg right ahead' front and center.",
+        "setting": "night_city",
+        "background": "a tiny lookout basket high on a ship's mast at night, a black flat sea below, stars everywhere and no moon",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "ICEBERG RIGHT AHEAD",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 39,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "ICEBERG!"
+      },
+      {
+        "narration": "On the bridge, First Officer William Murdoch, a real officer, heard the words iceberg right ahead. He reacted within seconds.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Murdoch looks shocked, standing with a phone, with the idea 'murdoch reacts' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "MURDOCH REACTS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 40,
+        "chapter": "Thirty Seven Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "He ordered the wheel hard over to swing the bow left, and the engines were stopped and reportedly reversed. Then he closed the watertight doors.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Murdoch looks angry, pointing, with the idea 'hard over' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "HARD OVER",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "TURN!"
+      },
+      {
+        "narration": "But a ship of about forty six thousand tons does not turn like a car. For roughly thirty seven seconds, the iceberg just kept getting bigger.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Murdoch looks worried, hand on chin, with the idea 'thirty seven seconds' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "THIRTY SEVEN SECONDS",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 42,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "37 SECONDS"
+      },
+      {
+        "narration": "The bow swung left. For a moment, it almost looked like they'd make it. Then came a long grinding shudder down the right side of the ship.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Murdoch looks shocked, shrugging, with the idea 'the scrape' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "THE SCRAPE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 43,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "SCRAAAPE"
+      },
+      {
+        "narration": "Up in the lounges, many passengers barely noticed. Some felt a faint jolt. Others said chunks of ice landed on deck, and people kicked them around for fun.",
+        "image_prompt": "Cartoon frame in a grand first class lounge: Smith looks calm, standing, with the idea 'barely a bump' front and center.",
+        "setting": "home",
+        "background": "an elegant nineteen-tens first class lounge with carved wood panels, a grand staircase, chandeliers and a glass dome",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "BARELY A BUMP",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "Thirty Seven Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Down in Nora's cabin, it felt more like a scrape. She sat up, listened, and noticed the engines had gone strangely quiet.",
+        "image_prompt": "Cartoon frame in a third class cabin: Nora looks worried, hand on chin, with the idea 'the engines stop' front and center.",
+        "setting": "home",
+        "background": "a small plain third class cabin deep inside an ocean liner with bunk beds, white painted steel walls and a tiny porthole",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THE ENGINES STOP",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 45,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "SILENCE"
+      },
+      {
+        "narration": "Here's the twist most people get wrong. There was no giant gash. Sonar scans of the wreck in the nineteen nineties suggest a series of thin openings instead.",
+        "image_prompt": "Cartoon frame in a research ship control room: Ballard looks talking, pointing with a laptop, with the idea 'no giant gash' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-eighties research ship control room full of glowing monitors showing deep sea camera footage",
+        "actors": [
+          {
+            "name": "Ballard",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ballard"
+        ],
+        "card_text": "NO GIANT GASH",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 46,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "NO GASH?!"
+      },
+      {
+        "narration": "All together, those openings may have added up to only about twelve square feet, roughly a small rug, spread along about three hundred feet of hull.",
+        "image_prompt": "Cartoon frame in a research ship control room: Ballard looks shocked, holding something up with a laptop, with the idea 'about twelve square feet' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-eighties research ship control room full of glowing monitors showing deep sea camera footage",
+        "actors": [
+          {
+            "name": "Ballard",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ballard"
+        ],
+        "card_text": "ABOUT TWELVE SQUARE FEET",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 47,
+        "chapter": "Thirty Seven Seconds",
+        "popup": "12 SQ FT"
+      },
+      {
+        "narration": "Some researchers think weaker iron rivets near the bow popped under the strain, letting steel plates pull apart. It's debated, but it would explain the narrow cracks.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks thinking hard, hand on chin with a wrench, with the idea 'weak rivets?' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "WEAK RIVETS?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 48,
+        "chapter": "Thirty Seven Seconds",
+        "popup": ""
+      },
+      {
+        "narration": "Small holes, but in exactly the wrong place. Water poured into the first five compartments, plus a boiler room behind them. Six in all. Remember the limit? Four.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks shocked, pointing, with the idea 'six open, limit four' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "SIX OPEN, LIMIT FOUR",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 49,
+        "chapter": "The Doom Math",
+        "popup": "6 > 4"
+      },
+      {
+        "narration": "Thomas Andrews went below with Captain Smith to look. He did the math on the spot, and it was brutal.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks worried, hand on chin with a paper, with the idea 'the inspection' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "think",
+            "expression": "worried",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Smith",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews",
+          "Smith"
+        ],
+        "card_text": "THE INSPECTION",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "The Doom Math",
+        "popup": ""
+      },
+      {
+        "narration": "With that many compartments open, the bow would sink lower and water would spill over each wall into the next. Nothing could stop it. Titanic would sink.",
+        "image_prompt": "Cartoon frame in the lower hull: Andrews looks sad, shrugging, with the idea 'she will sink' front and center.",
+        "setting": "factory",
+        "background": "a cutaway view of a giant ship's lower hull divided into tall steel watertight compartments with open tops",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "SHE WILL SINK",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 51,
+        "chapter": "The Doom Math",
+        "popup": "SHE WILL SINK"
+      },
+      {
+        "narration": "He reportedly told the captain she had an hour, maybe two. It was just after midnight. The ship that could not sink now had a deadline.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Andrews looks sad, standing, with the idea 'one hour, maybe two' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Smith",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews",
+          "Smith"
+        ],
+        "card_text": "ONE HOUR, MAYBE TWO",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "The Doom Math",
+        "popup": "1-2 HOURS"
+      },
+      {
+        "narration": "And now the second disaster begins. Titanic carried twenty lifeboats. All together, they could hold about one thousand one hundred and seventy eight people.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Smith looks worried, pointing, with the idea 'twenty lifeboats' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "TWENTY LIFEBOATS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Doom Math",
+        "popup": "20 BOATS"
+      },
+      {
+        "narration": "There were about two thousand two hundred people aboard. Even if every single seat was filled, more than a thousand people had nowhere to go.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Smith looks sad, shrugging, with the idea 'one thousand no seats' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "ONE THOUSAND NO SEATS",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 54,
+        "chapter": "The Doom Math",
+        "popup": "1,000+ NO SEAT"
+      },
+      {
+        "narration": "How was that legal? British rules set lifeboat numbers by a ship's size, but the scale stopped at ten thousand tons. Titanic was over four times bigger.",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Smith looks thinking hard, holding something up with a paper, with the idea 'outdated rules' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "OUTDATED RULES",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 55,
+        "chapter": "The Doom Math",
+        "popup": "10,000 TONS"
+      },
+      {
+        "narration": "For any ship that size or bigger, the law asked for just sixteen boats. Titanic carried twenty. On paper, she was more than prepared.",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Smith looks smug, hands on hips with a paper, with the idea 'more than required' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "MORE THAN REQUIRED",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 56,
+        "chapter": "The Doom Math",
+        "popup": "16 REQUIRED"
+      },
+      {
+        "narration": "The thinking was that lifeboats were ferries. If a ship got in trouble, other ships would come, and the boats would shuttle people across in several trips.",
+        "image_prompt": "Cartoon frame in a shipping line office: Smith looks talking, pointing, with the idea 'lifeboats as ferries' front and center.",
+        "setting": "office",
+        "background": "a wood paneled nineteen-tens shipping company office with ship models, maps of the Atlantic and a big desk",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "LIFEBOATS AS FERRIES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Doom Math",
+        "popup": ""
+      },
+      {
+        "narration": "Early plans reportedly allowed room for far more boats, but fewer were fitted, keeping the decks open. Exactly who decided, and why, is still argued about.",
+        "image_prompt": "Cartoon frame in a shipping line office: Andrews looks thinking hard, shrugging with a paper, with the idea 'more boats planned?' front and center.",
+        "setting": "office",
+        "background": "a wood paneled nineteen-tens shipping company office with ship models, maps of the Atlantic and a big desk",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "MORE BOATS PLANNED?",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "scene_number": 58,
+        "chapter": "The Doom Math",
+        "popup": ""
+      },
+      {
+        "narration": "At about five past midnight, Captain Smith ordered the lifeboats uncovered. Soon after, Phillips began tapping out a distress call.",
+        "image_prompt": "Cartoon frame in the ship's bridge at night: Smith looks worried, pointing, with the idea 'uncover the boats' front and center.",
+        "setting": "office",
+        "background": "the dark wooden bridge of a nineteen-tens ocean liner at night with a brass ship's wheel, engine telegraphs and big windows onto a black starry sea",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "point",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith",
+          "Phillips"
+        ],
+        "card_text": "UNCOVER THE BOATS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 59,
+        "chapter": "The Doom Math",
+        "popup": ""
+      },
+      {
+        "narration": "He sent the old distress call, C Q D, and later the newer signal, S O S. Titanic was one of the first ships to use it in a real emergency.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks worried, holding something up, with the idea 's o s' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "S O S",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 60,
+        "chapter": "The Doom Math",
+        "popup": "SOS"
+      },
+      {
+        "narration": "The ship that answered was the Carpathia, about fifty eight miles away. Its captain turned around and pushed the engines harder than they were built to go.",
+        "image_prompt": "Cartoon frame in a rescue ship at dawn: Phillips looks smiling, arms up, with the idea 'carpathia responds' front and center.",
+        "setting": "snow",
+        "background": "the deck of a smaller rescue steamship at dawn with icebergs all around on a pink and grey sea",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "CARPATHIA RESPONDS",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "The Doom Math",
+        "popup": "58 MILES"
+      },
+      {
+        "narration": "But fifty eight miles meant about three and a half hours. Titanic had maybe two. Everyone who heard the numbers could do that math.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks sad, hand on chin, with the idea 'too far away' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "TOO FAR AWAY",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 62,
+        "chapter": "The Doom Math",
+        "popup": "TOO SLOW"
+      },
+      {
+        "narration": "And the Californian, the ship stopped in the ice? Possibly fewer than twenty miles away. Its radio was switched off. Nobody aboard heard a thing.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Phillips looks angry, shrugging, with the idea 'so close, radio off' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "SO CLOSE, RADIO OFF",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "scene_number": 63,
+        "chapter": "The Doom Math",
+        "popup": "UNDER 20 MILES"
+      },
+      {
+        "narration": "At about twelve forty five, the first lifeboat, number seven, was lowered. It could hold sixty five people. It left with roughly twenty eight.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Murdoch looks worried, pointing, with the idea 'half empty' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "HALF EMPTY",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 64,
+        "chapter": "The Longest Night",
+        "popup": "28 OF 65"
+      },
+      {
+        "narration": "Why so empty? Many people didn't believe the ship was sinking. The decks were bright and warm. A tiny boat on a black sea looked far more dangerous.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks thinking hard, shrugging, with the idea 'why so empty' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "WHY SO EMPTY",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "The order was women and children first. But the two sides of the ship read that rule very differently.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Murdoch looks talking, pointing, with the idea 'women and children first' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "WOMEN AND CHILDREN FIRST",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 66,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "On one side, Second Officer Charles Lightoller treated it as women and children only, and lowered boats with empty seats rather than let men climb in.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Murdoch looks worried, standing, with the idea 'women and children only' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "WOMEN AND CHILDREN ONLY",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The Longest Night",
+        "popup": "ONLY"
+      },
+      {
+        "narration": "On the other side, Murdoch let men board when no women were nearby. A man's chances partly depended on which side of the ship he walked to.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Murdoch looks talking, waving, with the idea 'which side you chose' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "wave",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "WHICH SIDE YOU CHOSE",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 68,
+        "chapter": "The Longest Night",
+        "popup": "LEFT OR RIGHT?"
+      },
+      {
+        "narration": "Crew fired white distress rockets into the sky. Aboard the Californian, sailors saw rockets in the distance and told their captain. Why the ship never moved is still argued about.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Murdoch looks shocked, pointing, with the idea 'rockets in the sky' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Murdoch"
+        ],
+        "card_text": "ROCKETS IN THE SKY",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 69,
+        "chapter": "The Longest Night",
+        "popup": "ROCKETS"
+      },
+      {
+        "narration": "Down below, Nora had a different problem. Third class sat deepest in the ship, far from the boat deck, through corridors that felt like a maze.",
+        "image_prompt": "Cartoon frame in a maze of corridors: Nora looks worried, hand on chin, with the idea 'lost in the maze' front and center.",
+        "setting": "home",
+        "background": "a long narrow white steel corridor deep in an ocean liner with stairways, doors and a closed metal gate",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "LOST IN THE MAZE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 70,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "There were gates separating the classes, partly because of American immigration rules. Whether crew kept them locked that night is still disputed.",
+        "image_prompt": "Cartoon frame in a maze of corridors: Nora looks shocked, pointing, with the idea 'the gates' front and center.",
+        "setting": "home",
+        "background": "a long narrow white steel corridor deep in an ocean liner with stairways, doors and a closed metal gate",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THE GATES",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "The Longest Night",
+        "popup": "LOCKED?"
+      },
+      {
+        "narration": "Nora found a way up the stairs, through a first class area she'd never been allowed into, and out onto the freezing boat deck.",
+        "image_prompt": "Cartoon frame in a maze of corridors: Nora looks worried, arms up, with the idea 'the way up' front and center.",
+        "setting": "home",
+        "background": "a long narrow white steel corridor deep in an ocean liner with stairways, doors and a closed metal gate",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "cheer",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THE WAY UP",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "By now the bow was low and the deck was tilting. People who had laughed at the lifeboats an hour earlier were rushing toward the last ones.",
+        "image_prompt": "Cartoon frame in a tilting deck: Nora looks shocked, pointing, with the idea 'the deck tilts' front and center.",
+        "setting": "night_city",
+        "background": "the boat deck of an ocean liner tilting down toward dark water at night, empty lifeboat davits and lights still glowing",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Murdoch",
+            "pose": "wave",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora",
+          "Murdoch"
+        ],
+        "card_text": "THE DECK TILTS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 73,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "A little after two, the last boat was lowered from its davits. Nora was helped into one of the final collapsible boats, a raft with canvas sides.",
+        "image_prompt": "Cartoon frame in a tilting deck: Nora looks worried, holding something up, with the idea 'the last boats' front and center.",
+        "setting": "night_city",
+        "background": "the boat deck of an ocean liner tilting down toward dark water at night, empty lifeboat davits and lights still glowing",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Murdoch",
+            "pose": "point",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora",
+          "Murdoch"
+        ],
+        "card_text": "THE LAST BOATS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 74,
+        "chapter": "The Longest Night",
+        "popup": "LAST BOAT"
+      },
+      {
+        "narration": "In the wireless room, Phillips and Bride kept sending distress calls almost to the end, even after the captain told them they were free to leave.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks sad, holding something up, with the idea 'still sending' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "STILL SENDING",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "According to many survivors, the ship's band played on deck to keep people calm. Exactly what their last song was is still debated.",
+        "image_prompt": "Cartoon frame in a tilting deck: Smith looks sad, standing, with the idea 'the band played on' front and center.",
+        "setting": "night_city",
+        "background": "the boat deck of an ocean liner tilting down toward dark water at night, empty lifeboat davits and lights still glowing",
+        "actors": [
+          {
+            "name": "Smith",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Smith"
+        ],
+        "card_text": "THE BAND PLAYED ON",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 76,
+        "chapter": "The Longest Night",
+        "popup": ""
+      },
+      {
+        "narration": "At about two eighteen, the lights flickered and went out. The stern rose high into the air, and the hull broke apart between the funnels.",
+        "image_prompt": "Cartoon frame in a tilting deck: Nora looks shocked, standing, with the idea 'she breaks in two' front and center.",
+        "setting": "night_city",
+        "background": "the boat deck of an ocean liner tilting down toward dark water at night, empty lifeboat davits and lights still glowing",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "SHE BREAKS IN TWO",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 77,
+        "chapter": "The Longest Night",
+        "popup": "SNAP"
+      },
+      {
+        "narration": "That breakup is its own twist. The official inquiries concluded she sank in one piece. Decades later, the wreck proved the witnesses who saw her split were right.",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Fleet looks smug, pointing, with the idea 'the witnesses were right' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "THE WITNESSES WERE RIGHT",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "The Longest Night",
+        "popup": "TWO PIECES"
+      },
+      {
+        "narration": "At two twenty in the morning, the stern slipped under. Two hours and forty minutes after touching the iceberg, Titanic was gone.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Nora looks sad, standing, with the idea 'two twenty a m' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "TWO TWENTY A M",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 79,
+        "chapter": "The Longest Night",
+        "popup": "2:20 AM"
+      },
+      {
+        "narration": "More than a thousand people were now in water around twenty eight degrees Fahrenheit, colder than freezing for fresh water. Most lost consciousness within minutes.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Nora looks sad, standing, with the idea 'twenty eight degrees' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "TWENTY EIGHT DEGREES",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 80,
+        "chapter": "Rescue and Reckoning",
+        "popup": "28 F"
+      },
+      {
+        "narration": "Many lifeboats had empty seats, yet most did not go back, fearing they'd be swamped. Fifth Officer Harold Lowe's boat did return, and pulled a few people out.",
+        "image_prompt": "Cartoon frame in a lifeboat on the dark sea: Nora looks sad, hand on chin, with the idea 'one boat went back' front and center.",
+        "setting": "snow",
+        "background": "a small wooden lifeboat on a freezing calm black sea at night with stars above and drifting ice nearby",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "ONE BOAT WENT BACK",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 81,
+        "chapter": "Rescue and Reckoning",
+        "popup": "ONE BOAT"
+      },
+      {
+        "narration": "The Carpathia arrived around four in the morning and picked up roughly seven hundred survivors from the boats. Nora, our made up passenger, was among them.",
+        "image_prompt": "Cartoon frame in a rescue ship at dawn: Nora looks sad, holding something up, with the idea 'about seven hundred saved' front and center.",
+        "setting": "snow",
+        "background": "the deck of a smaller rescue steamship at dawn with icebergs all around on a pink and grey sea",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Fleet",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora",
+          "Fleet"
+        ],
+        "card_text": "ABOUT SEVEN HUNDRED SAVED",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "Rescue and Reckoning",
+        "popup": "~700 SAVED"
+      },
+      {
+        "narration": "Survival depended on class. About six in ten first class passengers lived. About four in ten in second class. In third class, only about one in four.",
+        "image_prompt": "Cartoon frame in a rescue ship at dawn: Nora looks angry, shrugging, with the idea 'survival by class' front and center.",
+        "setting": "snow",
+        "background": "the deck of a smaller rescue steamship at dawn with icebergs all around on a pink and grey sea",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "SURVIVAL BY CLASS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 83,
+        "chapter": "Rescue and Reckoning",
+        "popup": "1 IN 4"
+      },
+      {
+        "narration": "Captain Smith went down with his ship. So did Thomas Andrews, Jack Phillips and William Murdoch. Frederick Fleet survived in a lifeboat.",
+        "image_prompt": "Cartoon frame in a rescue ship at dawn: Fleet looks sad, standing, with the idea 'who was lost' front and center.",
+        "setting": "snow",
+        "background": "the deck of a smaller rescue steamship at dawn with icebergs all around on a pink and grey sea",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "WHO WAS LOST",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "Rescue and Reckoning",
+        "popup": ""
+      },
+      {
+        "narration": "The world was furious. Inquiries in America and Britain asked the same question. How did the safest ship afloat go down so fast?",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Fleet looks worried, holding something up with a paper, with the idea 'the inquiries' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "THE INQUIRIES",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 85,
+        "chapter": "Rescue and Reckoning",
+        "popup": "WHY?"
+      },
+      {
+        "narration": "The answers rewrote the rules of the sea. In nineteen fourteen, nations agreed the first international treaty for the safety of life at sea.",
+        "image_prompt": "Cartoon frame in an inquiry hearing room: Fleet looks calm, holding something up with a paper, with the idea 'new rules of the sea' front and center.",
+        "setting": "courtroom",
+        "background": "a crowded nineteen-twelve official inquiry hearing room with wooden benches, a raised panel table and reporters",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "NEW RULES OF THE SEA",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "scene_number": 86,
+        "chapter": "What Changed Forever",
+        "popup": "NEW RULES"
+      },
+      {
+        "narration": "Rule one. Every ship must carry enough lifeboat space for everyone on board. Not most people. Everyone.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks smiling, pointing, with the idea 'a seat for everyone' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "A SEAT FOR EVERYONE",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 87,
+        "chapter": "What Changed Forever",
+        "popup": "EVERYONE"
+      },
+      {
+        "narration": "Rule two. Passenger ships needed radio listening around the clock. No more operators switching off and going to bed while a ship nearby is sinking.",
+        "image_prompt": "Cartoon frame in the wireless room: Phillips looks talking, holding something up, with the idea 'radio twenty four seven' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-tens ship wireless room with a telegraph key, headphones, glowing spark equipment and stacks of message slips",
+        "actors": [
+          {
+            "name": "Phillips",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Phillips"
+        ],
+        "card_text": "RADIO TWENTY FOUR SEVEN",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 88,
+        "chapter": "What Changed Forever",
+        "popup": "24/7 RADIO"
+      },
+      {
+        "narration": "Lifeboat drills became standard, and the International Ice Patrol was created to track icebergs in the North Atlantic. It is still running today.",
+        "image_prompt": "Cartoon frame in the freezing North Atlantic: Fleet looks smiling, pointing with a magnifier, with the idea 'the ice patrol' front and center.",
+        "setting": "snow",
+        "background": "a freezing black North Atlantic ocean at night under a sky full of stars, flat glassy water, drifting ice and a towering dark iceberg",
+        "actors": [
+          {
+            "name": "Fleet",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Fleet"
+        ],
+        "card_text": "THE ICE PATROL",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "What Changed Forever",
+        "popup": "STILL ACTIVE"
+      },
+      {
+        "narration": "Titanic's sister ship Olympic was rebuilt with an inner hull, taller watertight walls and lifeboats for all. She sailed safely for more than two decades.",
+        "image_prompt": "Cartoon frame in a Belfast shipyard: Andrews looks smiling, holding something up with a wrench, with the idea 'olympic rebuilt' front and center.",
+        "setting": "factory",
+        "background": "a giant Belfast shipyard with towering steel gantries, a huge black ship hull on the slipway and cranes against a grey sky",
+        "actors": [
+          {
+            "name": "Andrews",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Andrews"
+        ],
+        "card_text": "OLYMPIC REBUILT",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "What Changed Forever",
+        "popup": "REBUILT"
+      },
+      {
+        "narration": "Then, in nineteen eighty five, a team led by Robert Ballard and Jean Louis Michel found the wreck nearly two and a half miles down, in two pieces.",
+        "image_prompt": "Cartoon frame in a research ship control room: Ballard looks shocked, arms up with a laptop, with the idea 'the wreck found' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-eighties research ship control room full of glowing monitors showing deep sea camera footage",
+        "actors": [
+          {
+            "name": "Ballard",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ballard"
+        ],
+        "card_text": "THE WRECK FOUND",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 91,
+        "chapter": "What Changed Forever",
+        "popup": "FOUND"
+      },
+      {
+        "narration": "So Titanic didn't sink because of one iceberg. It sank because of a chain. Low walls, unread warnings, too few boats and a radio switched off.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks talking, pointing, with the idea 'the whole chain' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THE WHOLE CHAIN",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 92,
+        "chapter": "What Changed Forever",
+        "popup": ""
+      },
+      {
+        "narration": "Every one of those links has been fixed. Today, every passenger ship has a seat for everyone. More than fifteen hundred lives paid for that rule.",
+        "image_prompt": "Cartoon frame in the boat deck at night: Nora looks sad, standing, with the idea 'the rule they paid for' front and center.",
+        "setting": "night_city",
+        "background": "the long boat deck of a giant ocean liner at night with white lifeboats hanging from davits, four tall funnels and glowing portholes",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "THE RULE THEY PAID FOR",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 93,
+        "chapter": "What Changed Forever",
+        "popup": "A SEAT FOR ALL"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The Bridge That Tore Itself Apart in the Wind",
+      "description": "In nineteen forty, a brand new bridge twisted like a ribbon and collapsed on camera. The cause was not what most people think.",
+      "hashtags": [
+        "#engineering",
+        "#bridges",
+        "#history"
+      ],
+      "tags": [
+        "tacoma narrows bridge",
+        "galloping gertie",
+        "bridge collapse",
+        "aeroelastic flutter",
+        "engineering history",
+        "engineering explained",
+        "disaster history",
+        "tubby the dog"
+      ],
+      "characters": [
+        {
+          "name": "Leonard",
+          "look": "Real newspaper editor Leonard Coatsworth shown as a nineteen-forties man in a brown suit and flat cap",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#6D4C41",
+          "bottom": "#3E2723",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Farquharson",
+          "look": "Real engineering professor Frederick Farquharson shown with short grey hair in a white lab coat",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#F5F5F5",
+          "bottom": "#455A64",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen forty, a brand new bridge twisted like a ribbon, then tore itself apart on camera.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Leonard looks shocked, standing, with the idea 'a bridge that twisted' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Leonard",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leonard"
+          ],
+          "card_text": "A BRIDGE THAT TWISTED",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "IT TWISTED"
+        },
+        {
+          "narration": "The Tacoma Narrows Bridge bounced so much in the wind that locals nicknamed it Galloping Gertie.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Leonard looks smiling, waving, with the idea 'galloping gertie' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Leonard",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leonard"
+          ],
+          "card_text": "GALLOPING GERTIE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Four months after opening, a steady forty mile an hour wind turned the bounce into a violent twist.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Farquharson looks worried, pointing, with the idea 'forty mile wind' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Farquharson",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Farquharson"
+          ],
+          "card_text": "FORTY MILE WIND",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "40 MPH"
+        },
+        {
+          "narration": "Editor Leonard Coatsworth fled his car and crawled to safety. His daughter's dog, Tubby, was still inside.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Leonard looks shocked, shrugging, with the idea 'crawling to safety' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Leonard",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leonard"
+          ],
+          "card_text": "CRAWLING TO SAFETY",
+          "icon": "person",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Professor Frederick Farquharson tried to rescue Tubby, but the terrified dog reportedly bit him.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Farquharson looks worried, holding something up, with the idea 'the rescue try' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Farquharson",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Farquharson"
+          ],
+          "card_text": "THE RESCUE TRY",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Then the middle span ripped loose and fell. Tubby was the only life lost.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Farquharson looks sad, standing, with the idea 'the collapse' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Farquharson",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Farquharson"
+          ],
+          "card_text": "THE COLLAPSE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "COLLAPSE"
+        },
+        {
+          "narration": "It wasn't simple resonance. The wind fed the twisting faster than the deck could calm it. Engineers call it flutter.",
+          "image_prompt": "Cartoon frame in a wind tunnel lab: Farquharson looks talking, pointing with a paper, with the idea 'it was flutter' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties engineering lab with a long wind tunnel, a small bridge model inside and charts on the wall",
+          "actors": [
+            {
+              "name": "Farquharson",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Farquharson"
+          ],
+          "card_text": "IT WAS FLUTTER",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FLUTTER"
+        },
+        {
+          "narration": "Now big bridges get stiffer, more aerodynamic decks and wind tunnel tests first.",
+          "image_prompt": "Cartoon frame in a wind tunnel lab: Farquharson looks smiling, holding something up with a paper, with the idea 'wind tunnel tests' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties engineering lab with a long wind tunnel, a small bridge model inside and charts on the wall",
+          "actors": [
+            {
+              "name": "Farquharson",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Farquharson"
+          ],
+          "card_text": "WIND TUNNEL TESTS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The replacement opened in nineteen fifty. Gertie's wreck still lies on the bottom beneath it.",
+          "image_prompt": "Cartoon frame in a slim suspension bridge over a strait: Leonard looks smug, hands on hips, with the idea 'still under the water' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a slim green suspension bridge over a wide windy strait in nineteen-forty Washington State, forested hills and grey clouds",
+          "actors": [
+            {
+              "name": "Leonard",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leonard"
+          ],
+          "card_text": "STILL UNDER THE WATER",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "STILL DOWN THERE"
+        }
+      ]
+    },
+    {
+      "title": "Why the Leaning Tower of Pisa Never Fell Over",
+      "description": "The Leaning Tower of Pisa started tipping before it was finished. A war break and a team of engineers saved it.",
+      "hashtags": [
+        "#engineering",
+        "#italy",
+        "#history"
+      ],
+      "tags": [
+        "leaning tower of pisa",
+        "pisa",
+        "why pisa leans",
+        "soil engineering",
+        "engineering history",
+        "engineering explained",
+        "italy history",
+        "john burland"
+      ],
+      "characters": [
+        {
+          "name": "Marco",
+          "look": "Composite Italian tour guide with curly black hair in a blue polo shirt",
+          "skin": "tan",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#1565C0",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Elena",
+          "look": "Composite soil engineer with a dark bun, hard hat and orange vest",
+          "skin": "medium",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#F57C00",
+          "bottom": "#424242",
+          "hat": "hardhat"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Pisa's tower began leaning at just three floors tall. So why hasn't it fallen in eight hundred years?",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Marco looks shocked, pointing, with the idea 'why hasn't it fallen' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "WHY HASN'T IT FALLEN",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "800 YEARS?!"
+        },
+        {
+          "narration": "Marco, a made up tour guide, says the problem was never the tower. It was the ground.",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Marco looks smiling, waving, with the idea 'the ground' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "THE GROUND",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Building began in eleven seventy three, on soft clay with a shallow foundation.",
+          "image_prompt": "Cartoon frame in an engineering site office: Elena looks talking, pointing with a paper, with the idea 'soft ground' front and center.",
+          "setting": "lab",
+          "background": "a site office beside a leaning marble tower with soil samples, drilling rigs and charts of tilt angles",
+          "actors": [
+            {
+              "name": "Elena",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elena"
+          ],
+          "card_text": "SOFT GROUND",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "3 M DEEP"
+        },
+        {
+          "narration": "Then wars paused work for nearly a century, giving the soil time to firm up. A lucky break.",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Marco looks smug, holding something up, with the idea 'a lucky pause' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "A LUCKY PAUSE",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "LUCKY BREAK"
+        },
+        {
+          "narration": "Later builders angled the upper floors back toward vertical, so the tower is actually slightly curved.",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Marco looks thinking hard, hand on chin, with the idea 'it's curved' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "IT'S CURVED",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "CURVED"
+        },
+        {
+          "narration": "By nineteen ninety, it leaned about five and a half degrees, and it was closed to visitors.",
+          "image_prompt": "Cartoon frame in an engineering site office: Elena looks worried, shrugging with a paper, with the idea 'closed' front and center.",
+          "setting": "lab",
+          "background": "a site office beside a leaning marble tower with soil samples, drilling rigs and charts of tilt angles",
+          "actors": [
+            {
+              "name": "Elena",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elena"
+          ],
+          "card_text": "CLOSED",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "5.5 DEGREES"
+        },
+        {
+          "narration": "Engineers slowly drilled soil from under the high side, letting the tower settle back.",
+          "image_prompt": "Cartoon frame in an engineering site office: Elena looks talking, holding something up with a wrench, with the idea 'remove the soil' front and center.",
+          "setting": "lab",
+          "background": "a site office beside a leaning marble tower with soil samples, drilling rigs and charts of tilt angles",
+          "actors": [
+            {
+              "name": "Elena",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elena"
+          ],
+          "card_text": "REMOVE THE SOIL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It straightened about forty five centimeters, roughly back to its tilt in the eighteen hundreds.",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Elena looks smiling, arms up, with the idea 'pulled back' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Elena",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Marco",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elena",
+            "Marco"
+          ],
+          "card_text": "PULLED BACK",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "45 CM"
+        },
+        {
+          "narration": "And they stopped on purpose. Fix it completely, and Pisa loses its famous lean.",
+          "image_prompt": "Cartoon frame in a sunny Italian square with a leaning tower: Marco looks smug, hands on hips, with the idea 'kept the lean' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny Italian cathedral square with green lawns and a white marble bell tower leaning sharply to one side",
+          "actors": [
+            {
+              "name": "Marco",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marco"
+          ],
+          "card_text": "KEPT THE LEAN",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "ON PURPOSE"
+        }
+      ]
+    },
+    {
+      "title": "The Skyscraper Secretly Repaired at Night in 1978",
+      "description": "A New York skyscraper had a hidden flaw that could topple it in a big storm. Welders fixed it at night while almost nobody knew.",
+      "hashtags": [
+        "#engineering",
+        "#newyork",
+        "#history"
+      ],
+      "tags": [
+        "citicorp center",
+        "citigroup center",
+        "william lemessurier",
+        "skyscraper flaw",
+        "engineering ethics",
+        "engineering history",
+        "new york history",
+        "hurricane ella"
+      ],
+      "characters": [
+        {
+          "name": "LeMessurier",
+          "look": "Real structural engineer William LeMessurier shown with short grey hair and glasses in a navy suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#1A237E",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Welder",
+          "look": "Composite night shift welder in a hard hat and work vest",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#FBC02D",
+          "bottom": "#37474F",
+          "hat": "hardhat"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen seventy eight, a new New York skyscraper had a flaw that could topple it in a storm.",
+          "image_prompt": "Cartoon frame in a Manhattan street at night: LeMessurier looks shocked, standing, with the idea 'a hidden flaw' front and center.",
+          "setting": "city_street",
+          "background": "a Manhattan street at night in nineteen-seventy-eight with a silver skyscraper with a slanted top standing on four giant stilts",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "A HIDDEN FLAW",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "SECRET FLAW"
+        },
+        {
+          "narration": "Citicorp Center stood on four giant stilts so a church could keep its corner.",
+          "image_prompt": "Cartoon frame in a Manhattan street at night: LeMessurier looks smug, pointing, with the idea 'built on stilts' front and center.",
+          "setting": "city_street",
+          "background": "a Manhattan street at night in nineteen-seventy-eight with a silver skyscraper with a slanted top standing on four giant stilts",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "BUILT ON STILTS",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Its engineer, William LeMessurier, rechecked his math for winds hitting the building's corners at an angle.",
+          "image_prompt": "Cartoon frame in an engineer's office: LeMessurier looks thinking hard, hand on chin with a paper, with the idea 'corner winds' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies engineering office with drafting tables, slide rules, a skyscraper model on stilts and rolls of blueprints",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "CORNER WINDS",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Worse, builders had swapped welds for cheaper bolts, which corner winds strained far more.",
+          "image_prompt": "Cartoon frame in an engineer's office: LeMessurier looks worried, holding something up with a paper, with the idea 'bolts, not welds' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies engineering office with drafting tables, slide rules, a skyscraper model on stilts and rolls of blueprints",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "BOLTS, NOT WELDS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "BOLTS?!"
+        },
+        {
+          "narration": "Without power to its wind damper, his figures suggested a toppling storm about once every sixteen years.",
+          "image_prompt": "Cartoon frame in an engineer's office: LeMessurier looks shocked, shrugging, with the idea 'once in sixteen years' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies engineering office with drafting tables, slide rules, a skyscraper model on stilts and rolls of blueprints",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "ONCE IN SIXTEEN YEARS",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "1 IN 16"
+        },
+        {
+          "narration": "Instead of hiding it, he warned the owners. Repairs began almost immediately.",
+          "image_prompt": "Cartoon frame in an engineer's office: LeMessurier looks talking, pointing with a paper, with the idea 'he told them' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies engineering office with drafting tables, slide rules, a skyscraper model on stilts and rolls of blueprints",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "HE TOLD THEM",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Each night, welders like this made up one added steel plates over the weak joints after office workers left.",
+          "image_prompt": "Cartoon frame in a Manhattan street at night: Welder looks calm, holding something up with a wrench, with the idea 'night shift' front and center.",
+          "setting": "city_street",
+          "background": "a Manhattan street at night in nineteen-seventy-eight with a silver skyscraper with a slanted top standing on four giant stilts",
+          "actors": [
+            {
+              "name": "Welder",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "LeMessurier",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Welder",
+            "LeMessurier"
+          ],
+          "card_text": "NIGHT SHIFT",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "EVERY NIGHT"
+        },
+        {
+          "narration": "Then Hurricane Ella headed for the city. Evacuation plans were ready. At the last minute, it turned away.",
+          "image_prompt": "Cartoon frame in a Manhattan street at night: Welder looks shocked, pointing, with the idea 'hurricane ella' front and center.",
+          "setting": "city_street",
+          "background": "a Manhattan street at night in nineteen-seventy-eight with a silver skyscraper with a slanted top standing on four giant stilts",
+          "actors": [
+            {
+              "name": "Welder",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Welder"
+          ],
+          "card_text": "HURRICANE ELLA",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "TURNED AWAY"
+        },
+        {
+          "narration": "The public barely heard about it until a magazine story in nineteen ninety five.",
+          "image_prompt": "Cartoon frame in a Manhattan street at night: LeMessurier looks smug, hands on hips, with the idea 'secret for years' front and center.",
+          "setting": "city_street",
+          "background": "a Manhattan street at night in nineteen-seventy-eight with a silver skyscraper with a slanted top standing on four giant stilts",
+          "actors": [
+            {
+              "name": "LeMessurier",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "LeMessurier"
+          ],
+          "card_text": "SECRET FOR YEARS",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "17 YEARS LATER"
+        }
+      ]
+    },
+    {
+      "title": "How a Unit Mix-Up Destroyed a $125 Million Mars Probe",
+      "description": "In nineteen ninety nine, NASA lost a Mars spacecraft because two teams used different units. Here is how it happened.",
+      "hashtags": [
+        "#nasa",
+        "#space",
+        "#engineering"
+      ],
+      "tags": [
+        "mars climate orbiter",
+        "nasa mistake",
+        "metric vs imperial",
+        "unit conversion",
+        "space history",
+        "engineering history",
+        "engineering explained",
+        "mars mission"
+      ],
+      "characters": [
+        {
+          "name": "Priya",
+          "look": "Composite mission control engineer with a long black ponytail and glasses in a blue shirt",
+          "skin": "brown",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#1976D2",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Dan",
+          "look": "Composite contractor software engineer with spiky blond hair in a grey hoodie",
+          "skin": "light",
+          "hair": "spiky",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#757575",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen ninety nine, NASA lost a Mars probe worth about one hundred and twenty five million dollars to a units mix-up.",
+          "image_prompt": "Cartoon frame in orbit around Mars: Priya looks shocked, standing, with the idea 'lost to a units mix-up' front and center.",
+          "setting": "space",
+          "background": "deep space near a big red planet Mars with a small gold spacecraft and stars all around",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "LOST TO A UNITS MIX-UP",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$125 MILLION"
+        },
+        {
+          "narration": "The Mars Climate Orbiter flew about nine months to study Martian weather.",
+          "image_prompt": "Cartoon frame in a mission control room: Priya looks smiling, pointing with a laptop, with the idea 'mars climate orbiter' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "MARS CLIMATE ORBITER",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "9 MONTHS"
+        },
+        {
+          "narration": "Meet Priya and Dan, two made up engineers. Priya's team works in metric. Dan's company uses pounds.",
+          "image_prompt": "Cartoon frame in a mission control room: Priya looks smiling, waving, with the idea 'two teams' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Dan",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya",
+            "Dan"
+          ],
+          "card_text": "TWO TEAMS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Dan's software reported thruster pushes in pound units. Priya's software read those numbers as metric.",
+          "image_prompt": "Cartoon frame in a mission control room: Dan looks calm, holding something up with a laptop, with the idea 'wrong units' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Dan",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dan"
+          ],
+          "card_text": "WRONG UNITS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "POUNDS"
+        },
+        {
+          "narration": "One pound of force is about four and a half newtons, so every push was underestimated over fourfold.",
+          "image_prompt": "Cartoon frame in a mission control room: Priya looks thinking hard, hand on chin with a paper, with the idea 'off by four times' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "OFF BY FOUR TIMES",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "4.45X"
+        },
+        {
+          "narration": "Tiny errors piled up for months, steering the probe much closer to Mars than anyone knew.",
+          "image_prompt": "Cartoon frame in orbit around Mars: Priya looks worried, shrugging, with the idea 'drifting closer' front and center.",
+          "setting": "space",
+          "background": "deep space near a big red planet Mars with a small gold spacecraft and stars all around",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "DRIFTING CLOSER",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It arrived only about fifty seven kilometers up. The plan was well over a hundred.",
+          "image_prompt": "Cartoon frame in orbit around Mars: Priya looks shocked, pointing, with the idea 'far too low' front and center.",
+          "setting": "space",
+          "background": "deep space near a big red planet Mars with a small gold spacecraft and stars all around",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "FAR TOO LOW",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "57 KM"
+        },
+        {
+          "narration": "It likely burned up or skipped into space. Earlier warning signs were never fully chased down.",
+          "image_prompt": "Cartoon frame in a mission control room: Priya looks sad, standing, with the idea 'signal lost' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Dan",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya",
+            "Dan"
+          ],
+          "card_text": "SIGNAL LOST",
+          "icon": "power",
+          "sfx": "none",
+          "popup": "GONE"
+        },
+        {
+          "narration": "NASA tightened its checks, and the lesson is taught everywhere. Always check your units.",
+          "image_prompt": "Cartoon frame in a mission control room: Priya looks smug, pointing with a paper, with the idea 'check your units' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties spacecraft mission control room with rows of computer screens and a big display of Mars",
+          "actors": [
+            {
+              "name": "Priya",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Priya"
+          ],
+          "card_text": "CHECK YOUR UNITS",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "CHECK UNITS"
+        }
+      ]
+    },
+    {
+      "title": "How One Design Change Doomed the Hyatt Walkways",
+      "description": "In nineteen eighty one, two hotel walkways fell in Kansas City. The cause was a small change to how they were hung.",
+      "hashtags": [
+        "#engineering",
+        "#history",
+        "#disaster"
+      ],
+      "tags": [
+        "hyatt regency walkway collapse",
+        "kansas city",
+        "engineering failure",
+        "structural engineering",
+        "engineering ethics",
+        "engineering history",
+        "disaster history",
+        "design change"
+      ],
+      "characters": [
+        {
+          "name": "Grace",
+          "look": "Composite structural engineering professor with short grey curly hair and glasses in a teal blazer",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#00796B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen eighty one, one small drawing change helped bring down two walkways in a crowded Kansas City hotel.",
+          "image_prompt": "Cartoon frame in a hotel atrium: Grace looks sad, standing, with the idea 'one small change' front and center.",
+          "setting": "office",
+          "background": "a huge modern hotel atrium with glass walls, a tiled floor and two suspended walkways hanging from steel rods",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "ONE SMALL CHANGE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "ONE CHANGE"
+        },
+        {
+          "narration": "Grace, a made up engineering professor, explains. The Hyatt Regency had walkways hung from the ceiling, one directly above the other.",
+          "image_prompt": "Cartoon frame in a hotel atrium: Grace looks talking, pointing, with the idea 'stacked walkways' front and center.",
+          "setting": "office",
+          "background": "a huge modern hotel atrium with glass walls, a tiled floor and two suspended walkways hanging from steel rods",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "STACKED WALKWAYS",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The original plan hung both from single long rods running through both walkways.",
+          "image_prompt": "Cartoon frame in an engineering review room: Grace looks talking, holding something up with a paper, with the idea 'the original plan' front and center.",
+          "setting": "office",
+          "background": "an engineering review room with blueprints of hanger rods, a steel beam sample and a whiteboard of load arrows",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "THE ORIGINAL PLAN",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "ONE ROD"
+        },
+        {
+          "narration": "That was hard to build, so it became two shorter rods. The lower walkway now hung from the upper one.",
+          "image_prompt": "Cartoon frame in an engineering review room: Grace looks worried, pointing with a paper, with the idea 'the change' front and center.",
+          "setting": "office",
+          "background": "an engineering review room with blueprints of hanger rods, a steel beam sample and a whiteboard of load arrows",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "THE CHANGE",
+          "icon": "warning",
+          "sfx": "paper_flip",
+          "popup": "TWO RODS"
+        },
+        {
+          "narration": "That roughly doubled the load on the upper connection, which was already weaker than code required.",
+          "image_prompt": "Cartoon frame in an engineering review room: Grace looks shocked, shrugging, with the idea 'double the load' front and center.",
+          "setting": "office",
+          "background": "an engineering review room with blueprints of hanger rods, a steel beam sample and a whiteboard of load arrows",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "DOUBLE THE LOAD",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "2X LOAD"
+        },
+        {
+          "narration": "On July seventeenth, a dance party packed the lobby, and people crowded the walkways to watch.",
+          "image_prompt": "Cartoon frame in a hotel atrium: Grace looks worried, standing, with the idea 'a crowded party' front and center.",
+          "setting": "office",
+          "background": "a huge modern hotel atrium with glass walls, a tiled floor and two suspended walkways hanging from steel rods",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "A CROWDED PARTY",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The connection failed and both walkways fell. One hundred and fourteen people died.",
+          "image_prompt": "Cartoon frame in a hotel atrium: Grace looks sad, standing, with the idea 'the collapse' front and center.",
+          "setting": "office",
+          "background": "a huge modern hotel atrium with glass walls, a tiled floor and two suspended walkways hanging from steel rods",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "THE COLLAPSE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "114 LIVES"
+        },
+        {
+          "narration": "Investigators traced it to that change. Engineers involved lost their licenses in Missouri.",
+          "image_prompt": "Cartoon frame in an engineering review room: Grace looks calm, holding something up with a paper, with the idea 'the investigation' front and center.",
+          "setting": "office",
+          "background": "an engineering review room with blueprints of hanger rods, a steel beam sample and a whiteboard of load arrows",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "THE INVESTIGATION",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Now it's taught everywhere. Every design change needs someone to recheck the math.",
+          "image_prompt": "Cartoon frame in an engineering review room: Grace looks talking, pointing with a paper, with the idea 'check every change' front and center.",
+          "setting": "office",
+          "background": "an engineering review room with blueprints of hanger rods, a steel beam sample and a whiteboard of load arrows",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "CHECK EVERY CHANGE",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": "RECHECK IT"
+        }
+      ]
+    },
+    {
+      "title": "Titanic's Twin Sailed 24 Years and Sank a U-Boat",
+      "description": "Titanic sank on its first voyage. Its nearly identical sister ship sailed for decades and even sank an enemy submarine.",
+      "hashtags": [
+        "#titanic",
+        "#ships",
+        "#history"
+      ],
+      "tags": [
+        "rms olympic",
+        "titanic sister ship",
+        "old reliable",
+        "olympic u-103",
+        "titanic",
+        "ship history",
+        "engineering history",
+        "white star line"
+      ],
+      "characters": [
+        {
+          "name": "Captain",
+          "look": "Composite ocean liner captain with a grey beard in a navy uniform and cap",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#0D1B3E",
+          "bottom": "#0D1B3E",
+          "hat": "cap"
+        },
+        {
+          "name": "Rosie",
+          "look": "Composite liner passenger with a blonde bun in a lilac shirt",
+          "skin": "fair",
+          "hair": "bun",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#9575CD",
+          "bottom": "#455A64",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Titanic sank on its first voyage. Its almost identical twin sailed twenty four years and sank an enemy submarine.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Captain looks smug, pointing, with the idea 'titanic's twin' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "TITANIC'S TWIN",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "24 YEARS"
+        },
+        {
+          "narration": "Her name was Olympic, here with our made up captain. She sailed almost a year before Titanic.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Captain looks smiling, waving, with the idea 'meet olympic' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "MEET OLYMPIC",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen eleven, she collided with a navy cruiser. Repairs pulled workers off Titanic and delayed its first voyage.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Captain looks shocked, shrugging, with the idea 'a costly crash' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "A COSTLY CRASH",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "DELAYED"
+        },
+        {
+          "narration": "After Titanic sank, Olympic got an inner hull, taller watertight walls and lifeboats for everyone.",
+          "image_prompt": "Cartoon frame in a Belfast shipyard: Captain looks talking, holding something up with a wrench, with the idea 'the refit' front and center.",
+          "setting": "factory",
+          "background": "a Belfast shipyard dry dock with a giant liner being refitted, scaffolding and stacks of lifeboats",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "THE REFIT",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "REBUILT"
+        },
+        {
+          "narration": "Rosie, a made up passenger, always had a lifeboat seat waiting for her.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Rosie looks smiling, waving, with the idea 'a seat for rosie' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Rosie",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosie"
+          ],
+          "card_text": "A SEAT FOR ROSIE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In the First World War, Olympic carried troops. In nineteen eighteen, she spotted a German submarine and rammed it.",
+          "image_prompt": "Cartoon frame in a wartime sea: Captain looks angry, pointing, with the idea 'ramming a u-boat' front and center.",
+          "setting": "night_city",
+          "background": "a dark grey wartime sea at dawn with a camouflage-painted ocean liner and a small submarine surfacing nearby",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "point",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "RAMMING A U-BOAT",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "RAMMED"
+        },
+        {
+          "narration": "The submarine sank, a rare feat for a passenger liner.",
+          "image_prompt": "Cartoon frame in a wartime sea: Captain looks smug, hands on hips, with the idea 'sub sunk' front and center.",
+          "setting": "night_city",
+          "background": "a dark grey wartime sea at dawn with a camouflage-painted ocean liner and a small submarine surfacing nearby",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "SUB SUNK",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "U-BOAT DOWN"
+        },
+        {
+          "narration": "Crews nicknamed her Old Reliable. She crossed the Atlantic hundreds of times before retiring in the nineteen thirties.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Captain looks smiling, arms up, with the idea 'old reliable' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Rosie",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain",
+            "Rosie"
+          ],
+          "card_text": "OLD RELIABLE",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "OLD RELIABLE"
+        },
+        {
+          "narration": "Same design, same builders. The difference was luck, and lessons paid for by her sister.",
+          "image_prompt": "Cartoon frame in an ocean liner at sea: Captain looks sad, standing, with the idea 'same ship, new rules' front and center.",
+          "setting": "beach",
+          "background": "a huge four-funnel ocean liner steaming across a sunny blue Atlantic with seagulls overhead",
+          "actors": [
+            {
+              "name": "Captain",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Captain"
+          ],
+          "card_text": "SAME SHIP, NEW RULES",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "LUCK + LESSONS"
+        }
+      ]
+    }
+  ]
+}

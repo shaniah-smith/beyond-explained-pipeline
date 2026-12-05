@@ -1588,8 +1588,9 @@ def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict
     thumb = make_thumbnail(client, cfg, script, mock)
     hashtags = " ".join(lf.get("hashtags") or ["#explained", "#storytime", "#animation"])
     description = "\n\n".join(filter(None, [
-        lf["description"].strip(), chapter_block(segments),
-        f"More stories: {cfg.channel_url}", DISCLAIMER, hashtags]))
+        lf["description"].strip(),
+        "New story every Wednesday and Saturday, plus daily Shorts. Subscribe so you don't miss the next one.",
+        chapter_block(segments), f"More stories: {cfg.channel_url}", DISCLAIMER, hashtags]))
     result = {"file": str(video), "thumbnail": str(thumb), "title": lf["title"], "description": description}
     if yt:
         result["video_id"] = upload_or_queue(yt, cfg, video, lf["title"], description, lf.get("tags", []), thumb)
@@ -1607,8 +1608,9 @@ def produce_shorts(client, cfg: Config, script: dict, mock: bool, yt) -> list[di
             if runtime > 59:
                 log.warning("Short %d runs %.0fs (over a minute)", i, runtime)
             title = short["title"] if "#shorts" in short["title"].lower() else f"{short['title']} #shorts"
-            description = "\n\n".join([short.get("description", ""), f"More stories: {cfg.channel_url}",
-                                       "#shorts #explained #didyouknow"])
+            tags_line = " ".join((short.get("hashtags") or ["#explained", "#didyouknow"])[:3] + ["#shorts"])
+            description = "\n\n".join([short.get("description", ""), "Follow for a new 60-second story every day.",
+                                       f"More stories: {cfg.channel_url}", tags_line])
             result = {"file": str(video), "title": title}
             if yt:
                 result["video_id"] = upload_or_queue(yt, cfg, video, title, description,

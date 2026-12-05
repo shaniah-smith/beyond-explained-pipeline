@@ -182,9 +182,22 @@ def draw_object(c: skia.Canvas, prop: str, x: float, y: float, size: float) -> N
         c.drawCircle(0, -20, 20, _p(cast.rgb("#4FA3E6"))); c.drawCircle(0, -20, 20, _p(cast.INK, 7))
         fl = skia.Path(); fl.moveTo(-25, 60); fl.lineTo(0, 110); fl.lineTo(25, 60); fl.close(); _fo(c, fl, "#FF8A3D", 6)
     elif prop == "brain":
-        _fo(c, _rr(-95, -70, 95, 70, 70), "#F7A8C0")
-        for i in range(-2, 3):
-            c.drawLine(i * 30, -55, i * 30 + 8, 55, _p(cast.rgb("#D9789A"), 6))
+        lobes = skia.Path()
+        for bx, by, br in ((-55, -30, 52), (0, -48, 55), (55, -30, 52), (-62, 22, 45), (62, 22, 45), (-20, 30, 48),
+                           (22, 30, 48)):
+            lobes.addCircle(bx, by, br)
+        shape = lobes
+        for extra in ((-30, -10, 55), (30, -10, 55)):
+            e = skia.Path(); e.addCircle(*extra)
+            shape = skia.Op(shape, e, skia.PathOp.kUnion_PathOp) or shape
+        _fo(c, shape, "#F7A8C0")
+        fold = _p(cast.rgb("#C2577E"), 7)
+        c.drawLine(0, -95, 0, 70, fold)
+        for path_pts in (((-80, -35), (-55, -10), (-75, 15)), ((-35, -70), (-20, -40), (-40, -15)),
+                         ((80, -35), (55, -10), (75, 15)), ((35, -70), (20, -40), (40, -15)),
+                         ((-45, 40), (-25, 25), (-10, 50)), ((45, 40), (25, 25), (10, 50))):
+            q = skia.Path(); q.moveTo(*path_pts[0]); q.quadTo(*path_pts[1], *path_pts[2])
+            c.drawPath(q, fold)
     elif prop == "flame":
         p = skia.Path(); p.moveTo(0, -100); p.cubicTo(70, -30, 90, 40, 0, 95); p.cubicTo(-90, 40, -60, -30, 0, -100)
         p.close(); _fo(c, p, "#FF8A3D")

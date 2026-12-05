@@ -1,0 +1,4167 @@
+{
+ "topic": "How Red Bull Turned a Thai Truckers' Tonic Into 12 Billion Cans",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "How Red Bull Turned a Thai Truckers' Tonic Into 12 Billion Cans",
+  "alt_titles": [
+   "Red Bull Was Born in Thailand. Then It Barely Sold Drinks",
+   "The Toothpaste Salesman Who Built Red Bull",
+   "Why Red Bull Is Really a Media Company",
+   "Testers Hated Red Bull. It Launched Anyway"
+  ],
+  "description": "Red Bull's drink was borrowed from a Thai tonic for truck drivers, and its first taste tests were reportedly a disaster. So how did it end up selling more than twelve billion cans a year without ever really acting like a drink company?",
+  "hashtags": [
+   "#redbull",
+   "#business",
+   "#marketing"
+  ],
+  "tags": [
+   "red bull",
+   "red bull history",
+   "krating daeng",
+   "dietrich mateschitz",
+   "chaleo yoovidhya",
+   "red bull marketing",
+   "red bull stratos",
+   "felix baumgartner",
+   "red bull racing",
+   "red bull gives you wings",
+   "energy drink history",
+   "red bull media house",
+   "taurine",
+   "brand origin story",
+   "business history",
+   "marketing strategy",
+   "how red bull got rich",
+   "business explained",
+   "animated explainer",
+   "business story"
+  ],
+  "thumbnail_prompt": "A shocked Austrian executive holding a tiny brown Thai tonic bottle that is erupting into a towering mountain of slim silver and blue energy drink cans, a skydiver falling from space in the background.",
+  "thumbnail_text": "12 BILLION CANS",
+  "thumbnail_icon": "chart_up",
+  "thumb": {
+   "top": "ONE THAI TONIC.",
+   "red": "12 BILLION CANS",
+   "prop": "bolt",
+   "setting": "store",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Dietrich",
+    "look": "Real Red Bull co-founder Dietrich Mateschitz shown as an Austrian executive with short grey hair and grey stubble in an open-collar navy shirt",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": true,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#1F3A68",
+    "bottom": "#2B2B2B",
+    "hat": "none"
+   },
+   {
+    "name": "Chaleo",
+    "look": "Real Krating Daeng creator Chaleo Yoovidhya shown as a Thai businessman with short black hair in a light grey suit",
+    "skin": "tan",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#9E9E9E",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Felix",
+    "look": "Real Austrian skydiver Felix Baumgartner shown in a white pressure suit with a helmet",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "astronaut",
+    "top": "#F5F5F5",
+    "bottom": "#E0E0E0",
+    "hat": "helmet"
+   },
+   {
+    "name": "Nok",
+    "look": "Composite Thai truck driver with short black hair, a red cap and a faded blue work shirt",
+    "skin": "medium",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#4A6FA5",
+    "bottom": "#3E2723",
+    "hat": "cap"
+   },
+   {
+    "name": "Jonas",
+    "look": "Composite university student with spiky blond hair in a red hoodie and jeans",
+    "skin": "fair",
+    "hair": "spiky",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#C62828",
+    "bottom": "#1E3A5F",
+    "hat": "none"
+   },
+   {
+    "name": "Mia",
+    "look": "Composite market researcher with a dark ponytail and glasses in a white lab coat over a teal top",
+    "skin": "fair",
+    "hair": "ponytail",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": true,
+    "outfit": "labcoat",
+    "top": "#F5F5F5",
+    "bottom": "#00796B",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "A Drink for Truck Drivers",
+   "The Toothpaste Salesman",
+   "The Worst Test Results Ever",
+   "Selling Without Selling",
+   "Banned, Rumored and Sued",
+   "Jumping From the Edge of Space",
+   "A Media Company That Sells Drinks"
+  ],
+  "scenes": [
+   {
+    "narration": "In October twenty twelve, a man stepped off a tiny capsule almost thirty nine kilometers above New Mexico, and jumped. Millions watched live. The company that paid for it sells a fizzy drink.",
+    "image_prompt": "Cartoon frame in the edge of space: Felix looks shocked, pointing, with the idea 'a jump from space' front and center.",
+    "setting": "space",
+    "background": "the black edge of space high above a curved blue Earth, seen from the open door of a small balloon capsule",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "A JUMP FROM SPACE",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "39 KM UP",
+    "scene_number": 1,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "That company is Red Bull. It now sells more than twelve billion cans a year, and yet it barely behaves like a drink company at all.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks shocked, holding something up, with the idea 'twelve billion cans' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "TWELVE BILLION CANS",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "12 BILLION CANS",
+    "scene_number": 2,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "Here is the first twist. Red Bull did not invent its drink. It borrowed it from a sweet Thai tonic sold in little brown bottles to truck drivers.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks thinking, hand on chin, with the idea 'it was borrowed' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "IT WAS BORROWED",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "BORROWED?",
+    "scene_number": 3,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "Our story starts in Thailand, with a businessman named Chaleo Yoovidhya. He grew up in a poor family and built a small company selling medicines and tonics.",
+    "image_prompt": "Cartoon frame in a Bangkok street: Chaleo looks neutral, standing, with the idea 'meet chaleo' front and center.",
+    "setting": "city_street",
+    "background": "a busy nineteen seventies Bangkok street with tuk tuks, food stalls, shophouses and humid golden light",
+    "actors": [
+     {
+      "name": "Chaleo",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Chaleo"
+    ],
+    "card_text": "MEET CHALEO",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 4,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "In nineteen seventy six, his company launched a sweet, syrupy energy tonic. He called it Krating Daeng. In Thai, that means red gaur, a huge wild bison.",
+    "image_prompt": "Cartoon frame in a small Thai bottling plant: Chaleo looks smiling, holding something up with a box, with the idea 'krating daeng' front and center.",
+    "setting": "factory",
+    "background": "a small Thai bottling line with rows of little brown glass tonic bottles on a conveyor and stacked crates",
+    "actors": [
+     {
+      "name": "Chaleo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Chaleo"
+    ],
+    "card_text": "KRATING DAENG",
+    "icon": "factory",
+    "sfx": "paper_flip",
+    "popup": "RED GAUR",
+    "scene_number": 5,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "On the label, two red gaurs charge at each other in front of a golden sun. If that sounds familiar, hold that thought.",
+    "image_prompt": "Cartoon frame in a small Thai bottling plant: Chaleo looks smug, pointing with a paper, with the idea 'two bulls, one sun' front and center.",
+    "setting": "factory",
+    "background": "a small Thai bottling line with rows of little brown glass tonic bottles on a conveyor and stacked crates",
+    "actors": [
+     {
+      "name": "Chaleo",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Chaleo"
+    ],
+    "card_text": "TWO BULLS, ONE SUN",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 6,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "Meet Nok, a made up truck driver. He drives through the night on Thai highways, and he needs something cheap that keeps his eyes open.",
+    "image_prompt": "Cartoon frame in a Thai roadside rest stop: Nok looks worried, standing, with the idea 'night shift' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a roadside rest stop on a Thai highway at dusk with parked trucks, a drinks cooler and palm trees",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok"
+    ],
+    "card_text": "NIGHT SHIFT",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 7,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "Krating Daeng was built for people like Nok. Truck drivers, builders, farmers and factory workers. Not cool kids. Not athletes. Working people with long shifts.",
+    "image_prompt": "Cartoon frame in a Thai roadside rest stop: Nok looks smiling, holding something up with a food while Chaleo looks smug, standing, with the idea 'made for workers' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a roadside rest stop on a Thai highway at dusk with parked trucks, a drinks cooler and palm trees",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "food"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok",
+     "Chaleo"
+    ],
+    "card_text": "MADE FOR WORKERS",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "WORKING PEOPLE",
+    "scene_number": 8,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "It came flat, not fizzy, packed with sugar, caffeine and an ingredient called taurine. A small bottle cost just a few baht, the price of a snack.",
+    "image_prompt": "Cartoon frame in a Thai roadside rest stop: Nok looks talk, holding something up with a food, with the idea 'cheap and strong' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a roadside rest stop on a Thai highway at dusk with parked trucks, a drinks cooler and palm trees",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok"
+    ],
+    "card_text": "CHEAP AND STRONG",
+    "icon": "coin",
+    "sfx": "none",
+    "popup": "A FEW BAHT",
+    "scene_number": 9,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "The brand reportedly showed up around Thai boxing too, where tough fighters and loud fans made a perfect audience. Through the late seventies, it became a hit at home.",
+    "image_prompt": "Cartoon frame in a Thai boxing night: Nok looks smiling, cheering, with the idea 'a hometown hit' front and center.",
+    "setting": "night_city",
+    "background": "an outdoor Thai boxing ring at night with string lights, a cheering crowd area and food stalls",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok"
+    ],
+    "card_text": "A HOMETOWN HIT",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 10,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "But it was still a local drink for a local market. Hardly anyone in Europe had heard of it. That was about to change, all because of jet lag.",
+    "image_prompt": "Cartoon frame in a Bangkok street: Chaleo looks neutral, shrugging, with the idea 'still local' front and center.",
+    "setting": "city_street",
+    "background": "a busy nineteen seventies Bangkok street with tuk tuks, food stalls, shophouses and humid golden light",
+    "actors": [
+     {
+      "name": "Chaleo",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Chaleo"
+    ],
+    "card_text": "STILL LOCAL",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "JET LAG?",
+    "scene_number": 11,
+    "chapter": "A Drink for Truck Drivers"
+   },
+   {
+    "narration": "Meet Dietrich Mateschitz, an Austrian marketing manager. In the early nineteen eighties, he sold toothpaste for a German company called Blendax.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks smiling, holding something up with a box, with the idea 'the toothpaste man' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "THE TOOTHPASTE MAN",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "TOOTHPASTE?",
+    "scene_number": 12,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "His job sent him all over Asia. Long flights, new time zones, endless meetings. Exhaustion came with the job.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks worried, standing with a briefcase, with the idea 'always exhausted' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "ALWAYS EXHAUSTED",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 13,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "On a trip to Thailand around nineteen eighty two, the story goes, he tried a local energy tonic at his hotel, and his jet lag seemed to melt away.",
+    "image_prompt": "Cartoon frame in a Bangkok hotel bar: Dietrich looks shocked, holding something up with a food, with the idea 'the jet lag cure' front and center.",
+    "setting": "night_city",
+    "background": "Bangkok at night seen from a hotel bar terrace with neon signs and glowing traffic below",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "THE JET LAG CURE",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "IT WORKED",
+    "scene_number": 14,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "He noticed these tonics were everywhere in Asia. He also reportedly read that one of Japan's biggest taxpayers was the maker of a similar energy drink.",
+    "image_prompt": "Cartoon frame in a Bangkok hotel bar: Dietrich looks thinking, hand on chin with a paper, with the idea 'a huge asian market' front and center.",
+    "setting": "night_city",
+    "background": "Bangkok at night seen from a hotel bar terrace with neon signs and glowing traffic below",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "A HUGE ASIAN MARKET",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 15,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "That sparked an idea. Europe had colas and coffee, but nothing like this. What if an entire market was sitting there, completely empty?",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks talk, pointing, with the idea 'an empty market' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "AN EMPTY MARKET",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "EMPTY MARKET",
+    "scene_number": 16,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "And here is a lucky twist. Chaleo's company already did business with Blendax in Thailand. So when Dietrich went looking for the man behind Krating Daeng, he was not a stranger.",
+    "image_prompt": "Cartoon frame in a Bangkok street: Dietrich looks smiling, waving while Chaleo looks smiling, waving, with the idea 'not strangers' front and center.",
+    "setting": "city_street",
+    "background": "a busy nineteen seventies Bangkok street with tuk tuks, food stalls, shophouses and humid golden light",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Chaleo"
+    ],
+    "card_text": "NOT STRANGERS",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 17,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "His pitch was simple. Dietrich would take the drink to the rest of the world and run the company. Chaleo would help fund it and bring the recipe.",
+    "image_prompt": "Cartoon frame in a Bangkok street: Dietrich looks talk, pointing while Chaleo looks thinking, hand on chin, with the idea 'the pitch' front and center.",
+    "setting": "city_street",
+    "background": "a busy nineteen seventies Bangkok street with tuk tuks, food stalls, shophouses and humid golden light",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Chaleo"
+    ],
+    "card_text": "THE PITCH",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 18,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "In nineteen eighty four, the two men founded Red Bull together. Each of them reportedly put in about half a million dollars.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks smiling, holding something up with a money while Chaleo looks smiling, holding something up with a money, with the idea 'red bull is born' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Chaleo"
+    ],
+    "card_text": "RED BULL IS BORN",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "HALF A MILLION",
+    "scene_number": 19,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "The split was clever. Dietrich got forty nine percent. Chaleo got forty nine percent. And Chaleo's son got the last two percent.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks neutral, standing while Chaleo looks smug, standing, with the idea 'forty nine, forty nine, two' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Chaleo"
+    ],
+    "card_text": "FORTY NINE, FORTY NINE, TWO",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "49-49-2",
+    "scene_number": 20,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "That meant the Thai family together held the majority. But Dietrich ran the business day to day, and he quit his safe toothpaste job to do it.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks smug, hands on hips with a briefcase, with the idea 'he quit' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "HE QUIT",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "popup": "ALL IN",
+    "scene_number": 21,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "He was about forty years old, leaving a comfortable career to bet everything on a drink almost nobody in Europe had ever tasted.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks worried, hand on chin, with the idea 'a huge bet' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "A HUGE BET",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 22,
+    "chapter": "The Toothpaste Salesman"
+   },
+   {
+    "narration": "First, the drink had to change. Dietrich reportedly spent around three years reworking it for Western tastes.",
+    "image_prompt": "Cartoon frame in a drinks lab: Mia looks thinking, holding something up with a paper while Dietrich looks talk, pointing, with the idea 'rework the recipe' front and center.",
+    "setting": "lab",
+    "background": "a beverage lab with test tubes, measuring jugs, slim silver cans and a tasting table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Dietrich"
+    ],
+    "card_text": "REWORK THE RECIPE",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "THREE YEARS",
+    "scene_number": 23,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "The new version was carbonated, a bit less sweet, and sold in a slim silver and blue can instead of a little brown bottle.",
+    "image_prompt": "Cartoon frame in a drinks lab: Mia looks smiling, holding something up with a box, with the idea 'fizzy and slim' front and center.",
+    "setting": "lab",
+    "background": "a beverage lab with test tubes, measuring jugs, slim silver cans and a tasting table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "FIZZY AND SLIM",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 24,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "The name became a simple English version of Krating Daeng. Red Bull. And the logo kept those two charging animals and that golden sun.",
+    "image_prompt": "Cartoon frame in a drinks lab: Dietrich looks smug, holding something up with a paper, with the idea 'red bull' front and center.",
+    "setting": "lab",
+    "background": "a beverage lab with test tubes, measuring jugs, slim silver cans and a tasting table",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "RED BULL",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "SOUND FAMILIAR?",
+    "scene_number": 25,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Then came the market research. Mia, a made up researcher, watches through the glass as testers take their very first sip.",
+    "image_prompt": "Cartoon frame in a focus group room: Mia looks thinking, hand on chin with a paper, with the idea 'the taste test' front and center.",
+    "setting": "office",
+    "background": "a focus group room with a one way mirror, a flip chart and tasting cups on a long table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "THE TASTE TEST",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 26,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "The results were reportedly a disaster. People hated the sticky taste. The logo meant nothing to them. The whole idea of an energy drink confused them.",
+    "image_prompt": "Cartoon frame in a focus group room: Mia looks shocked, shrugging with a paper, with the idea 'a disaster' front and center.",
+    "setting": "office",
+    "background": "a focus group room with a one way mirror, a flip chart and tasting cups on a long table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "A DISASTER",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "THEY HATED IT",
+    "scene_number": 27,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Any normal company would have killed the product right there. Bad taste, odd name, confusing idea. Case closed.",
+    "image_prompt": "Cartoon frame in a focus group room: Mia looks sad, standing with a paper while Dietrich looks thinking, hand on chin, with the idea 'case closed?' front and center.",
+    "setting": "office",
+    "background": "a focus group room with a one way mirror, a flip chart and tasting cups on a long table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Dietrich",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Dietrich"
+    ],
+    "card_text": "CASE CLOSED?",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 28,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Dietrich did the opposite. His view was that a brand new kind of drink would always confuse people at first. So he shrugged off the research and kept going.",
+    "image_prompt": "Cartoon frame in a focus group room: Dietrich looks smug, shrugging, with the idea 'he ignored it' front and center.",
+    "setting": "office",
+    "background": "a focus group room with a one way mirror, a flip chart and tasting cups on a long table",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "HE IGNORED IT",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "IGNORED IT",
+    "scene_number": 29,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "He also made a strange choice on price. The Red Bull can was smaller than a normal soda can, yet it cost much more.",
+    "image_prompt": "Cartoon frame in a convenience store: Dietrich looks talk, holding something up with a box, with the idea 'smaller but pricier' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "SMALLER BUT PRICIER",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "SMALLER, PRICIER",
+    "scene_number": 30,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "That was on purpose. A high price told people this was not just another soda. It was something special, almost like medicine for a tired brain.",
+    "image_prompt": "Cartoon frame in a convenience store: Dietrich looks smug, pointing, with the idea 'priced like medicine' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "PRICED LIKE MEDICINE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 31,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Then came the slogan, worked out with an advertising friend. Red Bull gives you wings. Simple, a little silly, and almost impossible to forget.",
+    "image_prompt": "Cartoon frame in a nineteen eighties office: Dietrich looks smiling, cheering, with the idea 'it gives you wings' front and center.",
+    "setting": "office",
+    "background": "a nineteen eighties European corporate office with wood panelling, a toothpaste poster and a big desk",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "IT GIVES YOU WINGS",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "GIVES YOU WINGS",
+    "scene_number": 32,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "On April first, nineteen eighty seven, Red Bull finally went on sale in Austria. Yes, on April Fools' Day, for a drink the testers said would flop.",
+    "image_prompt": "Cartoon frame in an Austrian ski town: Dietrich looks smiling, waving with a box, with the idea 'launch day' front and center.",
+    "setting": "snow",
+    "background": "an Austrian alpine ski town with wooden chalets, a ski lift and snowy peaks",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "LAUNCH DAY",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "APRIL 1, 1987",
+    "scene_number": 33,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Sales were slow at first. The young company reportedly lost money in its early years, while Dietrich hunted for a way to break through in a market that did not exist yet.",
+    "image_prompt": "Cartoon frame in an Austrian ski town: Dietrich looks worried, standing, with the idea 'slow start' front and center.",
+    "setting": "snow",
+    "background": "an Austrian alpine ski town with wooden chalets, a ski lift and snowy peaks",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "SLOW START",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "LOSING MONEY",
+    "scene_number": 34,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "So how do you sell a drink that testers said they hated, without a giant budget for TV ads? Dietrich's answer would change marketing.",
+    "image_prompt": "Cartoon frame in an Austrian ski town: Dietrich looks thinking, hand on chin, with the idea 'no big ad budget' front and center.",
+    "setting": "snow",
+    "background": "an Austrian alpine ski town with wooden chalets, a ski lift and snowy peaks",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "NO BIG AD BUDGET",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "NOW WHAT?",
+    "scene_number": 35,
+    "chapter": "The Worst Test Results Ever"
+   },
+   {
+    "narration": "Instead of shouting at everyone, Red Bull went where tired people already were. Ski slopes, nightclubs, and university libraries during exam week.",
+    "image_prompt": "Cartoon frame in a nightclub street: Jonas looks neutral, standing while Dietrich looks talk, pointing, with the idea 'go where they are' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen nineties European nightclub street with neon lights, a velvet rope and a line outside",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas",
+     "Dietrich"
+    ],
+    "card_text": "GO WHERE THEY ARE",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 36,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "Meet Jonas, a made up student. Red Bull hires students like him as student brand managers, to throw events and hand out free cans on campus.",
+    "image_prompt": "Cartoon frame in a university library: Jonas looks smiling, holding something up with a box, with the idea 'student brand manager' front and center.",
+    "setting": "classroom",
+    "background": "a university library study hall during exam week with piles of books and desk lamps",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "STUDENT BRAND MANAGER",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "FREE CANS",
+    "scene_number": 37,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "Jonas does not feel like an advertiser. He feels like the cool friend who shows up with energy right before the big exam.",
+    "image_prompt": "Cartoon frame in a university library: Jonas looks smiling, waving, with the idea 'the cool friend' front and center.",
+    "setting": "classroom",
+    "background": "a university library study hall during exam week with piles of books and desk lamps",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE COOL FRIEND",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 38,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "The company also sent out little cars with a giant Red Bull can on the back. Crews handed free drinks to drivers, workers, anyone who looked exhausted.",
+    "image_prompt": "Cartoon frame in a city street: Jonas looks talk, holding something up with a box while Nok looks smiling, standing, with the idea 'the can cars' front and center.",
+    "setting": "city_street",
+    "background": "a sunny European city street with cafes, cyclists and a small car parked by the curb",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "box"
+     },
+     {
+      "name": "Nok",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas",
+     "Nok"
+    ],
+    "card_text": "THE CAN CARS",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "GIANT CAN CAR",
+    "scene_number": 39,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "The idea was to give a can to someone at the exact moment they needed a boost. That way, the very first sip came with a story.",
+    "image_prompt": "Cartoon frame in a city street: Jonas looks talk, pointing with a box, with the idea 'the perfect moment' front and center.",
+    "setting": "city_street",
+    "background": "a sunny European city street with cafes, cyclists and a small car parked by the curb",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE PERFECT MOMENT",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 40,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "Bars and clubs were key. Red Bull reportedly courted DJs and bartenders, and soon a new nightlife drink spread fast, Red Bull mixed with vodka.",
+    "image_prompt": "Cartoon frame in a nightclub street: Jonas looks smiling, cheering, with the idea 'the club drink' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen nineties European nightclub street with neon lights, a velvet rope and a line outside",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE CLUB DRINK",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 41,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "There is even a famous rumor that early staff left empty Red Bull cans in club trash bins, so it looked like everyone was drinking it. Nobody has ever proven that one.",
+    "image_prompt": "Cartoon frame in a nightclub street: Jonas looks smug, shrugging with a box, with the idea 'the trash can trick?' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen nineties European nightclub street with neon lights, a velvet rope and a line outside",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE TRASH CAN TRICK?",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "FAKE TRASH?",
+    "scene_number": 42,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "Slowly, the strategy worked. Red Bull felt underground and a little rebellious, something you discovered instead of something you were sold.",
+    "image_prompt": "Cartoon frame in a nightclub street: Jonas looks smug, hands on hips, with the idea 'underground cool' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen nineties European nightclub street with neon lights, a velvet rope and a line outside",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "UNDERGROUND COOL",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 43,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "In nineteen ninety two, Red Bull crossed its first border, into Hungary. Germany and Britain followed a few years later.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks smiling, pointing with a paper, with the idea 'the first borders' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "THE FIRST BORDERS",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "HUNGARY FIRST",
+    "scene_number": 44,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "In nineteen ninety seven, it reached the United States, starting in California. Every new country got the same playbook. Seed it, don't shout it.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks smug, holding something up with a paper, with the idea 'seed it, don't shout it' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "SEED IT, DON'T SHOUT IT",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "USA, 1997",
+    "scene_number": 45,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "The numbers started to explode. By the early two thousands, Red Bull was selling more than a billion cans every single year.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks shocked, holding something up with a box, with the idea 'a billion cans' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "A BILLION CANS",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "1 BILLION+",
+    "scene_number": 46,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "And it had created a whole new shelf. Copycat energy drinks piled in, with lightning bolts and claw marks. But Red Bull got there first.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks talk, pointing, with the idea 'the copycats' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE COPYCATS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "COPYCATS",
+    "scene_number": 47,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "But success brought a different kind of problem. Some governments did not want this drink on their shelves at all.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks worried, standing, with the idea 'trouble ahead' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "TROUBLE AHEAD",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 48,
+    "chapter": "Selling Without Selling"
+   },
+   {
+    "narration": "France reportedly blocked the original Red Bull recipe for around twelve years, over health worries about caffeine and taurine. Denmark kept it out for years too.",
+    "image_prompt": "Cartoon frame in a courtroom: Mia looks worried, holding something up with a paper, with the idea 'banned in france' front and center.",
+    "setting": "courtroom",
+    "background": "an American courtroom with wooden benches, a judge's bench and a flag",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "BANNED IN FRANCE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BANNED",
+    "scene_number": 49,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "France finally allowed the original drink in two thousand eight. Until then, some curious French drinkers simply crossed the border to buy it.",
+    "image_prompt": "Cartoon frame in a courtroom: Jonas looks smiling, holding something up with a box, with the idea 'cross the border' front and center.",
+    "setting": "courtroom",
+    "background": "an American courtroom with wooden benches, a judge's bench and a flag",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "CROSS THE BORDER",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 50,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Here is the irony. Being banned made Red Bull sound even more extreme. A drink so strong whole countries blocked it? People wanted to try it even more.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks smug, hand on chin with a box, with the idea 'forbidden fruit' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "think",
+      "expression": "smug",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FORBIDDEN FRUIT",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "FORBIDDEN FRUIT",
+    "scene_number": 51,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Then there were the rumors. The wildest one claimed taurine came from bull testicles. It spread through schools and offices for years.",
+    "image_prompt": "Cartoon frame in a university library: Jonas looks shocked, shrugging, with the idea 'the wild rumor' front and center.",
+    "setting": "classroom",
+    "background": "a university library study hall during exam week with piles of books and desk lamps",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE WILD RUMOR",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "WAIT, WHAT?",
+    "scene_number": 52,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "The truth is much less exciting. Taurine got its name because it was first found in ox bile back in the eighteen hundreds. The taurine in Red Bull is made in a lab.",
+    "image_prompt": "Cartoon frame in a drinks lab: Mia looks talk, pointing with a paper, with the idea 'made in a lab' front and center.",
+    "setting": "lab",
+    "background": "a beverage lab with test tubes, measuring jugs, slim silver cans and a tasting table",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "MADE IN A LAB",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "LAB MADE",
+    "scene_number": 53,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Red Bull never had to pay for that kind of gossip. Every shocked whisper about the drink was free advertising.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks smug, hands on hips, with the idea 'free advertising' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "FREE ADVERTISING",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 54,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Even the slogan ended up in court. In twenty fourteen, Red Bull agreed to settle a class action lawsuit in the United States for about thirteen million dollars.",
+    "image_prompt": "Cartoon frame in a courtroom: Mia looks neutral, holding something up with a paper, with the idea 'the wings lawsuit' front and center.",
+    "setting": "courtroom",
+    "background": "an American courtroom with wooden benches, a judge's bench and a flag",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "THE WINGS LAWSUIT",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "13 MILLION",
+    "scene_number": 55,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "The lawsuit argued the drink did not give a special boost beyond what a cup of coffee could. Red Bull denied doing anything wrong but settled anyway.",
+    "image_prompt": "Cartoon frame in a courtroom: Mia looks neutral, standing with a paper while Jonas looks thinking, shrugging, with the idea 'no wrongdoing' front and center.",
+    "setting": "courtroom",
+    "background": "an American courtroom with wooden benches, a judge's bench and a flag",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Jonas",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Jonas"
+    ],
+    "card_text": "NO WRONGDOING",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 56,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Online, people joked that customers sued because Red Bull did not literally give them wings. The company kept the slogan anyway.",
+    "image_prompt": "Cartoon frame in a courtroom: Jonas looks smiling, cheering, with the idea 'still got wings' front and center.",
+    "setting": "courtroom",
+    "background": "an American courtroom with wooden benches, a judge's bench and a flag",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "STILL GOT WINGS",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "NO WINGS?",
+    "scene_number": 57,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "Through all of this, Red Bull spent enormously on marketing. Outside estimates often put it at around a quarter to a third of its sales.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks talk, holding something up with a money, with the idea 'a huge marketing bill' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "A HUGE MARKETING BILL",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "UP TO A THIRD",
+    "scene_number": 58,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "But surprisingly little went into normal ads. Dietrich wanted Red Bull to be the thing people talked about, not the thing interrupting their shows.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks talk, pointing, with the idea 'not just ads' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "NOT JUST ADS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "So the plan got bigger. If Red Bull gives you wings, then Red Bull should own the most daring moments on the planet.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks smug, cheering, with the idea 'own the moment' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "cheer",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "OWN THE MOMENT",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "OWN THE MOMENT",
+    "scene_number": 60,
+    "chapter": "Banned, Rumored and Sued"
+   },
+   {
+    "narration": "It started small and silly. In nineteen ninety two, Red Bull held its first Flugtag in Vienna. That is German for flying day.",
+    "image_prompt": "Cartoon frame in a riverside launch ramp: Jonas looks smiling, cheering, with the idea 'flying day' front and center.",
+    "setting": "beach",
+    "background": "a crowded riverside pier with a tall launch ramp over the water and spectators on the banks",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FLYING DAY",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "FLUGTAG",
+    "scene_number": 61,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "Teams built homemade flying machines and pushed them off a high ramp over the water. Almost all of them dropped like rocks. The crowds loved it.",
+    "image_prompt": "Cartoon frame in a riverside launch ramp: Jonas looks smiling, pointing while Nok looks smiling, cheering, with the idea 'splash' front and center.",
+    "setting": "beach",
+    "background": "a crowded riverside pier with a tall launch ramp over the water and spectators on the banks",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Nok",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas",
+     "Nok"
+    ],
+    "card_text": "SPLASH",
+    "icon": "chart_down",
+    "sfx": "crayon_scribble",
+    "popup": "SPLASH!",
+    "scene_number": 62,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "Then came cliff diving, air races, mountain bike stunts and downhill ice racing. Red Bull backed athletes doing things that looked impossible, and filmed everything.",
+    "image_prompt": "Cartoon frame in an Austrian ski town: Jonas looks shocked, cheering, with the idea 'film everything' front and center.",
+    "setting": "snow",
+    "background": "an Austrian alpine ski town with wooden chalets, a ski lift and snowy peaks",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FILM EVERYTHING",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 63,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "Notice the trick. Every stunt was content. A clip of a snowboarder flying off a cliff is an ad nobody skips, because nobody feels like it is an ad.",
+    "image_prompt": "Cartoon frame in a media studio: Jonas looks smiling, holding something up with a phone, with the idea 'ads nobody skips' front and center.",
+    "setting": "office",
+    "background": "a modern media studio with cameras, editing screens, a magazine rack and a big monitor wall",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "ADS NOBODY SKIPS",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "ADS NOBODY SKIPS",
+    "scene_number": 64,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "And the biggest stunt of all was called Red Bull Stratos. The goal was to send Austrian skydiver Felix Baumgartner to the edge of space under a balloon.",
+    "image_prompt": "Cartoon frame in the New Mexico desert: Felix looks neutral, hands on hips, with the idea 'red bull stratos' front and center.",
+    "setting": "desert",
+    "background": "the flat sunny New Mexico desert near Roswell with scrub bushes, distant mesas and a recovery helicopter",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "RED BULL STRATOS",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 65,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "The project took years of planning, a team of specialists, and a pressure suit much like an astronaut's. Its full cost was never officially published.",
+    "image_prompt": "Cartoon frame in the New Mexico desert: Felix looks neutral, standing while Mia looks thinking, holding something up with a laptop, with the idea 'years of planning' front and center.",
+    "setting": "desert",
+    "background": "the flat sunny New Mexico desert near Roswell with scrub bushes, distant mesas and a recovery helicopter",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix",
+     "Mia"
+    ],
+    "card_text": "YEARS OF PLANNING",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "COST: SECRET",
+    "scene_number": 66,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "On October fourteenth, twenty twelve, a giant helium balloon carried his capsule up from Roswell, New Mexico, climbing for more than two hours.",
+    "image_prompt": "Cartoon frame in the New Mexico desert: Felix looks smiling, waving, with the idea 'lift off' front and center.",
+    "setting": "desert",
+    "background": "the flat sunny New Mexico desert near Roswell with scrub bushes, distant mesas and a recovery helicopter",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "LIFT OFF",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "2+ HOURS UP",
+    "scene_number": 67,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "At almost thirty nine kilometers up, Felix stepped out onto a tiny ledge. Below him was the curve of the Earth. Above him, black sky.",
+    "image_prompt": "Cartoon frame in the edge of space: Felix looks worried, standing, with the idea 'the ledge' front and center.",
+    "setting": "space",
+    "background": "the black edge of space high above a curved blue Earth, seen from the open door of a small balloon capsule",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "THE LEDGE",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "39 KM",
+    "scene_number": 68,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "Then he jumped. In well under a minute, he was falling faster than the speed of sound. No plane. No engine. Just a man in a suit.",
+    "image_prompt": "Cartoon frame in the edge of space: Felix looks shocked, shrugging, with the idea 'faster than sound' front and center.",
+    "setting": "space",
+    "background": "the black edge of space high above a curved blue Earth, seen from the open door of a small balloon capsule",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "FASTER THAN SOUND",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "FASTER THAN SOUND",
+    "scene_number": 69,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "He spun violently for a while, fought his way back into control, and fell for over four minutes before opening his parachute.",
+    "image_prompt": "Cartoon frame in the edge of space: Felix looks worried, cheering, with the idea 'the spin' front and center.",
+    "setting": "space",
+    "background": "the black edge of space high above a curved blue Earth, seen from the open door of a small balloon capsule",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "cheer",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "THE SPIN",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "4 MIN FREEFALL",
+    "scene_number": 70,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "He landed on his feet in the desert and sank to his knees. He had broken records. And so had the people watching.",
+    "image_prompt": "Cartoon frame in the New Mexico desert: Felix looks smiling, cheering, with the idea 'safe landing' front and center.",
+    "setting": "desert",
+    "background": "the flat sunny New Mexico desert near Roswell with scrub bushes, distant mesas and a recovery helicopter",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix"
+    ],
+    "card_text": "SAFE LANDING",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 71,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "More than eight million people watched the YouTube livestream at the same time, the biggest live audience the site had seen back then.",
+    "image_prompt": "Cartoon frame in a media studio: Jonas looks shocked, holding something up with a laptop, with the idea 'eight million live' front and center.",
+    "setting": "office",
+    "background": "a modern media studio with cameras, editing screens, a magazine rack and a big monitor wall",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "EIGHT MILLION LIVE",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "8 MILLION LIVE",
+    "scene_number": 72,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "His jump set records for the highest skydive and the fastest freefall at the time. Two years later, a Google executive quietly jumped from even higher, and far fewer people ever heard about it.",
+    "image_prompt": "Cartoon frame in the New Mexico desert: Felix looks smug, hands on hips while Jonas looks thinking, shrugging with a phone, with the idea 'who remembers?' front and center.",
+    "setting": "desert",
+    "background": "the flat sunny New Mexico desert near Roswell with scrub bushes, distant mesas and a recovery helicopter",
+    "actors": [
+     {
+      "name": "Felix",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Jonas",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Felix",
+     "Jonas"
+    ],
+    "card_text": "WHO REMEMBERS?",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "QUIETLY BEATEN",
+    "scene_number": 73,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "News channels around the world replayed the footage for days. The Red Bull logo was on the capsule, the suit and nearly every frame.",
+    "image_prompt": "Cartoon frame in a media studio: Jonas looks talk, pointing with a laptop while Felix looks smiling, waving, with the idea 'logo in every frame' front and center.",
+    "setting": "office",
+    "background": "a modern media studio with cameras, editing screens, a magazine rack and a big monitor wall",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "laptop"
+     },
+     {
+      "name": "Felix",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas",
+     "Felix"
+    ],
+    "card_text": "LOGO IN EVERY FRAME",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "WORLDWIDE",
+    "scene_number": 74,
+    "chapter": "Jumping From the Edge of Space"
+   },
+   {
+    "narration": "Red Bull did not stop at stunts. In two thousand four, it bought the Jaguar Formula One team and turned it into Red Bull Racing.",
+    "image_prompt": "Cartoon frame in a racing pit lane: Dietrich looks smug, holding something up with a paper, with the idea 'red bull racing' front and center.",
+    "setting": "city_street",
+    "background": "a Formula One pit lane with tyre stacks, a grandstand and harbour yachts in the distance",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "RED BULL RACING",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "BUYING A TEAM",
+    "scene_number": 75,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Plenty of fans scoffed at a drink company running a Formula One team. Then Sebastian Vettel won four world titles in a row for it, from twenty ten to twenty thirteen.",
+    "image_prompt": "Cartoon frame in a racing pit lane: Jonas looks shocked, cheering, with the idea 'four titles in a row' front and center.",
+    "setting": "city_street",
+    "background": "a Formula One pit lane with tyre stacks, a grandstand and harbour yachts in the distance",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FOUR TITLES IN A ROW",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "4 IN A ROW",
+    "scene_number": 76,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Later, Max Verstappen won four straight drivers' titles of his own. A drink brand had become one of the most feared teams in racing.",
+    "image_prompt": "Cartoon frame in a racing pit lane: Jonas looks smiling, holding something up with a trophy, with the idea 'four more' front and center.",
+    "setting": "city_street",
+    "background": "a Formula One pit lane with tyre stacks, a grandstand and harbour yachts in the distance",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FOUR MORE",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "4 MORE",
+    "scene_number": 77,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Football came next. Red Bull bought or launched clubs in Salzburg, New York, Brazil and Leipzig in Germany.",
+    "image_prompt": "Cartoon frame in a football stadium: Jonas looks smiling, cheering, with the idea 'football clubs' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a packed football stadium with red and white seats, floodlights and a green pitch",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "FOOTBALL CLUBS",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 78,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "German rules made it hard to name a club after a sponsor. So the Leipzig club became RB Leipzig, officially short for RasenBallsport, which means lawn ball sports.",
+    "image_prompt": "Cartoon frame in a football stadium: Jonas looks smug, hand on chin, with the idea 'lawn ball sports' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a packed football stadium with red and white seats, floodlights and a green pitch",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "think",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "LAWN BALL SPORTS",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "RB = ?",
+    "scene_number": 79,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Then, in two thousand seven, the company created Red Bull Media House. It makes films, magazines, TV channels and online shows.",
+    "image_prompt": "Cartoon frame in a media studio: Dietrich looks talk, pointing with a laptop, with the idea 'red bull media house' front and center.",
+    "setting": "office",
+    "background": "a modern media studio with cameras, editing screens, a magazine rack and a big monitor wall",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "RED BULL MEDIA HOUSE",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "MEDIA HOUSE",
+    "scene_number": 80,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "That changes the whole picture. Red Bull pays for the event, films it, owns the footage, and sells the shows. The marketing almost becomes its own business.",
+    "image_prompt": "Cartoon frame in a media studio: Dietrich looks smug, hands on hips while Mia looks smiling, holding something up with a laptop, with the idea 'marketing as a business' front and center.",
+    "setting": "office",
+    "background": "a modern media studio with cameras, editing screens, a magazine rack and a big monitor wall",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Mia"
+    ],
+    "card_text": "MARKETING AS A BUSINESS",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 81,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Think about Jonas again. He never sat through a boring Red Bull commercial. He watched a man fall from space and a car win in Monaco. And now he buys the can.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks smiling, holding something up with a box, with the idea 'the real product' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "THE REAL PRODUCT",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 82,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Dietrich Mateschitz died in October twenty twenty two, at seventy eight. By then he had become the richest person in Austria, by most estimates.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks neutral, standing, with the idea 'a founder's legacy' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich"
+    ],
+    "card_text": "A FOUNDER'S LEGACY",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 83,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "His son Mark inherited his forty nine percent. And the Yoovidhya family in Thailand still holds the majority, just as it did in nineteen eighty four.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Chaleo looks neutral, standing, with the idea 'still a thai majority' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Chaleo",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Chaleo"
+    ],
+    "card_text": "STILL A THAI MAJORITY",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "51 PERCENT",
+    "scene_number": 84,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Today Red Bull sells more than twelve billion cans a year in over one hundred seventy countries, with yearly sales the company puts at more than ten billion euros.",
+    "image_prompt": "Cartoon frame in a convenience store: Jonas looks shocked, cheering with a box, with the idea 'twelve billion cans' front and center.",
+    "setting": "store",
+    "background": "a convenience store with a glowing drinks fridge full of slim silver and blue cans and colorful rival cans",
+    "actors": [
+     {
+      "name": "Jonas",
+      "pose": "cheer",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Jonas"
+    ],
+    "card_text": "TWELVE BILLION CANS",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "12 BILLION+",
+    "scene_number": 85,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "And back in Thailand? Krating Daeng is still sold, still flat, still in a small bottle. Nok can still grab one at a roadside stall for a few baht.",
+    "image_prompt": "Cartoon frame in a Thai roadside rest stop: Nok looks smiling, holding something up with a food, with the idea 'the original' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a roadside rest stop on a Thai highway at dusk with parked trucks, a drinks cooler and palm trees",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok"
+    ],
+    "card_text": "THE ORIGINAL",
+    "icon": "coin",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 86,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Same family, nearly the same recipe, two completely different worlds. One is a cheap pick me up for night shifts. The other is a global spectacle.",
+    "image_prompt": "Cartoon frame in a Thai roadside rest stop: Nok looks smug, holding something up with a food while Jonas looks smiling, holding something up with a box, with the idea 'two worlds' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a roadside rest stop on a Thai highway at dusk with parked trucks, a drinks cooler and palm trees",
+    "actors": [
+     {
+      "name": "Nok",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "left",
+      "prop": "food"
+     },
+     {
+      "name": "Jonas",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nok",
+     "Jonas"
+    ],
+    "card_text": "TWO WORLDS",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 87,
+    "chapter": "A Media Company That Sells Drinks"
+   },
+   {
+    "narration": "Red Bull's real secret was never just the drink. It was the story wrapped around it. Dietrich sold the idea of flying, and the world bought it, one can at a time.",
+    "image_prompt": "Cartoon frame in a glass headquarters: Dietrich looks smiling, cheering while Chaleo looks smiling, cheering, with the idea 'selling the story' front and center.",
+    "setting": "office",
+    "background": "a modern glass headquarters office near Salzburg with snowy mountains outside the windows",
+    "actors": [
+     {
+      "name": "Dietrich",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Chaleo",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dietrich",
+     "Chaleo"
+    ],
+    "card_text": "SELLING THE STORY",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "SOLD THE STORY",
+    "scene_number": 88,
+    "chapter": "A Media Company That Sells Drinks"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "How WD-40 Got Its Name After 39 Failed Tries",
+   "description": "WD-40 sounds like a brand name. It is actually a lab note, and the number tells you how many times the chemists failed first.",
+   "hashtags": [
+    "#business",
+    "#wd40",
+    "#invention"
+   ],
+   "tags": [
+    "wd-40",
+    "wd40 name",
+    "norm larsen",
+    "rocket chemical company",
+    "water displacement",
+    "atlas missile",
+    "invention story",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Norm",
+     "look": "Real Rocket Chemical chemist Norm Larsen shown as a nineteen fifties chemist with short brown hair and glasses in a white lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#455A64",
+     "hat": "none"
+    },
+    {
+     "name": "Ray",
+     "look": "Composite home mechanic with curly black hair in a grey work shirt",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#757575",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The most famous name in your garage is not really a brand name. It is a lab note.",
+     "image_prompt": "Cartoon frame in a home garage: Ray looks shocked, holding something up with a wrench, with the idea 'a lab note?' front and center.",
+     "setting": "home",
+     "background": "a cluttered home garage with a workbench, a squeaky bike and shelves of tools",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "A LAB NOTE?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "WD-40?"
+    },
+    {
+     "narration": "In nineteen fifty three, a tiny San Diego company called Rocket Chemical worked for the aerospace industry.",
+     "image_prompt": "Cartoon frame in a fifties chemistry lab: Norm looks neutral, standing, with the idea 'rocket chemical' front and center.",
+     "setting": "lab",
+     "background": "a nineteen fifties chemistry lab in San Diego with beakers, rusty metal samples and a chalkboard full of formulas",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "ROCKET CHEMICAL",
+     "icon": "factory",
+     "sfx": "none",
+     "popup": "SAN DIEGO, 1953"
+    },
+    {
+     "narration": "Its chemist, Norm Larsen, wanted a spray to stop rust on metal parts.",
+     "image_prompt": "Cartoon frame in a fifties chemistry lab: Norm looks thinking, holding something up with a paper, with the idea 'stop the rust' front and center.",
+     "setting": "lab",
+     "background": "a nineteen fifties chemistry lab in San Diego with beakers, rusty metal samples and a chalkboard full of formulas",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "STOP THE RUST",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "The secret was pushing water away from the metal. Chemists call that water displacement. W. D.",
+     "image_prompt": "Cartoon frame in a fifties chemistry lab: Norm looks talk, pointing with a paper, with the idea 'water displacement' front and center.",
+     "setting": "lab",
+     "background": "a nineteen fifties chemistry lab in San Diego with beakers, rusty metal samples and a chalkboard full of formulas",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "WATER DISPLACEMENT",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "W. D."
+    },
+    {
+     "narration": "Attempt after attempt failed. The story goes that formula number forty finally worked.",
+     "image_prompt": "Cartoon frame in a fifties chemistry lab: Norm looks worried, shrugging with a paper, with the idea 'try, try again' front and center.",
+     "setting": "lab",
+     "background": "a nineteen fifties chemistry lab in San Diego with beakers, rusty metal samples and a chalkboard full of formulas",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "TRY, TRY AGAIN",
+     "icon": "chart_down",
+     "sfx": "crayon_scribble",
+     "popup": "39 FAILS"
+    },
+    {
+     "narration": "So they named it exactly what it was. Water Displacement, fortieth formula. WD forty.",
+     "image_prompt": "Cartoon frame in a fifties chemistry lab: Norm looks smiling, cheering, with the idea 'formula forty' front and center.",
+     "setting": "lab",
+     "background": "a nineteen fifties chemistry lab in San Diego with beakers, rusty metal samples and a chalkboard full of formulas",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "FORMULA FORTY",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "WD-40"
+    },
+    {
+     "narration": "An aerospace company reportedly used it to protect Atlas missiles. Workers were said to sneak cans home.",
+     "image_prompt": "Cartoon frame in an aerospace factory: Norm looks smug, holding something up with a box, with the idea 'from rockets to homes' front and center.",
+     "setting": "factory",
+     "background": "a nineteen fifties aerospace factory floor with a huge silver rocket body on a stand",
+     "actors": [
+      {
+       "name": "Norm",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Norm"
+     ],
+     "card_text": "FROM ROCKETS TO HOMES",
+     "icon": "power",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "By nineteen fifty eight, it was in stores. The company later renamed itself after it.",
+     "image_prompt": "Cartoon frame in a home garage: Ray looks smiling, holding something up with a box while Norm looks smug, standing, with the idea 'on store shelves' front and center.",
+     "setting": "home",
+     "background": "a cluttered home garage with a workbench, a squeaky bike and shelves of tools",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Norm",
+       "pose": "idle",
+       "expression": "smug",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray",
+      "Norm"
+     ],
+     "card_text": "ON STORE SHELVES",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "And the formula was never patented, because patents are public. Forty tries, still a secret.",
+     "image_prompt": "Cartoon frame in a home garage: Ray looks thinking, hand on chin with a wrench while Norm looks smug, hands on hips, with the idea 'still secret' front and center.",
+     "setting": "home",
+     "background": "a cluttered home garage with a workbench, a squeaky bike and shelves of tools",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "left",
+       "prop": "wrench"
+      },
+      {
+       "name": "Norm",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray",
+      "Norm"
+     ],
+     "card_text": "STILL SECRET",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "NO PATENT"
+    }
+   ]
+  },
+  {
+   "title": "How Listerine Sold Us a Problem Called Halitosis",
+   "description": "Listerine began as a surgical antiseptic. Then an ad campaign took an obscure medical word for bad breath and made millions of people worry about it.",
+   "hashtags": [
+    "#business",
+    "#listerine",
+    "#marketing"
+   ],
+   "tags": [
+    "listerine",
+    "listerine history",
+    "halitosis",
+    "joseph lister",
+    "joseph lawrence",
+    "gerard lambert",
+    "marketing history",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Joseph",
+     "look": "Real St. Louis chemist Joseph Lawrence shown as an eighteen seventies chemist with short brown hair and a beard in a lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": true,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#3E2723",
+     "hat": "none"
+    },
+    {
+     "name": "Gerard",
+     "look": "Real Lambert company executive Gerard Lambert shown as a nineteen twenties businessman with slicked short black hair in a navy suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#1A237E",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Edna",
+     "look": "Composite nineteen twenties woman with a short brown bob in a green dress",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#43A047",
+     "bottom": "#1B5E20",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Listerine did not just cure bad breath. It made people afraid of it.",
+     "image_prompt": "Cartoon frame in a twenties parlor: Edna looks shocked, holding something up, with the idea 'selling a fear' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties parlor with a sofa, a gramophone and a bathroom mirror in the corner",
+     "actors": [
+      {
+       "name": "Edna",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Edna"
+     ],
+     "card_text": "SELLING A FEAR",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "AFRAID?"
+    },
+    {
+     "narration": "In eighteen seventy nine, a St. Louis chemist named Joseph Lawrence created an antiseptic for surgery.",
+     "image_prompt": "Cartoon frame in an old operating room: Joseph looks neutral, holding something up with a box, with the idea 'a surgical antiseptic' front and center.",
+     "setting": "hospital",
+     "background": "a nineteenth century operating room with a wooden table, oil lamps and glass bottles of antiseptic",
+     "actors": [
+      {
+       "name": "Joseph",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Joseph"
+     ],
+     "card_text": "A SURGICAL ANTISEPTIC",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "SURGERY, 1879"
+    },
+    {
+     "narration": "He named it after Joseph Lister, the surgeon who championed killing germs.",
+     "image_prompt": "Cartoon frame in an old pharmacy lab: Joseph looks talk, pointing with a paper, with the idea 'named for lister' front and center.",
+     "setting": "lab",
+     "background": "an eighteen seventies St. Louis pharmacy lab with glass bottles, a mortar and pestle and wooden shelves",
+     "actors": [
+      {
+       "name": "Joseph",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Joseph"
+     ],
+     "card_text": "NAMED FOR LISTER",
+     "icon": "person",
+     "sfx": "paper_flip",
+     "popup": "LISTER-INE"
+    },
+    {
+     "narration": "It was later pitched to dentists, and reportedly for other jobs, even cleaning floors.",
+     "image_prompt": "Cartoon frame in an old pharmacy lab: Joseph looks thinking, shrugging with a box, with the idea 'even for floors?' front and center.",
+     "setting": "lab",
+     "background": "an eighteen seventies St. Louis pharmacy lab with glass bottles, a mortar and pestle and wooden shelves",
+     "actors": [
+      {
+       "name": "Joseph",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Joseph"
+     ],
+     "card_text": "EVEN FOR FLOORS?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "FLOOR CLEANER?"
+    },
+    {
+     "narration": "Then in the nineteen twenties, the company's marketers dug up an old medical term for bad breath. Halitosis.",
+     "image_prompt": "Cartoon frame in a twenties ad office: Gerard looks smug, holding something up with a paper, with the idea 'halitosis' front and center.",
+     "setting": "office",
+     "background": "a nineteen twenties advertising office with ad sketches pinned to the wall and a typewriter",
+     "actors": [
+      {
+       "name": "Gerard",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gerard"
+     ],
+     "card_text": "HALITOSIS",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble",
+     "popup": "HALITOSIS"
+    },
+    {
+     "narration": "The ads told sad stories of lonely people whose breath was the secret problem.",
+     "image_prompt": "Cartoon frame in a twenties parlor: Edna looks sad, standing, with the idea 'the secret problem' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties parlor with a sofa, a gramophone and a bathroom mirror in the corner",
+     "actors": [
+      {
+       "name": "Edna",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Edna"
+     ],
+     "card_text": "THE SECRET PROBLEM",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "ALWAYS ALONE"
+    },
+    {
+     "narration": "Edna, a made up reader, now worries about her breath. Millions did.",
+     "image_prompt": "Cartoon frame in a twenties parlor: Edna looks worried, hand on chin, with the idea 'is it me?' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties parlor with a sofa, a gramophone and a bathroom mirror in the corner",
+     "actors": [
+      {
+       "name": "Edna",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Edna"
+     ],
+     "card_text": "IS IT ME?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "IS IT ME?"
+    },
+    {
+     "narration": "Sales reportedly jumped from around a hundred thousand dollars a year to millions within about seven years.",
+     "image_prompt": "Cartoon frame in a twenties ad office: Gerard looks smiling, cheering with a money, with the idea 'sales explode' front and center.",
+     "setting": "office",
+     "background": "a nineteen twenties advertising office with ad sketches pinned to the wall and a typewriter",
+     "actors": [
+      {
+       "name": "Gerard",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gerard"
+     ],
+     "card_text": "SALES EXPLODE",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "MILLIONS"
+    },
+    {
+     "narration": "A surgical antiseptic became a bathroom must have. They did not just sell the cure. They sold the worry.",
+     "image_prompt": "Cartoon frame in a twenties parlor: Edna looks smiling, holding something up with a box while Gerard looks smug, hands on hips, with the idea 'they sold the worry' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties parlor with a sofa, a gramophone and a bathroom mirror in the corner",
+     "actors": [
+      {
+       "name": "Edna",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Gerard",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Edna",
+      "Gerard"
+     ],
+     "card_text": "THEY SOLD THE WORRY",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "SOLD THE WORRY"
+    }
+   ]
+  },
+  {
+   "title": "Bubble Wrap Was Supposed to Be Trendy Wallpaper",
+   "description": "Before anyone popped it, bubble wrap was meant to hang on your living room wall. It failed twice before it found its real job.",
+   "hashtags": [
+    "#business",
+    "#bubblewrap",
+    "#invention"
+   ],
+   "tags": [
+    "bubble wrap",
+    "bubble wrap history",
+    "alfred fielding",
+    "marc chavannes",
+    "sealed air",
+    "ibm",
+    "invention fail",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Alfred",
+     "look": "Real engineer Alfred Fielding shown with short dark hair and glasses in a white shirt and tie vest",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#1565C0",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Marc",
+     "look": "Real Swiss chemist Marc Chavannes shown with short grey hair in a lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#424242",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Before you ever popped it, bubble wrap was meant to hang on your living room wall.",
+     "image_prompt": "Cartoon frame in a fifties living room: Alfred looks shocked, holding something up with a paper, with the idea 'wallpaper?' front and center.",
+     "setting": "home",
+     "background": "a nineteen fifties living room with bubbly plastic wallpaper peeling off the wall",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred"
+     ],
+     "card_text": "WALLPAPER?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "WALLPAPER?!"
+    },
+    {
+     "narration": "In nineteen fifty seven, two engineers in New Jersey, Alfred Fielding and Marc Chavannes, had a modern idea.",
+     "image_prompt": "Cartoon frame in a fifties workshop: Alfred looks talk, pointing while Marc looks smiling, standing, with the idea 'two inventors' front and center.",
+     "setting": "factory",
+     "background": "a cramped nineteen fifties New Jersey workshop with a heat-sealing machine and rolls of clear plastic",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Marc",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred",
+      "Marc"
+     ],
+     "card_text": "TWO INVENTORS",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "NEW JERSEY, 1957"
+    },
+    {
+     "narration": "They sealed two plastic shower curtains together, trapping air bubbles inside, to make a textured wallpaper.",
+     "image_prompt": "Cartoon frame in a fifties workshop: Marc looks thinking, holding something up with a paper, with the idea 'trapped bubbles' front and center.",
+     "setting": "factory",
+     "background": "a cramped nineteen fifties New Jersey workshop with a heat-sealing machine and rolls of clear plastic",
+     "actors": [
+      {
+       "name": "Marc",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marc"
+     ],
+     "card_text": "TRAPPED BUBBLES",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Nobody wanted it. Wallpaper covered in plastic bubbles was a total flop.",
+     "image_prompt": "Cartoon frame in a fifties living room: Alfred looks sad, shrugging with a paper, with the idea 'flop number one' front and center.",
+     "setting": "home",
+     "background": "a nineteen fifties living room with bubbly plastic wallpaper peeling off the wall",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred"
+     ],
+     "card_text": "FLOP NUMBER ONE",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "FLOP #1"
+    },
+    {
+     "narration": "So they tried selling it as greenhouse insulation. That flopped too.",
+     "image_prompt": "Cartoon frame in a greenhouse: Marc looks worried, holding something up with a paper, with the idea 'flop number two' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a glass greenhouse full of plants with plastic sheeting draped over the frame",
+     "actors": [
+      {
+       "name": "Marc",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marc"
+     ],
+     "card_text": "FLOP NUMBER TWO",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "FLOP #2"
+    },
+    {
+     "narration": "Still, they started a company called Sealed Air, sure their bubbles were good for something.",
+     "image_prompt": "Cartoon frame in a fifties workshop: Alfred looks smug, hands on hips while Marc looks smug, hands on hips, with the idea 'sealed air' front and center.",
+     "setting": "factory",
+     "background": "a cramped nineteen fifties New Jersey workshop with a heat-sealing machine and rolls of clear plastic",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Marc",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred",
+      "Marc"
+     ],
+     "card_text": "SEALED AIR",
+     "icon": "factory",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Then IBM launched a new computer and needed a way to ship it safely. The bubbles were pitched as the answer.",
+     "image_prompt": "Cartoon frame in a sixties computer room: Alfred looks talk, pointing with a box, with the idea 'ship the computer' front and center.",
+     "setting": "office",
+     "background": "a nineteen sixties computer room with a giant boxy mainframe and blinking panels",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred"
+     ],
+     "card_text": "SHIP THE COMPUTER",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": "ENTER IBM"
+    },
+    {
+     "narration": "It worked. Soon bubble wrap was cushioning fragile things all over the world.",
+     "image_prompt": "Cartoon frame in a sixties computer room: Marc looks smiling, cheering with a box, with the idea 'it worked' front and center.",
+     "setting": "office",
+     "background": "a nineteen sixties computer room with a giant boxy mainframe and blinking panels",
+     "actors": [
+      {
+       "name": "Marc",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marc"
+     ],
+     "card_text": "IT WORKED",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "The wallpaper nobody wanted became the packing everybody loves to pop. Go on, pop one.",
+     "image_prompt": "Cartoon frame in a fifties living room: Alfred looks smiling, holding something up with a box while Marc looks smiling, cheering, with the idea 'pop pop pop' front and center.",
+     "setting": "home",
+     "background": "a nineteen fifties living room with bubbly plastic wallpaper peeling off the wall",
+     "actors": [
+      {
+       "name": "Alfred",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Marc",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alfred",
+      "Marc"
+     ],
+     "card_text": "POP POP POP",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "POP!"
+    }
+   ]
+  },
+  {
+   "title": "Nike's Famous Waffle Sole Was Born in a Waffle Iron",
+   "description": "One of Nike's most important early shoes began with a coach, a breakfast table and a waffle iron that never made breakfast again.",
+   "hashtags": [
+    "#business",
+    "#nike",
+    "#sneakers"
+   ],
+   "tags": [
+    "nike",
+    "nike waffle trainer",
+    "bill bowerman",
+    "waffle iron",
+    "phil knight",
+    "blue ribbon sports",
+    "sneaker history",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Bill",
+     "look": "Real University of Oregon track coach Bill Bowerman shown with short grey hair in a green coach's jacket",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#2E7D32",
+     "bottom": "#424242",
+     "hat": "none"
+    },
+    {
+     "name": "Barbara",
+     "look": "Real Barbara Bowerman shown with short curly brown hair in a seventies apron",
+     "skin": "light",
+     "hair": "curly",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "apron",
+     "top": "#FFB74D",
+     "bottom": "#5D4037",
+     "hat": "none"
+    },
+    {
+     "name": "Phil",
+     "look": "Real Nike co-founder Phil Knight shown as a young man with short brown hair in a blue shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#1976D2",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "One of Nike's most important early shoes started with a ruined breakfast.",
+     "image_prompt": "Cartoon frame in a seventies kitchen: Barbara looks shocked, holding something up with a food, with the idea 'a ruined breakfast' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy seventies kitchen with a waffle iron on the counter and a plate of waffles",
+     "actors": [
+      {
+       "name": "Barbara",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Barbara"
+     ],
+     "card_text": "A RUINED BREAKFAST",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "BREAKFAST?"
+    },
+    {
+     "narration": "Bill Bowerman coached track at the University of Oregon, and he was obsessed with lighter shoes.",
+     "image_prompt": "Cartoon frame in an Oregon running track: Bill looks talk, pointing, with the idea 'the coach' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a nineteen seventies university running track in Oregon with green trees and a wooden grandstand",
+     "actors": [
+      {
+       "name": "Bill",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bill"
+     ],
+     "card_text": "THE COACH",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "He had already co-founded a shoe company with a former runner, Phil Knight. It would soon be called Nike.",
+     "image_prompt": "Cartoon frame in an Oregon running track: Bill looks smiling, waving while Phil looks smiling, waving, with the idea 'the partners' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a nineteen seventies university running track in Oregon with green trees and a wooden grandstand",
+     "actors": [
+      {
+       "name": "Bill",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Phil",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bill",
+      "Phil"
+     ],
+     "card_text": "THE PARTNERS",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "SOON: NIKE"
+    },
+    {
+     "narration": "One morning around nineteen seventy one, the story goes, he stared at the grid on his wife Barbara's waffle iron.",
+     "image_prompt": "Cartoon frame in a seventies kitchen: Bill looks thinking, hand on chin while Barbara looks smiling, holding something up with a food, with the idea 'the waffle grid' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy seventies kitchen with a waffle iron on the counter and a plate of waffles",
+     "actors": [
+      {
+       "name": "Bill",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Barbara",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "right",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bill",
+      "Barbara"
+     ],
+     "card_text": "THE WAFFLE GRID",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "What if a sole had little rubber nubs like that? Better grip, and still light.",
+     "image_prompt": "Cartoon frame in a seventies kitchen: Bill looks smiling, pointing with a food, with the idea 'rubber nubs' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy seventies kitchen with a waffle iron on the counter and a plate of waffles",
+     "actors": [
+      {
+       "name": "Bill",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bill"
+     ],
+     "card_text": "RUBBER NUBS",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble",
+     "popup": "WHAT IF?"
+    },
+    {
+     "narration": "He poured liquid rubber into the family waffle iron. It glued itself shut and was ruined.",
+     "image_prompt": "Cartoon frame in a seventies kitchen: Barbara looks angry, hands on hips while Bill looks worried, shrugging, with the idea 'glued shut' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy seventies kitchen with a waffle iron on the counter and a plate of waffles",
+     "actors": [
+      {
+       "name": "Barbara",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Bill",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Barbara",
+      "Bill"
+     ],
+     "card_text": "GLUED SHUT",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "RUINED"
+    },
+    {
+     "narration": "But the idea worked. He kept experimenting with molds until the waffle pattern held up.",
+     "image_prompt": "Cartoon frame in a shoe workshop: Bill looks smiling, holding something up with a wrench, with the idea 'keep testing' front and center.",
+     "setting": "factory",
+     "background": "a cluttered home workshop with shoe lasts, rubber scraps and metal molds",
+     "actors": [
+      {
+       "name": "Bill",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bill"
+     ],
+     "card_text": "KEEP TESTING",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In nineteen seventy four, the Waffle Trainer hit stores and helped make Nike a running brand.",
+     "image_prompt": "Cartoon frame in a shoe store: Phil looks smug, holding something up with a box, with the idea 'the waffle trainer' front and center.",
+     "setting": "store",
+     "background": "a seventies running shoe store with a wall of sneakers",
+     "actors": [
+      {
+       "name": "Phil",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Phil"
+     ],
+     "card_text": "THE WAFFLE TRAINER",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "WAFFLE TRAINER"
+    },
+    {
+     "narration": "A wrecked waffle iron helped build a sneaker giant. Barbara's breakfast never stood a chance.",
+     "image_prompt": "Cartoon frame in a shoe store: Barbara looks smiling, shrugging while Bill looks smiling, cheering with a box, with the idea 'worth it' front and center.",
+     "setting": "store",
+     "background": "a seventies running shoe store with a wall of sneakers",
+     "actors": [
+      {
+       "name": "Barbara",
+       "pose": "shrug",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Bill",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Barbara",
+      "Bill"
+     ],
+     "card_text": "WORTH IT",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "WORTH IT"
+    }
+   ]
+  },
+  {
+   "title": "The Failed Glue That Became the Post-it Note",
+   "description": "A scientist tried to make a super strong glue and made a weak one instead. It sat unused for years, until a choir singer's bookmarks kept falling out.",
+   "hashtags": [
+    "#business",
+    "#postit",
+    "#invention"
+   ],
+   "tags": [
+    "post-it note",
+    "post it history",
+    "spencer silver",
+    "art fry",
+    "3m",
+    "happy accident",
+    "invention story",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Spencer",
+     "look": "Real 3M chemist Spencer Silver shown with short brown hair and glasses in a lab coat",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Art",
+     "look": "Real 3M engineer Art Fry shown with short dark hair in a green cardigan vest",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#558B2F",
+     "bottom": "#3E2723",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The Post-it note exists because a scientist made a glue that was too weak.",
+     "image_prompt": "Cartoon frame in a seventies office: Art looks shocked, holding something up with a paper, with the idea 'too weak' front and center.",
+     "setting": "office",
+     "background": "a busy late seventies office with typewriters and stacks of paper",
+     "actors": [
+      {
+       "name": "Art",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Art"
+     ],
+     "card_text": "TOO WEAK",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "A FAIL?"
+    },
+    {
+     "narration": "In nineteen sixty eight, Spencer Silver at Three M was trying to make a super strong adhesive.",
+     "image_prompt": "Cartoon frame in a sixties research lab: Spencer looks thinking, holding something up with a paper, with the idea 'super glue goal' front and center.",
+     "setting": "lab",
+     "background": "a nineteen sixties corporate research lab with beakers, adhesive samples and lab benches",
+     "actors": [
+      {
+       "name": "Spencer",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Spencer"
+     ],
+     "card_text": "SUPER GLUE GOAL",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "3M, 1968"
+    },
+    {
+     "narration": "Instead, he made one that barely held. It peeled off cleanly and stuck again.",
+     "image_prompt": "Cartoon frame in a sixties research lab: Spencer looks worried, shrugging with a paper, with the idea 'barely sticky' front and center.",
+     "setting": "lab",
+     "background": "a nineteen sixties corporate research lab with beakers, adhesive samples and lab benches",
+     "actors": [
+      {
+       "name": "Spencer",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Spencer"
+     ],
+     "card_text": "BARELY STICKY",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "For years he showed it around the company. Nobody could find a use for it.",
+     "image_prompt": "Cartoon frame in a sixties research lab: Spencer looks sad, pointing with a paper, with the idea 'no use' front and center.",
+     "setting": "lab",
+     "background": "a nineteen sixties corporate research lab with beakers, adhesive samples and lab benches",
+     "actors": [
+      {
+       "name": "Spencer",
+       "pose": "point",
+       "expression": "sad",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Spencer"
+     ],
+     "card_text": "NO USE",
+     "icon": "warning",
+     "sfx": "crayon_scribble",
+     "popup": "NOW WHAT?"
+    },
+    {
+     "narration": "Then a coworker, Art Fry, had a problem. His paper bookmarks kept falling out of his choir hymnbook.",
+     "image_prompt": "Cartoon frame in a church choir loft: Art looks worried, holding something up with a paper, with the idea 'falling bookmarks' front and center.",
+     "setting": "castle",
+     "background": "a quiet stone church choir loft with wooden pews and hymnbooks",
+     "actors": [
+      {
+       "name": "Art",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Art"
+     ],
+     "card_text": "FALLING BOOKMARKS",
+     "icon": "question",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "He remembered Silver's weak glue. His bookmarks stayed put and peeled off without tearing pages.",
+     "image_prompt": "Cartoon frame in a church choir loft: Art looks smiling, cheering with a paper, with the idea 'it works' front and center.",
+     "setting": "castle",
+     "background": "a quiet stone church choir loft with wooden pews and hymnbooks",
+     "actors": [
+      {
+       "name": "Art",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Art"
+     ],
+     "card_text": "IT WORKS",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "EUREKA"
+    },
+    {
+     "narration": "Early test sales flopped, until the company handed out free samples and people got hooked.",
+     "image_prompt": "Cartoon frame in a seventies office: Art looks smiling, holding something up with a paper while Spencer looks talk, pointing, with the idea 'free samples' front and center.",
+     "setting": "office",
+     "background": "a busy late seventies office with typewriters and stacks of paper",
+     "actors": [
+      {
+       "name": "Art",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Spencer",
+       "pose": "point",
+       "expression": "talk",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Art",
+      "Spencer"
+     ],
+     "card_text": "FREE SAMPLES",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In nineteen eighty, Post-it Notes launched across the United States.",
+     "image_prompt": "Cartoon frame in a seventies office: Spencer looks smiling, cheering with a paper, with the idea 'launched' front and center.",
+     "setting": "office",
+     "background": "a busy late seventies office with typewriters and stacks of paper",
+     "actors": [
+      {
+       "name": "Spencer",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Spencer"
+     ],
+     "card_text": "LAUNCHED",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "1980"
+    },
+    {
+     "narration": "And the classic yellow? Reportedly, the lab next door just had spare yellow paper. A failed glue, on scrap paper.",
+     "image_prompt": "Cartoon frame in a seventies office: Art looks smug, holding something up with a paper while Spencer looks smug, hands on hips, with the idea 'scrap paper yellow' front and center.",
+     "setting": "office",
+     "background": "a busy late seventies office with typewriters and stacks of paper",
+     "actors": [
+      {
+       "name": "Art",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Spencer",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Art",
+      "Spencer"
+     ],
+     "card_text": "SCRAP PAPER YELLOW",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "SCRAP YELLOW"
+    }
+   ]
+  },
+  {
+   "title": "Kleenex Began as a World War One Filter",
+   "description": "The tissue you blow your nose into started on the battlefield, then got sold as a makeup remover. Customers had other plans.",
+   "hashtags": [
+    "#business",
+    "#kleenex",
+    "#history"
+   ],
+   "tags": [
+    "kleenex",
+    "kleenex history",
+    "cellucotton",
+    "kimberly-clark",
+    "gas mask filter",
+    "world war one",
+    "tissue history",
+    "brand origins"
+   ],
+   "characters": [
+    {
+     "name": "Grace",
+     "look": "Composite nineteen twenties shopper with a short brown bob in a lavender dress",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#9575CD",
+     "bottom": "#4A148C",
+     "hat": "none"
+    },
+    {
+     "name": "Walt",
+     "look": "Composite nineteen twenties company salesman with slicked short black hair in a grey suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#616161",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Nurse",
+     "look": "Composite World War One nurse with a bun in a white uniform",
+     "skin": "light",
+     "hair": "bun",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "scrubs",
+     "top": "#F5F5F5",
+     "bottom": "#B0BEC5",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The tissue you blow your nose into started out on the battlefield.",
+     "image_prompt": "Cartoon frame in a twenties bedroom: Grace looks shocked, holding something up with a paper, with the idea 'from the battlefield' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties bedroom with a vanity mirror, a cold cream jar and a tissue box",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "FROM THE BATTLEFIELD",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "WAR TISSUE?"
+    },
+    {
+     "narration": "During World War One, Kimberly-Clark made a soft, super absorbent material called Cellucotton.",
+     "image_prompt": "Cartoon frame in a World War One field hospital: Nurse looks neutral, holding something up with a paper, with the idea 'cellucotton' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a muddy World War One field hospital tent with stretchers and supply crates",
+     "actors": [
+      {
+       "name": "Nurse",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nurse"
+     ],
+     "card_text": "CELLUCOTTON",
+     "icon": "factory",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "It was used for bandages, and reportedly as filters inside gas masks.",
+     "image_prompt": "Cartoon frame in a World War One field hospital: Nurse looks talk, pointing with a paper, with the idea 'bandages and filters' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a muddy World War One field hospital tent with stretchers and supply crates",
+     "actors": [
+      {
+       "name": "Nurse",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nurse"
+     ],
+     "card_text": "BANDAGES AND FILTERS",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "GAS MASKS"
+    },
+    {
+     "narration": "Then the war ended, and the company was left with piles of the stuff.",
+     "image_prompt": "Cartoon frame in a twenties paper mill: Walt looks worried, shrugging with a paper, with the idea 'leftover stock' front and center.",
+     "setting": "factory",
+     "background": "a nineteen twenties paper mill with huge rolls of soft white material stacked to the ceiling",
+     "actors": [
+      {
+       "name": "Walt",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Walt"
+     ],
+     "card_text": "LEFTOVER STOCK",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "NOW WHAT?"
+    },
+    {
+     "narration": "In nineteen twenty four, it came back as Kleenex, a disposable cloth for wiping off makeup and cold cream.",
+     "image_prompt": "Cartoon frame in a twenties bedroom: Walt looks smiling, holding something up with a box, with the idea 'a makeup remover' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties bedroom with a vanity mirror, a cold cream jar and a tissue box",
+     "actors": [
+      {
+       "name": "Walt",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Walt"
+     ],
+     "card_text": "A MAKEUP REMOVER",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": "KLEENEX, 1924"
+    },
+    {
+     "narration": "Grace, a made up shopper, buys a box. But she is not using it on her makeup.",
+     "image_prompt": "Cartoon frame in a twenties bedroom: Grace looks smug, holding something up with a paper, with the idea 'a secret use' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties bedroom with a vanity mirror, a cold cream jar and a tissue box",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace"
+     ],
+     "card_text": "A SECRET USE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Customers reportedly wrote in saying they were using the tissues to blow their noses.",
+     "image_prompt": "Cartoon frame in a twenties ad office: Walt looks shocked, holding something up with a paper, with the idea 'the letters' front and center.",
+     "setting": "office",
+     "background": "a nineteen twenties advertising office with letters piled on a desk and ad posters on the wall",
+     "actors": [
+      {
+       "name": "Walt",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Walt"
+     ],
+     "card_text": "THE LETTERS",
+     "icon": "person",
+     "sfx": "paper_flip",
+     "popup": "SURPRISE"
+    },
+    {
+     "narration": "The company tested ads for both uses. Reportedly, most people picked the nose.",
+     "image_prompt": "Cartoon frame in a twenties ad office: Walt looks talk, pointing with a paper while Grace looks smiling, cheering, with the idea 'the nose wins' front and center.",
+     "setting": "office",
+     "background": "a nineteen twenties advertising office with letters piled on a desk and ad posters on the wall",
+     "actors": [
+      {
+       "name": "Walt",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Grace",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Walt",
+      "Grace"
+     ],
+     "card_text": "THE NOSE WINS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "NOSE WINS"
+    },
+    {
+     "narration": "So the ads changed. Leftover war material became a tissue so famous, its name became the word for tissue.",
+     "image_prompt": "Cartoon frame in a twenties bedroom: Grace looks smiling, waving with a paper while Walt looks smug, hands on hips with a box, with the idea 'a name becomes a word' front and center.",
+     "setting": "home",
+     "background": "a nineteen twenties bedroom with a vanity mirror, a cold cream jar and a tissue box",
+     "actors": [
+      {
+       "name": "Grace",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Walt",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "right",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Grace",
+      "Walt"
+     ],
+     "card_text": "A NAME BECOMES A WORD",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "BLESS YOU"
+    }
+   ]
+  }
+ ]
+}

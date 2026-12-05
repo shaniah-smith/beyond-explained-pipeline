@@ -1,0 +1,4130 @@
+{
+ "topic": "What happens to your body and brain when you stop sleeping, and Randy Gardner's eleven day record",
+ "generated_at": "2026-12-05T00:00:00Z",
+ "long_form": {
+  "title": "What 11 Days Without Sleep Did to a 17-Year-Old's Brain",
+  "alt_titles": [
+   "Randy Gardner Stayed Awake for 264 Hours. Here's What Happened",
+   "What Happens to Your Body When You Stop Sleeping",
+   "Hour by Hour: What No Sleep Does to Your Brain",
+   "The Science Fair Project That Changed Sleep Science"
+  ],
+  "description": "In nineteen sixty four, a seventeen year old stayed awake for about two hundred sixty four hours for a science fair project. Here is what happened to his brain hour by hour, and what science still cannot explain.",
+  "hashtags": [
+   "#sleep",
+   "#brain",
+   "#science"
+  ],
+  "tags": [
+   "sleep deprivation",
+   "randy gardner",
+   "what happens when you dont sleep",
+   "11 days without sleep",
+   "264 hours awake",
+   "william dement",
+   "microsleep",
+   "all nighter",
+   "sleep science",
+   "adenosine",
+   "circadian rhythm",
+   "amygdala",
+   "rem rebound",
+   "can you die from no sleep",
+   "brain facts",
+   "human body explained",
+   "science explained",
+   "animated explainer",
+   "strange but true",
+   "sleep record"
+  ],
+  "thumbnail_prompt": "A wide-eyed exhausted teenager in a nineteen-sixties living room at night, surrounded by coffee cups and a giant ticking wall clock, a glowing brain floating above his head starting to crack.",
+  "thumbnail_text": "11 DAYS AWAKE",
+  "thumbnail_icon": "clock",
+  "thumb": {
+   "top": "NO SLEEP.",
+   "red": "11 DAYS",
+   "prop": "brain",
+   "setting": "home",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Randy",
+    "look": "Real nineteen-sixties San Diego teenager Randy Gardner shown neutrally as a seventeen year old with short brown hair in a plain blue button shirt",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#4A78C2",
+    "bottom": "#3B3B3B",
+    "hat": "none"
+   },
+   {
+    "name": "Bruce",
+    "look": "Real friend Bruce McAllister shown neutrally as a nineteen-sixties teen with short blond hair in a green shirt",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#5E8C4A",
+    "bottom": "#2F3A4A",
+    "hat": "none"
+   },
+   {
+    "name": "Dement",
+    "look": "Real Stanford sleep researcher William Dement shown neutrally as a young nineteen-sixties scientist with short dark hair and glasses in a white lab coat",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "labcoat",
+    "top": "#F5F5F5",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Ross",
+    "look": "Real Navy physician John Ross shown neutrally in a navy blue uniform with short grey hair",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#1A2B4C",
+    "bottom": "#1A2B4C",
+    "hat": "none"
+   },
+   {
+    "name": "Maya",
+    "look": "Composite made up college student with long dark curly hair in a purple hoodie and jeans",
+    "skin": "brown",
+    "hair": "curly",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#7B3FA0",
+    "bottom": "#1E3A5F",
+    "hat": "none"
+   },
+   {
+    "name": "Priya",
+    "look": "Composite made up sleep scientist host with a black bun and glasses in a white lab coat over a teal top",
+    "skin": "medium",
+    "hair": "bun",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "labcoat",
+    "top": "#F5F5F5",
+    "bottom": "#00796B",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Boy Who Wouldn't Sleep",
+   "Hours Zero to Twenty Four",
+   "Day Two: The Brain Starts Glitching",
+   "Day Three: Seeing Things",
+   "Randy's Final Days",
+   "What Science Actually Knows",
+   "The Night You Pay It Back"
+  ],
+  "scenes": [
+   {
+    "narration": "In the winter of nineteen sixty three, a seventeen year old in San Diego set out to stay awake for eleven days straight. By the end, he was reportedly seeing things that were not there.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks shocked, standing, with the idea 'eleven days awake' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "ELEVEN DAYS AWAKE",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "scene_number": 1,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "11 DAYS AWAKE"
+   },
+   {
+    "narration": "His name was Randy Gardner, and this was not a party dare. It was a high school science fair project, and it became one of the most famous experiments in sleep science.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks smiling, holding something up with a paper, with the idea 'a science fair project' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "A SCIENCE FAIR PROJECT",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 2,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "SCIENCE FAIR"
+   },
+   {
+    "narration": "So what actually happens to your body and brain when you stop sleeping? Hour by hour, day by day, the answer gets stranger, and a little scarier, than most people think.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'hour by hour' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "HOUR BY HOUR",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 3,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "WHAT HAPPENS?"
+   },
+   {
+    "narration": "Quick note. This is a story about science, not a challenge. Please do not try it, and if you struggle with sleep, a doctor is the right person to ask.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks calm, hands on hips, with the idea 'not a challenge' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "NOT A CHALLENGE",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 4,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "DON'T TRY THIS"
+   },
+   {
+    "narration": "To follow along, meet Maya, a made up college student. She has a huge exam tomorrow, a pot of coffee and a bad plan. She is pulling an all nighter.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smug, holding something up with a coffee, with the idea 'the all nighter plan' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE ALL NIGHTER PLAN",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 5,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "ALL NIGHTER"
+   },
+   {
+    "narration": "Maya woke up at seven in the morning. That is hour zero. Right now she feels fine. Her brain is sharp and her body is on schedule.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smiling, waving, with the idea 'hour zero' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HOUR ZERO",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 6,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "HOUR 0"
+   },
+   {
+    "narration": "That schedule comes from a tiny cluster of cells deep in your brain that works like a master clock, running on a roughly twenty four hour cycle nudged by sunlight.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing while Maya looks thinking hard, hand on chin, with the idea 'the master clock' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "THE MASTER CLOCK",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 7,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "MASTER CLOCK"
+   },
+   {
+    "narration": "But a second force is working against Maya. Every hour she is awake, a chemical called adenosine slowly builds up in her brain. Think of it as sleep pressure.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, holding something up with a paper while Maya looks worried, standing, with the idea 'sleep pressure' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "SLEEP PRESSURE",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 8,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "ADENOSINE"
+   },
+   {
+    "narration": "The longer you stay awake, the higher that pressure climbs. Sleep is what clears it away. Skip sleep, and the pressure just keeps piling up.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'pressure piles up' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "PRESSURE PILES UP",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 9,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": ""
+   },
+   {
+    "narration": "And here is a fun twist. Coffee does not actually give you energy. Caffeine mostly blocks the spots where adenosine docks, so your brain cannot feel how tired it really is.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks shocked, holding something up with a coffee, with the idea 'coffee is a disguise' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "COFFEE IS A DISGUISE",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "scene_number": 10,
+    "chapter": "The Boy Who Wouldn't Sleep",
+    "popup": "NOT ENERGY"
+   },
+   {
+    "narration": "Hour sixteen, eleven at night. Maya would normally be heading to bed. Instead she pours another coffee and opens her notes. Her body does not get the message.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks calm, holding something up with a coffee, with the idea 'hour sixteen' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HOUR SIXTEEN",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 11,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "HOUR 16"
+   },
+   {
+    "narration": "Around now her brain is releasing melatonin, the hormone that signals night time. Her eyelids feel heavier. Reading the same sentence twice starts to feel normal.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks worried, hand on chin with a laptop, with the idea 'melatonin rises' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MELATONIN RISES",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 12,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "MELATONIN"
+   },
+   {
+    "narration": "Hour seventeen to nineteen. One well known study found that after about this long awake, people did some tests about as badly as someone who had been drinking.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, holding something up with a paper, with the idea 'tired like tipsy' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "TIRED LIKE TIPSY",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 13,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "LIKE DRINKING?"
+   },
+   {
+    "narration": "Their performance looked similar to a blood alcohol level of around point zero five. Maya has not touched a drink. She is just tired.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks worried, shrugging, with the idea 'point zero five' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "POINT ZERO FIVE",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 14,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "0.05 BAC"
+   },
+   {
+    "narration": "Hour twenty, three in the morning. This is often the hardest stretch. Body temperature dips toward its lowest point, and the master clock insists it is the dead of night.",
+    "image_prompt": "Cartoon frame in an empty city street at three a.m.: Maya looks sad, standing, with the idea 'the three a.m. wall' front and center.",
+    "setting": "night_city",
+    "background": "a quiet city street at three in the morning with a lone streetlamp, dark windows and empty sidewalks",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE THREE A.M. WALL",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 15,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "3 A.M."
+   },
+   {
+    "narration": "Night shift workers know this feeling. Research links these small hours to more mistakes and accidents.",
+    "image_prompt": "Cartoon frame in a highway at dusk: Maya looks worried, standing, with the idea 'the danger hours' front and center.",
+    "setting": "city_street",
+    "background": "a wide highway at dusk with glowing headlights, road signs and streetlights flickering on",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE DANGER HOURS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 16,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": ""
+   },
+   {
+    "narration": "Then something sneaky starts. Maya's brain begins taking microsleeps. These are tiny blackouts, sometimes just a few seconds long, when parts of the brain briefly go offline.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks shocked, standing with a laptop, with the idea 'microsleeps' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MICROSLEEPS",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "scene_number": 17,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "BLACKOUT"
+   },
+   {
+    "narration": "The scary part is that people often do not notice them. She just finds herself on a page she does not remember reading.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks thinking hard, hand on chin with a paper, with the idea 'eyes open, brain off' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "EYES OPEN, BRAIN OFF",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 18,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": ""
+   },
+   {
+    "narration": "Hour twenty four. Maya has been awake a full day. Researchers have compared this to a blood alcohol level of about point one, over the legal driving limit in many places.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, pointing while Maya looks shocked, standing, with the idea 'one full day' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "ONE FULL DAY",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 19,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "HOUR 24"
+   },
+   {
+    "narration": "And then, strangely, the sun comes up and Maya feels a little better. This is the famous second wind. Her master clock is pushing her toward daytime alertness.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smiling, cheering, with the idea 'the second wind' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE SECOND WIND",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 20,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "SECOND WIND"
+   },
+   {
+    "narration": "It is a trick. Her clock and her sleep pressure are fighting, and the clock is winning for now. Later today the pressure will win, and win hard.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, shrugging, with the idea 'a temporary trick' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A TEMPORARY TRICK",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 21,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "IT'S A TRICK"
+   },
+   {
+    "narration": "Her emotions are slipping too. In one brain scan study, people who skipped a night of sleep reacted much more strongly to upsetting pictures in the amygdala, the brain's alarm center.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, holding something up with a paper while Maya looks angry, standing, with the idea 'the alarm center' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "angry",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "THE ALARM CENTER",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 22,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "AMYGDALA"
+   },
+   {
+    "narration": "By that study's measure, the reaction was about sixty percent bigger. And the part of the brain that usually calms the alarm seemed less connected. Small problems start to feel huge.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks shocked, pointing with a paper, with the idea 'sixty percent louder' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "SIXTY PERCENT LOUDER",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "scene_number": 23,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": "60% BIGGER"
+   },
+   {
+    "narration": "So if you have ever snapped at someone after a sleepless night, that may not be your personality talking. It may be your amygdala running without its brakes.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks angry, hands on hips, with the idea 'no brakes' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "NO BRAKES",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 24,
+    "chapter": "Hours Zero to Twenty Four",
+    "popup": ""
+   },
+   {
+    "narration": "Back in nineteen sixty three, Randy Gardner was hitting the same wall. He began his attempt on December twenty eighth, with his friends Bruce McAllister and Joe Marciano keeping watch.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks calm, standing while Bruce looks talking, holding something up with a paper, with the idea 'december twenty eighth' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Bruce",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Bruce"
+    ],
+    "card_text": "DECEMBER TWENTY EIGHTH",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 25,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "DAY ONE"
+   },
+   {
+    "narration": "The plan was simple. Someone would stay with Randy around the clock to make sure he never dozed off, and they took notes on how he changed.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Bruce looks thinking hard, holding something up with a paper while Randy looks smiling, waving, with the idea 'the night watch' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Bruce",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Randy",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bruce",
+     "Randy"
+    ],
+    "card_text": "THE NIGHT WATCH",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 26,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": ""
+   },
+   {
+    "narration": "The record they were reportedly trying to beat belonged to a Honolulu radio host who had stayed awake for about two hundred sixty hours.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Bruce looks talking, pointing with a paper, with the idea 'the record to beat' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Bruce",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bruce"
+    ],
+    "card_text": "THE RECORD TO BEAT",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 27,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "260 HOURS"
+   },
+   {
+    "narration": "By day two, his friends noticed problems. Randy reportedly struggled to focus his eyes, and he had trouble identifying objects just by touch.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks worried, hand on chin with a box while Bruce looks worried, standing with a paper, with the idea 'day two' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left",
+      "prop": "box"
+     },
+     {
+      "name": "Bruce",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Bruce"
+    ],
+    "card_text": "DAY TWO",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 28,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "DAY 2"
+   },
+   {
+    "narration": "Maya is in day two as well. Her exam is over, and honestly, it did not go great. Sleep loss hits memory hard, especially the ability to store new things.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks sad, holding something up with a paper, with the idea 'the exam' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE EXAM",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 29,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "OOPS"
+   },
+   {
+    "narration": "Here is why. While you sleep, your brain replays and files away what you learned that day. Skip that step, and new information has a much harder time sticking.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'sleep files memories' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "SLEEP FILES MEMORIES",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 30,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "FILING TIME"
+   },
+   {
+    "narration": "In some studies, people who stayed up all night were worse at forming new memories the next day. Cramming can backfire.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, holding something up with a paper while Maya looks sad, shrugging, with the idea 'cramming backfires' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "CRAMMING BACKFIRES",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 31,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "BACKFIRE"
+   },
+   {
+    "narration": "Her body is changing too. Short sleep has been linked to more ghrelin, a hormone that makes you hungry, and less leptin, the one that says you are full.",
+    "image_prompt": "Cartoon frame in a late-night kitchen: Maya looks thinking hard, hand on chin, with the idea 'hunger hormones' front and center.",
+    "setting": "kitchen",
+    "background": "a dim kitchen at midnight lit by an open fridge, with snacks on the counter and a coffee maker",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "HUNGER HORMONES",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 32,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "HUNGRY"
+   },
+   {
+    "narration": "That may be why Maya is suddenly at the open fridge at midnight eating cold pizza. Studies suggest tired people tend to crave sugary, high calorie food.",
+    "image_prompt": "Cartoon frame in a late-night kitchen: Maya looks smiling, holding something up with a food, with the idea 'midnight pizza' front and center.",
+    "setting": "kitchen",
+    "background": "a dim kitchen at midnight lit by an open fridge, with snacks on the counter and a coffee maker",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "food"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "MIDNIGHT PIZZA",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 33,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "PIZZA TIME"
+   },
+   {
+    "narration": "Her immune system may suffer too. In one study, people who usually slept under six hours were roughly four times as likely to catch a cold after exposure to the virus.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, pointing while Maya looks sad, standing, with the idea 'four times the colds' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "FOUR TIMES THE COLDS",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 34,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "4X COLDS"
+   },
+   {
+    "narration": "And cleanup goes undone. Research in mice suggests that during sleep, the brain flushes out waste through channels of fluid, like a night time dishwasher.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, holding something up with a paper, with the idea 'the brain dishwasher' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THE BRAIN DISHWASHER",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 35,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "BRAIN WASH"
+   },
+   {
+    "narration": "One waste product it seems to clear is linked to Alzheimer's disease. Scientists are still working out what that means for people.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks thinking hard, hand on chin, with the idea 'still being studied' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "STILL BEING STUDIED",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 36,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": ""
+   },
+   {
+    "narration": "By the end of day two, Maya's speech is slower. She loses words mid sentence and tears up at a commercial.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks sad, shrugging, with the idea 'words go missing' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "WORDS GO MISSING",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 37,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": ""
+   },
+   {
+    "narration": "And here is the strange part. Ask her, and she would probably say she feels fine. Studies suggest sleep deprived people are often bad at judging how impaired they are.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smug, hands on hips with a coffee, with the idea 'i feel fine' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "I FEEL FINE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 38,
+    "chapter": "Day Two: The Brain Starts Glitching",
+    "popup": "\"I'M FINE\""
+   },
+   {
+    "narration": "This is where Maya's part ends. She finally crashes, and her experiment is over. But Randy Gardner kept going, so let's follow him into the deep end.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks calm, standing, with the idea 'into the deep end' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "INTO THE DEEP END",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 39,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "By day three, Randy was reportedly moody and irritable, and his coordination was slipping. Simple tasks he could normally do in his sleep, so to speak, suddenly got hard.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks angry, hands on hips, with the idea 'day three' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "DAY THREE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 40,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "DAY 3"
+   },
+   {
+    "narration": "Around day four, things got weird. According to accounts of the experiment, Randy mistook a street sign for a person, a classic hallucination of extreme sleep loss.",
+    "image_prompt": "Cartoon frame in an empty city street at three a.m.: Randy looks shocked, pointing, with the idea 'a sign becomes a person' front and center.",
+    "setting": "night_city",
+    "background": "a quiet city street at three in the morning with a lone streetlamp, dark windows and empty sidewalks",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "A SIGN BECOMES A PERSON",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 41,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "HALLUCINATION"
+   },
+   {
+    "narration": "He also reportedly believed, for a while, that he was a famous professional football player. It passed, but it showed how far his brain had drifted from reality.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks smug, cheering, with the idea 'a false identity' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "cheer",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "A FALSE IDENTITY",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 42,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "WHO AM I?"
+   },
+   {
+    "narration": "Researchers describe a pattern. First comes fog. Then mood swings. Then, after a few days, the brain starts misreading the world.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'fog, mood, misreading' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "FOG, MOOD, MISREADING",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 43,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "Some people report things moving at the edges of their vision. Others feel a tight band around the head, like a hat that is too small.",
+    "image_prompt": "Cartoon frame in an empty city street at three a.m.: Randy looks worried, hand on chin, with the idea 'strange sensations' front and center.",
+    "setting": "night_city",
+    "background": "a quiet city street at three in the morning with a lone streetlamp, dark windows and empty sidewalks",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "STRANGE SENSATIONS",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 44,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "One review of many studies found that after about three days without sleep, some people develop symptoms that look a lot like a short lived psychosis, including paranoia.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, holding something up with a paper, with the idea 'after three days' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "AFTER THREE DAYS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 45,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "PARANOIA"
+   },
+   {
+    "narration": "Even then, the brain fights to sleep. Microsleeps grow longer and more frequent, and Randy's friends had to work harder and harder to keep him moving.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Bruce looks worried, pointing while Randy looks sad, standing, with the idea 'the brain fights back' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Bruce",
+      "pose": "point",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bruce",
+     "Randy"
+    ],
+    "card_text": "THE BRAIN FIGHTS BACK",
+    "icon": "power",
+    "sfx": "none",
+    "scene_number": 46,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "Then a real scientist showed up. William Dement, a young sleep researcher from Stanford, read about the project in the newspaper and came down to San Diego to watch.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Dement looks smiling, waving with a paper while Randy looks calm, standing, with the idea 'a scientist arrives' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement",
+     "Randy"
+    ],
+    "card_text": "A SCIENTIST ARRIVES",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "scene_number": 47,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "ENTER DEMENT"
+   },
+   {
+    "narration": "Dement went on to become one of the founders of modern sleep medicine. Back then, he was also concerned about Randy's safety and stayed close.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Dement looks thinking hard, hand on chin with a paper, with the idea 'sleep science pioneer' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement"
+    ],
+    "card_text": "SLEEP SCIENCE PIONEER",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 48,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "A Navy doctor, Lieutenant Commander John Ross, also helped monitor Randy's health. Suddenly, a high school project had real experts in the room.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Ross looks talking, holding something up with a paper while Dement looks calm, standing while Randy looks sad, standing, with the idea 'experts in the room' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Ross",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Dement",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     },
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ross",
+     "Dement",
+     "Randy"
+    ],
+    "card_text": "EXPERTS IN THE ROOM",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 49,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "NAVY DOCTOR"
+   },
+   {
+    "narration": "To keep him awake at night, they reportedly took Randy out driving and played basketball with him. Anything to keep his body moving.",
+    "image_prompt": "Cartoon frame in a highway at dusk: Randy looks smiling, cheering while Bruce looks smiling, waving, with the idea 'keep moving' front and center.",
+    "setting": "city_street",
+    "background": "a wide highway at dusk with glowing headlights, road signs and streetlights flickering on",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Bruce",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Bruce"
+    ],
+    "card_text": "KEEP MOVING",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 50,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "One famous detail comes from Dement himself. Near the end, he played pinball against Randy, and by his own account, Randy kept winning.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties arcade: Randy looks smug, cheering with a trophy while Dement looks shocked, shrugging, with the idea 'the pinball match' front and center.",
+    "setting": "store",
+    "background": "a nineteen-sixties penny arcade with glowing pinball machines, a checkered floor and neon signs",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "cheer",
+      "expression": "smug",
+      "position": "left",
+      "prop": "trophy"
+     },
+     {
+      "name": "Dement",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Dement"
+    ],
+    "card_text": "THE PINBALL MATCH",
+    "icon": "question",
+    "sfx": "cash_register",
+    "scene_number": 51,
+    "chapter": "Day Three: Seeing Things",
+    "popup": "RANDY WINS"
+   },
+   {
+    "narration": "It hints at something real. The tired brain is uneven. Some skills crumble, while others, in short bursts, hold up surprisingly well.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, shrugging, with the idea 'an uneven brain' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "AN UNEVEN BRAIN",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 52,
+    "chapter": "Day Three: Seeing Things",
+    "popup": ""
+   },
+   {
+    "narration": "Day six, day seven, day eight. Randy's speech reportedly became slow and slurred, and he sometimes lost track of what he was saying halfway through a sentence.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks sad, hand on chin, with the idea 'days six to eight' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "DAYS SIX TO EIGHT",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 53,
+    "chapter": "Randy's Final Days",
+    "popup": "DAY 8"
+   },
+   {
+    "narration": "His short term memory faded fast. Asked to count backward from one hundred by sevens, he reportedly stopped partway and forgot what he was doing.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks worried, shrugging while Ross looks thinking hard, holding something up with a paper, with the idea 'counting backward' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Ross",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Ross"
+    ],
+    "card_text": "COUNTING BACKWARD",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 54,
+    "chapter": "Randy's Final Days",
+    "popup": "100, 93, ..."
+   },
+   {
+    "narration": "Yet Randy did not collapse. In fact, the people around him were surprised by how physically normal he seemed in some ways.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Dement looks shocked, hand on chin with a paper while Randy looks calm, waving, with the idea 'surprisingly steady' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Randy",
+      "pose": "wave",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement",
+     "Randy"
+    ],
+    "card_text": "SURPRISINGLY STEADY",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 55,
+    "chapter": "Randy's Final Days",
+    "popup": ""
+   },
+   {
+    "narration": "Hour two hundred sixty. Randy passed the old record. But he and his team kept going a little longer, just to make sure the new mark was clear.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks smiling, cheering while Bruce looks smiling, cheering, with the idea 'past the record' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Bruce",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy",
+     "Bruce"
+    ],
+    "card_text": "PAST THE RECORD",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "scene_number": 56,
+    "chapter": "Randy's Final Days",
+    "popup": "RECORD!"
+   },
+   {
+    "narration": "On January eighth, nineteen sixty four, after about two hundred sixty four hours, Randy Gardner finally stopped. That is eleven days and roughly twenty four minutes.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks smiling, cheering with a trophy, with the idea 'two hundred sixty four hours' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "TWO HUNDRED SIXTY FOUR HOURS",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "scene_number": 57,
+    "chapter": "Randy's Final Days",
+    "popup": "264 HOURS"
+   },
+   {
+    "narration": "Before going to bed, he reportedly held a press conference. By most accounts, he spoke clearly and answered questions without falling apart.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties press room: Randy looks talking, pointing, with the idea 'the press conference' front and center.",
+    "setting": "office",
+    "background": "a nineteen-sixties press room with microphones on a long table, flash cameras and a plain banner wall",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "THE PRESS CONFERENCE",
+    "icon": "phone",
+    "sfx": "none",
+    "scene_number": 58,
+    "chapter": "Randy's Final Days",
+    "popup": "PRESS TIME"
+   },
+   {
+    "narration": "Then he was taken to a hospital, hooked up to brain monitors and allowed to sleep. Everyone wanted to know how long someone sleeps after eleven days awake.",
+    "image_prompt": "Cartoon frame in a calm hospital ward: Dement looks thinking hard, holding something up with a paper while Randy looks sad, standing, with the idea 'how long will he sleep?' front and center.",
+    "setting": "hospital",
+    "background": "a calm nineteen-sixties hospital room with a single bed, a brain wave machine and soft night lighting",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement",
+     "Randy"
+    ],
+    "card_text": "HOW LONG WILL HE SLEEP?",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 59,
+    "chapter": "Randy's Final Days",
+    "popup": "HOW LONG?"
+   },
+   {
+    "narration": "Twenty hours? Two days? A week? The answer surprised almost everyone. He reportedly slept about fourteen hours, then woke up feeling fairly normal.",
+    "image_prompt": "Cartoon frame in a calm hospital ward: Randy looks smiling, waving, with the idea 'only fourteen hours' front and center.",
+    "setting": "hospital",
+    "background": "a calm nineteen-sixties hospital room with a single bed, a brain wave machine and soft night lighting",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "ONLY FOURTEEN HOURS",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "scene_number": 60,
+    "chapter": "Randy's Final Days",
+    "popup": "14 HOURS"
+   },
+   {
+    "narration": "Over the next few nights he slept a bit longer than usual, but never came close to paying back every lost hour. The brain does not keep a perfect tab.",
+    "image_prompt": "Cartoon frame in a calm hospital ward: Dement looks talking, pointing with a paper, with the idea 'no perfect tab' front and center.",
+    "setting": "hospital",
+    "background": "a calm nineteen-sixties hospital room with a single bed, a brain wave machine and soft night lighting",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement"
+    ],
+    "card_text": "NO PERFECT TAB",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 61,
+    "chapter": "Randy's Final Days",
+    "popup": ""
+   },
+   {
+    "narration": "Randy's feat made headlines worldwide. Others soon claimed longer stretches, but his remains one of the best documented, thanks to the scientists watching.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties press room: Randy looks smiling, holding something up with a paper, with the idea 'world headlines' front and center.",
+    "setting": "office",
+    "background": "a nineteen-sixties press room with microphones on a long table, flash cameras and a plain banner wall",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "WORLD HEADLINES",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "scene_number": 62,
+    "chapter": "Randy's Final Days",
+    "popup": "HEADLINES"
+   },
+   {
+    "narration": "Today you will not find a Guinness record for staying awake. Guinness World Records reportedly stopped accepting these attempts years ago because of the health risks.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties press room: Bruce looks calm, shrugging with a paper, with the idea 'no more records' front and center.",
+    "setting": "office",
+    "background": "a nineteen-sixties press room with microphones on a long table, flash cameras and a plain banner wall",
+    "actors": [
+     {
+      "name": "Bruce",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bruce"
+    ],
+    "card_text": "NO MORE RECORDS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 63,
+    "chapter": "Randy's Final Days",
+    "popup": "RETIRED"
+   },
+   {
+    "narration": "And a part that rarely makes headlines. Decades later, Randy said in interviews that he struggled with insomnia for years. Whether the experiment caused it, nobody can say for sure.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks sad, hand on chin, with the idea 'the long aftermath' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "THE LONG AFTERMATH",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 64,
+    "chapter": "Randy's Final Days",
+    "popup": "INSOMNIA"
+   },
+   {
+    "narration": "So can a person actually die from not sleeping? It is a fair question, and the honest answer is that science still does not fully know.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks thinking hard, shrugging, with the idea 'can it kill you?' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "CAN IT KILL YOU?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 65,
+    "chapter": "What Science Actually Knows",
+    "popup": "CAN IT KILL?"
+   },
+   {
+    "narration": "Nobody would test that on people. But in the nineteen eighties, researcher Allan Rechtschaffen ran sleep deprivation experiments on rats at the University of Chicago.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, holding something up with a paper, with the idea 'the rat experiments' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THE RAT EXPERIMENTS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 66,
+    "chapter": "What Science Actually Knows",
+    "popup": "1980s LAB"
+   },
+   {
+    "narration": "Rats kept from sleeping completely died within a few weeks. They ate more but lost weight, their body temperature dropped, and their skin and fur started breaking down.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks sad, standing with a paper, with the idea 'within a few weeks' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "WITHIN A FEW WEEKS",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 67,
+    "chapter": "What Science Actually Knows",
+    "popup": ""
+   },
+   {
+    "narration": "For years, nobody could pin down exactly why. Then in twenty twenty, a Harvard team studying sleep deprived fruit flies and mice found something surprising in the gut.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks shocked, pointing with a magnifier, with the idea 'a clue in the gut' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A CLUE IN THE GUT",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "scene_number": 68,
+    "chapter": "What Science Actually Knows",
+    "popup": "THE GUT?!"
+   },
+   {
+    "narration": "Harmful molecules called reactive oxygen species were building up there. When the researchers fed the flies antioxidants, they lived roughly normal lifespans while still not sleeping.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, holding something up with a paper, with the idea 'toxic buildup' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "TOXIC BUILDUP",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 69,
+    "chapter": "What Science Actually Knows",
+    "popup": ""
+   },
+   {
+    "narration": "That does not mean the same happens in people, and no vitamin can replace sleep. But it hints that sleep matters for the whole body, not just the brain.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks calm, hands on hips, with the idea 'not a shortcut' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "NOT A SHORTCUT",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 70,
+    "chapter": "What Science Actually Knows",
+    "popup": "NO SHORTCUT"
+   },
+   {
+    "narration": "There is also a very rare inherited disease, fatal familial insomnia, where people gradually lose the ability to sleep. But it involves brain damage, so it is different from simply staying up.",
+    "image_prompt": "Cartoon frame in a calm hospital ward: Priya looks sad, hand on chin with a paper, with the idea 'a rare disease' front and center.",
+    "setting": "hospital",
+    "background": "a calm nineteen-sixties hospital room with a single bed, a brain wave machine and soft night lighting",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A RARE DISEASE",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 71,
+    "chapter": "What Science Actually Knows",
+    "popup": ""
+   },
+   {
+    "narration": "Everyday sleep loss is clearer. Sleeping too little night after night has been linked to higher risks of heart disease, diabetes, obesity and depression.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'the long game' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THE LONG GAME",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 72,
+    "chapter": "What Science Actually Knows",
+    "popup": "LINKED RISKS"
+   },
+   {
+    "narration": "Groups like the American Academy of Sleep Medicine generally recommend that adults get at least seven hours a night. Teens are usually advised to get even more.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks smiling, holding something up with a paper, with the idea 'seven hours plus' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "SEVEN HOURS PLUS",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 73,
+    "chapter": "What Science Actually Knows",
+    "popup": "7+ HOURS"
+   },
+   {
+    "narration": "Now the sneaky one. In one lab study, people held to six hours a night for two weeks did about as badly on attention tests as people kept up for a night or two.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks shocked, pointing with a paper while Maya looks shocked, standing, with the idea 'six hours, two weeks' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "SIX HOURS, TWO WEEKS",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "scene_number": 74,
+    "chapter": "What Science Actually Knows",
+    "popup": "6 HOURS"
+   },
+   {
+    "narration": "Even worse, the six hour sleepers said they felt only a little sleepy. Their performance kept sliding, but their sense of how tired they were leveled off.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Maya looks smug, hands on hips, with the idea 'you stop noticing' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "YOU STOP NOTICING",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 75,
+    "chapter": "What Science Actually Knows",
+    "popup": "FEELS NORMAL"
+   },
+   {
+    "narration": "Short sleep sneaks up on you. You feel adapted while your brain quietly runs at a disadvantage.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, shrugging, with the idea 'the sneaky deficit' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THE SNEAKY DEFICIT",
+    "icon": "warning",
+    "sfx": "none",
+    "scene_number": 76,
+    "chapter": "What Science Actually Knows",
+    "popup": ""
+   },
+   {
+    "narration": "Then there is driving. At highway speed, a microsleep of a few seconds can carry a car roughly a football field with nobody really steering.",
+    "image_prompt": "Cartoon frame in a highway at dusk: Maya looks shocked, standing, with the idea 'a football field blind' front and center.",
+    "setting": "city_street",
+    "background": "a wide highway at dusk with glowing headlights, road signs and streetlights flickering on",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "A FOOTBALL FIELD BLIND",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "scene_number": 77,
+    "chapter": "What Science Actually Knows",
+    "popup": "NO ONE STEERING"
+   },
+   {
+    "narration": "That is why sleep scientists keep saying it. Being tired is not a lack of willpower. It is a biological need, like food or water.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing, with the idea 'a biological need' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A BIOLOGICAL NEED",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 78,
+    "chapter": "What Science Actually Knows",
+    "popup": "NOT WEAKNESS"
+   },
+   {
+    "narration": "So why do we need it so badly? Scientists have clues, memory, cleanup, repair and emotion, but no single agreed answer. Sleep remains one of biology's great mysteries.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks thinking hard, hand on chin, with the idea 'still a mystery' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "STILL A MYSTERY",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 79,
+    "chapter": "What Science Actually Knows",
+    "popup": "WHY?"
+   },
+   {
+    "narration": "Let's go back to Maya, our made up student. After her all nighter, she finally falls into bed. What happens next is the brain's version of catching up.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smiling, standing, with the idea 'catching up' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "CATCHING UP",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 80,
+    "chapter": "The Night You Pay It Back",
+    "popup": "LIGHTS OUT"
+   },
+   {
+    "narration": "Her first stretch of sleep is packed with extra deep, slow wave sleep. Her brain seems to put it first, as if clearing the backlog of sleep pressure.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, pointing while Maya looks calm, standing, with the idea 'deep sleep first' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Maya",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Maya"
+    ],
+    "card_text": "DEEP SLEEP FIRST",
+    "icon": "chart_down",
+    "sfx": "none",
+    "scene_number": 81,
+    "chapter": "The Night You Pay It Back",
+    "popup": "DEEP SLEEP"
+   },
+   {
+    "narration": "Later she may get extra REM sleep, the stage linked to vivid dreams. Scientists call this a rebound, which is why a recovery night can bring wild dreams.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Priya looks talking, holding something up with a paper, with the idea 'the rem rebound' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THE REM REBOUND",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 82,
+    "chapter": "The Night You Pay It Back",
+    "popup": "REM REBOUND"
+   },
+   {
+    "narration": "But just like Randy, Maya will not get back every lost hour. The brain seems to recover the most important parts of sleep rather than the full time.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks thinking hard, hand on chin, with the idea 'quality over hours' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "QUALITY OVER HOURS",
+    "icon": "scale",
+    "sfx": "none",
+    "scene_number": 83,
+    "chapter": "The Night You Pay It Back",
+    "popup": ""
+   },
+   {
+    "narration": "After one good night, many of her symptoms fade. After weeks of short sleep, though, some research suggests it can take more than one night to fully bounce back.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smiling, waving with a coffee, with the idea 'the bounce back' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "THE BOUNCE BACK",
+    "icon": "chart_up",
+    "sfx": "none",
+    "scene_number": 84,
+    "chapter": "The Night You Pay It Back",
+    "popup": ""
+   },
+   {
+    "narration": "So what did Randy Gardner's eleven days really prove? Not that sleep is optional. If anything, it showed how hard the brain fights to get the sleep it needs.",
+    "image_prompt": "Cartoon frame in a nineteen-sixties San Diego living room: Randy looks thinking hard, hand on chin, with the idea 'what it proved' front and center.",
+    "setting": "home",
+    "background": "a cozy nineteen-sixties San Diego living room at night with a wood console TV, a record player, a plaid couch and palm trees outside the window",
+    "actors": [
+     {
+      "name": "Randy",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Randy"
+    ],
+    "card_text": "WHAT IT PROVED",
+    "icon": "question",
+    "sfx": "none",
+    "scene_number": 85,
+    "chapter": "The Night You Pay It Back",
+    "popup": "THE LESSON"
+   },
+   {
+    "narration": "It also gave researchers a rare look at extreme sleep loss. A study like that would almost certainly not be approved today, so it may stay one of a kind.",
+    "image_prompt": "Cartoon frame in a sleep research lab: Dement looks thinking hard, holding something up with a paper, with the idea 'one of a kind' front and center.",
+    "setting": "lab",
+    "background": "a clean sleep research lab with a bed covered in sensor wires, glowing brain wave monitors and a large wall clock",
+    "actors": [
+     {
+      "name": "Dement",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dement"
+    ],
+    "card_text": "ONE OF A KIND",
+    "icon": "person",
+    "sfx": "none",
+    "scene_number": 86,
+    "chapter": "The Night You Pay It Back",
+    "popup": ""
+   },
+   {
+    "narration": "Hour zero, you feel fine. Hour twenty four, you are about as impaired as someone who has been drinking. Day three, the world bends. Day eleven, history books.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks talking, pointing while Randy looks calm, standing, with the idea 'the whole timeline' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Randy",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Randy"
+    ],
+    "card_text": "THE WHOLE TIMELINE",
+    "icon": "clock",
+    "sfx": "none",
+    "scene_number": 87,
+    "chapter": "The Night You Pay It Back",
+    "popup": "0 TO 11 DAYS"
+   },
+   {
+    "narration": "And all of it is fixed by the one thing we keep skipping. Your brain is not lazy for wanting sleep. It is doing maintenance.",
+    "image_prompt": "Cartoon frame in a brain science lecture hall: Priya looks smiling, hands on hips, with the idea 'invisible maintenance' front and center.",
+    "setting": "classroom",
+    "background": "a bright lecture hall with a big chalkboard covered in simple brain and clock doodles",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hips",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "INVISIBLE MAINTENANCE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "scene_number": 88,
+    "chapter": "The Night You Pay It Back",
+    "popup": ""
+   },
+   {
+    "narration": "So tonight, maybe close the laptop a little earlier. Your memory, your mood and your immune system will thank you. And nobody needs eleven days to prove it.",
+    "image_prompt": "Cartoon frame in a late-night dorm room: Maya looks smiling, waving with a laptop, with the idea 'close the laptop' front and center.",
+    "setting": "home",
+    "background": "a modern college dorm room at night with a glowing laptop, a desk lamp, stacks of textbooks, coffee cups and an unmade bed",
+    "actors": [
+     {
+      "name": "Maya",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Maya"
+    ],
+    "card_text": "CLOSE THE LAPTOP",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "scene_number": 89,
+    "chapter": "The Night You Pay It Back",
+    "popup": "GOOD NIGHT"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Scientists Still Argue About Why You Have Fingerprints",
+   "description": "Fingerprints were supposed to help you grip. Then scientists tested it, and the answer got a lot stranger.",
+   "tags": [
+    "fingerprints",
+    "why do we have fingerprints",
+    "human body facts",
+    "koala fingerprints",
+    "science facts",
+    "biology"
+   ],
+   "hashtags": [
+    "#science",
+    "#humanbody",
+    "#fingerprints"
+   ],
+   "characters": [
+    {
+     "name": "Leo",
+     "look": "Composite made up detective with spiky brown hair in a tan vest",
+     "skin": "tan",
+     "hair": "spiky",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#C8A165",
+     "bottom": "#3E2723",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up biologist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Your fingerprints are unique. But scientists still argue about why you have them at all.",
+     "image_prompt": "Cartoon frame in a cozy detective office: Leo looks shocked, holding something up with a magnifier, with the idea 'why fingerprints?' front and center.",
+     "setting": "office",
+     "background": "a cozy detective office with a corkboard of clues, a desk lamp and a magnifying glass on the desk",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "WHY FINGERPRINTS?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "NOBODY KNOWS?"
+    },
+    {
+     "narration": "Leo, a made up detective, figured the answer was obvious. Fingerprints help you grip things, right?",
+     "image_prompt": "Cartoon frame in a cozy detective office: Leo looks smug, hands on hips, with the idea 'for grip, right?' front and center.",
+     "setting": "office",
+     "background": "a cozy detective office with a corkboard of clues, a desk lamp and a magnifying glass on the desk",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "FOR GRIP, RIGHT?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That was the classic idea. Then in two thousand nine, researchers actually tested it on smooth surfaces.",
+     "image_prompt": "Cartoon frame in a bright biology lab: Ana looks talking, holding something up with a paper, with the idea 'the grip test' front and center.",
+     "setting": "lab",
+     "background": "a bright biology lab with a microscope, a giant fingerprint poster and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE GRIP TEST",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "TESTED"
+    },
+    {
+     "narration": "The twist? On smooth, dry surfaces, the ridges seemed to reduce grip, because less skin was touching.",
+     "image_prompt": "Cartoon frame in a bright biology lab: Ana looks shocked, pointing while Leo looks shocked, standing, with the idea 'less grip, not more' front and center.",
+     "setting": "lab",
+     "background": "a bright biology lab with a microscope, a giant fingerprint poster and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Leo",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Leo"
+     ],
+     "card_text": "LESS GRIP, NOT MORE",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "PLOT TWIST"
+    },
+    {
+     "narration": "One leading idea is that the ridges channel water away when things get wet.",
+     "image_prompt": "Cartoon frame in a bright biology lab: Ana looks talking, pointing, with the idea 'wet grip' front and center.",
+     "setting": "lab",
+     "background": "a bright biology lab with a microscope, a giant fingerprint poster and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "WET GRIP",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Another is touch. When you slide a finger, the ridges seem to amplify tiny vibrations, helping you feel textures.",
+     "image_prompt": "Cartoon frame in a bright biology lab: Ana looks smiling, holding something up with a paper, with the idea 'super touch' front and center.",
+     "setting": "lab",
+     "background": "a bright biology lab with a microscope, a giant fingerprint poster and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "SUPER TOUCH",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "FEEL MORE"
+    },
+    {
+     "narration": "Your prints formed in the womb, shaped by pressure, growth and plain random chance.",
+     "image_prompt": "Cartoon frame in a bright biology lab: Ana looks thinking hard, hand on chin, with the idea 'made before birth' front and center.",
+     "setting": "lab",
+     "background": "a bright biology lab with a microscope, a giant fingerprint poster and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "MADE BEFORE BIRTH",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That randomness is why even identical twins, with the same genes, get different patterns.",
+     "image_prompt": "Cartoon frame in a cozy detective office: Leo looks thinking hard, hand on chin with a magnifier, with the idea 'twins don't match' front and center.",
+     "setting": "office",
+     "background": "a cozy detective office with a corkboard of clues, a desk lamp and a magnifying glass on the desk",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "TWINS DON'T MATCH",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "And the weirdest part? Koalas have fingerprints so similar to ours, they can be hard to tell apart.",
+     "image_prompt": "Cartoon frame in a cozy detective office: Leo looks shocked, standing with a magnifier, with the idea 'koala prints' front and center.",
+     "setting": "office",
+     "background": "a cozy detective office with a corkboard of clues, a desk lamp and a magnifying glass on the desk",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "KOALA PRINTS",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "KOALAS?!"
+    }
+   ]
+  },
+  {
+   "title": "Why Your Voice Sounds So Weird on Recordings",
+   "description": "That voice on the recording that makes you cringe? It is the one everyone else hears. Here is why yours sounds different.",
+   "tags": [
+    "voice on recordings",
+    "why does my voice sound weird",
+    "bone conduction",
+    "voice confrontation",
+    "human body facts",
+    "science"
+   ],
+   "hashtags": [
+    "#science",
+    "#humanbody",
+    "#voice"
+   ],
+   "characters": [
+    {
+     "name": "Jada",
+     "look": "Composite made up podcaster with long black hair in a coral hoodie and headphones",
+     "skin": "dark",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#FF7F6B",
+     "bottom": "#2E2E3A",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up hearing scientist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Ever heard a recording of yourself and thought, that is not my voice? Bad news. It is.",
+     "image_prompt": "Cartoon frame in a home podcast studio: Jada looks shocked, holding something up with a phone, with the idea 'that's not me?' front and center.",
+     "setting": "home",
+     "background": "a small home podcast studio with foam panels, a microphone on a stand and a glowing laptop",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "THAT'S NOT ME?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "THAT'S ME?!"
+    },
+    {
+     "narration": "Jada, a made up podcaster, hates hearing her clips. She has a scientific excuse.",
+     "image_prompt": "Cartoon frame in a home podcast studio: Jada looks angry, hands on hips with a laptop, with the idea 'the cringe' front and center.",
+     "setting": "home",
+     "background": "a small home podcast studio with foam panels, a microphone on a stand and a glowing laptop",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "THE CRINGE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "When you talk, sound reaches your inner ear two ways. One is through the air.",
+     "image_prompt": "Cartoon frame in a hearing science lab: Ana looks talking, pointing, with the idea 'path one: air' front and center.",
+     "setting": "lab",
+     "background": "a hearing science lab with a giant ear diagram, sound wave screens and a skull model",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "PATH ONE: AIR",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "TWO PATHS"
+    },
+    {
+     "narration": "The other path runs through your skull. Your bones carry vibrations straight to your inner ear.",
+     "image_prompt": "Cartoon frame in a hearing science lab: Ana looks talking, holding something up with a paper, with the idea 'path two: bone' front and center.",
+     "setting": "lab",
+     "background": "a hearing science lab with a giant ear diagram, sound wave screens and a skull model",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "PATH TWO: BONE",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "BONE SOUND"
+    },
+    {
+     "narration": "Bone boosts low tones, so inside your head, your voice sounds deeper.",
+     "image_prompt": "Cartoon frame in a hearing science lab: Ana looks smiling, pointing while Jada looks thinking hard, standing, with the idea 'the deep voice' front and center.",
+     "setting": "lab",
+     "background": "a hearing science lab with a giant ear diagram, sound wave screens and a skull model",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Jada",
+       "pose": "idle",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Jada"
+     ],
+     "card_text": "THE DEEP VOICE",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "DEEPER"
+    },
+    {
+     "narration": "A recording only catches the air path. That is the voice everyone else has heard all along.",
+     "image_prompt": "Cartoon frame in a home podcast studio: Jada looks shocked, standing with a phone, with the idea 'the real you' front and center.",
+     "setting": "home",
+     "background": "a small home podcast studio with foam panels, a microphone on a stand and a glowing laptop",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "THE REAL YOU",
+     "icon": "phone",
+     "sfx": "bass_thud",
+     "popup": "THE REAL YOU"
+    },
+    {
+     "narration": "Researchers call the cringe voice confrontation. Your brain expected one voice and got a stranger.",
+     "image_prompt": "Cartoon frame in a hearing science lab: Ana looks talking, shrugging, with the idea 'voice confrontation' front and center.",
+     "setting": "lab",
+     "background": "a hearing science lab with a giant ear diagram, sound wave screens and a skull model",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "shrug",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "VOICE CONFRONTATION",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "The twist? In one study, people rated their own voice as more attractive when they did not realize it was theirs.",
+     "image_prompt": "Cartoon frame in a hearing science lab: Ana looks shocked, holding something up with a paper while Jada looks smiling, standing, with the idea 'secretly liked it' front and center.",
+     "setting": "lab",
+     "background": "a hearing science lab with a giant ear diagram, sound wave screens and a skull model",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Jada",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Jada"
+     ],
+     "card_text": "SECRETLY LIKED IT",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "PLOT TWIST"
+    },
+    {
+     "narration": "So the voice you hate is the one your friends actually know and like.",
+     "image_prompt": "Cartoon frame in a home podcast studio: Jada looks smiling, waving with a phone, with the idea 'your friends like it' front and center.",
+     "setting": "home",
+     "background": "a small home podcast studio with foam panels, a microphone on a stand and a glowing laptop",
+     "actors": [
+      {
+       "name": "Jada",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jada"
+     ],
+     "card_text": "YOUR FRIENDS LIKE IT",
+     "icon": "person",
+     "sfx": "bass_thud",
+     "popup": "IT'S FINE"
+    }
+   ]
+  },
+  {
+   "title": "Why We Hiccup (One Man Did for 68 Years)",
+   "description": "One man reportedly hiccupped for about sixty eight years. The reason we hiccup at all may go back to tadpoles.",
+   "tags": [
+    "hiccups",
+    "why do we hiccup",
+    "charles osborne",
+    "longest hiccups",
+    "human body facts",
+    "evolution"
+   ],
+   "hashtags": [
+    "#science",
+    "#humanbody",
+    "#hiccups"
+   ],
+   "characters": [
+    {
+     "name": "Osborne",
+     "look": "Real Iowa farmer Charles Osborne shown neutrally with short grey hair in a plaid-style vest and a flat cap",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "vest",
+     "top": "#8D6E63",
+     "bottom": "#3E2723",
+     "hat": "flatcap"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up biologist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "One Iowa man reportedly hiccupped for about sixty eight years. So what is a hiccup?",
+     "image_prompt": "Cartoon frame in an Iowa farm: Osborne looks shocked, standing, with the idea 'sixty eight years' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a wide green Iowa farm with a red barn, a wooden fence and corn fields under a blue sky",
+     "actors": [
+      {
+       "name": "Osborne",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Osborne"
+     ],
+     "card_text": "SIXTY EIGHT YEARS",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "68 YEARS!"
+    },
+    {
+     "narration": "It starts with your diaphragm, the big muscle under your lungs that helps you breathe.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks talking, pointing, with the idea 'the diaphragm' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE DIAPHRAGM",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "DIAPHRAGM"
+    },
+    {
+     "narration": "Sometimes it suddenly spasms and yanks in a quick gulp of air.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks shocked, holding something up with a paper, with the idea 'the spasm' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE SPASM",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "SPASM"
+    },
+    {
+     "narration": "A split second later, your vocal cords slam shut. That snap is the hic.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks talking, pointing, with the idea 'the snap' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE SNAP",
+     "icon": "power",
+     "sfx": "bass_thud",
+     "popup": "HIC!"
+    },
+    {
+     "narration": "Eating fast, fizzy drinks or swallowed air can trigger it. Most bouts stop within minutes.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks talking, holding something up with a food, with the idea 'common triggers' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "COMMON TRIGGERS",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "But why do we have this reflex at all? Nobody knows for sure, and one theory is wild.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks thinking hard, shrugging, with the idea 'why at all?' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "WHY AT ALL?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "WHY?"
+    },
+    {
+     "narration": "Some scientists think it may be a leftover from distant ancestors, like how tadpoles pump water over their gills.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks shocked, pointing, with the idea 'a tadpole leftover' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "A TADPOLE LEFTOVER",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": "TADPOLES?!"
+    },
+    {
+     "narration": "Another idea says it helps babies burp up swallowed air. Babies hiccup a lot, even before birth.",
+     "image_prompt": "Cartoon frame in a biology lab: Ana looks smiling, holding something up with a paper, with the idea 'the baby burp idea' front and center.",
+     "setting": "lab",
+     "background": "a biology lab with a big diagram of the lungs and diaphragm, a frog tank and glass beakers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE BABY BURP IDEA",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "As for Charles Osborne, his hiccups reportedly stopped on their own, about a year before he died.",
+     "image_prompt": "Cartoon frame in an Iowa farm: Osborne looks smiling, waving, with the idea 'finally quiet' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a wide green Iowa farm with a red barn, a wooden fence and corn fields under a blue sky",
+     "actors": [
+      {
+       "name": "Osborne",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Osborne"
+     ],
+     "card_text": "FINALLY QUIET",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "SILENCE"
+    }
+   ]
+  },
+  {
+   "title": "Why You Can't Remember Being a Baby",
+   "description": "You learned to walk and talk as a baby, but you remember none of it. New research suggests those memories may not be gone.",
+   "tags": [
+    "infantile amnesia",
+    "why cant you remember being a baby",
+    "baby memories",
+    "hippocampus",
+    "brain facts",
+    "psychology"
+   ],
+   "hashtags": [
+    "#science",
+    "#brain",
+    "#memory"
+   ],
+   "characters": [
+    {
+     "name": "Tom",
+     "look": "Composite made up dad with short brown hair and a beard in a green shirt",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": true,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#43A047",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up brain scientist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "You learned to walk and talk as a baby. So why can't you remember any of it?",
+     "image_prompt": "Cartoon frame in a family living room: Tom looks shocked, hand on chin, with the idea 'where did it go?' front and center.",
+     "setting": "home",
+     "background": "a warm family living room with baby photos on the wall, toys on the rug and a birthday banner",
+     "actors": [
+      {
+       "name": "Tom",
+       "pose": "think",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tom"
+     ],
+     "card_text": "WHERE DID IT GO?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "ZERO MEMORIES"
+    },
+    {
+     "narration": "It is called infantile amnesia. Most adults' earliest memories reach back to around age three.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks talking, pointing, with the idea 'infantile amnesia' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "INFANTILE AMNESIA",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "AGE 3 OR 4"
+    },
+    {
+     "narration": "Tom, a made up dad, swears he remembers his second birthday. It might be borrowed from photos.",
+     "image_prompt": "Cartoon frame in a family living room: Tom looks smug, holding something up with a paper, with the idea 'a borrowed memory' front and center.",
+     "setting": "home",
+     "background": "a warm family living room with baby photos on the wall, toys on the rug and a birthday banner",
+     "actors": [
+      {
+       "name": "Tom",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tom"
+     ],
+     "card_text": "A BORROWED MEMORY",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "REALLY?"
+    },
+    {
+     "narration": "For years, many thought babies could not form memories because the hippocampus, the brain's memory hub, was too immature.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks talking, holding something up with a paper, with the idea 'the memory hub' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE MEMORY HUB",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In twenty twenty five, a Yale team scanned awake babies looking at pictures.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks smiling, pointing, with the idea 'the yale scans' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE YALE SCANS",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "NEW STUDY"
+    },
+    {
+     "narration": "When the hippocampus lit up more, babies were likelier to recognize the picture later, some around age one.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks shocked, pointing while Tom looks shocked, standing, with the idea 'babies do remember' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Tom",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Tom"
+     ],
+     "card_text": "BABIES DO REMEMBER",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "PLOT TWIST"
+    },
+    {
+     "narration": "So memories may get made. The puzzle is why we cannot retrieve them.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks thinking hard, shrugging, with the idea 'the real puzzle' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE REAL PUZZLE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "One theory says a baby's brain grows so fast that it may scramble the paths to old memories.",
+     "image_prompt": "Cartoon frame in a baby brain research lab: Ana looks talking, holding something up with a paper, with the idea 'scrambled paths' front and center.",
+     "setting": "lab",
+     "background": "a gentle baby brain research lab with a colorful screen, a soft scanner and a brain poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "SCRAMBLED PATHS",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Your baby memories might not be gone. Just locked away, with the key lost.",
+     "image_prompt": "Cartoon frame in a family living room: Tom looks thinking hard, holding something up with a box, with the idea 'locked away' front and center.",
+     "setting": "home",
+     "background": "a warm family living room with baby photos on the wall, toys on the rug and a birthday banner",
+     "actors": [
+      {
+       "name": "Tom",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tom"
+     ],
+     "card_text": "LOCKED AWAY",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "KEY LOST"
+    }
+   ]
+  },
+  {
+   "title": "Spicy Food Tricks Your Brain Into Feeling Fire",
+   "description": "Hot peppers do not actually change the temperature in your mouth. They hack a sensor that won its discoverer a Nobel Prize.",
+   "tags": [
+    "spicy food",
+    "why is spicy food hot",
+    "capsaicin",
+    "trpv1",
+    "nobel prize",
+    "food science"
+   ],
+   "hashtags": [
+    "#science",
+    "#food",
+    "#spicy"
+   ],
+   "characters": [
+    {
+     "name": "Marco",
+     "look": "Composite made up taco fan with short black hair in a red shirt",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#D32F2F",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up scientist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Eat a hot pepper and your mouth burns. But the temperature has not changed.",
+     "image_prompt": "Cartoon frame in a colorful taco kitchen: Marco looks shocked, holding something up with a food, with the idea 'fake fire' front and center.",
+     "setting": "kitchen",
+     "background": "a colorful kitchen with strings of red chili peppers, a hot sauce shelf and a plate of tacos on the counter",
+     "actors": [
+      {
+       "name": "Marco",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marco"
+     ],
+     "card_text": "FAKE FIRE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "IT'S NOT HOT?!"
+    },
+    {
+     "narration": "Marco, a made up taco fan, wants to know why. Blame capsaicin, a chemical in chili peppers.",
+     "image_prompt": "Cartoon frame in a colorful taco kitchen: Marco looks thinking hard, hand on chin with a food, with the idea 'meet capsaicin' front and center.",
+     "setting": "kitchen",
+     "background": "a colorful kitchen with strings of red chili peppers, a hot sauce shelf and a plate of tacos on the counter",
+     "actors": [
+      {
+       "name": "Marco",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marco"
+     ],
+     "card_text": "MEET CAPSAICIN",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "CAPSAICIN"
+    },
+    {
+     "narration": "Your mouth has heat sensors called TRPV one that warn you about real, scalding heat.",
+     "image_prompt": "Cartoon frame in a taste science lab: Ana looks talking, pointing, with the idea 'heat sensors' front and center.",
+     "setting": "lab",
+     "background": "a taste science lab with a giant tongue diagram, chili peppers in jars and a thermometer poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "HEAT SENSORS",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "HEAT ALARM"
+    },
+    {
+     "narration": "Capsaicin switches those sensors on. Your brain hears fire, even though there is none.",
+     "image_prompt": "Cartoon frame in a taste science lab: Ana looks shocked, holding something up with a paper while Marco looks shocked, standing with a food, with the idea 'the brain is fooled' front and center.",
+     "setting": "lab",
+     "background": "a taste science lab with a giant tongue diagram, chili peppers in jars and a thermometer poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Marco",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Marco"
+     ],
+     "card_text": "THE BRAIN IS FOOLED",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "FIRE!"
+    },
+    {
+     "narration": "So you sweat and tear up, trying to cool down from fake heat.",
+     "image_prompt": "Cartoon frame in a colorful taco kitchen: Marco looks worried, standing with a food, with the idea 'cooling fake heat' front and center.",
+     "setting": "kitchen",
+     "background": "a colorful kitchen with strings of red chili peppers, a hot sauce shelf and a plate of tacos on the counter",
+     "actors": [
+      {
+       "name": "Marco",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marco"
+     ],
+     "card_text": "COOLING FAKE HEAT",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Scientist David Julius helped find that sensor, and in twenty twenty one he shared a Nobel Prize.",
+     "image_prompt": "Cartoon frame in a taste science lab: Ana looks smiling, holding something up with a trophy, with the idea 'a nobel discovery' front and center.",
+     "setting": "lab",
+     "background": "a taste science lab with a giant tongue diagram, chili peppers in jars and a thermometer poster",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "trophy"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "A NOBEL DISCOVERY",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": "NOBEL PRIZE"
+    },
+    {
+     "narration": "The twist? Birds barely feel capsaicin. Their version of the sensor hardly reacts to it.",
+     "image_prompt": "Cartoon frame in a sunny chili pepper patch: Ana looks shocked, pointing, with the idea 'birds don't care' front and center.",
+     "setting": "forest",
+     "background": "a sunny wild pepper patch at the edge of a forest with bright red chilies on green bushes",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "BIRDS DON'T CARE",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "PLOT TWIST"
+    },
+    {
+     "narration": "That may help peppers. Mammals crush seeds when chewing, but birds swallow them whole and spread them far.",
+     "image_prompt": "Cartoon frame in a sunny chili pepper patch: Ana looks talking, pointing, with the idea 'birds plant peppers' front and center.",
+     "setting": "forest",
+     "background": "a sunny wild pepper patch at the edge of a forest with bright red chilies on green bushes",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "BIRDS PLANT PEPPERS",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Tip: water spreads the burn. Milk tends to work better, because a protein in it helps carry capsaicin away.",
+     "image_prompt": "Cartoon frame in a colorful taco kitchen: Marco looks smiling, holding something up with a food, with the idea 'milk beats water' front and center.",
+     "setting": "kitchen",
+     "background": "a colorful kitchen with strings of red chili peppers, a hot sauce shelf and a plate of tacos on the counter",
+     "actors": [
+      {
+       "name": "Marco",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marco"
+     ],
+     "card_text": "MILK BEATS WATER",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "GRAB MILK"
+    }
+   ]
+  },
+  {
+   "title": "You're Taller in the Morning Than at Night",
+   "description": "You shrink a little every single day, and grow back every night. In space, astronauts grow even more.",
+   "tags": [
+    "taller in the morning",
+    "spinal discs",
+    "astronauts taller in space",
+    "human body facts",
+    "height",
+    "science"
+   ],
+   "hashtags": [
+    "#science",
+    "#humanbody",
+    "#space"
+   ],
+   "characters": [
+    {
+     "name": "Ravi",
+     "look": "Composite made up basketball player with short black hair in an orange jersey-style shirt",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#F57C00",
+     "bottom": "#1A237E",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite made up scientist with a red ponytail in a lab coat",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#F5F5F5",
+     "bottom": "#5C6BC0",
+     "hat": "none"
+    },
+    {
+     "name": "Nova",
+     "look": "Composite made up astronaut with a dark bun in a white spacesuit",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "astronaut",
+     "top": "#ECEFF1",
+     "bottom": "#90A4AE",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Right now, you are probably a little shorter than you were when you woke up this morning.",
+     "image_prompt": "Cartoon frame in a bedroom with a height chart: Ravi looks shocked, standing, with the idea 'shrinking daily' front and center.",
+     "setting": "home",
+     "background": "a bright bedroom with a growth chart on the door frame, a basketball and a bed",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "SHRINKING DAILY",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "SHORTER?!"
+    },
+    {
+     "narration": "Often around a centimeter. But it is real, and it happens every day.",
+     "image_prompt": "Cartoon frame in a bedroom with a height chart: Ravi looks thinking hard, hand on chin, with the idea 'about a centimeter' front and center.",
+     "setting": "home",
+     "background": "a bright bedroom with a growth chart on the door frame, a basketball and a bed",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "ABOUT A CENTIMETER",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "1 CM"
+    },
+    {
+     "narration": "Ravi, a made up basketball player, measured himself at breakfast and at bedtime. No match.",
+     "image_prompt": "Cartoon frame in a bedroom with a height chart: Ravi looks worried, pointing with a paper, with the idea 'two measurements' front and center.",
+     "setting": "home",
+     "background": "a bright bedroom with a growth chart on the door frame, a basketball and a bed",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "TWO MEASUREMENTS",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "NO MATCH"
+    },
+    {
+     "narration": "Blame your spine. Between the bones sit soft cushions called discs, like squishy jelly donuts.",
+     "image_prompt": "Cartoon frame in an anatomy lab: Ana looks talking, pointing, with the idea 'spinal discs' front and center.",
+     "setting": "lab",
+     "background": "an anatomy lab with a big spine diagram, a model skeleton and soft cushion props",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "SPINAL DISCS",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "JELLY DONUTS"
+    },
+    {
+     "narration": "All day, gravity presses down on them. Fluid squeezes out, and the discs flatten slightly.",
+     "image_prompt": "Cartoon frame in an anatomy lab: Ana looks talking, holding something up with a paper, with the idea 'gravity squeeze' front and center.",
+     "setting": "lab",
+     "background": "an anatomy lab with a big spine diagram, a model skeleton and soft cushion props",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "GRAVITY SQUEEZE",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": "SQUISH"
+    },
+    {
+     "narration": "At night, lying down, the discs soak fluid back up and plump out again.",
+     "image_prompt": "Cartoon frame in an anatomy lab: Ana looks smiling, cheering while Ravi looks smiling, waving, with the idea 'overnight refill' front and center.",
+     "setting": "lab",
+     "background": "an anatomy lab with a big spine diagram, a model skeleton and soft cushion props",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ravi",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana",
+      "Ravi"
+     ],
+     "card_text": "OVERNIGHT REFILL",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "REFILL"
+    },
+    {
+     "narration": "Now the extreme version. In space, there is no gravity squeezing your spine at all.",
+     "image_prompt": "Cartoon frame in a space station: Nova looks smiling, waving, with the idea 'no gravity' front and center.",
+     "setting": "space",
+     "background": "the inside of a space station floating above Earth, with round windows, handrails and blinking panels",
+     "actors": [
+      {
+       "name": "Nova",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nova"
+     ],
+     "card_text": "NO GRAVITY",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": "ZERO G"
+    },
+    {
+     "narration": "NASA says astronauts can grow up to about three percent taller in orbit.",
+     "image_prompt": "Cartoon frame in a space station: Nova looks shocked, cheering, with the idea 'three percent taller' front and center.",
+     "setting": "space",
+     "background": "the inside of a space station floating above Earth, with round windows, handrails and blinking panels",
+     "actors": [
+      {
+       "name": "Nova",
+       "pose": "cheer",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nova"
+     ],
+     "card_text": "THREE PERCENT TALLER",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "UP TO 3%"
+    },
+    {
+     "narration": "Back on Earth, they shrink right back. So if you want to measure tall, do it first thing in the morning.",
+     "image_prompt": "Cartoon frame in a bedroom with a height chart: Ravi looks smug, hands on hips, with the idea 'measure in the morning' front and center.",
+     "setting": "home",
+     "background": "a bright bedroom with a growth chart on the door frame, a basketball and a bed",
+     "actors": [
+      {
+       "name": "Ravi",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ravi"
+     ],
+     "card_text": "MEASURE IN THE MORNING",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "MORNING TIP"
+    }
+   ]
+  }
+ ]
+}

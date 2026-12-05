@@ -1,0 +1,4350 @@
+{
+  "topic": "How Nvidia Almost Went Bankrupt",
+  "generated_at": "2026-12-05T00:00:00Z",
+  "long_form": {
+    "title": "Nvidia Almost Went Bankrupt. Then It Became Worth Trillions",
+    "alt_titles": [
+      "How Nvidia Came Within 30 Days of Going Broke",
+      "The Failed Chip That Almost Killed Nvidia",
+      "Why Sega Paid Nvidia $5 Million for a Chip It Never Got",
+      "How a Denny's Dishwasher Built Nvidia"
+    ],
+    "description": "In the late nineties, Nvidia reportedly had about a month of cash left after its first chip flopped. How did it survive, and become one of the most valuable companies on Earth?",
+    "hashtags": [
+      "#nvidia",
+      "#business",
+      "#tech"
+    ],
+    "tags": [
+      "nvidia",
+      "nvidia history",
+      "jensen huang",
+      "how nvidia almost went bankrupt",
+      "nvidia nv1",
+      "riva 128",
+      "nvidia sega",
+      "geforce 256",
+      "first gpu",
+      "3dfx",
+      "cuda",
+      "alexnet",
+      "nvidia ai",
+      "trillion dollar company",
+      "business comeback",
+      "near bankruptcy",
+      "chip company",
+      "tech history",
+      "business explained",
+      "animated explainer"
+    ],
+    "thumbnail_prompt": "A shocked executive in a black leather jacket holding a single glowing computer chip, standing on a giant rising green stock chart, with a nearly empty cash register beside him in a cramped nineties startup office.",
+    "thumbnail_text": "30 DAYS FROM BROKE",
+    "thumbnail_icon": "chip",
+    "thumb": {
+      "top": "30 DAYS LEFT.",
+      "red": "$4 TRILLION",
+      "prop": "chart_up",
+      "setting": "office",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Jensen",
+        "look": "Real Nvidia co-founder and chief executive Jensen Huang shown with short black hair in a black leather jacket over a black shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#1A1A1A",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Chris",
+        "look": "Real Nvidia co-founder Chris Malachowsky shown as a nineties engineer with short brown hair in a blue button shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#1565C0",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Curtis",
+        "look": "Real Nvidia co-founder Curtis Priem shown as a nineties engineer with short brown hair and a beard in a green polo",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": true,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#2E7D32",
+        "bottom": "#3E2723",
+        "hat": "none"
+      },
+      {
+        "name": "Irimajiri",
+        "look": "Real Sega executive Shoichiro Irimajiri shown as a nineties business leader with short grey hair in a dark grey suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#424242",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Max",
+        "look": "Made up nineties teenage gamer with spiky brown hair in a red hoodie and jeans",
+        "skin": "fair",
+        "hair": "spiky",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#C62828",
+        "bottom": "#1E3A5F",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "Thirty Days From Dead",
+      "Three Engineers at a Denny's",
+      "The NV1 Disaster",
+      "The Sega Confession",
+      "Betting Everything on RIVA",
+      "The GPU Is Born",
+      "From Gamers to AI",
+      "What Saved Nvidia"
+    ],
+    "scenes": [
+      {
+        "narration": "In nineteen ninety seven, a small chip company in California reportedly had only enough cash left for about one more month of payroll. Today, that company is Nvidia, and at times it has been the most valuable company on Earth.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, standing with a paper, with the idea 'one month of cash' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ONE MONTH OF CASH",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "Thirty Days From Dead",
+        "popup": "30 DAYS LEFT"
+      },
+      {
+        "narration": "So how does a company go from nearly broke to being worth trillions of dollars? The answer involves a failed chip, a video game giant, an honest confession, and one very risky bet.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks thoughtful, shrugging, with the idea 'broke to trillions' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "BROKE TO TRILLIONS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 2,
+        "chapter": "Thirty Days From Dead",
+        "popup": "HOW?!"
+      },
+      {
+        "narration": "For years afterward, the founder reportedly liked to remind his staff that the company was always about thirty days away from going out of business.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks talking, pointing, with the idea 'thirty days away' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THIRTY DAYS AWAY",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "Thirty Days From Dead",
+        "popup": "ALWAYS 30 DAYS"
+      },
+      {
+        "narration": "He was not just being dramatic. He had actually lived it. And to understand why, you first have to meet him.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks thoughtful, hand on chin, with the idea 'he lived it' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "HE LIVED IT",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 4,
+        "chapter": "Thirty Days From Dead",
+        "popup": ""
+      },
+      {
+        "narration": "His name is Jensen Huang. Today he is famous around the world for his black leather jacket and his packed keynote speeches about computer chips.",
+        "image_prompt": "Cartoon frame in a glowing keynote stage: Jensen looks smiling, waving, with the idea 'jensen huang' front and center.",
+        "setting": "office",
+        "background": "a dark modern keynote stage with a giant glowing screen showing rows of computer chips",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "JENSEN HUANG",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "Thirty Days From Dead",
+        "popup": "THE JACKET"
+      },
+      {
+        "narration": "But back then, almost nobody knew his name. He was a thirty year old chip engineer with an idea that plenty of people thought was a little bit crazy.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks calm, standing with a laptop, with the idea 'a crazy idea' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A CRAZY IDEA",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 6,
+        "chapter": "Thirty Days From Dead",
+        "popup": "AGE 30"
+      },
+      {
+        "narration": "His idea? That one day, special chips made just for graphics would become some of the most important computer parts in the entire world.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks smiling, holding something up with a box, with the idea 'chips for graphics' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "CHIPS FOR GRAPHICS",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 7,
+        "chapter": "Thirty Days From Dead",
+        "popup": "GRAPHICS CHIPS"
+      },
+      {
+        "narration": "He turned out to be right. Spectacularly right. But he came very close to losing everything while he was proving it.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, standing, with the idea 'almost lost it all' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ALMOST LOST IT ALL",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 8,
+        "chapter": "Thirty Days From Dead",
+        "popup": ""
+      },
+      {
+        "narration": "Jensen was born in Taiwan in nineteen sixty three. When he was a young boy, his family sent him and his older brother to live in the United States.",
+        "image_prompt": "Cartoon frame in a rural Kentucky schoolroom: Jensen looks calm, standing, with the idea 'born in taiwan' front and center.",
+        "setting": "classroom",
+        "background": "a small rural Kentucky boarding school classroom in the early nineteen-seventies with wooden desks and a chalkboard",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "BORN IN TAIWAN",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 9,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "TAIWAN TO USA"
+      },
+      {
+        "narration": "They ended up at a small boarding school in rural Kentucky that also took in troubled teens. Jensen has said that his chores there included cleaning the bathrooms.",
+        "image_prompt": "Cartoon frame in a rural Kentucky schoolroom: Jensen looks worried, holding something up with a wrench, with the idea 'cleaning bathrooms' front and center.",
+        "setting": "classroom",
+        "background": "a small rural Kentucky boarding school classroom in the early nineteen-seventies with wooden desks and a chalkboard",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "CLEANING BATHROOMS",
+        "icon": "house",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "KENTUCKY"
+      },
+      {
+        "narration": "Later, as a teenager in Oregon, he got a job at a Denny's restaurant. He washed dishes, bussed tables, and eventually worked as a waiter.",
+        "image_prompt": "Cartoon frame in a roadside diner kitchen: Jensen looks smiling, holding something up with a food, with the idea 'denny's dishwasher' front and center.",
+        "setting": "kitchen",
+        "background": "a busy roadside diner kitchen in Oregon with stacks of plates, a steaming dish sink and a grill",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "DENNY'S DISHWASHER",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "scene_number": 11,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "DISHWASHER"
+      },
+      {
+        "narration": "Remember that Denny's. It comes back into this story in a big way.",
+        "image_prompt": "Cartoon frame in a roadside diner kitchen: Jensen looks smug, pointing, with the idea 'remember this' front and center.",
+        "setting": "kitchen",
+        "background": "a busy roadside diner kitchen in Oregon with stacks of plates, a steaming dish sink and a grill",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "REMEMBER THIS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": ""
+      },
+      {
+        "narration": "Jensen went on to study electrical engineering, then spent years designing chips at two big companies, A M D and then L S I Logic.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks thoughtful, hand on chin with a laptop, with the idea 'chip designer' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "CHIP DESIGNER",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "ENGINEER"
+      },
+      {
+        "narration": "Through that work, he got to know two engineers from Sun Microsystems, named Chris Malachowsky and Curtis Priem.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks smiling, waving while Jensen looks smiling, standing while Curtis looks smiling, waving, with the idea 'the three founders' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "THE THREE FOUNDERS",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 14,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "THE TEAM"
+      },
+      {
+        "narration": "In early nineteen ninety three, the three of them started meeting at a Denny's in San Jose. Bottomless coffee, a quiet booth, and some very big plans.",
+        "image_prompt": "Cartoon frame in a San Jose diner booth: Chris looks talking, holding something up with a coffee while Jensen looks talking, pointing while Curtis looks smiling, holding something up with a coffee, with the idea 'the denny's booth' front and center.",
+        "setting": "kitchen",
+        "background": "a nineteen-nineties diner booth in San Jose with coffee mugs, pancakes and napkins covered in chip sketches",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "left",
+            "prop": "coffee"
+          },
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "THE DENNY'S BOOTH",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "scene_number": 15,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "DENNY'S AGAIN"
+      },
+      {
+        "narration": "Their bet went like this. Video games and personal computers were about to go three D, and the main computer chip was far too slow to draw all those shapes by itself.",
+        "image_prompt": "Cartoon frame in a San Jose diner booth: Jensen looks thoughtful, hand on chin with a paper while Chris looks talking, standing with a coffee, with the idea 'games go three d' front and center.",
+        "setting": "kitchen",
+        "background": "a nineteen-nineties diner booth in San Jose with coffee mugs, pancakes and napkins covered in chip sketches",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          },
+          {
+            "name": "Chris",
+            "pose": "idle",
+            "expression": "talk",
+            "position": "right",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Chris"
+        ],
+        "card_text": "GAMES GO THREE D",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "3D IS COMING"
+      },
+      {
+        "narration": "So they would build a separate chip that did nothing but graphics. Fast, cheap enough for normal families, and made for games.",
+        "image_prompt": "Cartoon frame in a San Jose diner booth: Curtis looks smiling, holding something up with a paper while Jensen looks smiling, arms up cheering, with the idea 'a graphics-only chip' front and center.",
+        "setting": "kitchen",
+        "background": "a nineteen-nineties diner booth in San Jose with coffee mugs, pancakes and napkins covered in chip sketches",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis",
+          "Jensen"
+        ],
+        "card_text": "A GRAPHICS-ONLY CHIP",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "JUST GRAPHICS"
+      },
+      {
+        "narration": "In April nineteen ninety three, they officially started the company, with reportedly about forty thousand dollars between the three of them.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smiling, holding something up with a money, with the idea 'forty thousand dollars' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "FORTY THOUSAND DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 18,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "$40,000"
+      },
+      {
+        "narration": "Next, they needed a name. Their early files were reportedly labeled N V, short for next version. Then they found the Latin word invidia, which means envy.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Curtis looks talking, pointing with a paper while Jensen looks thoughtful, hand on chin, with the idea 'invidia means envy' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis",
+          "Jensen"
+        ],
+        "card_text": "INVIDIA MEANS ENVY",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "scene_number": 19,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "ENVY"
+      },
+      {
+        "narration": "Put the two together and you get Nvidia. The plan was to make every other chip company jealous.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smug, hands on hips, with the idea 'nvidia is born' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "NVIDIA IS BORN",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 20,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "NVIDIA"
+      },
+      {
+        "narration": "Soon, top Silicon Valley investors put in about twenty million dollars. Now they had money, a name, and a ticking clock. Next came their very first chip.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smiling, arms up cheering with a money while Chris looks smiling, standing, with the idea 'twenty million dollars' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Chris",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Chris"
+        ],
+        "card_text": "TWENTY MILLION DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 21,
+        "chapter": "Three Engineers at a Denny's",
+        "popup": "$20 MILLION"
+      },
+      {
+        "narration": "In nineteen ninety five, Nvidia released its first product, called the N V one. On paper, it looked amazing.",
+        "image_prompt": "Cartoon frame in a nineties computer store: Jensen looks smiling, holding something up with a box, with the idea 'the nv1' front and center.",
+        "setting": "store",
+        "background": "a nineteen-nineties computer store aisle stacked with boxed graphics cards and chunky beige PCs",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THE NV1",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 22,
+        "chapter": "The NV1 Disaster",
+        "popup": "NV1"
+      },
+      {
+        "narration": "It handled three D graphics and sound on a single card, and it even had ports for Sega Saturn game controllers.",
+        "image_prompt": "Cartoon frame in a nineties computer store: Jensen looks talking, pointing with a box, with the idea 'all in one card' front and center.",
+        "setting": "store",
+        "background": "a nineteen-nineties computer store aisle stacked with boxed graphics cards and chunky beige PCs",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ALL IN ONE CARD",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 23,
+        "chapter": "The NV1 Disaster",
+        "popup": "DOES IT ALL"
+      },
+      {
+        "narration": "Max, a made up teenage gamer from the nineties, would have loved the pitch. One card that does everything? Sign him up.",
+        "image_prompt": "Cartoon frame in a nineties gamer bedroom: Max looks smiling, arms up cheering with a box, with the idea 'max, a made up gamer' front and center.",
+        "setting": "home",
+        "background": "a nineteen-nineties teenager's bedroom with a chunky beige computer, a curved CRT monitor and game posters",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "MAX, A MADE UP GAMER",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "The NV1 Disaster",
+        "popup": "SIGN ME UP"
+      },
+      {
+        "narration": "But there was a hidden problem. Instead of building three D worlds out of triangles, the N V one drew them with curved, four sided shapes.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Curtis looks worried, hand on chin with a paper, with the idea 'curves, not triangles' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis"
+        ],
+        "card_text": "CURVES, NOT TRIANGLES",
+        "icon": "warning",
+        "sfx": "crayon_scribble",
+        "scene_number": 25,
+        "chapter": "The NV1 Disaster",
+        "popup": "CURVES?"
+      },
+      {
+        "narration": "Nvidia believed curves looked smoother and used less memory. Technically, it was a clever idea.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Curtis looks talking, pointing with a paper while Jensen looks smiling, standing, with the idea 'a clever idea' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis",
+          "Jensen"
+        ],
+        "card_text": "A CLEVER IDEA",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "The NV1 Disaster",
+        "popup": ""
+      },
+      {
+        "narration": "The trouble was that game makers had to rewrite their games specially to work with it. And most of them did not want to bother.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks worried, shrugging, with the idea 'game makers said no' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "GAME MAKERS SAID NO",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "The NV1 Disaster",
+        "popup": "NOPE"
+      },
+      {
+        "narration": "Then came the knockout punch. In nineteen ninety six, Microsoft pushed its own graphics system for Windows, called Direct three D.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks shocked, standing with a paper, with the idea 'direct three d' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "DIRECT THREE D",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "scene_number": 28,
+        "chapter": "The NV1 Disaster",
+        "popup": "KNOCKOUT"
+      },
+      {
+        "narration": "Direct three D was built around triangles. Almost overnight, triangles became the common language of three D games.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks talking, pointing with a paper, with the idea 'triangles win' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "TRIANGLES WIN",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "The NV1 Disaster",
+        "popup": "TRIANGLES"
+      },
+      {
+        "narration": "Nvidia had bet on the wrong shape. Its beautiful chip suddenly spoke a language that nobody else was using.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks sad, standing while Curtis looks sad, standing, with the idea 'the wrong shape' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "THE WRONG SHAPE",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 30,
+        "chapter": "The NV1 Disaster",
+        "popup": "WRONG BET"
+      },
+      {
+        "narration": "Sales were brutal. According to one widely told account, a partner shipped about two hundred fifty thousand cards to stores, and nearly all of them came back.",
+        "image_prompt": "Cartoon frame in a warehouse of returned boxes: Jensen looks shocked, standing with a box, with the idea 'nearly all returned' front and center.",
+        "setting": "factory",
+        "background": "a dim warehouse piled to the ceiling with returned graphics card boxes",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "NEARLY ALL RETURNED",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "scene_number": 31,
+        "chapter": "The NV1 Disaster",
+        "popup": "RETURNED"
+      },
+      {
+        "narration": "Picture walking into a warehouse stacked with returned boxes, and your company's name is printed on every single one of them.",
+        "image_prompt": "Cartoon frame in a warehouse of returned boxes: Jensen looks sad, holding something up with a box, with the idea 'a wall of returns' front and center.",
+        "setting": "factory",
+        "background": "a dim warehouse piled to the ceiling with returned graphics card boxes",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A WALL OF RETURNS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "The NV1 Disaster",
+        "popup": ""
+      },
+      {
+        "narration": "Money was draining fast. Nvidia reportedly cut its staff from around a hundred people down to just a few dozen. Friends were let go, and the office got very quiet.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks sad, standing while Chris looks worried, shrugging with a briefcase, with the idea 'staff cut' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Chris",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Chris"
+        ],
+        "card_text": "STAFF CUT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "The NV1 Disaster",
+        "popup": "LAYOFFS"
+      },
+      {
+        "narration": "It looked like the end. But Nvidia still had one big customer left. And that customer was about to hear some very bad news.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, hand on chin with a phone, with the idea 'one customer left' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ONE CUSTOMER LEFT",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 34,
+        "chapter": "The NV1 Disaster",
+        "popup": "ONE HOPE"
+      },
+      {
+        "narration": "That customer was Sega, one of the biggest video game companies on the planet in the mid nineties, and famous for Sonic the Hedgehog.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Irimajiri looks calm, standing, with the idea 'sega' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Irimajiri",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Irimajiri"
+        ],
+        "card_text": "SEGA",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 35,
+        "chapter": "The Sega Confession",
+        "popup": "SEGA"
+      },
+      {
+        "narration": "Sega had hired Nvidia to design the graphics chip for its next game console. For a tiny startup, it was a dream contract.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Irimajiri looks talking, pointing with a paper while Jensen looks smiling, standing, with the idea 'the dream contract' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Irimajiri",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Irimajiri",
+          "Jensen"
+        ],
+        "card_text": "THE DREAM CONTRACT",
+        "icon": "money",
+        "sfx": "paper_flip",
+        "scene_number": 36,
+        "chapter": "The Sega Confession",
+        "popup": "DREAM DEAL"
+      },
+      {
+        "narration": "There was one catch. The chip was based on the same curved shape approach as the N V one. And Nvidia now knew that approach was a dead end.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks worried, hand on chin with a paper, with the idea 'a dead end' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A DEAD END",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "The Sega Confession",
+        "popup": "DEAD END"
+      },
+      {
+        "narration": "Jensen faced an awful choice. Keep building a chip he believed was wrong, or tell his biggest customer the truth. Neither option looked survivable.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks thoughtful, hand on chin, with the idea 'an awful choice' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "AN AWFUL CHOICE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 38,
+        "chapter": "The Sega Confession",
+        "popup": "LIE OR TELL?"
+      },
+      {
+        "narration": "Either way, the company could die. Build the wrong chip, and Nvidia falls behind forever. Walk away from the contract, and the money disappears.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, shrugging, with the idea 'lose either way' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "LOSE EITHER WAY",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "scene_number": 39,
+        "chapter": "The Sega Confession",
+        "popup": ""
+      },
+      {
+        "narration": "Jensen chose the truth. He went to a top Sega executive, Shoichiro Irimajiri, and explained that Nvidia could not finish the chip the way it was designed.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Jensen looks talking, pointing while Irimajiri looks shocked, standing, with the idea 'telling the truth' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Irimajiri",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Irimajiri"
+        ],
+        "card_text": "TELLING THE TRUTH",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 40,
+        "chapter": "The Sega Confession",
+        "popup": "THE TRUTH"
+      },
+      {
+        "narration": "Then, by Jensen's own account, he asked for something even bolder. Even though Nvidia was backing out, he asked Sega to pay the money anyway, or Nvidia would go under.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Jensen looks worried, holding something up with a paper while Irimajiri looks thoughtful, hand on chin, with the idea 'pay us anyway' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Irimajiri",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Irimajiri"
+        ],
+        "card_text": "PAY US ANYWAY",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "The Sega Confession",
+        "popup": "PAY US ANYWAY?"
+      },
+      {
+        "narration": "Think about how strange that is. You tell a customer you cannot deliver what they ordered, and then you ask them to save your company.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Jensen looks talking, shrugging, with the idea 'save us, please' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "SAVE US, PLEASE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 42,
+        "chapter": "The Sega Confession",
+        "popup": ""
+      },
+      {
+        "narration": "And Sega said yes. According to Jensen's telling, Sega put about five million dollars into Nvidia.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Irimajiri looks smiling, holding something up with a money while Jensen looks smiling, arms up cheering, with the idea 'five million dollars' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Irimajiri",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Irimajiri",
+          "Jensen"
+        ],
+        "card_text": "FIVE MILLION DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 43,
+        "chapter": "The Sega Confession",
+        "popup": "$5 MILLION"
+      },
+      {
+        "narration": "Five million dollars sounds like a lot. But for a chip company, it was a lifeline that reportedly bought only about six more months.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, holding something up with a money, with the idea 'about six months' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ABOUT SIX MONTHS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "The Sega Confession",
+        "popup": "6 MONTHS"
+      },
+      {
+        "narration": "Six months to design a brand new chip, from scratch, the right way, before the money ran out for good.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks worried, standing with a laptop while Curtis looks thoughtful, hand on chin with a paper, with the idea 'race the clock' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Curtis",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Curtis"
+        ],
+        "card_text": "RACE THE CLOCK",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 45,
+        "chapter": "The Sega Confession",
+        "popup": "TICK TOCK"
+      },
+      {
+        "narration": "Max, our made up gamer, had no idea any of this was happening. He was just waiting for games that looked better.",
+        "image_prompt": "Cartoon frame in a nineties gamer bedroom: Max looks calm, shrugging, with the idea 'waiting for better' front and center.",
+        "setting": "home",
+        "background": "a nineteen-nineties teenager's bedroom with a chunky beige computer, a curved CRT monitor and game posters",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "WAITING FOR BETTER",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 46,
+        "chapter": "The Sega Confession",
+        "popup": ""
+      },
+      {
+        "narration": "Back at Nvidia, Jensen gathered the team that was left. Their next chip would decide whether the company lived or died.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Chris looks worried, standing while Jensen looks talking, pointing while Curtis looks worried, standing, with the idea 'live or die' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "LIVE OR DIE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 47,
+        "chapter": "The Sega Confession",
+        "popup": "ALL IN"
+      },
+      {
+        "narration": "The new chip was called the RIVA one twenty eight. This time, there would be no fancy curves. It would speak triangles, and it would speak them fast.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks smiling, holding something up with a box, with the idea 'riva one twenty eight' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "RIVA ONE TWENTY EIGHT",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 48,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "RIVA 128"
+      },
+      {
+        "narration": "But there was a timing problem. Normally, chip makers build a physical test chip, hunt for bugs, fix them, and repeat. That can take many months.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks talking, pointing with a paper, with the idea 'the slow way' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "THE SLOW WAY",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 49,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "MONTHS"
+      },
+      {
+        "narration": "Nvidia did not have many months. It had money for roughly one shot.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, holding something up with a money, with the idea 'one shot' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "ONE SHOT",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "ONE SHOT"
+      },
+      {
+        "narration": "So Jensen made a wild bet. He reportedly spent about a million dollars, a big chunk of the cash that was left, on a giant machine called an emulator. Some people thought he was gambling the whole company on one machine.",
+        "image_prompt": "Cartoon frame in an emulator server room: Jensen looks talking, pointing while Curtis looks shocked, standing, with the idea 'the emulator bet' front and center.",
+        "setting": "lab",
+        "background": "a server room dominated by a giant refrigerator-sized emulator machine covered in blinking lights and cables",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "THE EMULATOR BET",
+        "icon": "robot",
+        "sfx": "cash_register",
+        "scene_number": 51,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "$1 MILLION"
+      },
+      {
+        "narration": "An emulator let the engineers run their unfinished chip design as a kind of simulation, and even test real games on it before a single chip existed.",
+        "image_prompt": "Cartoon frame in an emulator server room: Curtis looks smiling, pointing with a laptop, with the idea 'test it first' front and center.",
+        "setting": "lab",
+        "background": "a server room dominated by a giant refrigerator-sized emulator machine covered in blinking lights and cables",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis"
+        ],
+        "card_text": "TEST IT FIRST",
+        "icon": "robot",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "SIMULATION"
+      },
+      {
+        "narration": "It was painfully slow, but it let them catch bugs without waiting months for test chips to come back from the factory.",
+        "image_prompt": "Cartoon frame in an emulator server room: Chris looks thoughtful, hand on chin with a laptop while Curtis looks talking, standing with a paper, with the idea 'catching bugs' front and center.",
+        "setting": "lab",
+        "background": "a server room dominated by a giant refrigerator-sized emulator machine covered in blinking lights and cables",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "talk",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Curtis"
+        ],
+        "card_text": "CATCHING BUGS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "SLOW BUT SURE"
+      },
+      {
+        "narration": "Then came the scariest part. Instead of the usual rounds of test chips, Nvidia sent the design almost straight into full production.",
+        "image_prompt": "Cartoon frame in a chip factory floor: Jensen looks worried, standing, with the idea 'straight to production' front and center.",
+        "setting": "factory",
+        "background": "a clean chip factory floor with workers in white bunny suits and trays of shiny silicon wafers",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "STRAIGHT TO PRODUCTION",
+        "icon": "factory",
+        "sfx": "bass_thud",
+        "scene_number": 54,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "NO TEST RUN"
+      },
+      {
+        "narration": "If one serious bug was hiding in that chip, there would be no money left to fix it. The company would simply be over.",
+        "image_prompt": "Cartoon frame in a chip factory floor: Jensen looks worried, hand on chin, with the idea 'no second chance' front and center.",
+        "setting": "factory",
+        "background": "a clean chip factory floor with workers in white bunny suits and trays of shiny silicon wafers",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "NO SECOND CHANCE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "GAME OVER?"
+      },
+      {
+        "narration": "Around this time, Nvidia reportedly had enough cash for only about a month of payroll. Thirty days.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks worried, holding something up with a paper, with the idea 'thirty days of cash' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THIRTY DAYS OF CASH",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "scene_number": 56,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "30 DAYS"
+      },
+      {
+        "narration": "In nineteen ninety seven, the finished chips arrived. Engineers plugged them in, held their breath, and switched them on. If these failed, there would be no second try.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks worried, standing while Jensen looks worried, holding something up with a box while Curtis looks worried, standing, with the idea 'the moment of truth' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "THE MOMENT OF TRUTH",
+        "icon": "power",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "Betting Everything on RIVA",
+        "popup": ""
+      },
+      {
+        "narration": "It worked. The RIVA one twenty eight was one of the fastest graphics chips you could buy. Reviewers praised its speed, and orders started pouring in.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks smiling, arms up cheering while Jensen looks smiling, arms up cheering while Curtis looks smiling, arms up cheering, with the idea 'it worked' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "IT WORKED",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 58,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "IT WORKED!"
+      },
+      {
+        "narration": "Computer makers loved it. Nvidia reportedly sold about a million of them in roughly four months.",
+        "image_prompt": "Cartoon frame in a nineties computer store: Jensen looks smiling, holding something up with a box, with the idea 'a million sold' front and center.",
+        "setting": "store",
+        "background": "a nineteen-nineties computer store aisle stacked with boxed graphics cards and chunky beige PCs",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A MILLION SOLD",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 59,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "1 MILLION"
+      },
+      {
+        "narration": "In a matter of months, the company that had been nearly dead was suddenly making real money.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smug, hands on hips with a money, with the idea 'back from the dead' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "BACK FROM THE DEAD",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 60,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "ALIVE"
+      },
+      {
+        "narration": "And Max finally got his upgrade. Three D games on his family computer suddenly looked smoother and ran faster.",
+        "image_prompt": "Cartoon frame in a nineties gamer bedroom: Max looks smiling, arms up cheering with a box, with the idea 'max gets his upgrade' front and center.",
+        "setting": "home",
+        "background": "a nineteen-nineties teenager's bedroom with a chunky beige computer, a curved CRT monitor and game posters",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "MAX GETS HIS UPGRADE",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "SO SMOOTH"
+      },
+      {
+        "narration": "Nvidia had survived. But surviving is not the same thing as winning. And a powerful rival was still standing in the way.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks thoughtful, hand on chin, with the idea 'surviving isn't winning' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "SURVIVING ISN'T WINNING",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 62,
+        "chapter": "Betting Everything on RIVA",
+        "popup": "NOT DONE YET"
+      },
+      {
+        "narration": "That rival was a company called three D f x. Its Voodoo graphics cards were the gamer favorite of the late nineties. If you were a serious gamer back then, you probably wanted one.",
+        "image_prompt": "Cartoon frame in a nineties computer store: Max looks smiling, holding something up with a box, with the idea 'the voodoo rival' front and center.",
+        "setting": "store",
+        "background": "a nineteen-nineties computer store aisle stacked with boxed graphics cards and chunky beige PCs",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "THE VOODOO RIVAL",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 63,
+        "chapter": "The GPU Is Born",
+        "popup": "VOODOO"
+      },
+      {
+        "narration": "Jensen pushed his team to a brutal pace, aiming to release a faster new chip about every six months to a year.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks angry, pointing, with the idea 'a brutal pace' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A BRUTAL PACE",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 64,
+        "chapter": "The GPU Is Born",
+        "popup": "FASTER"
+      },
+      {
+        "narration": "In nineteen ninety eight came the RIVA T N T. Then, in early nineteen ninety nine, Nvidia went public on the stock market.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks smiling, arms up cheering, with the idea 'nvidia goes public' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "NVIDIA GOES PUBLIC",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 65,
+        "chapter": "The GPU Is Born",
+        "popup": "IPO"
+      },
+      {
+        "narration": "Later that year, it launched the GeForce two fifty six and marketed it with a brand new term. The world's first G P U, or graphics processing unit.",
+        "image_prompt": "Cartoon frame in a glowing keynote stage: Jensen looks smiling, holding something up with a box, with the idea 'the first gpu' front and center.",
+        "setting": "office",
+        "background": "a dark modern keynote stage with a giant glowing screen showing rows of computer chips",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THE FIRST GPU",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 66,
+        "chapter": "The GPU Is Born",
+        "popup": "GPU"
+      },
+      {
+        "narration": "It was partly a marketing phrase, but it stuck. Today, almost everyone in tech uses the word G P U.",
+        "image_prompt": "Cartoon frame in a glowing keynote stage: Jensen looks smug, hands on hips, with the idea 'the name stuck' front and center.",
+        "setting": "office",
+        "background": "a dark modern keynote stage with a giant glowing screen showing rows of computer chips",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THE NAME STUCK",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "The GPU Is Born",
+        "popup": ""
+      },
+      {
+        "narration": "Then came a sweet twist. In two thousand, Microsoft picked Nvidia to make the graphics chip for its very first Xbox console. It was a huge, high profile deal.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smiling, holding something up with a paper, with the idea 'the xbox deal' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THE XBOX DEAL",
+        "icon": "money",
+        "sfx": "paper_flip",
+        "scene_number": 68,
+        "chapter": "The GPU Is Born",
+        "popup": "XBOX"
+      },
+      {
+        "narration": "The company that Microsoft's triangle standard had nearly killed was now building the heart of Microsoft's game machine.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smug, hands on hips, with the idea 'full circle' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "FULL CIRCLE",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 69,
+        "chapter": "The GPU Is Born",
+        "popup": "PLOT TWIST"
+      },
+      {
+        "narration": "And the rival? Three D f x fell behind, and at the end of two thousand, Nvidia bought most of its assets.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smug, holding something up with a briefcase, with the idea 'buying the rival' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "BUYING THE RIVAL",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 70,
+        "chapter": "The GPU Is Born",
+        "popup": "BOUGHT IT"
+      },
+      {
+        "narration": "Just a few years after nearly going under, Nvidia had bought up the company that used to beat it.",
+        "image_prompt": "Cartoon frame in a cramped nineties startup office: Jensen looks smiling, arms up cheering, with the idea 'from prey to hunter' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office in Sunnyvale, California, with beige computers, cardboard boxes and a whiteboard covered in chip diagrams",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "FROM PREY TO HUNTER",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 71,
+        "chapter": "The GPU Is Born",
+        "popup": ""
+      },
+      {
+        "narration": "For the next decade, Nvidia was mostly known as a gaming company. Its chips lived inside gaming PCs and consoles all over the world.",
+        "image_prompt": "Cartoon frame in a nineties gamer bedroom: Max looks smiling, arms up cheering, with the idea 'a gaming company' front and center.",
+        "setting": "home",
+        "background": "a nineteen-nineties teenager's bedroom with a chunky beige computer, a curved CRT monitor and game posters",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "A GAMING COMPANY",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "The GPU Is Born",
+        "popup": "GAMERS"
+      },
+      {
+        "narration": "But inside those chips was a hidden superpower that almost nobody outside the industry was thinking about.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Curtis looks thoughtful, holding something up with a box, with the idea 'a hidden superpower' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis"
+        ],
+        "card_text": "A HIDDEN SUPERPOWER",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "The GPU Is Born",
+        "popup": "SECRET POWER"
+      },
+      {
+        "narration": "To draw a game, a G P U solves thousands of small math problems at the same time, roughly one for each tiny dot on the screen.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks talking, pointing with a paper, with the idea 'thousands at once' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "THOUSANDS AT ONCE",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "scene_number": 74,
+        "chapter": "The GPU Is Born",
+        "popup": "ALL AT ONCE"
+      },
+      {
+        "narration": "A normal computer chip handles a few big tasks very quickly, one after another. A G P U handles a massive number of small tasks all at once.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Chris looks talking, pointing with a paper while Curtis looks thoughtful, standing, with the idea 'many small tasks' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Curtis",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Curtis"
+        ],
+        "card_text": "MANY SMALL TASKS",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "The GPU Is Born",
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand six, Nvidia released a tool called CUDA. It let programmers use G P Us for almost any kind of math, not just graphics.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Jensen looks smiling, holding something up with a laptop, with the idea 'cuda' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "CUDA",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 76,
+        "chapter": "From Gamers to AI",
+        "popup": "CUDA"
+      },
+      {
+        "narration": "Plenty of investors were skeptical. It cost a fortune, and for years, relatively few customers seemed to care. Critics asked why a gaming company was spending so much on science projects.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks worried, shrugging, with the idea 'a costly bet' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "A COSTLY BET",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 77,
+        "chapter": "From Gamers to AI",
+        "popup": "WASTE?"
+      },
+      {
+        "narration": "But scientists cared. Researchers started using affordable gaming cards to run giant calculations that once needed a supercomputer.",
+        "image_prompt": "Cartoon frame in a Toronto university lab: Chris looks smiling, hand on chin with a laptop, with the idea 'scientists notice' front and center.",
+        "setting": "classroom",
+        "background": "a university computer lab in Toronto with whiteboards full of neural network diagrams",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "think",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "SCIENTISTS NOTICE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "From Gamers to AI",
+        "popup": ""
+      },
+      {
+        "narration": "Then, in twenty twelve, a small team at the University of Toronto trained an image recognition program called AlexNet on two Nvidia gaming cards.",
+        "image_prompt": "Cartoon frame in a Toronto university lab: Max looks smiling, holding something up with a laptop, with the idea 'alexnet' front and center.",
+        "setting": "classroom",
+        "background": "a university computer lab in Toronto with whiteboards full of neural network diagrams",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "ALEXNET",
+        "icon": "robot",
+        "sfx": "none",
+        "scene_number": 79,
+        "chapter": "From Gamers to AI",
+        "popup": "2 GAMING CARDS"
+      },
+      {
+        "narration": "It crushed a major image recognition contest. Suddenly the artificial intelligence world realized G P Us were the perfect engine for training A I.",
+        "image_prompt": "Cartoon frame in a Toronto university lab: Max looks shocked, arms up cheering, with the idea 'ai discovers gpus' front and center.",
+        "setting": "classroom",
+        "background": "a university computer lab in Toronto with whiteboards full of neural network diagrams",
+        "actors": [
+          {
+            "name": "Max",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Max"
+        ],
+        "card_text": "AI DISCOVERS GPUS",
+        "icon": "robot",
+        "sfx": "bass_thud",
+        "scene_number": 80,
+        "chapter": "From Gamers to AI",
+        "popup": "AI ENGINE"
+      },
+      {
+        "narration": "Training A I is basically billions of small math problems done at once. The exact thing Nvidia chips had been built to do for games.",
+        "image_prompt": "Cartoon frame in a giant data center: Chris looks talking, pointing, with the idea 'built for this' front and center.",
+        "setting": "lab",
+        "background": "a vast modern data center with endless rows of glowing server racks and blue cable trays",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "BUILT FOR THIS",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 81,
+        "chapter": "From Gamers to AI",
+        "popup": ""
+      },
+      {
+        "narration": "Nvidia leaned in hard, building giant chips for data centers instead of just gaming computers.",
+        "image_prompt": "Cartoon frame in a giant data center: Jensen looks smiling, pointing, with the idea 'data center chips' front and center.",
+        "setting": "lab",
+        "background": "a vast modern data center with endless rows of glowing server racks and blue cable trays",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "DATA CENTER CHIPS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "From Gamers to AI",
+        "popup": "ALL IN ON AI"
+      },
+      {
+        "narration": "Then, in late twenty twenty two, ChatGPT launched, and almost every big tech company started racing to build its own A I. Almost overnight, demand for A I chips exploded.",
+        "image_prompt": "Cartoon frame in a giant data center: Jensen looks shocked, standing with a laptop, with the idea 'the ai race' front and center.",
+        "setting": "lab",
+        "background": "a vast modern data center with endless rows of glowing server racks and blue cable trays",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THE AI RACE",
+        "icon": "robot",
+        "sfx": "bass_thud",
+        "scene_number": 83,
+        "chapter": "From Gamers to AI",
+        "popup": "AI RACE"
+      },
+      {
+        "narration": "To train those systems, they needed enormous numbers of powerful chips. And Nvidia made the ones that almost everybody wanted.",
+        "image_prompt": "Cartoon frame in a giant data center: Jensen looks smug, hands on hips with a box, with the idea 'everyone wants one' front and center.",
+        "setting": "lab",
+        "background": "a vast modern data center with endless rows of glowing server racks and blue cable trays",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "EVERYONE WANTS ONE",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "From Gamers to AI",
+        "popup": "SOLD OUT"
+      },
+      {
+        "narration": "Its top data center chips reportedly sold for tens of thousands of dollars each, and big companies waited in line to get them.",
+        "image_prompt": "Cartoon frame in a giant data center: Jensen looks smiling, holding something up with a money, with the idea 'tens of thousands each' front and center.",
+        "setting": "lab",
+        "background": "a vast modern data center with endless rows of glowing server racks and blue cable trays",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "TENS OF THOUSANDS EACH",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 85,
+        "chapter": "From Gamers to AI",
+        "popup": "PER CHIP"
+      },
+      {
+        "narration": "In twenty twenty three, Nvidia passed one trillion dollars in stock market value. By the summer of twenty twenty five, it had passed four trillion.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks smiling, arms up cheering, with the idea 'four trillion dollars' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "FOUR TRILLION DOLLARS",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 86,
+        "chapter": "From Gamers to AI",
+        "popup": "$4 TRILLION"
+      },
+      {
+        "narration": "At times, it has been the most valuable company on Earth. Its value moves up and down every day, but it is measured in trillions.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks smug, hands on hips, with the idea 'most valuable on earth' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "MOST VALUABLE ON EARTH",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "From Gamers to AI",
+        "popup": "NUMBER ONE"
+      },
+      {
+        "narration": "The company that once had about thirty days of cash left became worth more than most countries produce in an entire year.",
+        "image_prompt": "Cartoon frame in a financial district street: Jensen looks smiling, waving, with the idea 'bigger than countries' front and center.",
+        "setting": "city_street",
+        "background": "a busy financial district street with a giant stock ticker screen glowing green",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "BIGGER THAN COUNTRIES",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 88,
+        "chapter": "From Gamers to AI",
+        "popup": ""
+      },
+      {
+        "narration": "So how did Nvidia survive when so many chip startups did not? Looking back, three moments saved it.",
+        "image_prompt": "Cartoon frame in a glowing keynote stage: Jensen looks thoughtful, hand on chin, with the idea 'three moments' front and center.",
+        "setting": "office",
+        "background": "a dark modern keynote stage with a giant glowing screen showing rows of computer chips",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "THREE MOMENTS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 89,
+        "chapter": "What Saved Nvidia",
+        "popup": "3 MOMENTS"
+      },
+      {
+        "narration": "First, Jensen told Sega the truth, even when hiding it might have kept the money flowing a little longer. And that honesty somehow brought in the money anyway.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Jensen looks talking, pointing while Irimajiri looks smiling, standing, with the idea 'one: the truth' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Irimajiri",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Irimajiri"
+        ],
+        "card_text": "ONE: THE TRUTH",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "What Saved Nvidia",
+        "popup": "HONESTY"
+      },
+      {
+        "narration": "Second, the team stopped trying to do everything and bet nearly all it had on doing one thing really well. Fast triangles.",
+        "image_prompt": "Cartoon frame in a nineties chip lab: Curtis looks smiling, holding something up with a paper, with the idea 'two: focus' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-nineties chip design lab with workstations, circuit diagrams and a humming test bench",
+        "actors": [
+          {
+            "name": "Curtis",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Curtis"
+        ],
+        "card_text": "TWO: FOCUS",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 91,
+        "chapter": "What Saved Nvidia",
+        "popup": "FOCUS"
+      },
+      {
+        "narration": "Third, with the RIVA one twenty eight, they skipped the slow, safe path, because the slow path would have run out of money first.",
+        "image_prompt": "Cartoon frame in an emulator server room: Chris looks talking, pointing, with the idea 'three: speed' front and center.",
+        "setting": "lab",
+        "background": "a server room dominated by a giant refrigerator-sized emulator machine covered in blinking lights and cables",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris"
+        ],
+        "card_text": "THREE: SPEED",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 92,
+        "chapter": "What Saved Nvidia",
+        "popup": "SPEED"
+      },
+      {
+        "narration": "And here is one last twist. Sega reportedly sold its Nvidia shares years ago. Had it held on, that early stake could have been worth billions.",
+        "image_prompt": "Cartoon frame in a Tokyo game company boardroom: Irimajiri looks shocked, shrugging, with the idea 'sega sold early' front and center.",
+        "setting": "office",
+        "background": "a Tokyo video game company boardroom in the mid nineteen-nineties with a long table and console prototypes on display",
+        "actors": [
+          {
+            "name": "Irimajiri",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Irimajiri"
+        ],
+        "card_text": "SEGA SOLD EARLY",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 93,
+        "chapter": "What Saved Nvidia",
+        "popup": "OOPS"
+      },
+      {
+        "narration": "Jensen has said that if he had known how hard it would be, he might never have started. But the former Denny's dishwasher built a company worth trillions.",
+        "image_prompt": "Cartoon frame in a glowing keynote stage: Jensen looks smiling, standing, with the idea 'from dishwasher' front and center.",
+        "setting": "office",
+        "background": "a dark modern keynote stage with a giant glowing screen showing rows of computer chips",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "FROM DISHWASHER",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 94,
+        "chapter": "What Saved Nvidia",
+        "popup": ""
+      },
+      {
+        "narration": "And it all began with three engineers, a booth at Denny's, and a first chip that almost nobody wanted.",
+        "image_prompt": "Cartoon frame in a San Jose diner booth: Chris looks smiling, holding something up with a coffee while Jensen looks smiling, waving while Curtis looks smiling, holding something up with a coffee, with the idea 'where it all began' front and center.",
+        "setting": "kitchen",
+        "background": "a nineteen-nineties diner booth in San Jose with coffee mugs, pancakes and napkins covered in chip sketches",
+        "actors": [
+          {
+            "name": "Chris",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "coffee"
+          },
+          {
+            "name": "Jensen",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          },
+          {
+            "name": "Curtis",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Chris",
+          "Jensen",
+          "Curtis"
+        ],
+        "card_text": "WHERE IT ALL BEGAN",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "scene_number": 95,
+        "chapter": "What Saved Nvidia",
+        "popup": "THE END?"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why Microsoft Gave Apple $150 Million in 1997",
+      "description": "In 1997 Apple was close to running out of cash. The rescue came from the last company Apple fans expected.",
+      "tags": [
+        "apple",
+        "microsoft",
+        "apple 1997",
+        "steve jobs",
+        "bill gates",
+        "microsoft invests in apple",
+        "business comeback",
+        "business history"
+      ],
+      "hashtags": [
+        "#apple",
+        "#microsoft",
+        "#business"
+      ],
+      "characters": [
+        {
+          "name": "Jobs",
+          "look": "Real Apple co-founder Steve Jobs shown in the late nineties with short dark hair, glasses and a black turtleneck",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#111111",
+          "bottom": "#1E3A5F",
+          "hat": "none"
+        },
+        {
+          "name": "Gates",
+          "look": "Real Microsoft co-founder Bill Gates shown in the late nineties with brown hair, glasses and a blue sweater",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#1565C0",
+          "bottom": "#424242",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen ninety seven, Apple was nearly dead. The company that helped rescue it? Its biggest rival, Microsoft.",
+          "image_prompt": "Cartoon frame in a gloomy nineties Apple office: Jobs looks worried, standing while Gates looks smug, standing, with the idea 'rescued by a rival' front and center.",
+          "setting": "office",
+          "background": "a gloomy late-nineties computer company office with colorless beige computers and falling sales charts",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Gates",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs",
+            "Gates"
+          ],
+          "card_text": "RESCUED BY A RIVAL",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "MICROSOFT?!"
+        },
+        {
+          "narration": "That year, Apple lost about a billion dollars.",
+          "image_prompt": "Cartoon frame in a gloomy nineties Apple office: Jobs looks sad, holding something up with a paper, with the idea 'a billion lost' front and center.",
+          "setting": "office",
+          "background": "a gloomy late-nineties computer company office with colorless beige computers and falling sales charts",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs"
+          ],
+          "card_text": "A BILLION LOST",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "-$1 BILLION"
+        },
+        {
+          "narration": "Steve Jobs had just come back, and Apple was reportedly only months from running out of cash.",
+          "image_prompt": "Cartoon frame in a gloomy nineties Apple office: Jobs looks worried, hand on chin, with the idea 'months from broke' front and center.",
+          "setting": "office",
+          "background": "a gloomy late-nineties computer company office with colorless beige computers and falling sales charts",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs"
+          ],
+          "card_text": "MONTHS FROM BROKE",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "RUNNING OUT"
+        },
+        {
+          "narration": "So Jobs struck a deal with the last name Apple fans wanted to hear. Bill Gates.",
+          "image_prompt": "Cartoon frame in a nineties conference stage: Jobs looks talking, pointing while Gates looks smiling, waving, with the idea 'the deal' front and center.",
+          "setting": "office",
+          "background": "a late-nineties tech conference stage with a giant video screen above a packed audience",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Gates",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs",
+            "Gates"
+          ],
+          "card_text": "THE DEAL",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "BILL GATES"
+        },
+        {
+          "narration": "Microsoft bought one hundred fifty million dollars of Apple stock, and promised Office for the Mac for five years.",
+          "image_prompt": "Cartoon frame in a nineties conference stage: Gates looks smiling, holding something up with a money, with the idea 'one fifty million' front and center.",
+          "setting": "office",
+          "background": "a late-nineties tech conference stage with a giant video screen above a packed audience",
+          "actors": [
+            {
+              "name": "Gates",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gates"
+          ],
+          "card_text": "ONE FIFTY MILLION",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$150 MILLION"
+        },
+        {
+          "narration": "When Gates appeared on a giant screen at an Apple event, part of the crowd booed.",
+          "image_prompt": "Cartoon frame in a nineties conference stage: Gates looks shocked, standing, with the idea 'the crowd booed' front and center.",
+          "setting": "office",
+          "background": "a late-nineties tech conference stage with a giant video screen above a packed audience",
+          "actors": [
+            {
+              "name": "Gates",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gates"
+          ],
+          "card_text": "THE CROWD BOOED",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "BOOO!"
+        },
+        {
+          "narration": "Why help? It ended a patent fight, and many think a living Apple helped Microsoft with regulators.",
+          "image_prompt": "Cartoon frame in a nineties conference stage: Gates looks thoughtful, hand on chin with a paper, with the idea 'why help?' front and center.",
+          "setting": "office",
+          "background": "a late-nineties tech conference stage with a giant video screen above a packed audience",
+          "actors": [
+            {
+              "name": "Gates",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gates"
+          ],
+          "card_text": "WHY HELP?",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "WHY?"
+        },
+        {
+          "narration": "The promise of Office mattered even more than the cash. It kept businesses buying Macs.",
+          "image_prompt": "Cartoon frame in a gloomy nineties Apple office: Jobs looks smiling, holding something up with a laptop, with the idea 'office for mac' front and center.",
+          "setting": "office",
+          "background": "a gloomy late-nineties computer company office with colorless beige computers and falling sales charts",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs"
+          ],
+          "card_text": "OFFICE FOR MAC",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "OFFICE STAYS"
+        },
+        {
+          "narration": "Then came the iMac, the iPod, and the iPhone. Apple went from nearly broke to worth trillions.",
+          "image_prompt": "Cartoon frame in a nineties conference stage: Jobs looks smiling, arms up cheering with a phone, with the idea 'nearly broke to trillions' front and center.",
+          "setting": "office",
+          "background": "a late-nineties tech conference stage with a giant video screen above a packed audience",
+          "actors": [
+            {
+              "name": "Jobs",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jobs"
+          ],
+          "card_text": "NEARLY BROKE TO TRILLIONS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "TRILLIONS"
+        }
+      ]
+    },
+    {
+      "title": "Marvel Sold Spider-Man's Movie Rights to Survive",
+      "description": "Marvel was once so broke it sold off movie rights to its biggest heroes. Then its leftover heroes made billions.",
+      "tags": [
+        "marvel",
+        "marvel bankruptcy",
+        "spider-man rights",
+        "sony spider-man",
+        "iron man 2008",
+        "disney buys marvel",
+        "business comeback",
+        "movie business"
+      ],
+      "hashtags": [
+        "#marvel",
+        "#business",
+        "#movies"
+      ],
+      "characters": [
+        {
+          "name": "Zoe",
+          "look": "Made up comic book store clerk with curly black hair, glasses and a purple shirt",
+          "skin": "brown",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#6A1B9A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Exec",
+          "look": "Made up nineties studio executive with slicked grey hair in a navy suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#1A237E",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In the late nineties, Marvel was so broke it sold movie rights to its biggest heroes.",
+          "image_prompt": "Cartoon frame in a nineties comic shop: Zoe looks shocked, standing with a paper, with the idea 'heroes for sale' front and center.",
+          "setting": "store",
+          "background": "a cluttered nineties comic book shop with long boxes of comics and superhero posters",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "HEROES FOR SALE",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOR SALE"
+        },
+        {
+          "narration": "In nineteen ninety six, after the comic collecting boom collapsed, Marvel filed for bankruptcy.",
+          "image_prompt": "Cartoon frame in a nineties comic shop: Zoe looks sad, holding something up with a box, with the idea 'bankrupt' front and center.",
+          "setting": "store",
+          "background": "a cluttered nineties comic book shop with long boxes of comics and superhero posters",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "BANKRUPT",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "BANKRUPT"
+        },
+        {
+          "narration": "To raise cash, it licensed heroes out. X Men went to Fox. Spider Man went to Sony.",
+          "image_prompt": "Cartoon frame in a Hollywood studio office: Exec looks smiling, holding something up with a paper, with the idea 'licensed out' front and center.",
+          "setting": "office",
+          "background": "a Hollywood studio office with movie posters, a big desk and a contract waiting to be signed",
+          "actors": [
+            {
+              "name": "Exec",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Exec"
+          ],
+          "card_text": "LICENSED OUT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "SOLD OFF"
+        },
+        {
+          "narration": "Sony reportedly paid around seven million dollars for Spider Man's movie rights.",
+          "image_prompt": "Cartoon frame in a Hollywood studio office: Exec looks smug, holding something up with a money, with the idea 'about seven million' front and center.",
+          "setting": "office",
+          "background": "a Hollywood studio office with movie posters, a big desk and a contract waiting to be signed",
+          "actors": [
+            {
+              "name": "Exec",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Exec"
+          ],
+          "card_text": "ABOUT SEVEN MILLION",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$7 MILLION?"
+        },
+        {
+          "narration": "And reportedly, Sony was offered nearly all of Marvel's heroes for about twenty five million. It passed.",
+          "image_prompt": "Cartoon frame in a Hollywood studio office: Exec looks smug, shrugging, with the idea 'it passed' front and center.",
+          "setting": "office",
+          "background": "a Hollywood studio office with movie posters, a big desk and a contract waiting to be signed",
+          "actors": [
+            {
+              "name": "Exec",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Exec"
+          ],
+          "card_text": "IT PASSED",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "NO THANKS"
+        },
+        {
+          "narration": "Years later, Marvel decided to make its own movies, borrowing over half a billion dollars against its leftover heroes.",
+          "image_prompt": "Cartoon frame in a Hollywood studio office: Zoe looks talking, pointing with a paper while Exec looks shocked, standing, with the idea 'betting the leftovers' front and center.",
+          "setting": "office",
+          "background": "a Hollywood studio office with movie posters, a big desk and a contract waiting to be signed",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Exec",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe",
+            "Exec"
+          ],
+          "card_text": "BETTING THE LEFTOVERS",
+          "icon": "bank",
+          "sfx": "none",
+          "popup": "$525 MILLION"
+        },
+        {
+          "narration": "Leftover meant heroes like Captain America and Black Panther. The first film starred a B list hero, Iron Man.",
+          "image_prompt": "Cartoon frame in a nineties comic shop: Zoe looks smiling, holding something up with a paper, with the idea 'the b list' front and center.",
+          "setting": "store",
+          "background": "a cluttered nineties comic book shop with long boxes of comics and superhero posters",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "THE B LIST",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "B LIST?"
+        },
+        {
+          "narration": "Iron Man came out in two thousand eight. It was a smash.",
+          "image_prompt": "Cartoon frame in a movie premiere at night: Zoe looks smiling, arms up cheering, with the idea 'a huge hit' front and center.",
+          "setting": "night_city",
+          "background": "a glowing movie theater front at night with a huge red and gold premiere marquee",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "A HUGE HIT",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "HIT!"
+        },
+        {
+          "narration": "The next year, Disney bought Marvel for about four billion dollars. The leftovers went on to earn billions.",
+          "image_prompt": "Cartoon frame in a movie premiere at night: Zoe looks smiling, arms up cheering with a money while Exec looks shocked, standing, with the idea 'four billion dollars' front and center.",
+          "setting": "night_city",
+          "background": "a glowing movie theater front at night with a huge red and gold premiere marquee",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Exec",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe",
+            "Exec"
+          ],
+          "card_text": "FOUR BILLION DOLLARS",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$4 BILLION"
+        }
+      ]
+    },
+    {
+      "title": "How FedEx's Founder Saved It at a Blackjack Table",
+      "description": "In 1973 FedEx was almost out of money. According to the story, its founder flew to Las Vegas with what was left.",
+      "tags": [
+        "fedex",
+        "fred smith",
+        "fedex blackjack",
+        "fedex history",
+        "las vegas",
+        "startup story",
+        "business comeback",
+        "business history"
+      ],
+      "hashtags": [
+        "#fedex",
+        "#business",
+        "#startup"
+      ],
+      "characters": [
+        {
+          "name": "Fred",
+          "look": "Real FedEx founder Fred Smith shown as a young nineteen-seventies businessman with short brown hair in a tan suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#A1887F",
+          "bottom": "#4E342E",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen seventy three, FedEx was nearly broke. Its founder reportedly saved it at a Las Vegas blackjack table.",
+          "image_prompt": "Cartoon frame in the Las Vegas strip: Fred looks shocked, holding something up with a money, with the idea 'saved by blackjack' front and center.",
+          "setting": "night_city",
+          "background": "the neon-lit Las Vegas strip at night with glowing casino signs",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "SAVED BY BLACKJACK",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "BLACKJACK?!"
+        },
+        {
+          "narration": "Fred Smith's bold idea: fly every package to one hub overnight, then out by morning.",
+          "image_prompt": "Cartoon frame in a seventies cargo hangar: Fred looks talking, pointing with a box, with the idea 'one hub overnight' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-seventies airport hangar at night with small purple and orange cargo jets and stacks of packages",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "ONE HUB OVERNIGHT",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "OVERNIGHT"
+        },
+        {
+          "narration": "But jets and fuel cost a fortune, and the company was losing money fast.",
+          "image_prompt": "Cartoon frame in a seventies cargo hangar: Fred looks worried, standing, with the idea 'losing money' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-seventies airport hangar at night with small purple and orange cargo jets and stacks of packages",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "LOSING MONEY",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "BURNING CASH"
+        },
+        {
+          "narration": "According to Smith and early executives, the bank account fell to about five thousand dollars.",
+          "image_prompt": "Cartoon frame in a seventies office: Fred looks sad, holding something up with a paper, with the idea 'five thousand left' front and center.",
+          "setting": "office",
+          "background": "a cramped nineteen-seventies office with wood paneling, a rotary phone and unpaid bills on the desk",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "FIVE THOUSAND LEFT",
+          "icon": "bank",
+          "sfx": "none",
+          "popup": "$5,000"
+        },
+        {
+          "narration": "Not enough for the next jet fuel bill. And a big funding pitch had just failed.",
+          "image_prompt": "Cartoon frame in a seventies office: Fred looks worried, hand on chin with a phone, with the idea 'no fuel money' front and center.",
+          "setting": "office",
+          "background": "a cramped nineteen-seventies office with wood paneling, a rotary phone and unpaid bills on the desk",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "NO FUEL MONEY",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "REJECTED"
+        },
+        {
+          "narration": "So Smith flew to Vegas and played blackjack with the company's last cash.",
+          "image_prompt": "Cartoon frame in the Las Vegas strip: Fred looks thoughtful, standing with a money, with the idea 'all on blackjack' front and center.",
+          "setting": "night_city",
+          "background": "the neon-lit Las Vegas strip at night with glowing casino signs",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "ALL ON BLACKJACK",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "LAST CASH"
+        },
+        {
+          "narration": "He reportedly came back with about twenty seven thousand dollars. Enough to pay for fuel and keep flying.",
+          "image_prompt": "Cartoon frame in the Las Vegas strip: Fred looks smiling, arms up cheering with a money, with the idea 'twenty seven thousand' front and center.",
+          "setting": "night_city",
+          "background": "the neon-lit Las Vegas strip at night with glowing casino signs",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "TWENTY SEVEN THOUSAND",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$27,000"
+        },
+        {
+          "narration": "It bought time. Smith soon raised millions more, and FedEx survived its rough early years.",
+          "image_prompt": "Cartoon frame in a seventies office: Fred looks smug, hands on hips with a briefcase, with the idea 'it bought time' front and center.",
+          "setting": "office",
+          "background": "a cramped nineteen-seventies office with wood paneling, a rotary phone and unpaid bills on the desk",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "IT BOUGHT TIME",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "SURVIVED"
+        },
+        {
+          "narration": "Today FedEx moves millions of packages a day. Please do not try this with your rent.",
+          "image_prompt": "Cartoon frame in a seventies cargo hangar: Fred looks smiling, waving with a box, with the idea 'don't try this' front and center.",
+          "setting": "factory",
+          "background": "a nineteen-seventies airport hangar at night with small purple and orange cargo jets and stacks of packages",
+          "actors": [
+            {
+              "name": "Fred",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Fred"
+          ],
+          "card_text": "DON'T TRY THIS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "DON'T TRY IT"
+        }
+      ]
+    },
+    {
+      "title": "Why Starbucks Shut 7,100 Stores for One Afternoon",
+      "description": "In 2008 Starbucks locked the doors of more than seven thousand stores at once, on purpose. Here is why.",
+      "tags": [
+        "starbucks",
+        "starbucks 2008",
+        "howard schultz",
+        "starbucks store closures",
+        "espresso training",
+        "business comeback",
+        "coffee business",
+        "business explained"
+      ],
+      "hashtags": [
+        "#starbucks",
+        "#business",
+        "#coffee"
+      ],
+      "characters": [
+        {
+          "name": "Howard",
+          "look": "Real Starbucks leader Howard Schultz shown with short grey hair in a dark suit and open collar",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#37474F",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Jade",
+          "look": "Made up barista with a black ponytail in a green apron",
+          "skin": "tan",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "apron",
+          "top": "#2E7D32",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In two thousand eight, Starbucks locked the doors of over seven thousand stores at the same time. On purpose.",
+          "image_prompt": "Cartoon frame in a locked coffee shop door: Jade looks shocked, standing, with the idea 'doors locked' front and center.",
+          "setting": "city_street",
+          "background": "a city sidewalk in front of a coffee shop with its doors locked and a paper sign taped to the glass",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "DOORS LOCKED",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "CLOSED?!"
+        },
+        {
+          "narration": "Starbucks had grown so fast that the coffee was slipping. Sales were falling, and the stock had dropped hard.",
+          "image_prompt": "Cartoon frame in a coffee company office: Howard looks worried, standing with a paper, with the idea 'slipping' front and center.",
+          "setting": "office",
+          "background": "a corporate coffee company office with falling sales charts on the wall",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard"
+          ],
+          "card_text": "SLIPPING",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "FALLING"
+        },
+        {
+          "narration": "So Howard Schultz came back as chief executive and made a shocking move.",
+          "image_prompt": "Cartoon frame in a coffee company office: Howard looks talking, pointing, with the idea 'the boss returns' front and center.",
+          "setting": "office",
+          "background": "a corporate coffee company office with falling sales charts on the wall",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard"
+          ],
+          "card_text": "THE BOSS RETURNS",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "HE'S BACK"
+        },
+        {
+          "narration": "One February afternoon, about seven thousand one hundred American stores closed for roughly three hours.",
+          "image_prompt": "Cartoon frame in a locked coffee shop door: Howard looks calm, hands on hips, with the idea 'three hours shut' front and center.",
+          "setting": "city_street",
+          "background": "a city sidewalk in front of a coffee shop with its doors locked and a paper sign taped to the glass",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "hips",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard"
+          ],
+          "card_text": "THREE HOURS SHUT",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "7,100 STORES"
+        },
+        {
+          "narration": "Jade, a made up barista, would have spent that time relearning how to pull a proper shot of espresso.",
+          "image_prompt": "Cartoon frame in a cozy coffee shop: Jade looks talking, holding something up with a coffee, with the idea 'back to school' front and center.",
+          "setting": "store",
+          "background": "a cozy coffee shop with a gleaming espresso machine, a chalkboard menu and green accents",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "BACK TO SCHOOL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "RETRAINING"
+        },
+        {
+          "narration": "Signs on the doors said the company was taking time to perfect its espresso.",
+          "image_prompt": "Cartoon frame in a locked coffee shop door: Jade looks talking, pointing with a paper, with the idea 'perfecting espresso' front and center.",
+          "setting": "city_street",
+          "background": "a city sidewalk in front of a coffee shop with its doors locked and a paper sign taped to the glass",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "PERFECTING ESPRESSO",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": "BE RIGHT BACK"
+        },
+        {
+          "narration": "It reportedly cost millions in lost sales, and critics called it a stunt. Then it got harder.",
+          "image_prompt": "Cartoon frame in a coffee company office: Howard looks worried, shrugging, with the idea 'a costly stunt?' front and center.",
+          "setting": "office",
+          "background": "a corporate coffee company office with falling sales charts on the wall",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard"
+          ],
+          "card_text": "A COSTLY STUNT?",
+          "icon": "money",
+          "sfx": "none",
+          "popup": "STUNT?"
+        },
+        {
+          "narration": "That summer, Starbucks said it would close about six hundred stores for good.",
+          "image_prompt": "Cartoon frame in a coffee company office: Howard looks sad, standing with a paper, with the idea 'six hundred closed' front and center.",
+          "setting": "office",
+          "background": "a corporate coffee company office with falling sales charts on the wall",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard"
+          ],
+          "card_text": "SIX HUNDRED CLOSED",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "600 GONE"
+        },
+        {
+          "narration": "It worked. Within a few years, Starbucks was growing again, and bigger than ever.",
+          "image_prompt": "Cartoon frame in a cozy coffee shop: Howard looks smiling, arms up cheering with a coffee while Jade looks smiling, arms up cheering with a coffee, with the idea 'the comeback' front and center.",
+          "setting": "store",
+          "background": "a cozy coffee shop with a gleaming espresso machine, a chalkboard menu and green accents",
+          "actors": [
+            {
+              "name": "Howard",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Jade",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Howard",
+            "Jade"
+          ],
+          "card_text": "THE COMEBACK",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "COMEBACK"
+        }
+      ]
+    },
+    {
+      "title": "Play-Doh Started Out as Wallpaper Cleaner",
+      "description": "Before it was a toy, Play-Doh was a putty for scrubbing soot off walls. Then its sales collapsed.",
+      "tags": [
+        "play-doh",
+        "play doh history",
+        "wallpaper cleaner",
+        "kay zufall",
+        "joe mcvicker",
+        "kutol",
+        "toy history",
+        "business pivot"
+      ],
+      "hashtags": [
+        "#playdoh",
+        "#business",
+        "#toys"
+      ],
+      "characters": [
+        {
+          "name": "Kay",
+          "look": "Real nursery school teacher Kay Zufall shown in the nineteen-fifties with short brown curly hair in a blue dress-style shirt",
+          "skin": "light",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#1E88E5",
+          "bottom": "#283593",
+          "hat": "none"
+        },
+        {
+          "name": "Joe",
+          "look": "Real Kutol salesman Joe McVicker shown as a nineteen-fifties businessman with short brown hair in a grey suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#757575",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Play Doh, the squishy kids' clay, started life as a cleaner for dirty wallpaper.",
+          "image_prompt": "Cartoon frame in a sooty thirties living room: Kay looks shocked, holding something up with a box, with the idea 'wallpaper cleaner' front and center.",
+          "setting": "home",
+          "background": "a nineteen-thirties living room with floral wallpaper streaked with grey coal soot",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay"
+          ],
+          "card_text": "WALLPAPER CLEANER",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "WAIT, WHAT?"
+        },
+        {
+          "narration": "In the nineteen thirties, many homes were heated with coal, and coal soot stained the walls.",
+          "image_prompt": "Cartoon frame in a sooty thirties living room: Kay looks worried, standing, with the idea 'sooty walls' front and center.",
+          "setting": "home",
+          "background": "a nineteen-thirties living room with floral wallpaper streaked with grey coal soot",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay"
+          ],
+          "card_text": "SOOTY WALLS",
+          "icon": "house",
+          "sfx": "none",
+          "popup": "COAL SOOT"
+        },
+        {
+          "narration": "A Cincinnati company called Kutol sold a soft putty that lifted soot off wallpaper.",
+          "image_prompt": "Cartoon frame in a fifties putty factory: Joe looks smiling, holding something up with a box, with the idea 'the cleaning putty' front and center.",
+          "setting": "factory",
+          "background": "a small Cincinnati factory in the fifties with mixing vats of off-white putty",
+          "actors": [
+            {
+              "name": "Joe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Joe"
+          ],
+          "card_text": "THE CLEANING PUTTY",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "ROLL IT ON"
+        },
+        {
+          "narration": "Then homes moved away from coal, and washable vinyl wallpaper arrived. Sales collapsed.",
+          "image_prompt": "Cartoon frame in a fifties putty factory: Joe looks sad, standing, with the idea 'sales collapse' front and center.",
+          "setting": "factory",
+          "background": "a small Cincinnati factory in the fifties with mixing vats of off-white putty",
+          "actors": [
+            {
+              "name": "Joe",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Joe"
+          ],
+          "card_text": "SALES COLLAPSE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "NO BUYERS"
+        },
+        {
+          "narration": "The company was in trouble. Then a nursery school teacher named Kay Zufall had an idea.",
+          "image_prompt": "Cartoon frame in a fifties nursery school: Kay looks thoughtful, hand on chin, with the idea 'kay's idea' front and center.",
+          "setting": "classroom",
+          "background": "a cheerful nineteen-fifties nursery school classroom with tiny tables and colorful craft projects",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay"
+          ],
+          "card_text": "KAY'S IDEA",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "AN IDEA"
+        },
+        {
+          "narration": "She read kids could make crafts with it, tried it in class, and the kids loved it.",
+          "image_prompt": "Cartoon frame in a fifties nursery school: Kay looks smiling, arms up cheering with a box, with the idea 'kids loved it' front and center.",
+          "setting": "classroom",
+          "background": "a cheerful nineteen-fifties nursery school classroom with tiny tables and colorful craft projects",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay"
+          ],
+          "card_text": "KIDS LOVED IT",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "CRAFT TIME"
+        },
+        {
+          "narration": "She told her brother in law, Joe McVicker, to sell it as a toy, and she reportedly suggested the name.",
+          "image_prompt": "Cartoon frame in a fifties nursery school: Kay looks talking, pointing while Joe looks thoughtful, standing, with the idea 'sell it as a toy' front and center.",
+          "setting": "classroom",
+          "background": "a cheerful nineteen-fifties nursery school classroom with tiny tables and colorful craft projects",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Joe",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay",
+            "Joe"
+          ],
+          "card_text": "SELL IT AS A TOY",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "PLAY-DOH!"
+        },
+        {
+          "narration": "The cleaning ingredients came out, colors went in, and in the mid fifties, Play Doh was born.",
+          "image_prompt": "Cartoon frame in a fifties putty factory: Joe looks smiling, holding something up with a box, with the idea 'play-doh is born' front and center.",
+          "setting": "factory",
+          "background": "a small Cincinnati factory in the fifties with mixing vats of off-white putty",
+          "actors": [
+            {
+              "name": "Joe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Joe"
+          ],
+          "card_text": "PLAY-DOH IS BORN",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "NEW TOY"
+        },
+        {
+          "narration": "Billions of cans later, a failing wallpaper cleaner became one of the most famous toys on Earth.",
+          "image_prompt": "Cartoon frame in a fifties nursery school: Kay looks smiling, arms up cheering while Joe looks smiling, arms up cheering with a box, with the idea 'billions of cans' front and center.",
+          "setting": "classroom",
+          "background": "a cheerful nineteen-fifties nursery school classroom with tiny tables and colorful craft projects",
+          "actors": [
+            {
+              "name": "Kay",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Joe",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kay",
+            "Joe"
+          ],
+          "card_text": "BILLIONS OF CANS",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "BILLIONS"
+        }
+      ]
+    },
+    {
+      "title": "How Airbnb Stayed Alive by Selling Cereal",
+      "description": "In 2008 Airbnb's founders were deep in debt and out of options. So they started selling breakfast cereal.",
+      "tags": [
+        "airbnb",
+        "airbnb history",
+        "obama os",
+        "cap'n mccain's",
+        "brian chesky",
+        "y combinator",
+        "startup story",
+        "business comeback"
+      ],
+      "hashtags": [
+        "#airbnb",
+        "#startup",
+        "#business"
+      ],
+      "characters": [
+        {
+          "name": "Brian",
+          "look": "Real Airbnb co-founder Brian Chesky shown in two thousand eight with short dark brown hair in a grey hoodie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#757575",
+          "bottom": "#1E3A5F",
+          "hat": "none"
+        },
+        {
+          "name": "Joe",
+          "look": "Real Airbnb co-founder Joe Gebbia shown in two thousand eight with short dark hair and a light beard in a teal shirt",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In two thousand eight, the founders of Airbnb kept their company alive by selling breakfast cereal.",
+          "image_prompt": "Cartoon frame in a cereal box assembly kitchen: Brian looks shocked, holding something up with a box while Joe looks smiling, holding something up with a box, with the idea 'saved by cereal' front and center.",
+          "setting": "kitchen",
+          "background": "a small apartment kitchen piled high with flattened cereal boxes, a hot glue gun and bags of plain cereal",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Joe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian",
+            "Joe"
+          ],
+          "card_text": "SAVED BY CEREAL",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "CEREAL?!"
+        },
+        {
+          "narration": "Their idea, renting air mattresses in strangers' homes, was not catching on. Investors said no.",
+          "image_prompt": "Cartoon frame in a cluttered San Francisco apartment: Brian looks sad, standing with a laptop while Joe looks worried, shrugging, with the idea 'investors said no' front and center.",
+          "setting": "home",
+          "background": "a cluttered San Francisco apartment with air mattresses on the floor and a laptop on a crate",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "left",
+              "prop": "laptop"
+            },
+            {
+              "name": "Joe",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian",
+            "Joe"
+          ],
+          "card_text": "INVESTORS SAID NO",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "NO, NO, NO"
+        },
+        {
+          "narration": "They had piled up credit card debt, reportedly tens of thousands of dollars.",
+          "image_prompt": "Cartoon frame in a cluttered San Francisco apartment: Brian looks worried, holding something up with a paper, with the idea 'maxed out' front and center.",
+          "setting": "home",
+          "background": "a cluttered San Francisco apartment with air mattresses on the floor and a laptop on a crate",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian"
+          ],
+          "card_text": "MAXED OUT",
+          "icon": "money",
+          "sfx": "none",
+          "popup": "DEBT"
+        },
+        {
+          "narration": "So during the two thousand eight election, they designed their own cereal. Obama O's and Cap'n McCain's.",
+          "image_prompt": "Cartoon frame in a cereal box assembly kitchen: Joe looks smiling, holding something up with a box, with the idea 'election cereal' front and center.",
+          "setting": "kitchen",
+          "background": "a small apartment kitchen piled high with flattened cereal boxes, a hot glue gun and bags of plain cereal",
+          "actors": [
+            {
+              "name": "Joe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Joe"
+          ],
+          "card_text": "ELECTION CEREAL",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": "OBAMA O'S"
+        },
+        {
+          "narration": "They packed plain cereal into boxes they designed and sold them as collector's items for forty dollars each.",
+          "image_prompt": "Cartoon frame in a cereal box assembly kitchen: Brian looks talking, holding something up with a box while Joe looks smiling, pointing, with the idea 'forty dollars a box' front and center.",
+          "setting": "kitchen",
+          "background": "a small apartment kitchen piled high with flattened cereal boxes, a hot glue gun and bags of plain cereal",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Joe",
+              "pose": "point",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian",
+            "Joe"
+          ],
+          "card_text": "FORTY DOLLARS A BOX",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$40 A BOX"
+        },
+        {
+          "narration": "It sounds silly, but they reportedly made around thirty thousand dollars. Enough to keep going.",
+          "image_prompt": "Cartoon frame in a cereal box assembly kitchen: Brian looks smiling, arms up cheering with a money, with the idea 'about thirty thousand' front and center.",
+          "setting": "kitchen",
+          "background": "a small apartment kitchen piled high with flattened cereal boxes, a hot glue gun and bags of plain cereal",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian"
+          ],
+          "card_text": "ABOUT THIRTY THOUSAND",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$30,000"
+        },
+        {
+          "narration": "Better yet, the stunt helped impress the startup program Y Combinator, which let them in.",
+          "image_prompt": "Cartoon frame in a startup workspace: Brian looks smiling, waving while Joe looks smiling, standing with a box, with the idea 'y combinator' front and center.",
+          "setting": "office",
+          "background": "a bright startup workspace with whiteboards and long shared desks",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Joe",
+              "pose": "idle",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian",
+            "Joe"
+          ],
+          "card_text": "Y COMBINATOR",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "YOU'RE IN"
+        },
+        {
+          "narration": "With that help, Airbnb slowly figured out how to win over hosts and guests.",
+          "image_prompt": "Cartoon frame in a startup workspace: Joe looks talking, pointing with a laptop, with the idea 'figuring it out' front and center.",
+          "setting": "office",
+          "background": "a bright startup workspace with whiteboards and long shared desks",
+          "actors": [
+            {
+              "name": "Joe",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Joe"
+          ],
+          "card_text": "FIGURING IT OUT",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "When Airbnb went public in twenty twenty, it was valued at around one hundred billion dollars. Not bad for cereal.",
+          "image_prompt": "Cartoon frame in a startup workspace: Brian looks smiling, arms up cheering while Joe looks smiling, arms up cheering with a box, with the idea 'one hundred billion' front and center.",
+          "setting": "office",
+          "background": "a bright startup workspace with whiteboards and long shared desks",
+          "actors": [
+            {
+              "name": "Brian",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Joe",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "right",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Brian",
+            "Joe"
+          ],
+          "card_text": "ONE HUNDRED BILLION",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "$100 BILLION"
+        }
+      ]
+    }
+  ]
+}
