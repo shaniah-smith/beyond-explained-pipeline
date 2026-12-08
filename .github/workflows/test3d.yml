@@ -1,0 +1,55 @@
+name: 3D look test
+
+# Renders a 3D contact sheet and one sample Short with Blender. Uploads nothing to YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script whose first Short to render in 3D"
+        default: "scripts/batch4/slot-1.json"
+      full_short:
+        description: "Also render a full sample Short"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      RENDER_STYLE: "3d"
+      UPLOAD_TO_YOUTUBE: "false"
+      NUM_SHORTS: "1"
+      WORK_DIR: /tmp/pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender, ffmpeg, fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 >/dev/null
+          blender --version | head -1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Contact sheet
+        run: python scripts/test3d.py /tmp/look3d
+      - name: Sample Short in 3D
+        if: inputs.full_short
+        run: |
+          mkdir -p "$WORK_DIR"
+          python main.py --mode SHORTS --script "${{ inputs.script }}"
+          ls -la /tmp/pipeline/out || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: look3d
+          path: |
+            /tmp/look3d/*.png
+            /tmp/pipeline/out/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore

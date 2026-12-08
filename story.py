@@ -206,25 +206,15 @@ def _shots(n: int, shots: int, focus: list[tuple[float, float]], index: int, ver
     return out
 
 
-def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional[Path], size: tuple[int, int],
-                  duration: float, fps: int, out: Path, words: list[Any], index: int = 0,
-                  ffmpeg: str = "ffmpeg", framing: Optional[tuple[float, float]] = None) -> Path:
-    w, h = size
-    vertical = h > w
-    # seed on the place description so every scene in the same location gets the identical room
-    bg = load_background(background, scene.get("setting", ""), size, scene.get("background") or scene.get("setting", ""))
-    indoor = scene.get("setting", "") in scenery.INDOOR
-    sign = (scene.get("card_text") or "").strip() if indoor and scene.get("sign", True) else ""
-    popup = (scene.get("popup") or "").strip().upper()[:18]
-    if popup and vertical:
-        sign = ""  # one big graphic at a time on the narrow screen
-    slam_at = 0.08  # lands with the scene-cut bass hit
-    src = _cover_rect(bg.width(), bg.height(), w, h)
-    n = max(1, round(duration * fps))
-    floor = h * (0.93 if not vertical else 0.78)
-    char_h = h * (0.64 if not vertical else 0.41)
-    if framing:  # (floor, character height) as fractions of frame height, e.g. a big waist-up thumbnail
-        floor, char_h = h * framing[0], h * framing[1]
+def actor_state(actor: dict) -> tuple[str, str, str]:
+    expr = (actor.get("expression") or "neutral").lower()
+    arms = (actor.get("pose") or "idle").lower()
+    return (expr if expr in EXPRESSIONS else "neutral", arms if arms in cast.ARM_POSES else "idle",
+            (actor.get("prop") or "none").lower())
+
+
+def placements(scene: dict, cast_looks: dict, vertical: bool, index: int) -> list[tuple[dict, float, int]]:
+    """Who stands where in a scene: (actor, x as a fraction of the width, facing 1 = right / -1 = left)."""
     actors = [a for a in (scene.get("actors") or []) if a.get("name", "").lower() in cast_looks][:3]
     if not actors and cast_looks:  # always show someone
         first = next(iter(cast_looks))
@@ -239,6 +229,58 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
             x = round(min(0.84, x + 0.2) if x < 0.84 else 0.16, 3)
         used.add(x)
         placed.append((a, x))
+    out = []
+    for a, x in placed:
+        facing = 1 if x < 0.5 else -1
+        if len(placed) == 1:
+            facing = 1 if (index % 2 == 0) else -1
+        out.append((a, x, facing))
+    return out
+
+
+_sprite_cache: dict[str, tuple[skia.Image, dict]] = {}
+
+
+def draw_sprite(c: skia.Canvas, path: str, x: float, feet: float, height: float) -> None:
+    """Draw a 3D-rendered character sprite with its feet at (x, feet), `height` pixels from feet to head top."""
+    if path not in _sprite_cache:
+        import json as _json
+        img = skia.Image.open(path)
+        meta = _json.loads(Path(path + ".json").read_text())
+        _sprite_cache[path] = (img, meta)
+    img, meta = _sprite_cache[path]
+    fx, fy = meta["feet"]
+    top = meta["top"][1]
+    k = height / max(1.0, fy - top)
+    dst = skia.Rect(x - fx * k, feet - fy * k, x + (img.width() - fx) * k, feet + (img.height() - fy) * k)
+    c.drawImageRect(img, skia.Rect(0, 0, img.width(), img.height()), dst,
+                    skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), skia.Paint(AntiAlias=True))
+
+
+def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional[Path], size: tuple[int, int],
+                  duration: float, fps: int, out: Path, words: list[Any], index: int = 0,
+                  ffmpeg: str = "ffmpeg", framing: Optional[tuple[float, float]] = None) -> Path:
+    w, h = size
+    vertical = h > w
+    # seed on the place description so every scene in the same location gets the identical room
+    if scene.get("_set3d") and Path(scene["_set3d"]).exists():
+        background = Path(scene["_set3d"])
+    bg = load_background(background, scene.get("setting", ""), size, scene.get("background") or scene.get("setting", ""))
+    indoor = scene.get("setting", "") in scenery.INDOOR
+    sign = (scene.get("card_text") or "").strip() if indoor and scene.get("sign", True) else ""
+    popup = (scene.get("popup") or "").strip().upper()[:18]
+    if popup and vertical:
+        sign = ""  # one big graphic at a time on the narrow screen
+    slam_at = 0.08  # lands with the scene-cut bass hit
+    src = _cover_rect(bg.width(), bg.height(), w, h)
+    n = max(1, round(duration * fps))
+    floor = h * (0.93 if not vertical else 0.78)
+    char_h = h * (0.64 if not vertical else 0.41)
+    if framing:  # (floor, character height) as fractions of frame height, e.g. a big waist-up thumbnail
+        floor, char_h = h * framing[0], h * framing[1]
+    placed = [(a, x) for a, x, _ in placements(scene, cast_looks, vertical, index)]
+    facings = {a["name"].lower(): f for a, _, f in placements(scene, cast_looks, vertical, index)}
+    sprites = scene.get("_sprites3d") or {}
     speaker = (scene.get("speaker") or "").lower()
     rng = random.Random(scene.get("narration", ""))
     phases = {a["name"].lower(): rng.uniform(0, 3) for a, _ in placed}
@@ -288,13 +330,8 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
             for actor, x in placed:
                 name = actor["name"].lower()
                 look = cast_looks[name]
-                facing = 1 if x < 0.5 else -1
-                if len(placed) == 1:
-                    facing = 1 if (index % 2 == 0) else -1
-                expr = (actor.get("expression") or "neutral").lower()
-                expr = expr if expr in EXPRESSIONS else "neutral"
-                arms = (actor.get("pose") or "idle").lower()
-                arms = arms if arms in cast.ARM_POSES else "idle"
+                facing = facings[name]
+                expr, arms, prop = actor_state(actor)
                 ph = phases.get(name, 0)
                 blink = ((t + ph) % 3.4) < 0.12
                 mouth = talking(t) if name == speaker else 0.0
@@ -306,10 +343,14 @@ def animate_scene(scene: dict, cast_looks: dict[str, Look], background: Optional
                 sh.addOval(skia.Rect(x * w - char_h * 0.17, floor - char_h * 0.02, x * w + char_h * 0.17,
                                      floor + char_h * 0.025))
                 canvas.drawPath(sh, _paint(0x33000000))
-                prop = (actor.get("prop") or "none").lower()
-                cast.draw_character(canvas, look, Pose(expr if mouth == 0 or expr != "neutral" else "talk", arms,
-                                                       facing, blink, mouth, prop),
-                                    x * w, floor + bob, char_h * pop)
+                sp = sprites.get(name)
+                if sp:  # 3D render: swap the closed / talking / blinking frames
+                    key = "open" if mouth > 0.5 else ("blink" if blink else "closed")
+                    draw_sprite(canvas, sp.get(key) or sp["closed"], x * w, floor + bob, char_h * pop)
+                else:
+                    cast.draw_character(canvas, look, Pose(expr if mouth == 0 or expr != "neutral" else "talk",
+                                                           arms, facing, blink, mouth, prop),
+                                        x * w, floor + bob, char_h * pop)
                 draw_emote(canvas, expr, x * w, floor + bob, char_h * pop, facing, t)
             canvas.restore()
             if popup and t >= slam_at:

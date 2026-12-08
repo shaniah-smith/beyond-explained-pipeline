@@ -48,6 +48,7 @@ from pydantic import BaseModel
 import cast
 import drawn
 import story
+import render3d
 import thumbs
 
 log = logging.getLogger("pipeline")
@@ -1161,7 +1162,11 @@ def render_video(client, cfg: Config, scenes: list[dict], name: str, vertical: b
     looks: dict[str, Any] = {}
     if cfg.image_mode == "story":
         looks = {ch["name"].lower(): story.look_from(ch) for ch in (characters or []) if ch.get("name")}
-        images = story_backgrounds(scenes, work, mock)
+        if render3d.enabled():  # Blender-rendered 3D sets and cast (RENDER_STYLE=3d)
+            images = [None] * len(scenes)
+            render3d.prepare(scenes, looks, size, cfg.tmp / "3dcache")
+        else:
+            images = story_backgrounds(scenes, work, mock)
     else:
         refs = character_refs(client, cfg, characters or [], work, mock)
         log.info("[%s] Generating %d images", name, len(scenes))
