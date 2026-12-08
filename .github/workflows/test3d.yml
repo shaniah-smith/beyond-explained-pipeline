@@ -26,11 +26,17 @@ jobs:
       WORK_DIR: /tmp/pipeline
     steps:
       - uses: actions/checkout@v4
-      - name: Install Blender, ffmpeg, fonts
+      - name: Install ffmpeg, fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 >/dev/null
-          blender --version | head -1
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 >/dev/null
+      - name: Cache Blender
+        uses: actions/cache@v4
+        with:
+          path: /opt/blender
+          key: blender-4.2-lts-v1
+      - name: Install Blender 4.2 LTS
+        run: bash scripts/install_blender.sh
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"

@@ -462,11 +462,12 @@ def cycles(w, h, samples, transparent):
     sc.cycles.use_adaptive_sampling = True
     sc.cycles.max_bounces = 6
     sc.cycles.transparent_max_bounces = 12
-    try:
-        sc.cycles.use_denoising = True
+    has_oidn = getattr(bpy.app.build_options, "openimagedenoise", False)
+    sc.cycles.use_denoising = bool(has_oidn)
+    if has_oidn:
         sc.cycles.denoiser = "OPENIMAGEDENOISE"
-    except Exception:  # noqa: BLE001
-        pass
+    else:  # no denoiser in this build: more samples instead
+        sc.cycles.samples = samples * 3
     sc.render.resolution_x, sc.render.resolution_y = w, h
     sc.render.resolution_percentage = 100
     sc.render.film_transparent = transparent
