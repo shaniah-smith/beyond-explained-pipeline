@@ -1,0 +1,4291 @@
+{
+ "topic": "How TikTok's For You algorithm learns what you like",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "long_form": {
+  "title": "How TikTok's Algorithm Can Learn You in 40 Minutes",
+  "alt_titles": [
+   "TikTok Knew These Bots' Secrets in Under Two Hours",
+   "How TikTok's For You Page Reads Your Mind",
+   "The App That Learns You From How Long You Hesitate",
+   "Why Every App Copied TikTok's Algorithm"
+  ],
+  "description": "In twenty twenty one, The Wall Street Journal unleashed about one hundred bot accounts on TikTok and reported that the app learned some of their hidden interests in under forty minutes. How a Chinese news app with no editors, a lip sync app called Musically, and one simple metric, watch time, built the most copied recommendation engine on Earth, and why governments fought over who gets to own it.",
+  "hashtags": [
+   "#tiktok",
+   "#ai",
+   "#algorithm"
+  ],
+  "tags": [
+   "tiktok algorithm",
+   "how tiktok algorithm works",
+   "for you page",
+   "tiktok for you page",
+   "bytedance",
+   "zhang yiming",
+   "toutiao",
+   "douyin",
+   "musically",
+   "tiktok ban",
+   "tiktok divest law",
+   "tiktok supreme court",
+   "interest graph",
+   "social graph",
+   "recommendation algorithm",
+   "watch time",
+   "instagram reels",
+   "youtube shorts",
+   "wsj tiktok investigation",
+   "ai explained",
+   "animated explainer",
+   "tech story"
+  ],
+  "thumbnail_prompt": "A shocked teenager staring at a glowing phone in a dark bedroom while a giant cartoon brain made of tiny video thumbnails looms above her, with a stopwatch reading forty minutes.",
+  "thumbnail_text": "IT KNOWS YOU IN 40 MIN",
+  "thumbnail_icon": "phone",
+  "thumb": {
+   "top": "IT KNEW HER IN",
+   "red": "40 MINUTES",
+   "prop": "brain",
+   "setting": "home",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Mia",
+    "look": "Composite teenage TikTok user with curly brown hair in a pink hoodie",
+    "skin": "tan",
+    "hair": "curly",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#EC407A",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Zhang",
+    "look": "Real ByteDance founder Zhang Yiming shown as a quiet software engineer with short black hair, glasses and a plain grey shirt",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "shirt",
+    "top": "#9E9E9E",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Alex",
+    "look": "Real Musical.ly co-founder Alex Zhu shown as a young entrepreneur with short black hair in a navy shirt",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#1A237E",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Dev",
+    "look": "Composite recommendation-system engineer with spiky black hair and glasses in a green hoodie",
+    "skin": "brown",
+    "hair": "spiky",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "hoodie",
+    "top": "#2E7D32",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Ray",
+    "look": "Composite rival social media executive with short grey hair and a beard in a dark suit",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": true,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#263238",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Grace",
+    "look": "Composite Washington lawmaker with a grey bun in a burgundy suit",
+    "skin": "medium",
+    "hair": "bun",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#880E4F",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Sam",
+    "look": "Composite newspaper reporter with a red ponytail in a mustard vest",
+    "skin": "light",
+    "hair": "ponytail",
+    "hair_color": "red",
+    "beard": false,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#F9A825",
+    "bottom": "#37474F",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Bot That Fell Down a Hole",
+   "The News App With No Editors",
+   "Lip Syncs and a Billion-Dollar Bet",
+   "Every Swipe Is a Vote",
+   "Interests, Not Friends",
+   "Everyone Copies the Machine",
+   "Sell It or Lose It",
+   "Who Owns Your Feed Now"
+  ],
+  "scenes": [
+   {
+    "narration": "In twenty twenty one, reporters let about one hundred robot accounts loose on TikTok. Some of their secret interests, TikTok figured out in under forty minutes.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Sam looks shocked, holding something up with a laptop, with the idea 'under forty minutes' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "UNDER FORTY MINUTES",
+    "icon": "robot",
+    "sfx": "bass_thud",
+    "popup": "40 MINUTES",
+    "scene_number": 1,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "The bots were built by The Wall Street Journal. Each one was quietly given a few interests, like dance, astrology, or extreme sports. TikTok was told nothing.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks talking, pointing with a paper, with the idea 'one hundred bots' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam",
+     "Dev"
+    ],
+    "card_text": "ONE HUNDRED BOTS",
+    "icon": "robot",
+    "sfx": "paper_flip",
+    "popup": "100 BOTS",
+    "scene_number": 2,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "The bots never typed a search. They never filled in a profile. They simply lingered on some videos, rewatched a few, and swiped past the rest.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'no searches at all' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "NO SEARCHES AT ALL",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 3,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "That was enough. The Journal reported that TikTok fully learned many of the accounts' interests in less than two hours.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks shocked, holding something up with a paper, with the idea 'under two hours' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "UNDER TWO HOURS",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "UNDER 2 HOURS",
+    "scene_number": 4,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "One bot was programmed to be drawn to sadness. About three minutes and fifteen videos in, it rewatched a single sad clip that lasted around thirty five seconds.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks sad, holding something up with a phone, with the idea 'one sad rewatch' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "ONE SAD REWATCH",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 5,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "Thirty three minutes later, it had been shown two hundred twenty four videos. According to the Journal, ninety three percent were about depression and mental health struggles.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks worried, shrugging with a phone, with the idea 'ninety three percent' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Sam",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Sam"
+    ],
+    "card_text": "NINETY THREE PERCENT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "93 PERCENT",
+    "scene_number": 6,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "In just over half an hour, a bot that had sent one tiny signal was living inside a feed made almost entirely of sadness.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks sad, holding something up with a phone, with the idea 'a feed of sadness' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "A FEED OF SADNESS",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 7,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "TikTok pushed back. It said the study didn't represent real behavior, because humans have messy, varied interests. That's a fair point, and we'll come back to it.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks angry, hands on hips, with the idea 'not real people' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "NOT REAL PEOPLE",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 8,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "But the experiment showed something huge. A feed can work out who you are without you ever telling it a single thing.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks shocked, thinking with a laptop, with the idea 'it just knows' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "IT JUST KNOWS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 9,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "No personality quiz. No list of friends. Just your thumb, and exactly how long it hesitates.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks thoughtful, holding something up with a phone, with the idea 'your thumb talks' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "YOUR THUMB TALKS",
+    "icon": "person",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 10,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "So how did an app built in Beijing learn to read hesitation? And why did some of the most powerful governments on Earth end up fighting over it?",
+    "image_prompt": "Cartoon frame in space: Mia looks worried, shrugging with a phone, with the idea 'who controls it' front and center.",
+    "setting": "space",
+    "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "WHO CONTROLS IT",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 11,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "To answer that, we have to go back to a humble news app, and a young engineer who thought the front page was the problem.",
+    "image_prompt": "Cartoon frame in a city at night: Zhang looks thoughtful, thinking with a laptop, with the idea 'back to the start' front and center.",
+    "setting": "night_city",
+    "background": "a glowing Beijing skyline at night with office towers and neon signs",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "BACK TO THE START",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 12,
+    "chapter": "The Bot That Fell Down a Hole"
+   },
+   {
+    "narration": "In March twenty twelve, a software engineer named Zhang Yiming started a company in Beijing. He called it ByteDance.",
+    "image_prompt": "Cartoon frame in a city at night: Zhang looks calm, standing with a laptop, with the idea 'bytedance is born' front and center.",
+    "setting": "night_city",
+    "background": "a glowing Beijing skyline at night with office towers and neon signs",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "BYTEDANCE IS BORN",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "popup": "2012",
+    "scene_number": 13,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Smartphones were flooding China. Hundreds of millions of people were getting their first pocket internet device, and they all wanted something to read.",
+    "image_prompt": "Cartoon frame in a busy sidewalk: Mia looks smiling, holding something up with a phone, with the idea 'a phone in every pocket' front and center.",
+    "setting": "city_street",
+    "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Dev",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Dev"
+    ],
+    "card_text": "A PHONE IN EVERY POCKET",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 14,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Most news apps worked like newspapers. Editors picked the stories, and everyone saw roughly the same front page.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks calm, holding something up with a paper, with the idea 'one front page' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "ONE FRONT PAGE",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 15,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Zhang's bet was different. What if there was no shared front page at all? What if a machine chose every story, for every single reader?",
+    "image_prompt": "Cartoon frame in a startup office: Zhang looks talking, pointing with a laptop, with the idea 'a feed for everyone' front and center.",
+    "setting": "office",
+    "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "A FEED FOR EVERYONE",
+    "icon": "robot",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 16,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "That August, ByteDance launched an app called Toutiao, which roughly means headlines. Its big idea was software, not star editors.",
+    "image_prompt": "Cartoon frame in a startup office: Zhang looks smiling, holding something up with a phone, with the idea 'toutiao launches' front and center.",
+    "setting": "office",
+    "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "TOUTIAO LAUNCHES",
+    "icon": "phone",
+    "sfx": "cash_register",
+    "popup": "TOUTIAO",
+    "scene_number": 17,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Toutiao watched what you tapped, what you liked, and what you saved. Then it built a set of interest tags around you.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'interest tags' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "INTEREST TAGS",
+    "icon": "chip",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 18,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Every time you opened the app, it ran a little test. Show a story, measure the reaction, adjust, and try again.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks thoughtful, thinking with a laptop, with the idea 'test, measure, repeat' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "laptop"
+     },
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev",
+     "Mia"
+    ],
+    "card_text": "TEST, MEASURE, REPEAT",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 19,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "It worked. Toutiao became one of China's most popular news apps, and ByteDance turned into a factory for figuring out what people want.",
+    "image_prompt": "Cartoon frame in a city at night: Zhang looks smiling, cheering, with the idea 'a hit in china' front and center.",
+    "setting": "night_city",
+    "background": "a glowing Beijing skyline at night with office towers and neon signs",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "A HIT IN CHINA",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 20,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Along the way, engineers like these learned a hard truth. What people say they want and what they actually watch are often very different things.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks smug, shrugging with a laptop, with the idea 'say versus do' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "SAY VERSUS DO",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 21,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "A juicy headline could fake a click. Time was much harder to fake. Did you stay, or did you leave?",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks thoughtful, thinking with a paper, with the idea 'stay or leave' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "STAY OR LEAVE",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 22,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "That one question would become the heartbeat of everything ByteDance built next. And the next thing it built was video.",
+    "image_prompt": "Cartoon frame in a startup office: Zhang looks smug, pointing with a phone, with the idea 'next up, video' front and center.",
+    "setting": "office",
+    "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "NEXT UP, VIDEO",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 23,
+    "chapter": "The News App With No Editors"
+   },
+   {
+    "narration": "Meanwhile, in Shanghai, two entrepreneurs named Alex Zhu and Luyu Yang were watching an education app they'd built go nowhere.",
+    "image_prompt": "Cartoon frame in a startup office: Alex looks sad, shrugging with a laptop, with the idea 'a failed app' front and center.",
+    "setting": "office",
+    "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+    "actors": [
+     {
+      "name": "Alex",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Alex"
+    ],
+    "card_text": "A FAILED APP",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 24,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "In twenty fourteen, they pivoted to something sillier. Their new app, Musically, let you film yourself lip syncing to a song in seconds.",
+    "image_prompt": "Cartoon frame in a startup office: Alex looks smiling, holding something up with a phone, with the idea 'musically' front and center.",
+    "setting": "office",
+    "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+    "actors": [
+     {
+      "name": "Alex",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Alex"
+    ],
+    "card_text": "MUSICALLY",
+    "icon": "phone",
+    "sfx": "cash_register",
+    "popup": "MUSICALLY",
+    "scene_number": 25,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Musically took off with American teenagers. Kids filmed dances in bedrooms, hallways, and school bathrooms.",
+    "image_prompt": "Cartoon frame in a classroom: Mia looks smiling, cheering with a phone, with the idea 'teens are hooked' front and center.",
+    "setting": "classroom",
+    "background": "a high school classroom where students sneak looks at phones under desks",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "TEENS ARE HOOKED",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 26,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Back in China, ByteDance launched its own short video app in September twenty sixteen. It was soon renamed Douyin.",
+    "image_prompt": "Cartoon frame in a city at night: Zhang looks smug, holding something up with a phone, with the idea 'douyin arrives' front and center.",
+    "setting": "night_city",
+    "background": "a glowing Beijing skyline at night with office towers and neon signs",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "DOUYIN ARRIVES",
+    "icon": "phone",
+    "sfx": "paper_flip",
+    "popup": "DOUYIN",
+    "scene_number": 27,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Douyin had Toutiao's brain inside it. It didn't wait for you to follow anyone. It started playing videos right away and watched how you reacted.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'no follows needed' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "NO FOLLOWS NEEDED",
+    "icon": "robot",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 28,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Short clips were perfect fuel for that brain. A fifteen second video delivers a verdict almost instantly. You either keep watching, or you're gone.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks thoughtful, holding something up with a phone, with the idea 'instant verdicts' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "INSTANT VERDICTS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 29,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "ByteDance wanted the whole world, so it launched an international version called TikTok. But in America, Musically already owned the teenagers.",
+    "image_prompt": "Cartoon frame in a boardroom: Zhang looks thoughtful, thinking with a laptop, with the idea 'a rival in the way' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "laptop"
+     },
+     {
+      "name": "Alex",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang",
+     "Alex"
+    ],
+    "card_text": "A RIVAL IN THE WAY",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 30,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "So ByteDance did the simplest thing. In November twenty seventeen, it bought Musically. The Wall Street Journal reported the price at up to one billion dollars.",
+    "image_prompt": "Cartoon frame in a boardroom: Zhang looks smiling, holding something up with a money, with the idea 'up to one billion' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Alex",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang",
+     "Alex"
+    ],
+    "card_text": "UP TO ONE BILLION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$1 BILLION",
+    "scene_number": 31,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "It wasn't just buying an app. It was buying millions of young American users, the perfect fuel for a machine that learns from watching.",
+    "image_prompt": "Cartoon frame in a boardroom: Zhang looks smug, thinking with a laptop, with the idea 'buying the audience' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "think",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "BUYING THE AUDIENCE",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 32,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Some reports estimated closer to eight hundred million. Either way, it was an enormous bet on an app full of lip syncing kids.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks shocked, shrugging with a paper, with the idea 'a huge bet' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "A HUGE BET",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 33,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Then, on August second, twenty eighteen, Musically vanished. Every account was folded into TikTok.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks shocked, holding something up with a phone, with the idea 'musically vanishes' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "MUSICALLY VANISHES",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 34,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Users opened a familiar app and found a new name, a new logo, and a feed that felt strangely different.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks thoughtful, thinking with a phone, with the idea 'something changed' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "SOMETHING CHANGED",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 35,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "At the time, reports said TikTok had around five hundred million monthly users worldwide. Musically brought roughly one hundred million more.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks talking, pointing with a paper, with the idea 'five hundred million' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "FIVE HUNDRED MILLION",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "500 MILLION",
+    "scene_number": 36,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Musically had brought the audience. ByteDance brought the machine. And that machine was about to get very, very good.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks smug, hands on hips with a laptop, with the idea 'the machine wakes up' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "THE MACHINE WAKES UP",
+    "icon": "chip",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 37,
+    "chapter": "Lip Syncs and a Billion-Dollar Bet"
+   },
+   {
+    "narration": "Open TikTok for the very first time, and it knows nothing about you. Engineers call this the cold start problem.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks calm, holding something up with a phone, with the idea 'the cold start' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "THE COLD START",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 38,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "TikTok has said that if a new user doesn't pick any interests, it starts with a general feed of popular videos to get the ball rolling.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'start with popular' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "START WITH POPULAR",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 39,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "From the very first swipe, everything counts. Did you watch to the end? Watch it twice? Swipe away after one second? Share it?",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks thoughtful, thinking with a phone, with the idea 'every swipe counts' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "EVERY SWIPE COUNTS",
+    "icon": "phone",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 40,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "In twenty twenty, TikTok publicly explained the basics. Likes, shares, follows, comments, and the videos you make all shape what you see next.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks calm, holding something up with a paper, with the idea 'the official list' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "THE OFFICIAL LIST",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 41,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "But in late twenty twenty one, The New York Times reported on a leaked internal document called TikTok Algo one oh one.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks shocked, holding something up with a paper, with the idea 'a leaked document' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "A LEAKED DOCUMENT",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "popup": "ALGO 101",
+    "scene_number": 42,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "According to the Times, the document described scoring videos with a fairly simple formula. Predicted likes, comments, and plays, plus expected watch time.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'the secret formula' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "laptop"
+     },
+     {
+      "name": "Sam",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev",
+     "Sam"
+    ],
+    "card_text": "THE SECRET FORMULA",
+    "icon": "chip",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 43,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "Notice what's missing. Nothing in that formula asks who your friends are, or what you claim to enjoy. It only predicts what you'll actually do.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks smug, shrugging with a laptop, with the idea 'no friends required' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "NO FRIENDS REQUIRED",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 44,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "Watch time is the sneaky one. If you watch a ten second clip three times, that's thirty seconds of attention. That's a loud signal.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks smug, holding something up with a phone, with the idea 'thirty seconds' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "THIRTY SECONDS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 45,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "The reporting said the system was tuned toward two goals, retention and time spent. In plain words, keep you coming back, and keep you watching.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks smug, hands on hips with a laptop, with the idea 'retention and time' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "RETENTION AND TIME",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 46,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "Here's why it learns so fast. Every short video is a tiny experiment, and you might see hundreds of them in one sitting.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'hundreds of tests' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "HUNDREDS OF TESTS",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 47,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "A movie service might learn from a few choices a week. A short video feed can gather hundreds of reactions in a single evening.",
+    "image_prompt": "Cartoon frame in a kitchen: Mia looks thoughtful, shrugging with a phone, with the idea 'more data, faster' front and center.",
+    "setting": "kitchen",
+    "background": "a cozy kitchen at breakfast with a phone propped against a cereal box",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "MORE DATA, FASTER",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 48,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "The leaked document reportedly worried about boredom, too. Watching the same kind of video again and again creates less value, so the feed mixes things up.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks thoughtful, thinking with a laptop, with the idea 'boredom is the enemy' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "BOREDOM IS THE ENEMY",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 49,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "That's why your feed sometimes throws in something random. It's often the machine testing whether you've picked up a brand new interest.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks shocked, holding something up with a phone, with the idea 'a random test' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "A RANDOM TEST",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 50,
+    "chapter": "Every Swipe Is a Vote"
+   },
+   {
+    "narration": "For years, social media ran on one idea. Your feed was made of your friends and the people you chose to follow.",
+    "image_prompt": "Cartoon frame in a park: Mia looks smiling, waving with a phone, with the idea 'a feed of friends' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a sunny park where people sit on benches scrolling their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Sam",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Sam"
+    ],
+    "card_text": "A FEED OF FRIENDS",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 51,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "Engineers call that the social graph, a map of who knows whom. Facebook built an empire on it.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks smug, pointing with a paper, with the idea 'the social graph' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "THE SOCIAL GRAPH",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 52,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "But friends are a clumsy guide to your taste. Your cousin loves fishing. That doesn't mean you want two hundred fishing videos.",
+    "image_prompt": "Cartoon frame in a kitchen: Mia looks angry, shrugging with a phone, with the idea 'not my thing' front and center.",
+    "setting": "kitchen",
+    "background": "a cozy kitchen at breakfast with a phone propped against a cereal box",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "NOT MY THING",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 53,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "TikTok skipped that step. It focused on what writers call an interest graph, a map of what you actually like, no matter who made it.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks talking, pointing with a laptop, with the idea 'the interest graph' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "THE INTEREST GRAPH",
+    "icon": "chip",
+    "sfx": "bass_thud",
+    "popup": "INTEREST GRAPH",
+    "scene_number": 54,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "In twenty twenty, tech writer Eugene Wei explored this in a widely read essay called TikTok and the Sorting Hat.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks thoughtful, holding something up with a paper, with the idea 'the sorting hat' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "THE SORTING HAT",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 55,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "His argument was that using your friends to guess your interests had always been the roundabout way. TikTok went straight to the interests themselves.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks thoughtful, thinking with a laptop, with the idea 'straight to taste' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "STRAIGHT TO TASTE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 56,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "That changed who could go viral. A creator with zero followers could reach huge audiences, if the first viewers kept watching.",
+    "image_prompt": "Cartoon frame in a busy sidewalk: Mia looks smiling, cheering with a phone, with the idea 'zero to viral' front and center.",
+    "setting": "city_street",
+    "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "ZERO TO VIRAL",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 57,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "It also explains why TikTok feels so personal. It isn't mainly showing you what your friends like. It's showing you what you like.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks smiling, holding something up with a phone, with the idea 'what you like' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "WHAT YOU LIKE",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 58,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "And it sorts people into tiny tribes. Wei described the algorithm grouping users into dozens and dozens of subcultures.",
+    "image_prompt": "Cartoon frame in space: Dev looks talking, pointing with a laptop, with the idea 'tiny tribes' front and center.",
+    "setting": "space",
+    "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "TINY TRIBES",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "But remember the sad bot? The same machine that finds your niche can also pull you deeper into it, one rewatch at a time.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks worried, holding something up with a phone, with the idea 'deeper and deeper' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "DEEPER AND DEEPER",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 60,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "Other companies watched TikTok grow at a frightening pace. Suddenly, their friend feeds looked old.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks worried, thinking with a laptop, with the idea 'rivals panic' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "RIVALS PANIC",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 61,
+    "chapter": "Interests, Not Friends"
+   },
+   {
+    "narration": "Then, in June twenty twenty, India banned TikTok along with dozens of other Chinese apps, citing security concerns. Millions of users were up for grabs.",
+    "image_prompt": "Cartoon frame in a busy sidewalk: Mia looks shocked, shrugging with a phone, with the idea 'india bans tiktok' front and center.",
+    "setting": "city_street",
+    "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "INDIA BANS TIKTOK",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 62,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Weeks later, on August fifth, twenty twenty, Instagram launched Reels in more than fifty countries, including the United States.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks smug, holding something up with a phone, with the idea 'reels launches' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "REELS LAUNCHES",
+    "icon": "phone",
+    "sfx": "cash_register",
+    "popup": "REELS",
+    "scene_number": 63,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Reels started with fifteen second videos set to music. Sound familiar? Critics called it a TikTok copy almost immediately.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks smug, hands on hips with a paper, with the idea 'sound familiar' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "SOUND FAMILIAR",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 64,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "YouTube moved too. Its Shorts feature launched first in India in late twenty twenty, then spread around the world.",
+    "image_prompt": "Cartoon frame in a phone store: Ray looks talking, pointing with a phone, with the idea 'shorts arrives' front and center.",
+    "setting": "store",
+    "background": "a phone store with glowing screens on display tables",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "SHORTS ARRIVES",
+    "icon": "phone",
+    "sfx": "paper_flip",
+    "popup": "SHORTS",
+    "scene_number": 65,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "TikTok kept growing anyway. In September twenty twenty one, it announced that one billion people were using it every month.",
+    "image_prompt": "Cartoon frame in space: Mia looks smiling, cheering with a phone, with the idea 'one billion users' front and center.",
+    "setting": "space",
+    "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "ONE BILLION USERS",
+    "icon": "globe",
+    "sfx": "cash_register",
+    "popup": "1 BILLION",
+    "scene_number": 66,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Everyone was racing to copy the same thing. Not the dances, not the music, but a full screen feed run by an interest machine.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks talking, pointing with a laptop, with the idea 'copy the machine' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "laptop"
+     },
+     {
+      "name": "Dev",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Dev"
+    ],
+    "card_text": "COPY THE MACHINE",
+    "icon": "robot",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 67,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Not every user wanted that. In July twenty twenty two, Instagram tested a full screen, video heavy feed on some users.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks angry, holding something up with a phone, with the idea 'full screen test' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "angry",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "FULL SCREEN TEST",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 68,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Kylie Jenner and Kim Kardashian both shared a viral post pleading with the company to make Instagram Instagram again.",
+    "image_prompt": "Cartoon frame in a busy sidewalk: Mia looks angry, pointing with a phone, with the idea 'make instagram instagram again' front and center.",
+    "setting": "city_street",
+    "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "point",
+      "expression": "angry",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "MAKE INSTAGRAM INSTAGRAM AGAIN",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 69,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Within days, Instagram head Adam Mosseri said the company would pause the full screen test and temporarily show fewer recommended posts.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks worried, shrugging with a paper, with the idea 'pause button' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "PAUSE BUTTON",
+    "icon": "power",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 70,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "But it was only a pause. Recommended videos from strangers kept creeping back into feeds across the industry.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks thoughtful, shrugging with a phone, with the idea 'only a pause' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "ONLY A PAUSE",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 71,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "The interest graph had won. And that made TikTok's recommendation system one of the most valuable pieces of software on the planet.",
+    "image_prompt": "Cartoon frame in a data center: Dev looks smug, hands on hips with a laptop, with the idea 'the crown jewel' front and center.",
+    "setting": "factory",
+    "background": "a data center hall packed with blinking server racks and cooling pipes",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "THE CROWN JEWEL",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 72,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "Which is exactly why governments started asking a dangerous question. Who controls the machine that decides what a billion people see?",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks worried, thinking with a paper, with the idea 'who controls it' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "WHO CONTROLS IT",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 73,
+    "chapter": "Everyone Copies the Machine"
+   },
+   {
+    "narration": "The first big fight came in twenty twenty. The Trump White House tried to force a sale of TikTok's American business, and court battles followed.",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks angry, pointing with a paper, with the idea 'the first fight' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "point",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "THE FIRST FIGHT",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 74,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "Then China changed its export rules. Recommendation technology based on data analysis now needed government approval before it could be sold abroad.",
+    "image_prompt": "Cartoon frame in a city at night: Zhang looks worried, thinking with a laptop, with the idea 'export rules change' front and center.",
+    "setting": "night_city",
+    "background": "a glowing Beijing skyline at night with office towers and neon signs",
+    "actors": [
+     {
+      "name": "Zhang",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Zhang"
+    ],
+    "card_text": "EXPORT RULES CHANGE",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 75,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "That was a twist. The most valuable part of TikTok was its algorithm, and now Beijing had a say in whether it could leave.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks shocked, shrugging with a laptop, with the idea 'the algorithm is stuck' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "THE ALGORITHM IS STUCK",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 76,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "The twenty twenty push fizzled. But concern in Washington kept growing, in both parties.",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks worried, hands on hips, with the idea 'concern keeps growing' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "hips",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "CONCERN KEEPS GROWING",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 77,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "On April twenty fourth, twenty twenty four, President Biden signed a law aimed squarely at TikTok's ownership.",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks calm, holding something up with a paper, with the idea 'a new law' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "A NEW LAW",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "APRIL 2024",
+    "scene_number": 78,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "The rule was blunt. ByteDance had to divest TikTok in the United States, or app stores and web hosts would have to drop it.",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks talking, pointing with a paper, with the idea 'sell it or lose it' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "SELL IT OR LOSE IT",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "SELL OR BAN",
+    "scene_number": 79,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "Supporters argued a foreign adversary could gather data on Americans or tilt what they see. TikTok argued the law trampled free speech.",
+    "image_prompt": "Cartoon frame in a courtroom: Grace looks talking, pointing with a paper, with the idea 'two sides' front and center.",
+    "setting": "courtroom",
+    "background": "a grand marble courtroom with tall columns and a raised wooden bench",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "angry",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace",
+     "Ray"
+    ],
+    "card_text": "TWO SIDES",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 80,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "TikTok said around one hundred seventy million Americans used the app. Millions of creators and small businesses watched nervously.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks worried, holding something up with a phone, with the idea 'one hundred seventy million' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "ONE HUNDRED SEVENTY MILLION",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "170 MILLION",
+    "scene_number": 81,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "The case raced to the Supreme Court. On January seventeenth, twenty twenty five, the justices unanimously upheld the law.",
+    "image_prompt": "Cartoon frame in a courtroom: Grace looks shocked, standing with a paper, with the idea 'upheld unanimously' front and center.",
+    "setting": "courtroom",
+    "background": "a grand marble courtroom with tall columns and a raised wooden bench",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "UPHELD UNANIMOUSLY",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "9 TO 0",
+    "scene_number": 82,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "The next night, Saturday, January eighteenth, American users opened TikTok and saw a message saying the app was unavailable.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks shocked, holding something up with a phone, with the idea 'app unavailable' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "APP UNAVAILABLE",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 83,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "For the first time, the feed that knew millions of people so well simply went dark.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks sad, shrugging with a phone, with the idea 'the feed goes dark' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "THE FEED GOES DARK",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 84,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "Creators who had built whole careers on the app posted emotional goodbyes. Some users even flocked to another Chinese app, RedNote, in protest.",
+    "image_prompt": "Cartoon frame in a busy sidewalk: Mia looks sad, shrugging with a phone, with the idea 'goodbye videos' front and center.",
+    "setting": "city_street",
+    "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "left",
+      "prop": "phone"
+     },
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia",
+     "Sam"
+    ],
+    "card_text": "GOODBYE VIDEOS",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 85,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "Less than a day later, it came back. TikTok credited assurances from incoming President Trump, who promised an order to delay enforcement.",
+    "image_prompt": "Cartoon frame in a kitchen: Mia looks smiling, cheering with a phone, with the idea 'back online' front and center.",
+    "setting": "kitchen",
+    "background": "a cozy kitchen at breakfast with a phone propped against a cereal box",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "BACK ONLINE",
+    "icon": "phone",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 86,
+    "chapter": "Sell It or Lose It"
+   },
+   {
+    "narration": "On his first day back in office, Trump signed an order telling the Justice Department not to enforce the law for seventy five days.",
+    "image_prompt": "Cartoon frame in a capitol building: Grace looks thoughtful, holding something up with a paper, with the idea 'seventy five days' front and center.",
+    "setting": "castle",
+    "background": "a domed government building with marble steps and flags",
+    "actors": [
+     {
+      "name": "Grace",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Grace"
+    ],
+    "card_text": "SEVENTY FIVE DAYS",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "popup": "75 DAYS",
+    "scene_number": 87,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Then the deadline was pushed back again, and again, while negotiators argued over the one thing that mattered most. The algorithm.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks worried, thinking with a paper, with the idea 'arguing over the brain' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Grace",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Grace"
+    ],
+    "card_text": "ARGUING OVER THE BRAIN",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 88,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Finally, on January twenty second, twenty twenty six, a deal closed. A new company called TikTok USDS Joint Venture took over TikTok's American operations.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks smiling, cheering with a paper, with the idea 'the deal closes' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "THE DEAL CLOSES",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "DEAL DONE",
+    "scene_number": 89,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Oracle, Silver Lake, and the Abu Dhabi investment firm MGX each took fifteen percent. ByteDance kept just under twenty percent.",
+    "image_prompt": "Cartoon frame in a boardroom: Ray looks talking, pointing with a paper, with the idea 'who owns what' front and center.",
+    "setting": "office",
+    "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "WHO OWNS WHAT",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "popup": "19.9 PERCENT",
+    "scene_number": 90,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "And the algorithm? Reports said the venture would license it from ByteDance, then retrain it on American user data under American oversight.",
+    "image_prompt": "Cartoon frame in a data center: Dev looks talking, pointing with a laptop, with the idea 'retrained in america' front and center.",
+    "setting": "factory",
+    "background": "a data center hall packed with blinking server racks and cooling pipes",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "RETRAINED IN AMERICA",
+    "icon": "robot",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 91,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "So the machine wasn't simply handed over. It was licensed, retaught, and put under new supervision. Whether that's enough is still being debated.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks thoughtful, shrugging with a laptop, with the idea 'still debated' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "STILL DEBATED",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 92,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Through all of it, the core idea never changed. Watch what people do, not what they say, and learn faster than anyone else.",
+    "image_prompt": "Cartoon frame in an AI lab: Dev looks smug, hands on hips with a laptop, with the idea 'watch what they do' front and center.",
+    "setting": "lab",
+    "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "WATCH WHAT THEY DO",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 93,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "And that idea now runs far beyond TikTok, inside Reels, Shorts, and nearly every feed on your phone.",
+    "image_prompt": "Cartoon frame in space: Dev looks talking, pointing with a laptop, with the idea 'it's everywhere now' front and center.",
+    "setting": "space",
+    "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+    "actors": [
+     {
+      "name": "Dev",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dev"
+    ],
+    "card_text": "IT'S EVERYWHERE NOW",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 94,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Remember the Journal's bots? A later study in Finland that repeated the experiment found TikTok appeared to personalize far less aggressively than before.",
+    "image_prompt": "Cartoon frame in a newsroom: Sam looks thoughtful, holding something up with a paper, with the idea 'a second look' front and center.",
+    "setting": "office",
+    "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+    "actors": [
+     {
+      "name": "Sam",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Sam"
+    ],
+    "card_text": "A SECOND LOOK",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 95,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "And TikTok had a point, too. Real people are messier than bots. We get bored, curious, and change our minds.",
+    "image_prompt": "Cartoon frame in a park: Mia looks smiling, shrugging with a phone, with the idea 'humans are messy' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a sunny park where people sit on benches scrolling their phones",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "shrug",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "HUMANS ARE MESSY",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 96,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "But every time you pause on a video, you're still casting a vote. And the machine is still counting.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks worried, holding something up with a phone, with the idea 'still counting' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "STILL COUNTING",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 97,
+    "chapter": "Who Owns Your Feed Now"
+   },
+   {
+    "narration": "Now you know what it's counting. So the next time you rewatch something at midnight, you might notice who's watching back.",
+    "image_prompt": "Cartoon frame in a teen bedroom: Mia looks smug, thinking with a phone, with the idea 'who's watching back' front and center.",
+    "setting": "home",
+    "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+    "actors": [
+     {
+      "name": "Mia",
+      "pose": "think",
+      "expression": "smug",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Mia"
+    ],
+    "card_text": "WHO'S WATCHING BACK",
+    "icon": "phone",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 98,
+    "chapter": "Who Owns Your Feed Now"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "The Netflix Prize Was Won by Just 20 Minutes",
+   "description": "In twenty oh six Netflix offered one million dollars to anyone who could beat its recommendation system by ten percent. Three years later, the race ended in a tie, decided by twenty minutes.",
+   "tags": [
+    "netflix prize",
+    "netflix algorithm",
+    "recommendation system",
+    "bellkor pragmatic chaos",
+    "machine learning history",
+    "ai story"
+   ],
+   "hashtags": [
+    "#netflix",
+    "#ai",
+    "#algorithm"
+   ],
+   "characters": [
+    {
+     "name": "Nora",
+     "look": "Composite data scientist with a black bob-style bun and glasses in a white lab coat",
+     "skin": "brown",
+     "hair": "bun",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#FAFAFA",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Leo",
+     "look": "Composite rival coder with spiky blonde hair in an orange hoodie",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#EF6C00",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In twenty oh six, Netflix offered one million dollars to anyone who could beat its movie recommendations.",
+     "image_prompt": "Cartoon frame in an AI lab: Nora looks shocked, holding something up with a money, with the idea 'one million dollars' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "ONE MILLION DOLLARS",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "$1,000,000"
+    },
+    {
+     "narration": "The goal? Predict movie ratings ten percent better than Netflix could.",
+     "image_prompt": "Cartoon frame in an AI lab: Nora looks talking, pointing with a laptop, with the idea 'ten percent better' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "TEN PERCENT BETTER",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "10 PERCENT"
+    },
+    {
+     "narration": "Netflix released over one hundred million real ratings, and thousands of teams jumped in.",
+     "image_prompt": "Cartoon frame in a data center: Leo looks smiling, holding something up with a laptop, with the idea 'one hundred million ratings' front and center.",
+     "setting": "factory",
+     "background": "a data center hall packed with blinking server racks and cooling pipes",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "ONE HUNDRED MILLION RATINGS",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "For years, nobody reached ten percent. Teams started merging their models for tiny gains.",
+     "image_prompt": "Cartoon frame in a startup office: Nora looks worried, thinking with a laptop, with the idea 'teams join forces' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "think",
+       "expression": "worried",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Leo",
+       "pose": "think",
+       "expression": "worried",
+       "position": "right",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora",
+      "Leo"
+     ],
+     "card_text": "TEAMS JOIN FORCES",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Then, in June twenty oh nine, a merged team called BellKor's Pragmatic Chaos finally crossed the line.",
+     "image_prompt": "Cartoon frame in an AI lab: Nora looks smiling, cheering with a laptop, with the idea 'they crossed it' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "THEY CROSSED IT",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "That opened a final thirty day window. A rival super team, The Ensemble, raced to catch up.",
+     "image_prompt": "Cartoon frame in a startup office: Leo looks angry, pointing with a laptop, with the idea 'thirty days left' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "point",
+       "expression": "angry",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "THIRTY DAYS LEFT",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "30 DAYS"
+    },
+    {
+     "narration": "Both teams tied on the hidden test. The tie went to whoever submitted first.",
+     "image_prompt": "Cartoon frame in a courtroom: Nora looks worried, standing with a paper, with the idea 'a perfect tie' front and center.",
+     "setting": "courtroom",
+     "background": "a grand marble courtroom with tall columns and a raised wooden bench",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Leo",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora",
+      "Leo"
+     ],
+     "card_text": "A PERFECT TIE",
+     "icon": "scale",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "BellKor's Pragmatic Chaos had submitted about twenty minutes earlier. Those minutes were worth a million dollars.",
+     "image_prompt": "Cartoon frame in an AI lab: Nora looks smiling, cheering with a trophy, with the idea 'twenty minutes' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "trophy"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "TWENTY MINUTES",
+     "icon": "clock",
+     "sfx": "cash_register",
+     "popup": "20 MINUTES"
+    },
+    {
+     "narration": "Netflix later said the full winning blend wasn't worth the engineering effort to use. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in a boardroom: Leo looks smug, shrugging, with the idea 'never fully used' front and center.",
+     "setting": "office",
+     "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+     "actors": [
+      {
+       "name": "Leo",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leo"
+     ],
+     "card_text": "NEVER FULLY USED",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why YouTube Stopped Chasing Views in 2012",
+   "description": "In twenty twelve YouTube changed what its recommendation system rewarded, from clicks to watch time. Some channels lost views, and the whole platform changed shape.",
+   "tags": [
+    "youtube algorithm",
+    "youtube watch time",
+    "youtube 2012",
+    "clickbait",
+    "recommendation algorithm",
+    "ai story"
+   ],
+   "hashtags": [
+    "#youtube",
+    "#ai",
+    "#algorithm"
+   ],
+   "characters": [
+    {
+     "name": "Kai",
+     "look": "Composite YouTube creator with short black hair in a red cap and blue hoodie",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#1565C0",
+     "bottom": "#263238",
+     "hat": "cap"
+    },
+    {
+     "name": "Ivy",
+     "look": "Composite video platform engineer with long brown hair and glasses in a purple shirt",
+     "skin": "light",
+     "hair": "long",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#6A1B9A",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In twenty twelve, YouTube made a change that scared creators. It stopped treating views as the big prize.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Kai looks shocked, holding something up with a laptop, with the idea 'no more view chasing' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "NO MORE VIEW CHASING",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Back then, the system leaned heavily on clicks. So whatever got clicked got pushed.",
+     "image_prompt": "Cartoon frame in an AI lab: Ivy looks talking, pointing with a laptop, with the idea 'clicks won' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "CLICKS WON",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "That rewarded shocking thumbnails and misleading titles. People clicked, felt tricked, and left within seconds.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Kai looks smug, shrugging with a laptop, with the idea 'clickbait' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "CLICKBAIT",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So YouTube began rewarding watch time instead, how long people actually kept watching.",
+     "image_prompt": "Cartoon frame in an AI lab: Ivy looks smiling, holding something up with a laptop, with the idea 'watch time' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "WATCH TIME",
+     "icon": "clock",
+     "sfx": "crayon_scribble",
+     "popup": "WATCH TIME"
+    },
+    {
+     "narration": "Suddenly, a video that held people for ten minutes could beat one with lots of clicks and instant exits.",
+     "image_prompt": "Cartoon frame in an AI lab: Ivy looks talking, pointing with a laptop, with the idea 'hold them longer' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Kai",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Kai"
+     ],
+     "card_text": "HOLD THEM LONGER",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Some channels saw views drop. YouTube argued viewers were finding videos they actually enjoyed.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Kai looks sad, shrugging with a laptop, with the idea 'views drop' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "VIEWS DROP",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Business Insider later reported that average watch time grew from about one minute to around four.",
+     "image_prompt": "Cartoon frame in a newsroom: Ivy looks shocked, holding something up with a paper, with the idea 'one to four minutes' front and center.",
+     "setting": "office",
+     "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "ONE TO FOUR MINUTES",
+     "icon": "chart_up",
+     "sfx": "paper_flip",
+     "popup": "1 TO 4 MIN"
+    },
+    {
+     "narration": "That one choice shaped YouTube's future, nudging creators toward longer, more watchable videos.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Kai looks smiling, cheering with a laptop, with the idea 'longer videos' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Kai",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kai"
+     ],
+     "card_text": "LONGER VIDEOS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "The lesson? Attention, not clicks, is what algorithms really measure. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in an AI lab: Ivy looks smug, hands on hips with a laptop, with the idea 'attention wins' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hips",
+       "expression": "smug",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "ATTENTION WINS",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "The Man Who Invented Infinite Scroll Regrets It",
+   "description": "Designer Aza Raskin came up with infinite scroll around twenty oh six. Today he is one of its loudest critics.",
+   "tags": [
+    "infinite scroll",
+    "aza raskin",
+    "attention economy",
+    "doomscrolling",
+    "humane technology",
+    "ai story"
+   ],
+   "hashtags": [
+    "#tech",
+    "#ai",
+    "#scrolling"
+   ],
+   "characters": [
+    {
+     "name": "Aza",
+     "look": "Real designer Aza Raskin shown as a young web designer with curly brown hair in a teal shirt",
+     "skin": "light",
+     "hair": "curly",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#00897B",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Tess",
+     "look": "Composite phone user with a blonde ponytail in a yellow hoodie",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#FBC02D",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Billions of us scroll feeds with no bottom. The designer behind that idea has said he regrets it.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Tess looks shocked, holding something up with a phone, with the idea 'no bottom' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "NO BOTTOM",
+     "icon": "phone",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Aza Raskin came up with it around twenty oh six, as a young designer.",
+     "image_prompt": "Cartoon frame in a startup office: Aza looks thoughtful, thinking with a laptop, with the idea 'aza raskin' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Aza",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Aza"
+     ],
+     "card_text": "AZA RASKIN",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "2006"
+    },
+    {
+     "narration": "Back then, pages ended. You hit the bottom and clicked next to load more.",
+     "image_prompt": "Cartoon frame in a startup office: Aza looks talking, pointing with a laptop, with the idea 'click for more' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Aza",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Aza"
+     ],
+     "card_text": "CLICK FOR MORE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Raskin removed that click. Near the bottom, new content just loads itself.",
+     "image_prompt": "Cartoon frame in a startup office: Aza looks smiling, holding something up with a laptop, with the idea 'it just keeps going' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Aza",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Aza"
+     ],
+     "card_text": "IT JUST KEEPS GOING",
+     "icon": "chart_up",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "It felt elegant, and spread to nearly every social app.",
+     "image_prompt": "Cartoon frame in a park: Tess looks smiling, holding something up with a phone, with the idea 'it spread everywhere' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a sunny park where people sit on benches scrolling their phones",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "IT SPREAD EVERYWHERE",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "But that missing click was a stopping point. Without it, you never get a natural moment to quit.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Tess looks worried, holding something up with a phone, with the idea 'no stopping point' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "NO STOPPING POINT",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Raskin has said he didn't foresee how it would be used to capture attention. He later co-founded the Center for Humane Technology.",
+     "image_prompt": "Cartoon frame in a startup office: Aza looks sad, shrugging, with the idea 'a change of heart' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Aza",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Aza"
+     ],
+     "card_text": "A CHANGE OF HEART",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "He has estimated it wastes hundreds of thousands of human lifetimes every day. A rough guess, but striking.",
+     "image_prompt": "Cartoon frame in space: Aza looks worried, pointing, with the idea 'lifetimes lost' front and center.",
+     "setting": "space",
+     "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+     "actors": [
+      {
+       "name": "Aza",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Aza"
+     ],
+     "card_text": "LIFETIMES LOST",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "So next time you're scrolling, add your own stopping point. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in a kitchen: Tess looks smiling, waving with a phone, with the idea 'set a stop' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy kitchen at breakfast with a phone propped against a cereal box",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "SET A STOP",
+     "icon": "power",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Facebook's Like Button Was Almost the Awesome Button",
+   "description": "Before it was the like button, Facebook's thumbs up was nicknamed the awesome button. It launched in February twenty oh nine and became one of the most powerful signals in recommendation history.",
+   "tags": [
+    "facebook like button",
+    "like button history",
+    "awesome button",
+    "leah pearlman",
+    "justin rosenstein",
+    "ai story"
+   ],
+   "hashtags": [
+    "#facebook",
+    "#ai",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Justin",
+     "look": "Real Facebook engineer Justin Rosenstein shown as a young coder with short brown hair in a blue hoodie",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#1E88E5",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Leah",
+     "look": "Real Facebook product manager Leah Pearlman shown as a cheerful designer with long brown hair in a coral shirt",
+     "skin": "light",
+     "hair": "long",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#FF7043",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Omar",
+     "look": "Composite social media user with short black hair and a beard in a green shirt",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": true,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#43A047",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The internet's most famous button was nearly called awesome.",
+     "image_prompt": "Cartoon frame in a startup office: Leah looks shocked, holding something up with a laptop, with the idea 'the awesome button' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Leah",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leah"
+     ],
+     "card_text": "THE AWESOME BUTTON",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "In twenty oh seven, a Facebook team wanted a quick way to give posts a thumbs up.",
+     "image_prompt": "Cartoon frame in a startup office: Justin looks talking, pointing with a laptop, with the idea 'a quick thumbs up' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Justin",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Leah",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Justin",
+      "Leah"
+     ],
+     "card_text": "A QUICK THUMBS UP",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Back then, praise meant typing the same few comments, over and over.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Omar looks calm, shrugging with a phone, with the idea 'nice, cool, love it' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "shrug",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "NICE, COOL, LOVE IT",
+     "icon": "question",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "Engineer Justin Rosenstein and product manager Leah Pearlman were among those pushing the idea. Its working name was the awesome button.",
+     "image_prompt": "Cartoon frame in a startup office: Leah looks smiling, cheering with a laptop, with the idea 'its first name' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Leah",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leah"
+     ],
+     "card_text": "ITS FIRST NAME",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "After long debate, on February ninth, twenty oh nine, it launched as the like button.",
+     "image_prompt": "Cartoon frame in a boardroom: Justin looks smiling, holding something up with a phone, with the idea 'the like button' front and center.",
+     "setting": "office",
+     "background": "a tech company boardroom with a long table, a giant logo screen and a city view",
+     "actors": [
+      {
+       "name": "Justin",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Justin"
+     ],
+     "card_text": "THE LIKE BUTTON",
+     "icon": "phone",
+     "sfx": "cash_register",
+     "popup": "FEB 2009"
+    },
+    {
+     "narration": "Meant as a tiny shortcut, it became one of the most powerful data signals ever.",
+     "image_prompt": "Cartoon frame in an AI lab: Leah looks shocked, pointing with a laptop, with the idea 'a huge signal' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Leah",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Leah"
+     ],
+     "card_text": "A HUGE SIGNAL",
+     "icon": "chip",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Every like told the system what you cared about. That helped decide which posts you saw next.",
+     "image_prompt": "Cartoon frame in an AI lab: Omar looks thoughtful, holding something up with a phone, with the idea 'every like counts' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "EVERY LIKE COUNTS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Years later, Rosenstein said the button had a lot of unintended consequences, as people started chasing likes.",
+     "image_prompt": "Cartoon frame in a park: Justin looks sad, shrugging, with the idea 'unintended consequences' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a sunny park where people sit on benches scrolling their phones",
+     "actors": [
+      {
+       "name": "Justin",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Justin"
+     ],
+     "card_text": "UNINTENDED CONSEQUENCES",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "One little thumbs up helped teach machines to read our taste. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in space: Omar looks smiling, waving with a phone, with the idea 'reading our taste' front and center.",
+     "setting": "space",
+     "background": "outer space with a glowing planet wrapped in streams of tiny video thumbnails",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "READING OUR TASTE",
+     "icon": "robot",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "How Spotify Picks 30 Songs Just for You Every Monday",
+   "description": "Spotify's Discover Weekly launched in July twenty fifteen and quickly reached more than forty million listeners. The trick is learning your taste from other people's playlists.",
+   "tags": [
+    "spotify discover weekly",
+    "spotify algorithm",
+    "music recommendation",
+    "collaborative filtering",
+    "recommendation system",
+    "ai story"
+   ],
+   "hashtags": [
+    "#spotify",
+    "#ai",
+    "#music"
+   ],
+   "characters": [
+    {
+     "name": "Zoe",
+     "look": "Composite music fan with curly black hair in a purple hoodie and big headphones",
+     "skin": "dark",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#7B1FA2",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Ben",
+     "look": "Composite music streaming engineer with short red hair and glasses in a grey shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#757575",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Every Monday, Spotify hands millions of people thirty songs they've never heard. It's often eerily right.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Zoe looks shocked, holding something up with a phone, with the idea 'thirty new songs' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "THIRTY NEW SONGS",
+     "icon": "phone",
+     "sfx": "bass_thud",
+     "popup": "30 SONGS"
+    },
+    {
+     "narration": "It's called Discover Weekly. It grew out of a company hack week and launched in July twenty fifteen.",
+     "image_prompt": "Cartoon frame in a startup office: Ben looks smiling, holding something up with a laptop, with the idea 'discover weekly' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "DISCOVER WEEKLY",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "JULY 2015"
+    },
+    {
+     "narration": "A big part of the secret is looking at what other people put together.",
+     "image_prompt": "Cartoon frame in an AI lab: Ben looks talking, pointing with a laptop, with the idea 'other people's picks' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "OTHER PEOPLE'S PICKS",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "People build playlists by hand. If two songs keep showing up on the same playlists, they probably belong together.",
+     "image_prompt": "Cartoon frame in an AI lab: Ben looks thoughtful, thinking with a laptop, with the idea 'songs that belong' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "SONGS THAT BELONG",
+     "icon": "chip",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "It compares your listening with millions of playlists, then finds fitting songs you haven't played.",
+     "image_prompt": "Cartoon frame in an AI lab: Ben looks talking, pointing with a laptop, with the idea 'matching your taste' front and center.",
+     "setting": "lab",
+     "background": "a recommendation engineering lab with big screens of video thumbnails, flowing data lines and server racks",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "laptop"
+      },
+      {
+       "name": "Zoe",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "right",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben",
+      "Zoe"
+     ],
+     "card_text": "MATCHING YOUR TASTE",
+     "icon": "robot",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "It reportedly also analyzes the audio itself, to help with brand new songs.",
+     "image_prompt": "Cartoon frame in a data center: Ben looks thoughtful, holding something up with a laptop, with the idea 'reading the audio' front and center.",
+     "setting": "factory",
+     "background": "a data center hall packed with blinking server racks and cooling pipes",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "READING THE AUDIO",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "It caught on fast. By May twenty sixteen, Spotify said more than forty million people had used it.",
+     "image_prompt": "Cartoon frame in a busy sidewalk: Zoe looks smiling, cheering with a phone, with the idea 'forty million' front and center.",
+     "setting": "city_street",
+     "background": "a busy city sidewalk where teenagers film dance videos on their phones",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "FORTY MILLION",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "40 MILLION"
+    },
+    {
+     "narration": "Spotify said listeners had streamed nearly five billion tracks from it in less than a year.",
+     "image_prompt": "Cartoon frame in a newsroom: Ben looks shocked, holding something up with a paper, with the idea 'five billion streams' front and center.",
+     "setting": "office",
+     "background": "a newsroom with screens full of charts, desks covered in printouts and a wall of headline monitors",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "FIVE BILLION STREAMS",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "5 BILLION"
+    },
+    {
+     "narration": "A machine learned your taste from strangers' playlists. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in a park: Zoe looks smiling, waving with a phone, with the idea 'taste from strangers' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a sunny park where people sit on benches scrolling their phones",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "TASTE FROM STRANGERS",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Pull-to-Refresh Feels Like a Slot Machine",
+   "description": "The pull down to refresh gesture was popularized in a Twitter app called Tweetie. Critics like Tristan Harris say it works on the same unpredictable reward that keeps gamblers pulling levers.",
+   "tags": [
+    "pull to refresh",
+    "loren brichter",
+    "tristan harris",
+    "variable reward",
+    "attention economy",
+    "ai story"
+   ],
+   "hashtags": [
+    "#tech",
+    "#ai",
+    "#psychology"
+   ],
+   "characters": [
+    {
+     "name": "Finn",
+     "look": "Composite phone user with spiky brown hair in a yellow shirt",
+     "skin": "tan",
+     "hair": "spiky",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#FDD835",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Rhea",
+     "look": "Composite psychology professor with a white bun and glasses in a tweed vest",
+     "skin": "medium",
+     "hair": "bun",
+     "hair_color": "white",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#8D6E63",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "That pull down to refresh your feed? Critics say it works like a slot machine lever.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Finn looks shocked, holding something up with a phone, with the idea 'a slot machine' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "A SLOT MACHINE",
+     "icon": "coin",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "The gesture was popularized by developer Loren Brichter in his Twitter app, Tweetie, in the late two thousands.",
+     "image_prompt": "Cartoon frame in a startup office: Finn looks talking, pointing with a laptop, with the idea 'born in tweetie' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "BORN IN TWEETIE",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Drag down, let go, fresh posts appear. Apps everywhere copied it.",
+     "image_prompt": "Cartoon frame in a park: Finn looks smiling, holding something up with a phone, with the idea 'pull, release, new' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a sunny park where people sit on benches scrolling their phones",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "PULL, RELEASE, NEW",
+     "icon": "phone",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "But former Google design ethicist Tristan Harris pointed out something uncomfortable.",
+     "image_prompt": "Cartoon frame in a classroom: Rhea looks talking, pointing with a paper, with the idea 'something uncomfortable' front and center.",
+     "setting": "classroom",
+     "background": "a high school classroom where students sneak looks at phones under desks",
+     "actors": [
+      {
+       "name": "Rhea",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rhea"
+     ],
+     "card_text": "SOMETHING UNCOMFORTABLE",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "When you pull to refresh, you don't know what you'll get. Maybe something great. Maybe nothing at all.",
+     "image_prompt": "Cartoon frame in a teen bedroom: Finn looks thoughtful, shrugging with a phone, with the idea 'maybe, maybe not' front and center.",
+     "setting": "home",
+     "background": "a teenager's bedroom at night lit by a glowing phone screen, fairy lights and an unmade bed",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "MAYBE, MAYBE NOT",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Psychologists call that a variable reward, the same unpredictable payoff behind slot machines.",
+     "image_prompt": "Cartoon frame in a classroom: Rhea looks smug, holding something up with a paper, with the idea 'variable reward' front and center.",
+     "setting": "classroom",
+     "background": "a high school classroom where students sneak looks at phones under desks",
+     "actors": [
+      {
+       "name": "Rhea",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rhea"
+     ],
+     "card_text": "VARIABLE REWARD",
+     "icon": "coin",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Harris has written that checking for new messages this way is like playing a slot machine to see what you got.",
+     "image_prompt": "Cartoon frame in a classroom: Rhea looks talking, pointing with a paper, with the idea 'playing the slots' front and center.",
+     "setting": "classroom",
+     "background": "a high school classroom where students sneak looks at phones under desks",
+     "actors": [
+      {
+       "name": "Rhea",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Finn",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "right",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rhea",
+      "Finn"
+     ],
+     "card_text": "PLAYING THE SLOTS",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Brichter himself has said he came to see the downsides of what he helped create.",
+     "image_prompt": "Cartoon frame in a startup office: Finn looks sad, shrugging, with the idea 'second thoughts' front and center.",
+     "setting": "office",
+     "background": "a cramped startup office with whiteboards of app sketches, pizza boxes and laptops",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "SECOND THOUGHTS",
+     "icon": "person",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Next time your thumb pulls down, ask what you're hoping to win. Follow for a new AI story every day.",
+     "image_prompt": "Cartoon frame in a kitchen: Finn looks thoughtful, thinking with a phone, with the idea 'what's the prize' front and center.",
+     "setting": "kitchen",
+     "background": "a cozy kitchen at breakfast with a phone propped against a cereal box",
+     "actors": [
+      {
+       "name": "Finn",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Finn"
+     ],
+     "card_text": "WHAT'S THE PRIZE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  }
+ ]
+}

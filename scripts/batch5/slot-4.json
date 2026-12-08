@@ -1,0 +1,3981 @@
+{
+ "topic": "Concorde: the rise and retirement of the fastest passenger jet",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "long_form": {
+  "title": "Why the Fastest Passenger Jet Ever Was Retired",
+  "alt_titles": [
+   "Concorde Crossed the Atlantic in 3.5 Hours. So Why Did It Die?",
+   "The Real Reason Concorde Stopped Flying",
+   "Only 20 Concordes Were Ever Built. Here's Why",
+   "How a Sonic Boom Killed the World's Fastest Airliner"
+  ],
+  "description": "Concorde could fly from London to New York in about three and a half hours, and one still holds the record for the fastest Atlantic crossing by an airliner. So why did it vanish? The sonic boom bans that wrecked its route map, the airlines that cancelled their orders, the Air France 4590 tragedy at Gonesse, the slump in premium travel after 9/11, the final flight in October 2003, and the new jets racing to bring supersonic travel back.",
+  "hashtags": [
+   "#aviation",
+   "#concorde",
+   "#history"
+  ],
+  "tags": [
+   "concorde",
+   "why concorde was retired",
+   "concorde history",
+   "supersonic jet",
+   "fastest passenger jet",
+   "sonic boom",
+   "air france 4590",
+   "concorde crash",
+   "concorde last flight",
+   "british airways concorde",
+   "air france concorde",
+   "boom supersonic",
+   "xb-1",
+   "boom overture",
+   "nasa x-59",
+   "supersonic travel",
+   "aviation history",
+   "aviation explained",
+   "airline economics",
+   "animated explainer"
+  ],
+  "thumbnail_prompt": "A sleek white delta-winged supersonic jet streaking across a deep blue sky at the edge of space, while a worried traveller stares at it from a museum hall where the same jet sits roped off behind a velvet barrier.",
+  "thumbnail_text": "WHY IT VANISHED",
+  "thumbnail_icon": "clock",
+  "thumb": {
+   "top": "FASTEST JET EVER.",
+   "red": "WHY IT DIED",
+   "prop": "rocket",
+   "setting": "space",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Turcat",
+    "look": "Real French test pilot Andre Turcat shown in nineteen sixty nine in a flight suit and helmet",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#455A64",
+    "bottom": "#37474F",
+    "hat": "helmet"
+   },
+   {
+    "name": "Bannister",
+    "look": "Real British Airways Concorde captain Mike Bannister shown in two thousand three in a navy pilot uniform",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#0D1B3E",
+    "bottom": "#0D1B3E",
+    "hat": "none"
+   },
+   {
+    "name": "Brandenburg",
+    "look": "Real Boom Supersonic chief test pilot Tristan Brandenburg shown in twenty twenty five in a flight suit",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#37474F",
+    "bottom": "#263238",
+    "hat": "helmet"
+   },
+   {
+    "name": "Clara",
+    "look": "Composite nineteen-eighties business traveller with a blonde bob in a cream suit",
+    "skin": "fair",
+    "hair": "long",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#EFE6D2",
+    "bottom": "#5D4037",
+    "hat": "none"
+   },
+   {
+    "name": "Omar",
+    "look": "Composite airline finance manager with short black hair and glasses in a grey suit",
+    "skin": "brown",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#616161",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Pete",
+    "look": "Composite small-town resident annoyed by noise, with a beard and a flat cap in a green shirt",
+    "skin": "tan",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": true,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#558B2F",
+    "bottom": "#3E2723",
+    "hat": "flatcap"
+   },
+   {
+    "name": "Nadia",
+    "look": "Composite aerospace engineer with a black ponytail in a white lab coat",
+    "skin": "medium",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "labcoat",
+    "top": "#FAFAFA",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Leo",
+    "look": "Composite young aviation fan with curly red hair in a blue hoodie",
+    "skin": "light",
+    "hair": "curly",
+    "hair_color": "red",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#1565C0",
+    "bottom": "#263238",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "Three Hours to New York",
+   "Two Countries, One Dream",
+   "The Boom Nobody Wanted",
+   "Only Twenty Ever Built",
+   "Life at Mach Two",
+   "Ninety Seconds at Gonesse",
+   "The Last Landing",
+   "The Race to Bring It Back"
+  ],
+  "scenes": [
+   {
+    "narration": "Imagine leaving London after breakfast, and landing in New York in about three and a half hours. For twenty seven years, you really could.",
+    "image_prompt": "Cartoon frame in the stratosphere: Clara looks shocked, holding something up with a briefcase, with the idea 'three and a half hours' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "THREE AND A HALF HOURS",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "3.5 HOURS",
+    "scene_number": 1,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "The jet was called Concorde. It flew at twice the speed of sound, so fast that you could arrive in New York earlier, by the clock, than you left London.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Clara looks smiling, pointing with a coffee, with the idea 'twice the speed of sound' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "TWICE THE SPEED OF SOUND",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "MACH 2",
+    "scene_number": 2,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "Today, the same trip takes around seven or eight hours. Planes have more screens, better seats and cheaper tickets. But they are not faster. They are slower.",
+    "image_prompt": "Cartoon frame in an airport terminal: Leo looks worried, shrugging with a phone, with the idea 'slower than before' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "SLOWER THAN BEFORE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "7+ HOURS",
+    "scene_number": 3,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "So how does the fastest passenger jet ever built simply disappear? It was not beaten by a better plane. Nothing replaced it.",
+    "image_prompt": "Cartoon frame in an aviation museum: Leo looks thoughtful, thinking, with the idea 'nothing replaced it' front and center.",
+    "setting": "factory",
+    "background": "a quiet aviation museum hall with a retired white Concorde on display and visitors looking up",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "NOTHING REPLACED IT",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "WHY?!",
+    "scene_number": 4,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "The answer is a chain of problems. A noise problem. A money problem. A terrible afternoon in July two thousand. And a September morning that changed flying for everyone.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks explaining, pointing with a paper, with the idea 'a chain of problems' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "A CHAIN OF PROBLEMS",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 5,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "To understand how it ended, we have to go back to when two old rivals decided to build the future together.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks smiling, waving, with the idea 'back to the start' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "BACK TO THE START",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 6,
+    "chapter": "Three Hours to New York"
+   },
+   {
+    "narration": "In November nineteen sixty two, Britain and France signed a treaty to build a supersonic airliner together. Neither country could afford it alone.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks explaining, holding something up with a paper, with the idea 'a treaty for speed' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "A TREATY FOR SPEED",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "1962",
+    "scene_number": 7,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "Even the name was a compromise. Concorde means agreement, and the two sides reportedly argued over whether it should end with a French E.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks smug, shrugging with a paper, with the idea 'even the name' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "EVEN THE NAME",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "CONCORDE",
+    "scene_number": 8,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "Engineers faced a brutal problem. At twice the speed of sound, air friction heats the skin of a plane so much that the metal stretches.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks worried, pointing with a wrench, with the idea 'the heat problem' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE HEAT PROBLEM",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "SKIN STRETCHES",
+    "scene_number": 9,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "So they designed a slender delta wing, a long needle nose, and four powerful jet engines with afterburners to punch through the sound barrier.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks smiling, holding something up with a paper, with the idea 'delta wing' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "DELTA WING",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "DELTA WING",
+    "scene_number": 10,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "The nose even drooped down for takeoff and landing, so pilots could see the runway past that long pointed tip.",
+    "image_prompt": "Cartoon frame in a Concorde cockpit: Nadia looks smug, pointing, with the idea 'the drooping nose' front and center.",
+    "setting": "lab",
+    "background": "a cramped nineteen-seventies supersonic cockpit packed with round dials, three seats and a long pointed nose outside the windows",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE DROOPING NOSE",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "DROOP NOSE",
+    "scene_number": 11,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "Building something this new was staggeringly expensive. Costs ballooned far beyond the early estimates, and both governments kept writing bigger and bigger cheques to keep it alive.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks worried, holding something up with a money, with the idea 'costs balloon' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "COSTS BALLOON",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "OVER BUDGET",
+    "scene_number": 12,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "On March second, nineteen sixty nine, French test pilot Andre Turcat took the first prototype into the air above Toulouse.",
+    "image_prompt": "Cartoon frame in an airport runway: Turcat looks smiling, waving, with the idea 'first flight' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Turcat",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Turcat"
+    ],
+    "card_text": "FIRST FLIGHT",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "MARCH 1969",
+    "scene_number": 13,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "Crowds cheered. Newspapers called it the future of travel, and predicted that one day every long flight would be supersonic. Airlines lined up to reserve a place in the queue.",
+    "image_prompt": "Cartoon frame in an airport terminal: Clara looks smiling, cheering, Leo nearby, with the idea 'the future of travel' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Leo",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara",
+     "Leo"
+    ],
+    "card_text": "THE FUTURE OF TRAVEL",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 14,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "More than a dozen airlines took options on the jet, reportedly around seventy aircraft in all. It looked like a hit.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks smiling, holding something up with a paper, with the idea 'around seventy options' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "AROUND SEVENTY OPTIONS",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "~70 JETS",
+    "scene_number": 15,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "But speed came with a side effect nobody could engineer away. And it was loud enough to rattle windows on the ground.",
+    "image_prompt": "Cartoon frame in a small town street: Pete looks worried, standing, with the idea 'a side effect' front and center.",
+    "setting": "city_street",
+    "background": "a quiet town street with houses and shop windows rattling as a jet passes high overhead",
+    "actors": [
+     {
+      "name": "Pete",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pete"
+    ],
+    "card_text": "A SIDE EFFECT",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 16,
+    "chapter": "Two Countries, One Dream"
+   },
+   {
+    "narration": "When a plane flies faster than sound, it pushes the air into a cone shaped shock wave that trails behind it for miles.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks explaining, pointing with a paper, with the idea 'shock wave' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "SHOCK WAVE",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 17,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "On the ground, that wave arrives as a sonic boom. A sudden double crack, like a giant door slamming, along the whole path of the flight.",
+    "image_prompt": "Cartoon frame in a small town street: Pete looks shocked, shrugging with a coffee, with the idea 'sonic boom' front and center.",
+    "setting": "city_street",
+    "background": "a quiet town street with houses and shop windows rattling as a jet passes high overhead",
+    "actors": [
+     {
+      "name": "Pete",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pete"
+    ],
+    "card_text": "SONIC BOOM",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BOOM BOOM",
+    "scene_number": 18,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "And it does not happen once. The boom follows the jet the whole time it is supersonic, rolling across every town underneath.",
+    "image_prompt": "Cartoon frame in a small town street: Pete looks angry, hands on hips, with the idea 'it never stops' front and center.",
+    "setting": "city_street",
+    "background": "a quiet town street with houses and shop windows rattling as a jet passes high overhead",
+    "actors": [
+     {
+      "name": "Pete",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pete"
+    ],
+    "card_text": "IT NEVER STOPS",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 19,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "People were not willing to accept that. In nineteen seventy three, the United States banned civil supersonic flight over land.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks worried, holding something up with a paper, with the idea 'banned over land' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "BANNED OVER LAND",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "1973 BAN",
+    "scene_number": 20,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "Many other countries took a similar line. Suddenly, Concorde could only go supersonic over open ocean. That wiped out most of the routes it was built for.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks sad, shrugging, with the idea 'only over water' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "ONLY OVER WATER",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "OCEAN ONLY",
+    "scene_number": 21,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "Picture a sports car that is only allowed to speed on one road. Across the United States, or over Europe, it would have to crawl.",
+    "image_prompt": "Cartoon frame in a classroom: Leo looks worried, shrugging, with the idea 'one road only' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "ONE ROAD ONLY",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 22,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "And that mattered, because airlines make money by flying planes as often as possible. A jet stuck crawling over land loses its only advantage.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks worried, thinking with a paper, with the idea 'no advantage' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "NO ADVANTAGE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 23,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "Then came the money problem. Concorde burned a huge amount of fuel to carry only about one hundred passengers.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks worried, pointing with a money, with the idea 'one hundred seats' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "ONE HUNDRED SEATS",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "100 SEATS",
+    "scene_number": 24,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "In early nineteen seventy three, Pan Am and TWA, two of the biggest airlines in the world, walked away from their options.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks shocked, holding something up with a paper, with the idea 'pan am walks away' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "PAN AM WALKS AWAY",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "CANCELLED",
+    "scene_number": 25,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "Later that year, an oil crisis sent fuel prices soaring. One by one, nearly every other foreign airline dropped out too.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks sad, thinking, with the idea 'oil crisis' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "OIL CRISIS",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "FUEL SHOCK",
+    "scene_number": 26,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "Meanwhile, Boeing had found a different answer to the same question. Not faster, but bigger. The jumbo jet.",
+    "image_prompt": "Cartoon frame in an airport runway: Leo looks thoughtful, pointing, with the idea 'not faster, bigger' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "NOT FASTER, BIGGER",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "JUMBO JET",
+    "scene_number": 27,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "So the most advanced airliner on Earth was left with just two customers. And both of them were owned by the governments that built it.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks smug, shrugging, with the idea 'two customers' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "TWO CUSTOMERS",
+    "icon": "bank",
+    "sfx": "bass_thud",
+    "popup": "2 AIRLINES",
+    "scene_number": 28,
+    "chapter": "The Boom Nobody Wanted"
+   },
+   {
+    "narration": "In the end, only twenty Concordes were ever built. Six were test and development aircraft.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks sad, holding something up with a paper, with the idea 'only twenty built' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "ONLY TWENTY BUILT",
+    "icon": "factory",
+    "sfx": "bass_thud",
+    "popup": "20 BUILT",
+    "scene_number": 29,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Just fourteen ever carried paying passengers. Seven went to British Airways, and seven went to Air France.",
+    "image_prompt": "Cartoon frame in an airport terminal: Omar looks explaining, pointing with a paper, with the idea 'seven and seven' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "SEVEN AND SEVEN",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "14 IN SERVICE",
+    "scene_number": 30,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "With no new orders coming in, the production line closed around the end of the nineteen seventies. There would never be a Concorde two.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks smug, shrugging with a paper, with the idea 'no concorde two' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "NO CONCORDE TWO",
+    "icon": "factory",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 31,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Compare that with the Boeing jumbo jet, which sold more than fifteen hundred. Concorde was a legend, but it was never a big seller.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks smug, shrugging with a money, with the idea 'legend, not bestseller' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "LEGEND, NOT BESTSELLER",
+    "icon": "chart_down",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 32,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "On January twenty first, nineteen seventy six, both airlines launched passenger service on the same day. British Airways to Bahrain, Air France to Rio by way of Dakar.",
+    "image_prompt": "Cartoon frame in an airport runway: Clara looks smiling, waving with a briefcase, with the idea 'service begins' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "SERVICE BEGINS",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "JAN 1976",
+    "scene_number": 33,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "But the route everyone really wanted was New York. And New York did not want Concorde.",
+    "image_prompt": "Cartoon frame in the New York skyline: Clara looks worried, thinking, with the idea 'new york says no' front and center.",
+    "setting": "night_city",
+    "background": "the New York skyline at dusk with airport lights and a white supersonic jet coming in low",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "NEW YORK SAYS NO",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 34,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Residents near the city's main airport feared the noise. Officials blocked the jet, and the fight went all the way through the American courts.",
+    "image_prompt": "Cartoon frame in a government hearing room: Pete looks angry, pointing, Omar nearby, with the idea 'the court fight' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Pete",
+      "pose": "point",
+      "expression": "angry",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pete",
+     "Omar"
+    ],
+    "card_text": "THE COURT FIGHT",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 35,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "In October nineteen seventy seven, the US Supreme Court refused to keep the ban in place. A month later, regular flights to New York began.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks smiling, cheering with a paper, with the idea 'the ban falls' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "THE BAN FALLS",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "NOV 1977",
+    "scene_number": 36,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Over time, London and Paris to New York became Concorde's signature routes. Over the Atlantic, nobody could complain about the boom.",
+    "image_prompt": "Cartoon frame in the New York skyline: Clara looks smug, holding something up with a briefcase, with the idea 'the atlantic route' front and center.",
+    "setting": "night_city",
+    "background": "the New York skyline at dusk with airport lights and a white supersonic jet coming in low",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "THE ATLANTIC ROUTE",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 37,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Other routes came and went, including services to Washington, Rio and Mexico City. But most never lasted, because the boom kept Concorde slow over land.",
+    "image_prompt": "Cartoon frame in an airport terminal: Omar looks sad, pointing with a paper, with the idea 'routes came and went' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "point",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "ROUTES CAME AND WENT",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 38,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Concorde had survived the noise wars. Now it had to prove that flying at the edge of space was worth the price.",
+    "image_prompt": "Cartoon frame in the stratosphere: Leo looks smiling, pointing, with the idea 'worth the price?' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "WORTH THE PRICE?",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 39,
+    "chapter": "Only Twenty Ever Built"
+   },
+   {
+    "narration": "Boarding Concorde felt more like joining a private club than catching a flight. The cabin had just one hundred seats, in pairs of two.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Clara looks smiling, waving with a briefcase, with the idea 'a private club' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "A PRIVATE CLUB",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "100 SEATS",
+    "scene_number": 40,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "It was surprisingly cramped. The windows were about the size of a hand, and taller passengers had to duck in the aisle.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Leo looks shocked, shrugging, with the idea 'surprisingly tiny' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "SURPRISINGLY TINY",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "TINY WINDOWS",
+    "scene_number": 41,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "But nobody came for the legroom. Once over the ocean, the afterburners kicked in, and passengers felt a firm push back into their seats.",
+    "image_prompt": "Cartoon frame in a Concorde cockpit: Bannister looks smug, pointing, with the idea 'afterburners on' front and center.",
+    "setting": "lab",
+    "background": "a cramped nineteen-seventies supersonic cockpit packed with round dials, three seats and a long pointed nose outside the windows",
+    "actors": [
+     {
+      "name": "Bannister",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bannister"
+    ],
+    "card_text": "AFTERBURNERS ON",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "PUSH!",
+    "scene_number": 42,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "A display on the cabin wall counted up the speed. Mach one. Then Mach two. More than thirteen hundred miles per hour.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Clara looks shocked, pointing with a coffee, with the idea 'mach two' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "MACH TWO",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "1,350 MPH",
+    "scene_number": 43,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "At nearly sixty thousand feet, the sky outside turned a deep dark blue, and many passengers said they could see the curve of the Earth.",
+    "image_prompt": "Cartoon frame in the stratosphere: Clara looks smiling, thinking, with the idea 'curve of the earth' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "think",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "CURVE OF THE EARTH",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "60,000 FEET",
+    "scene_number": 44,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "The heat was real too. The plane's skin got so hot in flight that the whole aircraft stretched by several inches.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks explaining, pointing, with the idea 'the jet grew' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE JET GREW",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "LONGER",
+    "scene_number": 45,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "In February nineteen ninety six, a British Airways Concorde flew from New York to London in two hours, fifty two minutes and fifty nine seconds.",
+    "image_prompt": "Cartoon frame in the New York skyline: Leo looks shocked, cheering, with the idea 'the record' front and center.",
+    "setting": "night_city",
+    "background": "the New York skyline at dusk with airport lights and a white supersonic jet coming in low",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "cheer",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "THE RECORD",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "2H 52M 59S",
+    "scene_number": 46,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "It is still the fastest Atlantic crossing ever made by a passenger airliner, according to Guinness World Records.",
+    "image_prompt": "Cartoon frame in an aviation museum: Leo looks smiling, holding something up with a trophy, with the idea 'still unbeaten' front and center.",
+    "setting": "factory",
+    "background": "a quiet aviation museum hall with a retired white Concorde on display and visitors looking up",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "STILL UNBEATEN",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "RECORD",
+    "scene_number": 47,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "That speed came at a price. In nineteen ninety six, a round trip between New York and London cost around seven and a half thousand dollars.",
+    "image_prompt": "Cartoon frame in an airport terminal: Omar looks smug, holding something up with a money, with the idea 'seven and a half thousand' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "SEVEN AND A HALF THOUSAND",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$7,574",
+    "scene_number": 48,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "Its regulars were bankers, rock stars and royalty. For people whose time was worth a fortune, saving three or four hours each way could make sense. For almost everyone else, it was a once in a lifetime treat.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Clara looks smug, holding something up with a coffee, with the idea 'time is money' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "TIME IS MONEY",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 49,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "The cabin crew served champagne and fine food at twice the speed of sound. Some regulars flew so often that the crew knew their names.",
+    "image_prompt": "Cartoon frame in a Concorde cabin: Clara looks smiling, holding something up with a coffee, with the idea 'champagne at mach two' front and center.",
+    "setting": "office",
+    "background": "the narrow cabin of a supersonic jet with small windows, leather seats in pairs and a Machmeter on the front wall reading two point zero",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "CHAMPAGNE AT MACH TWO",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 50,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "By the late nineteen nineties, Concorde was ageing, but it had settled into a comfortable life. It had never had a fatal accident. Then came July twenty fifth, two thousand.",
+    "image_prompt": "Cartoon frame in the stratosphere: Leo looks worried, thinking, with the idea 'a perfect record' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "A PERFECT RECORD",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 51,
+    "chapter": "Life at Mach Two"
+   },
+   {
+    "narration": "That afternoon, Air France Flight forty five ninety was preparing to leave Paris Charles de Gaulle for New York.",
+    "image_prompt": "Cartoon frame in an airport runway: Omar looks calm, standing, with the idea 'flight forty five ninety' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "FLIGHT FORTY FIVE NINETY",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "AF 4590",
+    "scene_number": 52,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "On board were one hundred passengers and nine crew. Most of the passengers were German holidaymakers, on their way to begin a cruise.",
+    "image_prompt": "Cartoon frame in an airport terminal: Clara looks calm, standing with a briefcase, with the idea 'one hundred nine on board' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "ONE HUNDRED NINE ON BOARD",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "109 ON BOARD",
+    "scene_number": 53,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "A few minutes earlier, a Continental Airlines DC ten had taken off from the same runway. As it left, a thin metal strip fell from one of its engines.",
+    "image_prompt": "Cartoon frame in an airport runway: Nadia looks worried, pointing, with the idea 'a strip of metal' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "A STRIP OF METAL",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 54,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "Investigators later found that the strip had been fitted during a repair, and was not the material the engine maker specified.",
+    "image_prompt": "Cartoon frame in an investigation lab: Nadia looks thoughtful, holding something up with a magnifier, with the idea 'the wrong part' front and center.",
+    "setting": "lab",
+    "background": "an air accident investigation lab with a bent metal strip and a burst tyre laid out on a table under bright lights",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE WRONG PART",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 55,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "As Concorde raced down the runway, one of its tyres ran over that strip and burst apart.",
+    "image_prompt": "Cartoon frame in an investigation lab: Nadia looks worried, pointing with a paper, with the idea 'a tyre bursts' front and center.",
+    "setting": "lab",
+    "background": "an air accident investigation lab with a bent metal strip and a burst tyre laid out on a table under bright lights",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "A TYRE BURSTS",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 56,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "A heavy chunk of rubber struck the underside of the wing. The impact ruptured a fuel tank, and the leaking fuel caught fire.",
+    "image_prompt": "Cartoon frame in an investigation lab: Nadia looks sad, holding something up with a paper, with the idea 'fire under the wing' front and center.",
+    "setting": "lab",
+    "background": "an air accident investigation lab with a bent metal strip and a burst tyre laid out on a table under bright lights",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "FIRE UNDER THE WING",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "FIRE",
+    "scene_number": 57,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "The jet was already moving too fast to stop safely. The crew took off with flames trailing behind them, and lost power in two engines.",
+    "image_prompt": "Cartoon frame in a Concorde cockpit: Nadia looks sad, thinking, with the idea 'too fast to stop' front and center.",
+    "setting": "lab",
+    "background": "a cramped nineteen-seventies supersonic cockpit packed with round dials, three seats and a long pointed nose outside the windows",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "TOO FAST TO STOP",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 58,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "Less than two minutes after takeoff, the aircraft came down on a hotel in the town of Gonesse, just outside the airport.",
+    "image_prompt": "Cartoon frame in a quiet memorial: Leo looks sad, standing, with the idea 'gonesse' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a quiet memorial garden at dusk with flowers and a simple stone shaped like a wing",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "GONESSE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "All one hundred and nine people on board were killed, along with four people on the ground. One hundred and thirteen lives were lost.",
+    "image_prompt": "Cartoon frame in a quiet memorial: Leo looks sad, standing, with the idea 'one hundred thirteen lives' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a quiet memorial garden at dusk with flowers and a simple stone shaped like a wing",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "ONE HUNDRED THIRTEEN LIVES",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 60,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "Within weeks, every Concorde in the world was grounded. The fleet that had flown for almost a quarter century without a fatal crash was suddenly in doubt, and investigators spent months piecing together what had happened.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks sad, standing, with the idea 'the fleet grounded' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "THE FLEET GROUNDED",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "GROUNDED",
+    "scene_number": 61,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "Today, a memorial in Gonesse remembers the one hundred and thirteen people who died that afternoon, and the families who lost them.",
+    "image_prompt": "Cartoon frame in a quiet memorial: Leo looks sad, standing, with the idea 'remembered' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a quiet memorial garden at dusk with flowers and a simple stone shaped like a wing",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "REMEMBERED",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 62,
+    "chapter": "Ninety Seconds at Gonesse"
+   },
+   {
+    "narration": "Engineers did not give up. They lined the fuel tanks with tough Kevlar and rubber liners, and fitted stronger, burst resistant tyres.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks thoughtful, holding something up with a wrench, with the idea 'kevlar liners' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "KEVLAR LINERS",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "KEVLAR",
+    "scene_number": 63,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "By the late summer of two thousand one, the upgraded jet was cleared to carry passengers again. The comeback looked set.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks smiling, cheering, with the idea 'cleared to fly' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "CLEARED TO FLY",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 64,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Then, on September eleventh, two thousand one, terrorists attacked the United States. Air travel across the Atlantic collapsed overnight.",
+    "image_prompt": "Cartoon frame in the New York skyline: Clara looks sad, standing, with the idea 'september eleventh' front and center.",
+    "setting": "night_city",
+    "background": "the New York skyline at dusk with airport lights and a white supersonic jet coming in low",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "SEPTEMBER ELEVENTH",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 65,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Concorde did return to New York that November. But the world it came back to was very different.",
+    "image_prompt": "Cartoon frame in the New York skyline: Bannister looks calm, waving, with the idea 'a different world' front and center.",
+    "setting": "night_city",
+    "background": "the New York skyline at dusk with airport lights and a white supersonic jet coming in low",
+    "actors": [
+     {
+      "name": "Bannister",
+      "pose": "wave",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bannister"
+    ],
+    "card_text": "A DIFFERENT WORLD",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "NOV 2001",
+    "scene_number": 66,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Premium travel, the bankers and executives who filled its seats, slumped. And many companies discovered that video calls could replace a quick hop to New York.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks worried, pointing with a laptop, with the idea 'premium travel slumps' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "PREMIUM TRAVEL SLUMPS",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 67,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "At the same time, the jets were getting older, and keeping them flying was getting more expensive every year.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks worried, shrugging with a wrench, with the idea 'rising costs' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "RISING COSTS",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 68,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "And Airbus, the company that by then looked after Concorde's design, was preparing to stop supplying spare parts. Without them, the jets could not fly.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks worried, holding something up with a box, with the idea 'no more spare parts' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "NO MORE SPARE PARTS",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 69,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Even before the announcement, British Airways was reportedly selling just under half of Concorde's seats. A plane with only one hundred seats could not survive that.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks sad, pointing with a paper, with the idea 'half empty' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "point",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "HALF EMPTY",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "~HALF FULL",
+    "scene_number": 70,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "On April tenth, two thousand three, British Airways and Air France announced that Concorde would retire. They pointed to falling revenue and rising maintenance costs.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks sad, holding something up with a paper, with the idea 'concorde will retire' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "CONCORDE WILL RETIRE",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "APRIL 2003",
+    "scene_number": 71,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Air France flew its final passenger service at the end of May. British Airways kept going a few months longer.",
+    "image_prompt": "Cartoon frame in an airport terminal: Clara looks sad, waving, with the idea 'the final months' front and center.",
+    "setting": "city_street",
+    "background": "a busy airport terminal with departure boards, a supersonic jet visible through the glass and travellers with luggage",
+    "actors": [
+     {
+      "name": "Clara",
+      "pose": "wave",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Clara"
+    ],
+    "card_text": "THE FINAL MONTHS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 72,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "On October twenty fourth, two thousand three, Captain Mike Bannister flew the last scheduled Concorde flight, from New York into London Heathrow.",
+    "image_prompt": "Cartoon frame in a Concorde cockpit: Bannister looks calm, standing, with the idea 'the last flight' front and center.",
+    "setting": "lab",
+    "background": "a cramped nineteen-seventies supersonic cockpit packed with round dials, three seats and a long pointed nose outside the windows",
+    "actors": [
+     {
+      "name": "Bannister",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bannister"
+    ],
+    "card_text": "THE LAST FLIGHT",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "OCT 24, 2003",
+    "scene_number": 73,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "That afternoon, three Concordes landed at Heathrow one after another, a final goodbye watched by thousands of people.",
+    "image_prompt": "Cartoon frame in an airport runway: Bannister looks smiling, waving, with the idea 'three in a row' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Bannister",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Bannister"
+    ],
+    "card_text": "THREE IN A ROW",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 74,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "Crowds lined the roads around Heathrow to watch it land. After twenty seven years, supersonic passenger travel was over.",
+    "image_prompt": "Cartoon frame in an airport runway: Leo looks sad, waving, Clara nearby, with the idea 'it is over' front and center.",
+    "setting": "outdoors_grass",
+    "background": "a long airport runway with grass on both sides and a sleek white needle-nosed jet lined up for takeoff",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "wave",
+      "expression": "sad",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Clara",
+      "pose": "wave",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo",
+     "Clara"
+    ],
+    "card_text": "IT IS OVER",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 75,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "The planes went to museums around the world, from Manchester to New York to Seattle. And for more than twenty years, no passenger jet has flown faster than sound.",
+    "image_prompt": "Cartoon frame in an aviation museum: Leo looks sad, thinking, with the idea 'twenty years of silence' front and center.",
+    "setting": "factory",
+    "background": "a quiet aviation museum hall with a retired white Concorde on display and visitors looking up",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "TWENTY YEARS OF SILENCE",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 76,
+    "chapter": "The Last Landing"
+   },
+   {
+    "narration": "But the dream never really died. Engineers knew that if they wanted supersonic travel back, they had to beat the very thing that grounded Concorde's routes. The boom.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks explaining, pointing with a paper, with the idea 'beat the boom' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "BEAT THE BOOM",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 77,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "On January twenty eighth, twenty twenty five, a small jet called XB one, built by the American start up Boom Supersonic, broke the sound barrier over the Mojave desert.",
+    "image_prompt": "Cartoon frame in the Mojave desert: Brandenburg looks smiling, cheering, with the idea 'xb one goes supersonic' front and center.",
+    "setting": "desert",
+    "background": "the Mojave desert with a small black-and-white supersonic test jet on a sunlit runway and mountains behind",
+    "actors": [
+     {
+      "name": "Brandenburg",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Brandenburg"
+    ],
+    "card_text": "XB ONE GOES SUPERSONIC",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "MACH 1.12",
+    "scene_number": 78,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Chief test pilot Tristan Brandenburg climbed to about thirty five thousand feet, then pushed past Mach one, reaching about Mach one point one two.",
+    "image_prompt": "Cartoon frame in the stratosphere: Brandenburg looks smiling, pointing, with the idea 'past mach one' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Brandenburg",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Brandenburg"
+    ],
+    "card_text": "PAST MACH ONE",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "35,290 FT",
+    "scene_number": 79,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "It was the first time a civil jet built without government money had gone supersonic. Boom calls it the first piloted civil supersonic flight since Concorde retired.",
+    "image_prompt": "Cartoon frame in the Mojave desert: Brandenburg looks smug, pointing, with the idea 'a new first' front and center.",
+    "setting": "desert",
+    "background": "the Mojave desert with a small black-and-white supersonic test jet on a sunlit runway and mountains behind",
+    "actors": [
+     {
+      "name": "Brandenburg",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Brandenburg"
+    ],
+    "card_text": "A NEW FIRST",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 80,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "XB one is a one third scale test plane. The real goal is an airliner called Overture, planned to carry up to eighty passengers at about Mach one point seven.",
+    "image_prompt": "Cartoon frame in an aircraft hangar: Nadia looks smiling, holding something up with a paper, with the idea 'overture' front and center.",
+    "setting": "factory",
+    "background": "a huge aircraft assembly hangar with a white delta-winged prototype jet surrounded by scaffolding and blueprints",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "OVERTURE",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "MACH 1.7",
+    "scene_number": 81,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Boom says that, flying over land, Overture could avoid a boom reaching the ground, by flying just above the speed of sound, using the way sound bends in the air.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks thoughtful, thinking, with the idea 'no boom on the ground' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "NO BOOM ON THE GROUND",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 82,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Meanwhile, NASA built the X fifty nine, a long thin experimental jet designed to turn a loud boom into a soft thump.",
+    "image_prompt": "Cartoon frame in the Mojave desert: Nadia looks smiling, pointing, with the idea 'from boom to thump' front and center.",
+    "setting": "desert",
+    "background": "the Mojave desert with a small black-and-white supersonic test jet on a sunlit runway and mountains behind",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "FROM BOOM TO THUMP",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "X-59",
+    "scene_number": 83,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Its shape spreads the shock waves out, so instead of slamming together into one big boom, they reach the ground as a gentle thud.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks explaining, pointing with a paper, with the idea 'spread the shock' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "SPREAD THE SHOCK",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 84,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "It first flew in October twenty twenty five, and NASA says it went supersonic for the first time in June twenty twenty six.",
+    "image_prompt": "Cartoon frame in the stratosphere: Leo looks smiling, cheering, with the idea 'x fifty nine flies' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "X FIFTY NINE FLIES",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 85,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "The rules are moving too. In June twenty twenty five, a US executive order told the Federal Aviation Administration to repeal the ban on supersonic flight over land.",
+    "image_prompt": "Cartoon frame in a government hearing room: Omar looks explaining, holding something up with a paper, with the idea 'the ban under review' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-panelled government hearing room with flags, microphones and stacks of noise reports",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "THE BAN UNDER REVIEW",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 86,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "But hold the champagne. No new supersonic airliner is carrying passengers yet, and the fuel bill, the noise and the price of a ticket are still hard problems.",
+    "image_prompt": "Cartoon frame in an airline head office: Omar looks worried, shrugging with a money, with the idea 'still hard problems' front and center.",
+    "setting": "office",
+    "background": "an airline head office with a big order board, model jets on the desk and falling charts on the wall",
+    "actors": [
+     {
+      "name": "Omar",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Omar"
+    ],
+    "card_text": "STILL HARD PROBLEMS",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "NOT YET",
+    "scene_number": 87,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Concorde proved that people could cross an ocean in three and a half hours. What it could never prove was that enough people would pay for it, often enough, to keep the planes full.",
+    "image_prompt": "Cartoon frame in an aviation museum: Leo looks thoughtful, thinking, with the idea 'speed versus money' front and center.",
+    "setting": "factory",
+    "background": "a quiet aviation museum hall with a retired white Concorde on display and visitors looking up",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "SPEED VERSUS MONEY",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 88,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "It was killed by a boom that towns would not tolerate, airlines that walked away, a terrible crash and a sudden collapse in rich travellers.",
+    "image_prompt": "Cartoon frame in a classroom: Nadia looks sad, pointing with a paper, with the idea 'what killed it' front and center.",
+    "setting": "classroom",
+    "background": "a classroom with a whiteboard showing a jet, a pressure wave cone and the words sound barrier",
+    "actors": [
+     {
+      "name": "Nadia",
+      "pose": "point",
+      "expression": "sad",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nadia"
+    ],
+    "card_text": "WHAT KILLED IT",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 89,
+    "chapter": "The Race to Bring It Back"
+   },
+   {
+    "narration": "Now a new generation of engineers is betting they can fix the first two problems. If they do, the fastest way across the Atlantic may not stay in a museum forever.",
+    "image_prompt": "Cartoon frame in the stratosphere: Leo looks smiling, pointing, with the idea 'the next concorde?' front and center.",
+    "setting": "space",
+    "background": "the dark blue edge of space at sixty thousand feet with the curve of the Earth below and a white delta-winged jet streaking past",
+    "actors": [
+     {
+      "name": "Leo",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Leo"
+    ],
+    "card_text": "THE NEXT CONCORDE?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 90,
+    "chapter": "The Race to Bring It Back"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "The Spy Plane That Outran Every Missile",
+   "description": "The SR-71 Blackbird flew at more than three times the speed of sound. By most estimates, thousands of missiles were fired at it and not one ever hit.",
+   "tags": [
+    "sr-71",
+    "sr-71 blackbird",
+    "fastest plane",
+    "spy plane",
+    "outran missiles",
+    "aviation records",
+    "cold war aviation",
+    "aviation facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Kim",
+     "look": "Composite Cold War Air Force pilot in a bulky pressure suit with a helmet",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "astronaut",
+     "top": "#E0E0E0",
+     "bottom": "#9E9E9E",
+     "hat": "helmet"
+    },
+    {
+     "name": "Ray",
+     "look": "Composite aviation historian with grey hair and glasses in a brown vest",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#6D4C41",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "By most estimates, thousands of missiles were fired at one spy plane. Not one ever hit.",
+     "image_prompt": "Cartoon frame in the edge of space: Kim looks smug, standing, with the idea 'zero hits' front and center.",
+     "setting": "space",
+     "background": "the dark sky above eighty five thousand feet with the curve of the Earth and a black spy plane streaking past",
+     "actors": [
+      {
+       "name": "Kim",
+       "pose": "idle",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kim"
+     ],
+     "card_text": "ZERO HITS",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "0 HITS"
+    },
+    {
+     "narration": "It was the SR seventy one Blackbird, built in secret during the Cold War.",
+     "image_prompt": "Cartoon frame in a secret aircraft hangar: Ray looks explaining, pointing with a paper, with the idea 'the blackbird' front and center.",
+     "setting": "factory",
+     "background": "a secret Cold War aircraft hangar with a long black spy plane under dim lights",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "THE BLACKBIRD",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "SR-71"
+    },
+    {
+     "narration": "It flew at over three times the speed of sound, above eighty thousand feet.",
+     "image_prompt": "Cartoon frame in the edge of space: Kim looks smiling, pointing, with the idea 'mach three' front and center.",
+     "setting": "space",
+     "background": "the dark sky above eighty five thousand feet with the curve of the Earth and a black spy plane streaking past",
+     "actors": [
+      {
+       "name": "Kim",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kim"
+     ],
+     "card_text": "MACH THREE",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "MACH 3+"
+    },
+    {
+     "narration": "Its defence was simple. If a missile launched, the pilot just sped up and flew away.",
+     "image_prompt": "Cartoon frame in a spy plane cockpit: Kim looks smug, holding something up, with the idea 'just go faster' front and center.",
+     "setting": "lab",
+     "background": "the cramped cockpit of a Cold War spy plane with round dials and a pressure-suited pilot",
+     "actors": [
+      {
+       "name": "Kim",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kim"
+     ],
+     "card_text": "JUST GO FASTER",
+     "icon": "power",
+     "sfx": "bass_thud",
+     "popup": "FULL THROTTLE"
+    },
+    {
+     "narration": "Twelve Blackbirds were lost in accidents. None to enemy fire.",
+     "image_prompt": "Cartoon frame in the edge of space: Kim looks smiling, cheering, with the idea 'none shot down' front and center.",
+     "setting": "space",
+     "background": "the dark sky above eighty five thousand feet with the curve of the Earth and a black spy plane streaking past",
+     "actors": [
+      {
+       "name": "Kim",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kim"
+     ],
+     "card_text": "NONE SHOT DOWN",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "It got so hot that its panels were built loose. On the ground, it leaked fuel until heat sealed the gaps.",
+     "image_prompt": "Cartoon frame in a secret aircraft hangar: Ray looks shocked, shrugging with a wrench, with the idea 'it leaked on purpose' front and center.",
+     "setting": "factory",
+     "background": "a secret Cold War aircraft hangar with a long black spy plane under dim lights",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "IT LEAKED ON PURPOSE",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "LEAKY"
+    },
+    {
+     "narration": "In nineteen seventy six, one set a speed record of about two thousand one hundred ninety three miles per hour.",
+     "image_prompt": "Cartoon frame in a briefing room: Ray looks smiling, holding something up with a paper, with the idea 'the speed record' front and center.",
+     "setting": "classroom",
+     "background": "a Cold War briefing room with a big map of the United States and a stopwatch",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "THE SPEED RECORD",
+     "icon": "clock",
+     "sfx": "cash_register",
+     "popup": "2,193 MPH"
+    },
+    {
+     "narration": "In nineteen ninety, one flew from Los Angeles to Washington in just over an hour.",
+     "image_prompt": "Cartoon frame in a briefing room: Ray looks shocked, pointing with a paper, with the idea 'coast to coast' front and center.",
+     "setting": "classroom",
+     "background": "a Cold War briefing room with a big map of the United States and a stopwatch",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "COAST TO COAST",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "64 MINUTES"
+    },
+    {
+     "narration": "Decades later, its records still stand. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in the edge of space: Kim looks smiling, waving, with the idea 'still unbeaten' front and center.",
+     "setting": "space",
+     "background": "the dark sky above eighty five thousand feet with the curve of the Earth and a black spy plane streaking past",
+     "actors": [
+      {
+       "name": "Kim",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kim"
+     ],
+     "card_text": "STILL UNBEATEN",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Your Flight Is Slower Than a 1960s Jet",
+   "description": "A Boeing 707 from the 1960s cruised faster than many modern airliners, and many scheduled flight times have grown. Here is why airlines chose slower.",
+   "tags": [
+    "why planes are slower",
+    "boeing 707",
+    "flight times longer",
+    "schedule padding",
+    "airline fuel",
+    "airline economics",
+    "aviation facts",
+    "plane facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Mia",
+     "look": "Composite frequent flyer with a brown bun in a yellow hoodie",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#F9A825",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Gus",
+     "look": "Composite airline planner with short grey hair in a navy suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#1F3A68",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "A nineteen sixties jet could cruise faster than the plane you flew last year.",
+     "image_prompt": "Cartoon frame in a nineteen-sixties jet cabin: Mia looks shocked, shrugging, with the idea 'the sixties were faster' front and center.",
+     "setting": "office",
+     "background": "a nineteen-sixties jetliner cabin with wide seats, ashtrays and passengers in suits",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia"
+     ],
+     "card_text": "THE SIXTIES WERE FASTER",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "1960s"
+    },
+    {
+     "narration": "The Boeing seven oh seven cruised around six hundred miles per hour. Many modern jets are a bit slower.",
+     "image_prompt": "Cartoon frame in a nineteen-sixties jet cabin: Gus looks explaining, pointing with a paper, with the idea 'seven oh seven' front and center.",
+     "setting": "office",
+     "background": "a nineteen-sixties jetliner cabin with wide seats, ashtrays and passengers in suits",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "SEVEN OH SEVEN",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "~600 MPH"
+    },
+    {
+     "narration": "Why? Fuel. It is one of an airline's biggest bills, and speed burns more of it.",
+     "image_prompt": "Cartoon frame in an airline operations office: Gus looks worried, holding something up with a money, with the idea 'the fuel bill' front and center.",
+     "setting": "office",
+     "background": "an airline operations office with schedules, fuel price charts and a big clock",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "THE FUEL BILL",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "FUEL"
+    },
+    {
+     "narration": "Modern jets are built for efficiency. Airlines use a cost index to pick the cheapest speed.",
+     "image_prompt": "Cartoon frame in a modern cockpit: Gus looks thoughtful, thinking with a laptop, with the idea 'cost index' front and center.",
+     "setting": "lab",
+     "background": "a modern airliner cockpit with glowing screens and a fuel gauge",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "COST INDEX",
+     "icon": "chip",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "A few saved minutes rarely justify thousands of dollars in fuel.",
+     "image_prompt": "Cartoon frame in an airline operations office: Gus looks smug, shrugging with a money, with the idea 'not worth it' front and center.",
+     "setting": "office",
+     "background": "an airline operations office with schedules, fuel price charts and a big clock",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "NOT WORTH IT",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Airports are busier too, so jets queue just to reach the runway.",
+     "image_prompt": "Cartoon frame in a busy airport: Mia looks angry, hands on hips with a phone, with the idea 'stuck in line' front and center.",
+     "setting": "outdoors_grass",
+     "background": "a busy airport taxiway with a long queue of jets waiting for the runway",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "hips",
+       "expression": "angry",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia"
+     ],
+     "card_text": "STUCK IN LINE",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "QUEUE"
+    },
+    {
+     "narration": "Then there is schedule padding. Extra minutes in the timetable make flights look on time.",
+     "image_prompt": "Cartoon frame in an airport gate: Gus looks smug, holding something up with a paper, with the idea 'schedule padding' front and center.",
+     "setting": "city_street",
+     "background": "a crowded airport gate with a departure board showing a long flight time",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "SCHEDULE PADDING",
+     "icon": "clock",
+     "sfx": "paper_flip",
+     "popup": "+MINUTES"
+    },
+    {
+     "narration": "That is why so many flights land early, even when the plane was never fast.",
+     "image_prompt": "Cartoon frame in an airport gate: Mia looks smiling, cheering with a phone, with the idea 'landed early' front and center.",
+     "setting": "city_street",
+     "background": "a crowded airport gate with a departure board showing a long flight time",
+     "actors": [
+      {
+       "name": "Mia",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mia"
+     ],
+     "card_text": "LANDED EARLY",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "EARLY!"
+    },
+    {
+     "narration": "Airlines chose cheap over fast. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an airport gate: Gus looks smiling, waving, with the idea 'cheap over fast' front and center.",
+     "setting": "city_street",
+     "background": "a crowded airport gate with a departure board showing a long flight time",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "CHEAP OVER FAST",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Boeing Stopped Building the Queen of the Skies",
+   "description": "The Boeing 747 changed air travel forever. After 1,574 jets, the last one was delivered in 2023. Here is why airlines fell out of love with four engines.",
+   "tags": [
+    "boeing 747",
+    "queen of the skies",
+    "jumbo jet",
+    "why the 747 was retired",
+    "last 747",
+    "airline economics",
+    "aviation history",
+    "plane facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Ava",
+     "look": "Composite airline captain with long black hair in a navy pilot uniform",
+     "skin": "brown",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    },
+    {
+     "name": "Ben",
+     "look": "Composite airline finance analyst with short brown hair and glasses in a green vest",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#2E7D32",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Boeing built one thousand five hundred seventy four jumbo jets. Then it stopped for good.",
+     "image_prompt": "Cartoon frame in a giant aircraft factory: Ben looks shocked, holding something up with a paper, with the idea 'the last jumbo' front and center.",
+     "setting": "factory",
+     "background": "a giant aircraft factory with the last jumbo jet rolling out under banners",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "THE LAST JUMBO",
+     "icon": "factory",
+     "sfx": "bass_thud",
+     "popup": "1,574 BUILT"
+    },
+    {
+     "narration": "The seven forty seven first carried passengers in January nineteen seventy, with Pan Am.",
+     "image_prompt": "Cartoon frame in an airport runway: Ava looks smiling, waving, with the idea 'queen of the skies' front and center.",
+     "setting": "outdoors_grass",
+     "background": "an airport runway with a giant four-engined jumbo jet with a hump on top",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "QUEEN OF THE SKIES",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "1970"
+    },
+    {
+     "narration": "It helped make flying cheap for ordinary families. Some had a lounge upstairs.",
+     "image_prompt": "Cartoon frame in a jumbo jet cabin: Ava looks smiling, pointing with a coffee, with the idea 'flying for everyone' front and center.",
+     "setting": "office",
+     "background": "the wide cabin of a jumbo jet with a spiral staircase to an upper deck lounge",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "coffee"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "FLYING FOR EVERYONE",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "UPSTAIRS!"
+    },
+    {
+     "narration": "But four engines burn a lot of fuel and cost a lot to maintain.",
+     "image_prompt": "Cartoon frame in an airline finance office: Ben looks worried, pointing with a money, with the idea 'four engines' front and center.",
+     "setting": "office",
+     "background": "an airline finance office with fuel price charts and model planes on a desk",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "FOUR ENGINES",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "4 ENGINES"
+    },
+    {
+     "narration": "Engines grew more reliable, and big twin jets were cleared to fly long routes over oceans.",
+     "image_prompt": "Cartoon frame in an airport runway: Ava looks thoughtful, holding something up, with the idea 'twins take over' front and center.",
+     "setting": "outdoors_grass",
+     "background": "an airport runway with a giant four-engined jumbo jet with a hump on top",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "TWINS TAKE OVER",
+     "icon": "power",
+     "sfx": "none",
+     "popup": "2 ENGINES"
+    },
+    {
+     "narration": "Two engines meant lower bills, and planes easier to fill.",
+     "image_prompt": "Cartoon frame in an airline finance office: Ben looks smug, holding something up with a paper, with the idea 'cheaper to fly' front and center.",
+     "setting": "office",
+     "background": "an airline finance office with fuel price charts and model planes on a desk",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "CHEAPER TO FLY",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "In twenty twenty, the pandemic emptied the skies. British Airways and others retired their jumbos early.",
+     "image_prompt": "Cartoon frame in an aircraft boneyard: Ava looks sad, standing, with the idea 'parked for good' front and center.",
+     "setting": "desert",
+     "background": "a desert aircraft storage yard with rows of parked four-engined jumbo jets",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "PARKED FOR GOOD",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "2020"
+    },
+    {
+     "narration": "On January thirty first, twenty twenty three, the last one went to Atlas Air as a cargo plane.",
+     "image_prompt": "Cartoon frame in a giant aircraft factory: Ben looks sad, waving, with the idea 'the final delivery' front and center.",
+     "setting": "factory",
+     "background": "a giant aircraft factory with the last jumbo jet rolling out under banners",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "wave",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "THE FINAL DELIVERY",
+     "icon": "factory",
+     "sfx": "none",
+     "popup": "JAN 2023"
+    },
+    {
+     "narration": "A few airlines still fly the Queen, but she gets rarer every year. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an airport runway: Ava looks smiling, waving, with the idea 'still flying, for now' front and center.",
+     "setting": "outdoors_grass",
+     "background": "an airport runway with a giant four-engined jumbo jet with a hump on top",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "STILL FLYING, FOR NOW",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "The World's Longest Flight Lasts Almost 19 Hours",
+   "description": "Singapore Airlines flies nonstop between New York and Singapore, more than fifteen thousand kilometres, in around eighteen and a half hours or more. Here is how it works, and the flight that may beat it.",
+   "tags": [
+    "longest flight in the world",
+    "singapore airlines",
+    "sq23",
+    "new york to singapore",
+    "ultra long haul",
+    "project sunrise",
+    "airline economics",
+    "aviation facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Zoe",
+     "look": "Composite long-haul traveller with curly brown hair in a purple hoodie",
+     "skin": "dark",
+     "hair": "curly",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#6A1B9A",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Raj",
+     "look": "Composite airline route planner with short black hair and a beard in a grey suit",
+     "skin": "brown",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": true,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#616161",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The world's longest passenger flight can keep you airborne for around eighteen and a half hours.",
+     "image_prompt": "Cartoon frame in an ultra long range cabin: Zoe looks shocked, shrugging with a phone, with the idea 'eighteen and a half hours' front and center.",
+     "setting": "office",
+     "background": "a quiet ultra-long-haul jet cabin at night with dimmed mood lighting and roomy seats",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "EIGHTEEN AND A HALF HOURS",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "~18.5 HOURS"
+    },
+    {
+     "narration": "Singapore Airlines flies nonstop between New York and Singapore, over fifteen thousand kilometres.",
+     "image_prompt": "Cartoon frame in a route map room: Raj looks explaining, pointing with a paper, with the idea 'new york to singapore' front and center.",
+     "setting": "classroom",
+     "background": "a room with a giant world map and a long line from New York to Singapore",
+     "actors": [
+      {
+       "name": "Raj",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Raj"
+     ],
+     "card_text": "NEW YORK TO SINGAPORE",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "15,000+ KM"
+    },
+    {
+     "narration": "The problem is fuel. Carrying that much adds weight, which burns even more fuel.",
+     "image_prompt": "Cartoon frame in an airline planning office: Raj looks worried, holding something up with a paper, with the idea 'fuel to carry fuel' front and center.",
+     "setting": "office",
+     "background": "an airline planning office with fuel charts and a model of a long-range jet",
+     "actors": [
+      {
+       "name": "Raj",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Raj"
+     ],
+     "card_text": "FUEL TO CARRY FUEL",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "So it uses a special Airbus with about one hundred sixty seats, and no economy class.",
+     "image_prompt": "Cartoon frame in an ultra long range cabin: Raj looks smug, holding something up, with the idea 'no economy' front and center.",
+     "setting": "office",
+     "background": "a quiet ultra-long-haul jet cabin at night with dimmed mood lighting and roomy seats",
+     "actors": [
+      {
+       "name": "Raj",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Raj"
+     ],
+     "card_text": "NO ECONOMY",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "~160 SEATS"
+    },
+    {
+     "narration": "Fewer seats means every ticket must earn more. Business travellers pay extra to skip a stop.",
+     "image_prompt": "Cartoon frame in an airline planning office: Raj looks smug, pointing with a money, with the idea 'premium prices' front and center.",
+     "setting": "office",
+     "background": "an airline planning office with fuel charts and a model of a long-range jet",
+     "actors": [
+      {
+       "name": "Raj",
+       "pose": "point",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Raj"
+     ],
+     "card_text": "PREMIUM PRICES",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Crew work in shifts, sleeping in hidden rest areas while passengers fight jet lag.",
+     "image_prompt": "Cartoon frame in an ultra long range cabin: Zoe looks sad, thinking with a coffee, with the idea 'sleeping in shifts' front and center.",
+     "setting": "office",
+     "background": "a quiet ultra-long-haul jet cabin at night with dimmed mood lighting and roomy seats",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "think",
+       "expression": "sad",
+       "position": "center",
+       "prop": "coffee"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "SLEEPING IN SHIFTS",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "But Qantas plans nonstop Sydney to London flights from around October twenty twenty seven.",
+     "image_prompt": "Cartoon frame in a route map room: Raj looks shocked, pointing with a paper, with the idea 'a new challenger' front and center.",
+     "setting": "classroom",
+     "background": "a room with a giant world map and a long line from New York to Singapore",
+     "actors": [
+      {
+       "name": "Raj",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Raj"
+     ],
+     "card_text": "A NEW CHALLENGER",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "SYDNEY-LONDON"
+    },
+    {
+     "narration": "Qantas says that trip could take up to twenty one hours, depending on the winds.",
+     "image_prompt": "Cartoon frame in an airport at night: Zoe looks shocked, shrugging, with the idea 'up to twenty one hours' front and center.",
+     "setting": "night_city",
+     "background": "a big airport at night with a long-range twin jet at the gate and the city lights behind",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "UP TO TWENTY ONE HOURS",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "~21 HOURS"
+    },
+    {
+     "narration": "Bring snacks. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an airport at night: Zoe looks smiling, waving with a food, with the idea 'bring snacks' front and center.",
+     "setting": "night_city",
+     "background": "a big airport at night with a long-range twin jet at the gate and the city lights behind",
+     "actors": [
+      {
+       "name": "Zoe",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Zoe"
+     ],
+     "card_text": "BRING SNACKS",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Jets Cruise Around 35,000 Feet",
+   "description": "Airliners cruise near 35,000 feet because thin air saves fuel and keeps them above most weather. Here is the balance pilots are always chasing.",
+   "tags": [
+    "why planes fly at 35000 feet",
+    "cruising altitude",
+    "airline fuel",
+    "jet engines",
+    "aviation facts",
+    "plane facts",
+    "how planes fly",
+    "airline economics"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Eli",
+     "look": "Composite curious passenger with spiky blond hair in an orange hoodie",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#EF6C00",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Nora",
+     "look": "Composite flight instructor with a grey bun in a navy pilot uniform",
+     "skin": "light",
+     "hair": "bun",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Most airliners cruise around thirty five thousand feet, higher than Mount Everest. Why?",
+     "image_prompt": "Cartoon frame in an airliner cabin: Eli looks shocked, pointing with a phone, with the idea 'higher than everest' front and center.",
+     "setting": "office",
+     "background": "an airliner cabin with a seatback map showing cruising altitude thirty five thousand feet",
+     "actors": [
+      {
+       "name": "Eli",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Eli"
+     ],
+     "card_text": "HIGHER THAN EVEREST",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "35,000 FT"
+    },
+    {
+     "narration": "The answer is money. Up there, the air is less than a third as dense as at sea level.",
+     "image_prompt": "Cartoon frame in a flight school classroom: Nora looks explaining, pointing with a paper, with the idea 'thinner air' front and center.",
+     "setting": "classroom",
+     "background": "a flight school classroom with a whiteboard drawing of air getting thinner with height",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "THINNER AIR",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": "THIN AIR"
+    },
+    {
+     "narration": "Thinner air means less drag, so the plane burns less fuel.",
+     "image_prompt": "Cartoon frame in a flight school classroom: Nora looks smiling, holding something up with a paper, with the idea 'less drag' front and center.",
+     "setting": "classroom",
+     "background": "a flight school classroom with a whiteboard drawing of air getting thinner with height",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "LESS DRAG",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble",
+     "popup": "LESS DRAG"
+    },
+    {
+     "narration": "Jet engines also love that freezing air, around minus fifty degrees Celsius.",
+     "image_prompt": "Cartoon frame in high in the sky: Nora looks thoughtful, thinking, with the idea 'minus fifty' front and center.",
+     "setting": "space",
+     "background": "a jet cruising above a sea of thunderclouds in thin dark blue sky",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "MINUS FIFTY",
+     "icon": "power",
+     "sfx": "none",
+     "popup": "FREEZING"
+    },
+    {
+     "narration": "There is a bonus. Up there, jets fly above most storms and bumpy weather.",
+     "image_prompt": "Cartoon frame in high in the sky: Eli looks smiling, cheering, with the idea 'above the storms' front and center.",
+     "setting": "space",
+     "background": "a jet cruising above a sea of thunderclouds in thin dark blue sky",
+     "actors": [
+      {
+       "name": "Eli",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Eli"
+     ],
+     "card_text": "ABOVE THE STORMS",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So why not go higher? Wings need air to grip. Too high, and flying gets inefficient and risky.",
+     "image_prompt": "Cartoon frame in an airliner cockpit: Nora looks worried, shrugging, with the idea 'not too high' front and center.",
+     "setting": "lab",
+     "background": "an airliner cockpit with an altimeter and clouds far below",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "NOT TOO HIGH",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Each flight hunts a sweet spot based on weight, winds and traffic.",
+     "image_prompt": "Cartoon frame in an airliner cockpit: Nora looks thoughtful, pointing, with the idea 'the sweet spot' front and center.",
+     "setting": "lab",
+     "background": "an airliner cockpit with an altimeter and clouds far below",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "point",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "THE SWEET SPOT",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "On long trips, as fuel burns off and the plane gets lighter, pilots often climb higher to save more.",
+     "image_prompt": "Cartoon frame in high in the sky: Nora looks smug, holding something up, with the idea 'step climb' front and center.",
+     "setting": "space",
+     "background": "a jet cruising above a sea of thunderclouds in thin dark blue sky",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "STEP CLIMB",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "CLIMB!"
+    },
+    {
+     "narration": "It is simply the cheapest place to fly. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an airliner cabin: Eli looks smiling, waving, with the idea 'the cheapest sky' front and center.",
+     "setting": "office",
+     "background": "an airliner cabin with a seatback map showing cruising altitude thirty five thousand feet",
+     "actors": [
+      {
+       "name": "Eli",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Eli"
+     ],
+     "card_text": "THE CHEAPEST SKY",
+     "icon": "money",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "The Storm That Pushed a 747 to 825 MPH",
+   "description": "In February 2020 a British Airways Boeing 747 rode a jet stream boosted by Storm Ciara and crossed from New York to London in 4 hours 56 minutes, a subsonic record.",
+   "tags": [
+    "fastest subsonic flight",
+    "british airways 747",
+    "storm ciara",
+    "jet stream",
+    "new york to london",
+    "aviation records",
+    "boeing 747",
+    "aviation facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Sam",
+     "look": "Composite airline first officer with short red hair in a navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    },
+    {
+     "name": "Iris",
+     "look": "Composite weather forecaster with long blonde hair and glasses in a teal shirt",
+     "skin": "fair",
+     "hair": "long",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#00897B",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In twenty twenty, a jumbo jet hit about eight hundred twenty five miles per hour over the ground.",
+     "image_prompt": "Cartoon frame in a jumbo jet cockpit: Sam looks shocked, pointing, with the idea 'eight hundred twenty five' front and center.",
+     "setting": "lab",
+     "background": "a jumbo jet cockpit at night with a ground speed readout glowing on the screen",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "EIGHT HUNDRED TWENTY FIVE",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "825 MPH"
+    },
+    {
+     "narration": "It was a British Airways seven forty seven, flying New York to London overnight.",
+     "image_prompt": "Cartoon frame in the night sky over the Atlantic: Sam looks calm, standing, with the idea 'new york to london' front and center.",
+     "setting": "night_city",
+     "background": "a dark night sky over the Atlantic with fierce wind streaks and a jumbo jet racing east",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "NEW YORK TO LONDON",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "FEB 2020"
+    },
+    {
+     "narration": "Storm Ciara was charging toward Britain, supercharging the jet stream.",
+     "image_prompt": "Cartoon frame in a weather room: Iris looks worried, pointing with a paper, with the idea 'storm ciara' front and center.",
+     "setting": "classroom",
+     "background": "a weather briefing room with a big map of a storm over the Atlantic and a fast jet stream arrow",
+     "actors": [
+      {
+       "name": "Iris",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Iris"
+     ],
+     "card_text": "STORM CIARA",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "STORM"
+    },
+    {
+     "narration": "That river of high wind was blowing over two hundred miles per hour.",
+     "image_prompt": "Cartoon frame in a weather room: Iris looks explaining, holding something up with a paper, with the idea 'a river of wind' front and center.",
+     "setting": "classroom",
+     "background": "a weather briefing room with a big map of a storm over the Atlantic and a fast jet stream arrow",
+     "actors": [
+      {
+       "name": "Iris",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Iris"
+     ],
+     "card_text": "A RIVER OF WIND",
+     "icon": "lightbulb",
+     "sfx": "crayon_scribble",
+     "popup": "200+ MPH"
+    },
+    {
+     "narration": "The pilots rode it like a surfer. Through the air, the plane flew at normal speed. But the air itself was racing east.",
+     "image_prompt": "Cartoon frame in the night sky over the Atlantic: Sam looks smiling, cheering, with the idea 'surfing the wind' front and center.",
+     "setting": "night_city",
+     "background": "a dark night sky over the Atlantic with fierce wind streaks and a jumbo jet racing east",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "SURFING THE WIND",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Together, the ground rushed past faster than sound at sea level.",
+     "image_prompt": "Cartoon frame in a jumbo jet cockpit: Sam looks shocked, pointing, with the idea 'faster than sound?' front and center.",
+     "setting": "lab",
+     "background": "a jumbo jet cockpit at night with a ground speed readout glowing on the screen",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "FASTER THAN SOUND?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "It landed in four hours fifty six minutes, over an hour early. A subsonic record.",
+     "image_prompt": "Cartoon frame in a London airport: Sam looks smug, holding something up with a trophy, with the idea 'four hours fifty six' front and center.",
+     "setting": "city_street",
+     "background": "a London airport arrivals hall at dawn with a board showing a flight landed early",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "trophy"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "FOUR HOURS FIFTY SIX",
+     "icon": "clock",
+     "sfx": "cash_register",
+     "popup": "4H 56M"
+    },
+    {
+     "narration": "Still, Concorde's record was about two hours faster.",
+     "image_prompt": "Cartoon frame in a London airport: Iris looks smug, shrugging, with the idea 'still not concorde' front and center.",
+     "setting": "city_street",
+     "background": "a London airport arrivals hall at dawn with a board showing a flight landed early",
+     "actors": [
+      {
+       "name": "Iris",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Iris"
+     ],
+     "card_text": "STILL NOT CONCORDE",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "2H 52M"
+    },
+    {
+     "narration": "The plane did not get faster. The sky did. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in the night sky over the Atlantic: Sam looks smiling, waving, with the idea 'the sky got faster' front and center.",
+     "setting": "night_city",
+     "background": "a dark night sky over the Atlantic with fierce wind streaks and a jumbo jet racing east",
+     "actors": [
+      {
+       "name": "Sam",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sam"
+     ],
+     "card_text": "THE SKY GOT FASTER",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    }
+   ]
+  }
+ ]
+}

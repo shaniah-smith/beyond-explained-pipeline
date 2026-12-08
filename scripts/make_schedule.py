@@ -59,5 +59,5 @@ for t, day in zip(longs, long_days):
     sched[t] = f"{day}T{LONG_HOUR}:00:00Z"
 
 out.write_text(json.dumps(dict(sorted(sched.items(), key=lambda kv: kv[1])), indent=1))
-print(f"{len(shorts)} Shorts ({len(SHORT_SLOTS)}/day) + {len(longs)} long videos (2/week) "
+print(f"{len(shorts)} Shorts ({len(SHORT_SLOTS)}/day) + {len(longs)} long videos (1/day) "
       f"from {start} to {max(sched.values())[:10]}; {len(sched)} entries in {out.name}")

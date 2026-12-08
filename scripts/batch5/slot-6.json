@@ -1,0 +1,4340 @@
+{
+ "topic": "How SpaceX Taught Rockets to Land Themselves",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "long_form": {
+  "title": "How SpaceX Taught Rockets to Land Themselves",
+  "alt_titles": [
+   "SpaceX Failed Three Times Before It Changed Spaceflight Forever",
+   "The Rocket Company That Almost Died in 2008",
+   "From Exploding on a Tiny Island to Catching Rockets With Chopsticks",
+   "Why SpaceX Rockets Fly Home Instead of Falling Into the Sea"
+  ],
+  "description": "In twenty twenty four, SpaceX caught a falling rocket booster with a pair of giant mechanical arms. Sixteen years earlier, the company had failed three launches in a row and was betting on one last tiny rocket. How three Falcon One failures, a NASA contract two days before Christmas, a string of crashes at sea and one loud night in Florida taught rockets to land themselves.",
+  "hashtags": [
+   "#spacex",
+   "#space",
+   "#tech"
+  ],
+  "tags": [
+   "spacex",
+   "how spacex lands rockets",
+   "falcon 9 landing",
+   "falcon 1",
+   "falcon 1 failures",
+   "elon musk spacex",
+   "spacex history",
+   "reusable rockets",
+   "rocket landing",
+   "drone ship landing",
+   "of course i still love you",
+   "starship booster catch",
+   "mechazilla",
+   "chopsticks catch",
+   "super heavy",
+   "nasa commercial resupply",
+   "gwynne shotwell",
+   "space explained",
+   "tech explained",
+   "animated explainer"
+  ],
+  "thumbnail_prompt": "A stunned launch controller staring up as a giant steel launch tower catches a falling silver rocket booster in midair with two huge mechanical arms, flames still glowing beneath it at sunset.",
+  "thumbnail_text": "CAUGHT WITH CHOPSTICKS",
+  "thumbnail_icon": "rocket",
+  "thumb": {
+   "top": "THEY CAUGHT IT WITH",
+   "red": "CHOPSTICKS",
+   "prop": "rocket",
+   "setting": "desert",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Elon",
+    "look": "Real SpaceX founder Elon Musk shown as a tech entrepreneur with short brown hair in a dark suit and white shirt",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#212121",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Gwynne",
+    "look": "Real SpaceX president Gwynne Shotwell shown as a confident executive with short blonde hair in a navy suit",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#1F3A68",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Kai",
+    "look": "Composite rocket propulsion engineer with curly black hair and glasses in a white lab coat",
+    "skin": "medium",
+    "hair": "curly",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "labcoat",
+    "top": "#ECEFF1",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Nia",
+    "look": "Composite launch controller with a black ponytail in a navy mission uniform and headset",
+    "skin": "dark",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#1A237E",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Ray",
+    "look": "Composite NASA program official, bald with grey sides and glasses, in a grey suit",
+    "skin": "fair",
+    "hair": "bald",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#616161",
+    "bottom": "#37474F",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "The Rocket That Came Back",
+   "Three Strikes on a Tiny Island",
+   "The Last Rocket",
+   "The Call Before Christmas",
+   "Crashing Into the Ocean",
+   "The Night the Falcon Landed",
+   "Flying the Same Rocket Again",
+   "Catching a Skyscraper"
+  ],
+  "scenes": [
+   {
+    "narration": "On October thirteenth, twenty twenty four, a rocket booster about as tall as a twenty story building fell back out of the sky, and a tower caught it with a pair of giant metal arms.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Nia looks shocked, pointing, with the idea 'caught in midair' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "CAUGHT IN MIDAIR",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "OCT 13, 2024",
+    "scene_number": 1,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "For more than sixty years before that, almost every rocket booster ever launched was used exactly once, then dumped into the ocean or left to burn up.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks worried, hand on chin, with the idea 'used once, thrown away' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "USED ONCE, THROWN AWAY",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "ONE FLIGHT",
+    "scene_number": 2,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "Each one cost tens of millions of dollars, and every single launch meant building a brand new rocket from scratch.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks sad, holding something up with a money, with the idea 'built from scratch' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "BUILT FROM SCRATCH",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 3,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "Imagine flying a brand new jumbo jet across the ocean, then pushing it off a cliff after landing. For most of history, that was spaceflight.",
+    "image_prompt": "Cartoon frame in a city street: Kai looks talking, shrugging, with the idea 'a jet for every flight' front and center.",
+    "setting": "city_street",
+    "background": "a busy city street where a giant outdoor screen shows a rocket booster landing",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "A JET FOR EVERY FLIGHT",
+    "icon": "money",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 4,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "So how did one company go from rockets exploding over a tiny Pacific island to boosters that fly home and land themselves, again and again?",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Elon looks thinking, hand on chin, with the idea 'how did they do it' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "HOW DID THEY DO IT",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 5,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "The answer is a story of three failures in a row, a bank account running dry, a string of fireballs at sea, and one very loud night in Florida.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Kai looks worried, holding something up with a paper, with the idea 'fail, fail, fail' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "FAIL, FAIL, FAIL",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 6,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "It starts with a man who had just made a fortune selling an internet company, and decided to spend it on rockets.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks smiling, holding something up with a money, with the idea 'a fortune for rockets' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "A FORTUNE FOR ROCKETS",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 7,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "In two thousand two, Elon Musk founded Space Exploration Technologies, better known as SpaceX, in a warehouse near Los Angeles.",
+    "image_prompt": "Cartoon frame in a rocket factory: Elon looks talking, pointing, with the idea 'spacex is born' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "SPACEX IS BORN",
+    "icon": "factory",
+    "sfx": "paper_flip",
+    "popup": "2002",
+    "scene_number": 8,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "His pitch sounded ridiculous to a lot of industry veterans. Build rockets far cheaper than governments could, and someday, make them reusable.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks smug, hands on hips while Elon looks talking, pointing, with the idea 'cheap and reusable' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Elon"
+    ],
+    "card_text": "CHEAP AND REUSABLE",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 9,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "Over the next six years, he would reportedly pour around one hundred million dollars of his own money into the company.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks worried, holding something up with a money, with the idea 'one hundred million' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "ONE HUNDRED MILLION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "~$100 MILLION",
+    "scene_number": 10,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "His first rocket was small and simple, called Falcon One. And it was about to teach him just how brutally hard this business is.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks smiling, pointing with a wrench while Elon looks smug, standing, with the idea 'falcon one' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left",
+      "prop": "wrench"
+     },
+     {
+      "name": "Elon",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Elon"
+    ],
+    "card_text": "FALCON ONE",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "FALCON 1",
+    "scene_number": 11,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "Falcon One was meant to be a cheap ride to orbit for small satellites. On paper, it was the easy part of the plan.",
+    "image_prompt": "Cartoon frame in a rocket factory: Elon looks smiling, pointing with a paper, with the idea 'the easy part' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "THE EASY PART",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 12,
+    "chapter": "The Rocket That Came Back"
+   },
+   {
+    "narration": "SpaceX picked a strange place to launch it. Omelek, a speck of an island in the Kwajalein Atoll, in the middle of the Pacific Ocean.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Kai looks thinking, pointing with a paper, with the idea 'omelek island' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "OMELEK ISLAND",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "KWAJALEIN ATOLL",
+    "scene_number": 13,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "The team shipped rockets, fuel and tools thousands of miles. Engineers lived out of simple quarters and rode boats between the islands to get to work.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Kai looks neutral, holding something up with a box while Nia looks thinking, standing, with the idea 'thousands of miles' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "box"
+     },
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nia"
+    ],
+    "card_text": "THOUSANDS OF MILES",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 14,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "On March twenty fourth, two thousand six, Falcon One lifted off for the very first time.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, cheering, with the idea 'first launch' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "FIRST LAUNCH",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "MARCH 24, 2006",
+    "scene_number": 15,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Within about half a minute, there was a fire around the engine. The rocket lost power, tumbled, and crashed back down near the launch site.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks shocked, standing, with the idea 'fire on board' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "FIRE ON BOARD",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "~30 SECONDS",
+    "scene_number": 16,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Investigators traced it to something tiny. A single corroded aluminum nut had cracked, letting fuel leak out onto the hot engine.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks shocked, holding something up with a magnifier, with the idea 'one corroded nut' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "ONE CORRODED NUT",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "ONE NUT",
+    "scene_number": 17,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "A rocket that took years to build, brought down by a part you could pinch between two fingers.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks sad, shrugging, with the idea 'tiny part, big fail' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "TINY PART, BIG FAIL",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 18,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Musk and his team didn't quit. They studied the wreckage, fixed what they found, and started building the next rocket.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks thinking, holding something up with a wrench while Elon looks talking, pointing, with the idea 'fix it and retry' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "wrench"
+     },
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Elon"
+    ],
+    "card_text": "FIX IT AND RETRY",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 19,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "One year later, on March twenty first, two thousand seven, they tried again. This time, the first stage worked perfectly.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, pointing with a laptop, with the idea 'try number two' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "TRY NUMBER TWO",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "MARCH 21, 2007",
+    "scene_number": 20,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "But high above the Pacific, fuel began sloshing around inside the second stage, like water in a shaken bottle. The rocket started to wobble and spin.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Kai looks worried, hand on chin, with the idea 'fuel slosh' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "FUEL SLOSH",
+    "icon": "warning",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 21,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "The engine shut down early. Falcon One reached space, but not the speed it needed to stay in orbit.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Kai looks sad, shrugging, with the idea 'not fast enough' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "NOT FAST ENOUGH",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "NO ORBIT",
+    "scene_number": 22,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Then came flight three, in August two thousand eight. On board were small satellites, and even the ashes of Star Trek actor James Doohan, who played Scotty.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Nia looks thinking, holding something up with a box, with the idea 'flight three' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "FLIGHT THREE",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "AUGUST 2008",
+    "scene_number": 23,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Just after the two stages separated, the spent first stage drifted back and bumped into the second stage. Seconds later, the mission was lost.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Nia looks shocked, standing, with the idea 'stages collide' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "STAGES COLLIDE",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 24,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "Three launches. Three failures. And Musk had reportedly said, back at the start, that he could afford about three failures.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks sad, hand on chin, with the idea 'zero for three' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "ZERO FOR THREE",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "0 FOR 3",
+    "scene_number": 25,
+    "chapter": "Three Strikes on a Tiny Island"
+   },
+   {
+    "narration": "That summer, SpaceX was not the only thing in trouble. Musk was also pouring money into Tesla, and the world was sliding into a financial crisis.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks worried, holding something up with a phone, with the idea 'everything at once' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "EVERYTHING AT ONCE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 26,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "In August, a venture firm run by his old PayPal partners invested twenty million dollars. It bought time, but not much of it.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks thinking, holding something up with a money, with the idea 'twenty million' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "TWENTY MILLION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$20 MILLION",
+    "scene_number": 27,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "Reportedly, SpaceX had parts on hand for just one more Falcon One. If that rocket failed, it was hard to see how the company would survive.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks worried, hand on chin while Elon looks worried, standing, with the idea 'one rocket left' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Elon",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Elon"
+    ],
+    "card_text": "ONE ROCKET LEFT",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "LAST ONE",
+    "scene_number": 28,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "Everyone at the company understood what was riding on the next launch. This wasn't a test anymore. It was survival.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks worried, standing while Nia looks worried, hand on chin, with the idea 'survival mode' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Nia",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nia"
+    ],
+    "card_text": "SURVIVAL MODE",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 29,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "Engineers pinned down the flight three problem quickly. The fix was almost embarrassingly simple: wait a little longer after engine shutdown before separating the stages.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks talking, pointing with a paper, with the idea 'just wait longer' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "JUST WAIT LONGER",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 30,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "Then they did something almost unheard of in the rocket world. They readied the next rocket, shipped it across the Pacific, and had it on the pad in under two months.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Kai looks smiling, holding something up with a wrench while Nia looks talking, pointing, with the idea 'under two months' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "wrench"
+     },
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai",
+     "Nia"
+    ],
+    "card_text": "UNDER TWO MONTHS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "< 2 MONTHS",
+    "scene_number": 31,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "No real satellite rode on top this time. Instead, it carried a dummy payload, a hunk of aluminum weighing around three hundred sixty pounds.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks neutral, holding something up with a box, with the idea 'a dummy payload' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "A DUMMY PAYLOAD",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "~364 LB",
+    "scene_number": 32,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "On September twenty eighth, two thousand eight, Falcon One flight four lifted off from Omelek.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks worried, standing while Elon looks worried, hand on chin, with the idea 'flight four' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Elon",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia",
+     "Elon"
+    ],
+    "card_text": "FLIGHT FOUR",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "SEPT 28, 2008",
+    "scene_number": 33,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "First stage, clean. Stage separation, clean. The second stage engine lit and kept burning, minute after nervous minute.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks thinking, pointing with a laptop, with the idea 'keep burning' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "KEEP BURNING",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 34,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "Then the engine shut off right on schedule. Falcon One was in orbit.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, cheering while Kai looks smiling, cheering, with the idea 'orbit' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia",
+     "Kai"
+    ],
+    "card_text": "ORBIT",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "ORBIT!",
+    "scene_number": 35,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "It was the first privately developed liquid fueled rocket ever to reach orbit around Earth.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Kai looks smiling, cheering, with the idea 'a private first' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "A PRIVATE FIRST",
+    "icon": "globe",
+    "sfx": "cash_register",
+    "popup": "A FIRST",
+    "scene_number": 36,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "The room exploded with cheers. But one orbit doesn't pay the bills. SpaceX still needed a customer big enough to keep the lights on.",
+    "image_prompt": "Cartoon frame in a mission control room: Elon looks thinking, hands on hips, with the idea 'now what' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hips",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "NOW WHAT",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 37,
+    "chapter": "The Last Rocket"
+   },
+   {
+    "narration": "That customer turned out to be NASA. The agency needed a new way to haul cargo up to the International Space Station.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks talking, pointing with a paper, with the idea 'nasa needs a ride' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "NASA NEEDS A RIDE",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 38,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "Its space shuttles were heading for retirement, and without them, America would have no cargo ship of its own to reach the station.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks worried, hand on chin, with the idea 'shuttles retiring' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "SHUTTLES RETIRING",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 39,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "So NASA turned to private companies. Deliver supplies to the station, and get paid for each flight.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks neutral, holding something up with a briefcase, with the idea 'paid per flight' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "PAID PER FLIGHT",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 40,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "By late two thousand eight, Musk has since said, both SpaceX and Tesla were dangerously close to running out of cash.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks sad, hand on chin, with the idea 'running on fumes' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "RUNNING ON FUMES",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 41,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "Then, on December twenty third, two thousand eight, just two days before Christmas, the news came.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks shocked, holding something up with a phone, with the idea 'the call' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "THE CALL",
+    "icon": "phone",
+    "sfx": "none",
+    "popup": "DEC 23, 2008",
+    "scene_number": 42,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "NASA awarded SpaceX a contract for twelve cargo flights to the space station, worth about one point six billion dollars.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks smiling, holding something up with a paper while Elon looks smiling, cheering, with the idea 'one point six billion' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Elon",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Elon"
+    ],
+    "card_text": "ONE POINT SIX BILLION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$1.6 BILLION",
+    "scene_number": 43,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "Twelve flights, on a rocket that hadn't flown yet, carrying a capsule that had never been to space. It was a lifeline, and a giant dare.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks smug, pointing while Elon looks thinking, standing, with the idea 'a lifeline and a dare' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "point",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Elon",
+      "pose": "idle",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Elon"
+    ],
+    "card_text": "A LIFELINE AND A DARE",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "12 FLIGHTS",
+    "scene_number": 44,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "For a company that had nearly run out of money, it was the difference between closing its doors and building the future.",
+    "image_prompt": "Cartoon frame in a living room late at night: Elon looks smiling, hands on hips, with the idea 'saved' front and center.",
+    "setting": "home",
+    "background": "a quiet Los Angeles living room late at night with a laptop glowing on the coffee table",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hips",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "SAVED",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 45,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "That rocket was Falcon Nine, named for the nine engines at its base. It flew for the first time in June twenty ten.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks smiling, pointing with a wrench, with the idea 'falcon nine' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "FALCON NINE",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "JUNE 2010",
+    "scene_number": 46,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "Gwynne Shotwell, the company's president, turned that reputation into a business, signing up satellite customers from around the world.",
+    "image_prompt": "Cartoon frame in a NASA office: Gwynne looks talking, pointing with a briefcase, with the idea 'customers line up' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Gwynne",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gwynne"
+    ],
+    "card_text": "CUSTOMERS LINE UP",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 47,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "In twenty twelve, a SpaceX Dragon became the first commercial spacecraft ever to visit the International Space Station.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Nia looks smiling, cheering with a laptop, with the idea 'dragon docks' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "DRAGON DOCKS",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "2012",
+    "scene_number": 48,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "But a working rocket was never the whole plan. Musk wanted one that could fly back home.",
+    "image_prompt": "Cartoon frame in a rocket factory: Elon looks smug, pointing, with the idea 'bring it home' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "BRING IT HOME",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 49,
+    "chapter": "The Call Before Christmas"
+   },
+   {
+    "narration": "Here's the problem. A Falcon Nine booster is roughly as tall as a fifteen story building, and skinny, like a soda can stretched out.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks talking, pointing with a laptop, with the idea 'tall and skinny' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "TALL AND SKINNY",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "~15 STORIES",
+    "scene_number": 50,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "After it does its job, it falls back from the edge of space at several times the speed of sound.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Kai looks worried, standing, with the idea 'falling fast' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "FALLING FAST",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 51,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "To land, it has to flip around, relight its engines, steer through the air, and touch down gently on a small target. All by itself, with no pilot.",
+    "image_prompt": "Cartoon frame in a mission control room: Kai looks thinking, pointing with a laptop, with the idea 'landing on its own' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "LANDING ON ITS OWN",
+    "icon": "robot",
+    "sfx": "none",
+    "popup": "NO PILOT",
+    "scene_number": 52,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "First, SpaceX practiced with a test rocket called Grasshopper, which hopped hundreds of meters into the air over Texas and set itself back down.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks smiling, cheering, with the idea 'grasshopper hops' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "GRASSHOPPER HOPS",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 53,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "Then it was time for the real thing. To catch boosters at sea, SpaceX turned ocean barges into robotic landing pads called drone ships.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Kai looks talking, pointing, with the idea 'drone ships' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "DRONE SHIPS",
+    "icon": "robot",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 54,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "Musk named them after starships from Iain M. Banks novels. Just Read the Instructions, and Of Course I Still Love You.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Elon looks smug, holding something up with a paper, with the idea 'of course i still love you' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "OF COURSE I STILL LOVE YOU",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 55,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "January twenty fifteen. The first try at landing on a drone ship. The booster found the barge, then slammed into its deck and exploded.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Nia looks shocked, standing, with the idea 'first crash' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "FIRST CRASH",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "JAN 2015",
+    "scene_number": 56,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "The steering fins near the top of the booster had run out of hydraulic fluid seconds before touchdown.",
+    "image_prompt": "Cartoon frame in a mission control room: Kai looks sad, holding something up with a magnifier, with the idea 'out of fluid' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "OUT OF FLUID",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 57,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "April twenty fifteen. This time the booster actually touched the deck, then leaned, slowly tipped over, and blew apart.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Nia looks sad, shrugging, with the idea 'so close' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "SO CLOSE",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "APRIL 2015",
+    "scene_number": 58,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "Each crash was expensive. But each one also sent back real flight data the engineers could never get from a computer simulation.",
+    "image_prompt": "Cartoon frame in a mission control room: Kai looks thinking, pointing with a laptop, with the idea 'crashes are data' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "CRASHES ARE DATA",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "Then, in June twenty fifteen, things got much worse. A Falcon Nine carrying supplies to the space station broke apart about two minutes after launch.",
+    "image_prompt": "Cartoon frame in a mission control room: Ray looks shocked, standing while Nia looks shocked, standing, with the idea 'lost in flight' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray",
+     "Nia"
+    ],
+    "card_text": "LOST IN FLIGHT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "JUNE 2015",
+    "scene_number": 60,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "A failed steel strut inside the second stage was blamed. Falcon Nine was grounded for months, and the landing dream looked further away than ever.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks sad, hand on chin with a wrench, with the idea 'grounded' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "sad",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "GROUNDED",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 61,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "Every crash happened in public, on video, replayed online. Plenty of skeptics doubted an orbital booster could ever land in one piece.",
+    "image_prompt": "Cartoon frame in a city street: Ray looks smug, shrugging, with the idea 'it can't be done' front and center.",
+    "setting": "city_street",
+    "background": "a busy city street where a giant outdoor screen shows a rocket booster landing",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "shrug",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "IT CAN'T BE DONE",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 62,
+    "chapter": "Crashing Into the Ocean"
+   },
+   {
+    "narration": "December twenty first, twenty fifteen. Falcon Nine's first flight since the explosion, carrying eleven small satellites for a company called Orbcomm.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Nia looks worried, standing, with the idea 'return to flight' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "RETURN TO FLIGHT",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "DEC 21, 2015",
+    "scene_number": 63,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "And this time, SpaceX would try to land not on a ship, but on solid ground, at a new landing pad at Cape Canaveral, Florida.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Kai looks thinking, pointing, with the idea 'landing on land' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "LANDING ON LAND",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "CAPE CANAVERAL",
+    "scene_number": 64,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "The rocket roared into the night sky, and the satellites were soon on their way to orbit.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, pointing with a laptop, with the idea 'satellites away' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "SATELLITES AWAY",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "11 SATELLITES",
+    "scene_number": 65,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "Then the first stage did something no orbital booster had ever done. It turned around and headed back toward the coast.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Kai looks shocked, hand on chin, with the idea 'turning back' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "think",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "TURNING BACK",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 66,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "People watching heard a deep sonic boom roll across the Cape. A bright flame dropped out of the dark sky.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Nia looks shocked, pointing, with the idea 'sonic boom' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "SONIC BOOM",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BOOM",
+    "scene_number": 67,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "Less than ten minutes after liftoff, the booster settled onto the landing pad, standing perfectly upright.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Kai looks smiling, cheering, with the idea 'it landed' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "IT LANDED",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "LANDED!",
+    "scene_number": 68,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "At SpaceX headquarters in California, employees screamed and chanted like fans at a championship game.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, cheering while Kai looks smiling, cheering while Elon looks smiling, cheering, with the idea 'pure chaos' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "far_left",
+      "prop": "none"
+     },
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     },
+     {
+      "name": "Elon",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "far_right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia",
+     "Kai",
+     "Elon"
+    ],
+    "card_text": "PURE CHAOS",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 69,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "For the first time ever, the first stage of an orbital rocket had flown to space and come back to Earth in one piece.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Elon looks smug, hands on hips, with the idea 'a world first' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "A WORLD FIRST",
+    "icon": "globe",
+    "sfx": "cash_register",
+    "popup": "WORLD FIRST",
+    "scene_number": 70,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "That booster never flew again. SpaceX kept it as a trophy, and it now stands on display outside the company's headquarters in Hawthorne, California.",
+    "image_prompt": "Cartoon frame in a city street: Kai looks smiling, holding something up with a trophy, with the idea 'a rocket trophy' front and center.",
+    "setting": "city_street",
+    "background": "a busy city street where a giant outdoor screen shows a rocket booster landing",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "trophy"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "A ROCKET TROPHY",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 71,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "Just a month earlier, Blue Origin had landed its New Shepard rocket. But that one went straight up and down, nowhere near the speed needed for orbit.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks talking, holding something up with a paper, with the idea 'up and down' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "UP AND DOWN",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "NOV 2015",
+    "scene_number": 72,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "The ocean still wasn't beaten. In January twenty sixteen, a booster touched down softly on a drone ship in the Pacific, then one leg failed to lock, and it toppled over.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Nia looks sad, standing, with the idea 'one bad leg' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "ONE BAD LEG",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "JAN 2016",
+    "scene_number": 73,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "Four months later, in April twenty sixteen, a Falcon Nine booster finally stuck the landing at sea, on the drone ship Of Course I Still Love You.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Nia looks smiling, cheering, with the idea 'stuck it at sea' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "STUCK IT AT SEA",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "APRIL 2016",
+    "scene_number": 74,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "After all the fireballs, the rocket had learned to land. Now came a harder question. Would anyone trust a used one?",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks thinking, hand on chin, with the idea 'trust a used rocket' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "TRUST A USED ROCKET",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 75,
+    "chapter": "The Night the Falcon Landed"
+   },
+   {
+    "narration": "Landing was never the goal by itself. The point was money. The booster is reportedly the most expensive part of a Falcon Nine. Throwing it away is like scrapping the airplane after every trip.",
+    "image_prompt": "Cartoon frame in a rocket factory: Kai looks talking, pointing with a box, with the idea 'the pricey part' front and center.",
+    "setting": "factory",
+    "background": "a bright rocket factory floor near Los Angeles with a long white rocket body resting on stands",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "THE PRICEY PART",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 76,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "On March thirtieth, twenty seventeen, SpaceX launched a satellite called S E S ten on a booster that had already flown once.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Nia looks worried, pointing with a laptop, with the idea 'a used rocket flies' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "A USED ROCKET FLIES",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "MARCH 30, 2017",
+    "scene_number": 77,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "Some customers worried a used booster would be risky. S E S reportedly got a discount for being brave enough to go first.",
+    "image_prompt": "Cartoon frame in a NASA office: Gwynne looks smug, holding something up with a money, with the idea 'a discount for going first' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Gwynne",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gwynne"
+    ],
+    "card_text": "A DISCOUNT FOR GOING FIRST",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 78,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "And here's the payoff. It was the exact same booster that made that first drone ship landing a year earlier. It flew again, and landed again. The used rocket worked.",
+    "image_prompt": "Cartoon frame in an ocean landing barge: Kai looks smiling, holding something up with a paper, with the idea 'the same booster' front and center.",
+    "setting": "beach",
+    "background": "a flat robotic landing barge floating on a grey Atlantic ocean, scorched black in the center",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "THE SAME BOOSTER",
+    "icon": "lightbulb",
+    "sfx": "paper_flip",
+    "popup": "SAME ONE",
+    "scene_number": 79,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "From there, reuse became routine. Boosters started flying five times, then ten, then twenty.",
+    "image_prompt": "Cartoon frame in a mission control room: Kai looks smiling, pointing with a laptop, with the idea 'again and again' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "AGAIN AND AGAIN",
+    "icon": "chart_up",
+    "sfx": "crayon_scribble",
+    "popup": "5, 10, 20",
+    "scene_number": 80,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "In August twenty twenty six, a single Falcon Nine booster launched for a record thirty seventh time.",
+    "image_prompt": "Cartoon frame in the Florida coast at night: Nia looks shocked, holding something up with a phone, with the idea 'thirty seven flights' front and center.",
+    "setting": "night_city",
+    "background": "the Florida coast at night with launch pads lit up and a bright pillar of rocket fire on the horizon",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "THIRTY SEVEN FLIGHTS",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "37 FLIGHTS",
+    "scene_number": 81,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "Prices fell too. On the Space Shuttle, sending one kilogram to low orbit reportedly worked out to around fifty four thousand dollars.",
+    "image_prompt": "Cartoon frame in a NASA office: Ray looks worried, holding something up with a paper, with the idea 'fifty four thousand' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Ray",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Ray"
+    ],
+    "card_text": "FIFTY FOUR THOUSAND",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "~$54,500/KG",
+    "scene_number": 82,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "With Falcon Nine, based on its advertised price, that's closer to about two thousand seven hundred dollars per kilogram.",
+    "image_prompt": "Cartoon frame in a NASA office: Gwynne looks smug, pointing with a paper, with the idea 'two thousand seven hundred' front and center.",
+    "setting": "office",
+    "background": "a NASA conference room with a big agency logo on the wall and contract papers spread across the table",
+    "actors": [
+     {
+      "name": "Gwynne",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gwynne"
+    ],
+    "card_text": "TWO THOUSAND SEVEN HUNDRED",
+    "icon": "chart_down",
+    "sfx": "cash_register",
+    "popup": "~$2,720/KG",
+    "scene_number": 83,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "That's roughly twenty times cheaper. Suddenly, launching thousands of satellites, including SpaceX's own Starlink network, made business sense.",
+    "image_prompt": "Cartoon frame in low Earth orbit: Gwynne looks smiling, holding something up with a laptop, with the idea 'twenty times cheaper' front and center.",
+    "setting": "space",
+    "background": "low Earth orbit above the curved blue Earth with a small rocket stage drifting against the black sky",
+    "actors": [
+     {
+      "name": "Gwynne",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Gwynne"
+    ],
+    "card_text": "TWENTY TIMES CHEAPER",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "~20X",
+    "scene_number": 84,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "By late August twenty twenty six, SpaceX had already flown one hundred Falcon Nine missions that year alone.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, pointing with a laptop, with the idea 'one hundred by august' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "ONE HUNDRED BY AUGUST",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "100 BY AUGUST",
+    "scene_number": 85,
+    "chapter": "Flying the Same Rocket Again"
+   },
+   {
+    "narration": "But Musk's real target was always bigger. Mars bigger. For that, SpaceX is building Starship, the largest rocket ever flown. Its Super Heavy booster alone stands around seventy meters tall.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks shocked, pointing, with the idea 'the biggest rocket' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "THE BIGGEST ROCKET",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "~70 METERS",
+    "scene_number": 86,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "SpaceX's idea was bold. Leave the heavy landing legs off entirely, save the weight, and let the launch tower do the catching.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks thinking, holding something up with a paper, with the idea 'no legs at all' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "NO LEGS AT ALL",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 87,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "So its launch tower in South Texas got two enormous mechanical arms. The tower was nicknamed Mechazilla. The arms became known as the chopsticks.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks smiling, pointing, with the idea 'mechazilla' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "MECHAZILLA",
+    "icon": "robot",
+    "sfx": "none",
+    "popup": "CHOPSTICKS",
+    "scene_number": 88,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "On October thirteenth, twenty twenty four, Starship's fifth test flight lifted off from Starbase.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Nia looks worried, standing, with the idea 'flight five' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "FLIGHT FIVE",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "FLIGHT 5",
+    "scene_number": 89,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "Minutes later, the booster came screaming back toward the very tower it had launched from.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Nia looks shocked, pointing, with the idea 'coming back' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "COMING BACK",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 90,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "The flight director had to make a call. Try the catch, or divert the booster into the ocean. Everything had to look just right. The call was go.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks worried, hand on chin with a laptop, with the idea 'go or no go' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia"
+    ],
+    "card_text": "GO OR NO GO",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 91,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "The engines lit, the booster slowed to a hover beside the tower, and the arms closed around it, about seven minutes after liftoff.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks shocked, cheering, with the idea 'caught' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "CAUGHT",
+    "icon": "chart_up",
+    "sfx": "bass_thud",
+    "popup": "CAUGHT!",
+    "scene_number": 92,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "SpaceX has since caught more Super Heavy boosters the same way, and even sent a caught booster back up on another flight.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Kai looks smiling, pointing with a laptop, with the idea 'catch and repeat' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "CATCH AND REPEAT",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 93,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "The SpaceX livestream erupted. Some of the people cheering had been around through years of explosions.",
+    "image_prompt": "Cartoon frame in a mission control room: Nia looks smiling, cheering while Kai looks smiling, cheering while Gwynne looks smiling, cheering, with the idea 'the crowd erupts' front and center.",
+    "setting": "lab",
+    "background": "a cramped rocket mission control room with rows of glowing monitors and engineers wearing headsets",
+    "actors": [
+     {
+      "name": "Nia",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "far_left",
+      "prop": "none"
+     },
+     {
+      "name": "Kai",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     },
+     {
+      "name": "Gwynne",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "far_right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nia",
+     "Kai",
+     "Gwynne"
+    ],
+    "card_text": "THE CROWD ERUPTS",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 94,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "Sixteen years earlier, this company had bet nearly everything on one last tiny rocket on a Pacific island.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Elon looks thinking, hand on chin, with the idea 'sixteen years' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "SIXTEEN YEARS",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "popup": "2008",
+    "scene_number": 95,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "Now it was plucking a booster the size of a skyscraper out of the air, with chopsticks.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Elon looks smug, hands on hips, with the idea 'with chopsticks' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "WITH CHOPSTICKS",
+    "icon": "robot",
+    "sfx": "bass_thud",
+    "popup": "2024",
+    "scene_number": 96,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "And the plan is to one day catch the Starship upper stage too, so the entire rocket can fly again and again, like an airplane.",
+    "image_prompt": "Cartoon frame in a South Texas launch site: Elon looks smug, pointing, with the idea 'catch the whole thing' front and center.",
+    "setting": "desert",
+    "background": "a flat stretch of South Texas coast with a towering steel launch tower and two giant mechanical arms",
+    "actors": [
+     {
+      "name": "Elon",
+      "pose": "point",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Elon"
+    ],
+    "card_text": "CATCH THE WHOLE THING",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 97,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "The lesson isn't that they never failed. It's that they failed in public, figured out exactly why, and launched again.",
+    "image_prompt": "Cartoon frame in a city street: Kai looks talking, pointing, with the idea 'fail, fix, fly' front and center.",
+    "setting": "city_street",
+    "background": "a busy city street where a giant outdoor screen shows a rocket booster landing",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "FAIL, FIX, FLY",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 98,
+    "chapter": "Catching a Skyscraper"
+   },
+   {
+    "narration": "So next time you see a booster land itself, remember the corroded nut on a tiny island where it all began.",
+    "image_prompt": "Cartoon frame in a Pacific island launch site: Kai looks smiling, waving, with the idea 'where it began' front and center.",
+    "setting": "beach",
+    "background": "a tiny palm-covered island in the middle of the Pacific Ocean with a lone rocket launch pad and a small hangar",
+    "actors": [
+     {
+      "name": "Kai",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Kai"
+    ],
+    "card_text": "WHERE IT BEGAN",
+    "icon": "globe",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 99,
+    "chapter": "Catching a Skyscraper"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "Every Starlink Satellite Dodges a Crash Almost Weekly",
+   "description": "In just six months, Starlink satellites swerved more than two hundred thousand times to avoid collisions. Here's why low orbit is turning into rush hour.",
+   "tags": [
+    "starlink",
+    "starlink satellites",
+    "space traffic",
+    "satellite collision",
+    "spacex",
+    "low earth orbit",
+    "space junk",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#starlink",
+    "#space",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Mo",
+     "look": "Composite satellite traffic controller with spiky black hair in a grey hoodie",
+     "skin": "tan",
+     "hair": "spiky",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#455A64",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Lena",
+     "look": "Composite orbital safety analyst with a red bun and glasses in a green vest",
+     "skin": "fair",
+     "hair": "bun",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#2E7D32",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In just six months, Starlink satellites swerved to dodge possible crashes more than two hundred thousand times.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Mo looks shocked, pointing, with the idea 'two hundred thousand dodges' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Mo",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mo"
+     ],
+     "card_text": "TWO HUNDRED THOUSAND DODGES",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "207,000+"
+    },
+    {
+     "narration": "SpaceX has over eleven thousand Starlink satellites up there, about two of every three active satellites.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Lena looks talking, holding something up with a laptop, with the idea 'two out of three' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "TWO OUT OF THREE",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": "11,000+"
+    },
+    {
+     "narration": "They race around Earth at roughly seventeen thousand miles per hour.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Mo looks thinking, standing, with the idea 'seventeen thousand mph' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Mo",
+       "pose": "idle",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mo"
+     ],
+     "card_text": "SEVENTEEN THOUSAND MPH",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "~17,000 MPH"
+    },
+    {
+     "narration": "Alongside old rocket stages, dead satellites and countless bits of junk.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Lena looks worried, shrugging, with the idea 'crowded sky' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "CROWDED SKY",
+     "icon": "warning",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "When something is predicted to pass too close, a satellite fires its thrusters and steps aside.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Mo looks talking, pointing with a laptop, with the idea 'step aside' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Mo",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mo"
+     ],
+     "card_text": "STEP ASIDE",
+     "icon": "robot",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "From December twenty twenty five to May twenty twenty six, SpaceX reported about two hundred seven thousand of these moves.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Lena looks shocked, holding something up with a paper, with the idea 'six months of dodging' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "SIX MONTHS OF DODGING",
+     "icon": "chart_up",
+     "sfx": "paper_flip",
+     "popup": "DEC TO MAY"
+    },
+    {
+     "narration": "That's up from about one hundred forty nine thousand the half year before. Close to one dodge per satellite, every week.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Mo looks worried, pointing with a paper while Lena looks thinking, hand on chin, with the idea 'almost weekly' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Mo",
+       "pose": "point",
+       "expression": "worried",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Lena",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mo",
+      "Lena"
+     ],
+     "card_text": "ALMOST WEEKLY",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "~1 PER WEEK"
+    },
+    {
+     "narration": "Experts worry traffic is outgrowing the rules. Not every operator shares where its satellites are headed.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Lena looks worried, hand on chin, with the idea 'no shared map' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "NO SHARED MAP",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Low orbit is turning into rush hour. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in a city at night: Mo looks smiling, waving with a phone, with the idea 'rush hour in orbit' front and center.",
+     "setting": "night_city",
+     "background": "a city skyline at night with a long train of satellites streaking across the sky",
+     "actors": [
+      {
+       "name": "Mo",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Mo"
+     ],
+     "card_text": "RUSH HOUR IN ORBIT",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "NASA Never Spent Millions on a Space Pen",
+   "description": "The story says NASA wasted millions on a space pen while the Soviets used pencils. The real history is the opposite, and pencils were the risky choice.",
+   "tags": [
+    "space pen",
+    "fisher space pen",
+    "nasa pen myth",
+    "pencil in space",
+    "nasa myths",
+    "apollo",
+    "space history",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#space",
+    "#nasa",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Paul",
+     "look": "Real pen maker Paul Fisher shown as a nineteen-sixties businessman with short grey hair and glasses in a brown suit",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "suit",
+     "top": "#6D4C41",
+     "bottom": "#3E2723",
+     "hat": "none"
+    },
+    {
+     "name": "Jo",
+     "look": "Composite nineteen-sixties astronaut with short brown hair in a white spacesuit",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "astronaut",
+     "top": "#ECEFF1",
+     "bottom": "#B0BEC5",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Legend says NASA spent millions inventing a space pen, while the Soviets just used pencils. It's a myth.",
+     "image_prompt": "Cartoon frame in a space capsule cabin: Jo looks smug, shrugging with a phone, with the idea 'the pencil myth' front and center.",
+     "setting": "space",
+     "background": "the cramped cabin of a nineteen-sixties space capsule with floating notebooks and switches everywhere",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "THE PENCIL MYTH",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "MYTH"
+    },
+    {
+     "narration": "Early on, both countries did use pencils. But pencils had problems.",
+     "image_prompt": "Cartoon frame in a space capsule cabin: Jo looks thinking, holding something up with a paper, with the idea 'pencils in space' front and center.",
+     "setting": "space",
+     "background": "the cramped cabin of a nineteen-sixties space capsule with floating notebooks and switches everywhere",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "PENCILS IN SPACE",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Graphite tips snap off and float into eyes or electronics.",
+     "image_prompt": "Cartoon frame in a space capsule cabin: Jo looks worried, standing, with the idea 'floating crumbs' front and center.",
+     "setting": "space",
+     "background": "the cramped cabin of a nineteen-sixties space capsule with floating notebooks and switches everywhere",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "FLOATING CRUMBS",
+     "icon": "warning",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "They also burn. After the deadly Apollo One fire in nineteen sixty seven, NASA wanted fewer flammable things aboard.",
+     "image_prompt": "Cartoon frame in a space capsule cabin: Jo looks sad, hand on chin, with the idea 'fire risk' front and center.",
+     "setting": "space",
+     "background": "the cramped cabin of a nineteen-sixties space capsule with floating notebooks and switches everywhere",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "think",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "FIRE RISK",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "APOLLO 1"
+    },
+    {
+     "narration": "NASA took heat for buying mechanical pencils at about one hundred twenty nine dollars each.",
+     "image_prompt": "Cartoon frame in a NASA purchasing office: Jo looks shocked, holding something up with a paper, with the idea 'pricey pencils' front and center.",
+     "setting": "office",
+     "background": "a nineteen-sixties government purchasing office with stacks of invoices and a rotary phone",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "PRICEY PENCILS",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "~$129 EACH"
+    },
+    {
+     "narration": "Then a pen maker named Paul Fisher developed a pressurized ink cartridge that writes upside down and in zero gravity.",
+     "image_prompt": "Cartoon frame in a pen testing lab: Paul looks smiling, holding something up with a paper, with the idea 'a pressurized pen' front and center.",
+     "setting": "lab",
+     "background": "a nineteen-sixties pen testing lab with ink cartridges, a vacuum chamber and a cold box",
+     "actors": [
+      {
+       "name": "Paul",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Paul"
+     ],
+     "card_text": "A PRESSURIZED PEN",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Fisher reportedly spent around a million dollars of his own company's money. NASA paid nothing to develop it.",
+     "image_prompt": "Cartoon frame in a pen testing lab: Paul looks smug, holding something up with a money, with the idea 'his own money' front and center.",
+     "setting": "lab",
+     "background": "a nineteen-sixties pen testing lab with ink cartridges, a vacuum chamber and a cold box",
+     "actors": [
+      {
+       "name": "Paul",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Paul"
+     ],
+     "card_text": "HIS OWN MONEY",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "~$1M PRIVATE"
+    },
+    {
+     "narration": "NASA then bought around four hundred pens for a few dollars each. The Soviets bought them too.",
+     "image_prompt": "Cartoon frame in a NASA purchasing office: Paul looks smiling, pointing with a box while Jo looks smiling, cheering, with the idea 'a few dollars each' front and center.",
+     "setting": "office",
+     "background": "a nineteen-sixties government purchasing office with stacks of invoices and a rotary phone",
+     "actors": [
+      {
+       "name": "Paul",
+       "pose": "point",
+       "expression": "happy",
+       "position": "left",
+       "prop": "box"
+      },
+      {
+       "name": "Jo",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Paul",
+      "Jo"
+     ],
+     "card_text": "A FEW DOLLARS EACH",
+     "icon": "chart_down",
+     "sfx": "cash_register",
+     "popup": "~400 PENS"
+    },
+    {
+     "narration": "The pencil wasn't the clever choice. The pen was. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in a space capsule cabin: Jo looks smiling, waving with a paper, with the idea 'the pen won' front and center.",
+     "setting": "space",
+     "background": "the cramped cabin of a nineteen-sixties space capsule with floating notebooks and switches everywhere",
+     "actors": [
+      {
+       "name": "Jo",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Jo"
+     ],
+     "card_text": "THE PEN WON",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Why Sending 1 kg to Orbit Got 20 Times Cheaper",
+   "description": "On the Space Shuttle, putting one kilogram in orbit reportedly cost around fifty four thousand dollars. Reusable boosters brought that down about twenty times.",
+   "tags": [
+    "launch cost",
+    "cost per kilogram",
+    "space shuttle cost",
+    "falcon 9 price",
+    "reusable rockets",
+    "spacex",
+    "space business",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#space",
+    "#spacex",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Ivy",
+     "look": "Composite space industry analyst with long black hair in a purple shirt",
+     "skin": "brown",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#6A1B9A",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Gus",
+     "look": "Composite satellite startup founder with short blond hair and a beard in a blue hoodie",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "blonde",
+     "beard": true,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#1565C0",
+     "bottom": "#212121",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Sending a single kilogram into orbit on the Space Shuttle reportedly cost around fifty four thousand dollars.",
+     "image_prompt": "Cartoon frame in a space company office: Ivy looks shocked, holding something up with a paper, with the idea 'fifty four thousand' front and center.",
+     "setting": "office",
+     "background": "a space company office with a big chart of falling launch prices on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "FIFTY FOUR THOUSAND",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "~$54,500/KG"
+    },
+    {
+     "narration": "That's a big bottle of water, priced like a new car.",
+     "image_prompt": "Cartoon frame in a launch site: Gus looks shocked, holding something up with a food, with the idea 'a bottle, a car' front and center.",
+     "setting": "desert",
+     "background": "a sunny launch site with a white rocket on the pad and a price tag sign beside it",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "A BOTTLE, A CAR",
+     "icon": "scale",
+     "sfx": "cash_register",
+     "popup": "1 KG"
+    },
+    {
+     "narration": "Why? Most rockets flew once, then were thrown away.",
+     "image_prompt": "Cartoon frame in a launch site: Ivy looks talking, pointing, with the idea 'built to be tossed' front and center.",
+     "setting": "desert",
+     "background": "a sunny launch site with a white rocket on the pad and a price tag sign beside it",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "BUILT TO BE TOSSED",
+     "icon": "chart_down",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "The partly reusable shuttle needed months of costly repairs between flights.",
+     "image_prompt": "Cartoon frame in a launch site: Ivy looks worried, shrugging with a wrench, with the idea 'months of repairs' front and center.",
+     "setting": "desert",
+     "background": "a sunny launch site with a white rocket on the pad and a price tag sign beside it",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "MONTHS OF REPAIRS",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Then SpaceX began landing and reflying its Falcon Nine boosters, the biggest and priciest part of the rocket.",
+     "image_prompt": "Cartoon frame in a launch site: Gus looks smiling, cheering, with the idea 'land and refly' front and center.",
+     "setting": "desert",
+     "background": "a sunny launch site with a white rocket on the pad and a price tag sign beside it",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "LAND AND REFLY",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Based on its advertised price, Falcon Nine cuts that to roughly two thousand seven hundred dollars per kilogram.",
+     "image_prompt": "Cartoon frame in a space company office: Ivy looks smug, pointing with a laptop, with the idea 'two thousand seven hundred' front and center.",
+     "setting": "office",
+     "background": "a space company office with a big chart of falling launch prices on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "point",
+       "expression": "smug",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "TWO THOUSAND SEVEN HUNDRED",
+     "icon": "chart_down",
+     "sfx": "cash_register",
+     "popup": "~$2,720/KG"
+    },
+    {
+     "narration": "That's about twenty times cheaper. The bigger Falcon Heavy, by some estimates, gets closer to fifteen hundred dollars.",
+     "image_prompt": "Cartoon frame in a space company office: Ivy looks smiling, holding something up with a paper while Gus looks shocked, cheering, with the idea 'twenty times cheaper' front and center.",
+     "setting": "office",
+     "background": "a space company office with a big chart of falling launch prices on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "paper"
+      },
+      {
+       "name": "Gus",
+       "pose": "cheer",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy",
+      "Gus"
+     ],
+     "card_text": "TWENTY TIMES CHEAPER",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "~20X"
+    },
+    {
+     "narration": "Cheap launches changed what's possible. Companies fly thousands of satellites, and startups can afford orbit.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Gus looks smiling, holding something up with a laptop, with the idea 'space for startups' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit with a rocket upper stage releasing a stack of small satellites",
+     "actors": [
+      {
+       "name": "Gus",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Gus"
+     ],
+     "card_text": "SPACE FOR STARTUPS",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "And SpaceX hopes Starship pushes prices down even further. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in a space company office: Ivy looks smiling, waving, with the idea 'even cheaper next' front and center.",
+     "setting": "office",
+     "background": "a space company office with a big chart of falling launch prices on the wall",
+     "actors": [
+      {
+       "name": "Ivy",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ivy"
+     ],
+     "card_text": "EVEN CHEAPER NEXT",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "The Moon Landing Computer Had About 4 KB of Memory",
+   "description": "The Apollo Guidance Computer helped land astronauts on the Moon with roughly four kilobytes of working memory and programs woven by hand.",
+   "tags": [
+    "apollo guidance computer",
+    "apollo 11",
+    "moon landing",
+    "core rope memory",
+    "nasa computer",
+    "computer history",
+    "space history",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#apollo",
+    "#space",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Ada",
+     "look": "Composite Apollo software engineer with a brown bun and glasses in a white shirt",
+     "skin": "light",
+     "hair": "bun",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#FAFAFA",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Buzz",
+     "look": "Composite Apollo astronaut with short brown hair in a white spacesuit",
+     "skin": "fair",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "astronaut",
+     "top": "#ECEFF1",
+     "bottom": "#B0BEC5",
+     "hat": "none"
+    },
+    {
+     "name": "Rosa",
+     "look": "Composite electronics factory worker with long black hair in a blue apron",
+     "skin": "tan",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "apron",
+     "top": "#1565C0",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The computer that helped land astronauts on the Moon had roughly four kilobytes of working memory.",
+     "image_prompt": "Cartoon frame in a lunar lander cockpit: Buzz looks shocked, pointing, with the idea 'four kilobytes' front and center.",
+     "setting": "space",
+     "background": "the cramped cockpit of an Apollo lunar lander above the grey Moon, with a small keypad computer glowing green",
+     "actors": [
+      {
+       "name": "Buzz",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Buzz"
+     ],
+     "card_text": "FOUR KILOBYTES",
+     "icon": "chip",
+     "sfx": "bass_thud",
+     "popup": "~4 KB"
+    },
+    {
+     "narration": "The Apollo Guidance Computer flew in both the command module and the lunar lander.",
+     "image_prompt": "Cartoon frame in a lunar lander cockpit: Ada looks talking, holding something up with a paper, with the idea 'apollo guidance computer' front and center.",
+     "setting": "space",
+     "background": "the cramped cockpit of an Apollo lunar lander above the grey Moon, with a small keypad computer glowing green",
+     "actors": [
+      {
+       "name": "Ada",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ada"
+     ],
+     "card_text": "APOLLO GUIDANCE COMPUTER",
+     "icon": "chip",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Its clock ran at about one megahertz. A modern phone is thousands of times faster.",
+     "image_prompt": "Cartoon frame in a lunar lander cockpit: Buzz looks smug, holding something up with a phone, with the idea 'one megahertz' front and center.",
+     "setting": "space",
+     "background": "the cramped cockpit of an Apollo lunar lander above the grey Moon, with a small keypad computer glowing green",
+     "actors": [
+      {
+       "name": "Buzz",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Buzz"
+     ],
+     "card_text": "ONE MEGAHERTZ",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "~1 MHZ"
+    },
+    {
+     "narration": "Its programs, about seventy two kilobytes, lived in core rope memory.",
+     "image_prompt": "Cartoon frame in a nineteen-sixties electronics factory: Ada looks thinking, pointing, with the idea 'core rope memory' front and center.",
+     "setting": "factory",
+     "background": "a nineteen-sixties electronics factory where workers thread copper wire through tiny rings",
+     "actors": [
+      {
+       "name": "Ada",
+       "pose": "point",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ada"
+     ],
+     "card_text": "CORE ROPE MEMORY",
+     "icon": "chip",
+     "sfx": "crayon_scribble",
+     "popup": "~72 KB"
+    },
+    {
+     "narration": "Workers wove it by hand. Wire through a tiny magnetic ring meant one. Around it meant zero.",
+     "image_prompt": "Cartoon frame in a nineteen-sixties electronics factory: Rosa looks thinking, holding something up with a wrench, with the idea 'woven by hand' front and center.",
+     "setting": "factory",
+     "background": "a nineteen-sixties electronics factory where workers thread copper wire through tiny rings",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "WOVEN BY HAND",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "1 OR 0"
+    },
+    {
+     "narration": "Many graphing calculators from the nineteen nineties had more memory and a faster processor.",
+     "image_prompt": "Cartoon frame in Apollo mission control: Ada looks smug, shrugging, with the idea 'beaten by a calculator' front and center.",
+     "setting": "lab",
+     "background": "Apollo mission control in nineteen sixty nine with rows of consoles and engineers in white shirts",
+     "actors": [
+      {
+       "name": "Ada",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ada"
+     ],
+     "card_text": "BEATEN BY A CALCULATOR",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "During the Apollo eleven landing, the overloaded computer flashed alarm codes.",
+     "image_prompt": "Cartoon frame in a lunar lander cockpit: Buzz looks worried, standing, with the idea 'alarm codes' front and center.",
+     "setting": "space",
+     "background": "the cramped cockpit of an Apollo lunar lander above the grey Moon, with a small keypad computer glowing green",
+     "actors": [
+      {
+       "name": "Buzz",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Buzz"
+     ],
+     "card_text": "ALARM CODES",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "1202 ALARM"
+    },
+    {
+     "narration": "But its software dropped less important jobs and kept the critical ones running. The landing went on.",
+     "image_prompt": "Cartoon frame in Apollo mission control: Ada looks smiling, pointing with a laptop, with the idea 'keep what matters' front and center.",
+     "setting": "lab",
+     "background": "Apollo mission control in nineteen sixty nine with rows of consoles and engineers in white shirts",
+     "actors": [
+      {
+       "name": "Ada",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ada"
+     ],
+     "card_text": "KEEP WHAT MATTERS",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Tiny memory, clever design, and a giant leap. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in a lunar lander cockpit: Buzz looks smiling, waving, with the idea 'a giant leap' front and center.",
+     "setting": "space",
+     "background": "the cramped cockpit of an Apollo lunar lander above the grey Moon, with a small keypad computer glowing green",
+     "actors": [
+      {
+       "name": "Buzz",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Buzz"
+     ],
+     "card_text": "A GIANT LEAP",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "How One Space Crash Could Trigger Thousands More",
+   "description": "There are more than a million pieces of space junk bigger than a sugar cube. A NASA scientist warned in nineteen seventy eight that one crash could set off many more.",
+   "tags": [
+    "kessler syndrome",
+    "space junk",
+    "space debris",
+    "satellite collision",
+    "iridium cosmos collision",
+    "donald kessler",
+    "low earth orbit",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#space",
+    "#spacejunk",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Kessler",
+     "look": "Real NASA scientist Donald Kessler shown as a nineteen-seventies researcher with short brown hair and glasses in a tan shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#D7CCC8",
+     "bottom": "#5D4037",
+     "hat": "none"
+    },
+    {
+     "name": "Lena",
+     "look": "Composite orbital safety analyst with a red bun and glasses in a green vest",
+     "skin": "fair",
+     "hair": "bun",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": true,
+     "outfit": "vest",
+     "top": "#2E7D32",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "More than one point two million pieces of space junk bigger than a sugar cube are orbiting Earth.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Lena looks shocked, pointing, with the idea 'one point two million' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "ONE POINT TWO MILLION",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "1.2 MILLION+"
+    },
+    {
+     "narration": "In nineteen seventy eight, NASA scientist Donald Kessler warned of a nightmare scenario.",
+     "image_prompt": "Cartoon frame in a NASA research office: Kessler looks worried, holding something up with a paper, with the idea 'a warning' front and center.",
+     "setting": "lab",
+     "background": "a nineteen-seventies NASA research office with chalkboards full of orbit diagrams",
+     "actors": [
+      {
+       "name": "Kessler",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kessler"
+     ],
+     "card_text": "A WARNING",
+     "icon": "lightbulb",
+     "sfx": "paper_flip",
+     "popup": "1978"
+    },
+    {
+     "narration": "If orbit gets crowded enough, one collision makes a debris cloud. That debris hits other satellites, making even more.",
+     "image_prompt": "Cartoon frame in a NASA research office: Kessler looks talking, pointing, with the idea 'crash makes crashes' front and center.",
+     "setting": "lab",
+     "background": "a nineteen-seventies NASA research office with chalkboards full of orbit diagrams",
+     "actors": [
+      {
+       "name": "Kessler",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kessler"
+     ],
+     "card_text": "CRASH MAKES CRASHES",
+     "icon": "warning",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "It becomes a chain reaction. Today, people call it Kessler syndrome.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Kessler looks thinking, hand on chin, with the idea 'kessler syndrome' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Kessler",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kessler"
+     ],
+     "card_text": "KESSLER SYNDROME",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "This isn't theory. In two thousand nine, an American Iridium satellite and a dead Russian satellite smashed into each other.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Lena looks shocked, standing, with the idea 'a real crash' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "A REAL CRASH",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "2009"
+    },
+    {
+     "narration": "That one crash created well over a thousand trackable pieces of junk.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Lena looks worried, holding something up with a laptop, with the idea 'thousands of pieces' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "THOUSANDS OF PIECES",
+     "icon": "chart_up",
+     "sfx": "none",
+     "popup": "1,000+ PIECES"
+    },
+    {
+     "narration": "Even a tiny fleck moves around seventeen thousand miles per hour, fast enough to punch through metal.",
+     "image_prompt": "Cartoon frame in low Earth orbit: Lena looks worried, pointing, with the idea 'faster than a bullet' front and center.",
+     "setting": "space",
+     "background": "low Earth orbit crowded with glowing satellites and drifting debris above the curved blue Earth",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "FASTER THAN A BULLET",
+     "icon": "power",
+     "sfx": "bass_thud",
+     "popup": "~17,000 MPH"
+    },
+    {
+     "narration": "Europe's space agency estimates over fifty thousand objects bigger than ten centimeters. Only about forty thousand are tracked.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Lena looks thinking, holding something up with a paper, with the idea 'not all tracked' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "NOT ALL TRACKED",
+     "icon": "question",
+     "sfx": "paper_flip",
+     "popup": "~40,000 TRACKED"
+    },
+    {
+     "narration": "Scientists are testing ways to clean up orbit. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in a satellite operations center: Lena looks smiling, waving with a laptop, with the idea 'clean up orbit' front and center.",
+     "setting": "lab",
+     "background": "a satellite operations center with a giant wall screen full of orbit tracks and warning dots",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "CLEAN UP ORBIT",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Their 8-Day Space Trip Lasted 286 Days",
+   "description": "Two NASA astronauts launched on Boeing's Starliner for an eight day test flight in twenty twenty four. They came home nine months later on a SpaceX Dragon.",
+   "tags": [
+    "starliner",
+    "butch wilmore",
+    "suni williams",
+    "boeing starliner",
+    "stuck in space",
+    "international space station",
+    "spacex dragon",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#starliner",
+    "#space",
+    "#tech"
+   ],
+   "characters": [
+    {
+     "name": "Butch",
+     "look": "Real NASA astronaut Butch Wilmore shown as a bald astronaut in a blue flight suit",
+     "skin": "light",
+     "hair": "bald",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#1565C0",
+     "bottom": "#0D47A1",
+     "hat": "none"
+    },
+    {
+     "name": "Suni",
+     "look": "Real NASA astronaut Suni Williams shown as an astronaut with a dark ponytail in a blue flight suit",
+     "skin": "tan",
+     "hair": "ponytail",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#1565C0",
+     "bottom": "#0D47A1",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Two NASA astronauts flew up for an eight day test flight. They didn't get home for two hundred eighty six days.",
+     "image_prompt": "Cartoon frame in the International Space Station: Butch looks shocked, standing while Suni looks shocked, shrugging, with the idea 'eight days, not' front and center.",
+     "setting": "space",
+     "background": "inside the International Space Station with floating cables, laptops and a round window showing Earth",
+     "actors": [
+      {
+       "name": "Butch",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Suni",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Butch",
+      "Suni"
+     ],
+     "card_text": "EIGHT DAYS, NOT",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "286 DAYS"
+    },
+    {
+     "narration": "Butch Wilmore and Suni Williams launched June fifth, twenty twenty four, on Boeing's Starliner.",
+     "image_prompt": "Cartoon frame in a Florida launch site: Butch looks smiling, waving while Suni looks smiling, waving, with the idea 'starliner launch' front and center.",
+     "setting": "night_city",
+     "background": "a Florida launch pad at dusk with a white and blue capsule on top of a rocket",
+     "actors": [
+      {
+       "name": "Butch",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Suni",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Butch",
+      "Suni"
+     ],
+     "card_text": "STARLINER LAUNCH",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "JUNE 5, 2024"
+    },
+    {
+     "narration": "It was Starliner's first crewed flight, headed for the space station.",
+     "image_prompt": "Cartoon frame in a Florida launch site: Suni looks talking, pointing, with the idea 'first crew flight' front and center.",
+     "setting": "night_city",
+     "background": "a Florida launch pad at dusk with a white and blue capsule on top of a rocket",
+     "actors": [
+      {
+       "name": "Suni",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Suni"
+     ],
+     "card_text": "FIRST CREW FLIGHT",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "On the way, several thrusters dropped out and helium leaks appeared.",
+     "image_prompt": "Cartoon frame in the International Space Station: Butch looks worried, hand on chin, with the idea 'thruster trouble' front and center.",
+     "setting": "space",
+     "background": "inside the International Space Station with floating cables, laptops and a round window showing Earth",
+     "actors": [
+      {
+       "name": "Butch",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Butch"
+     ],
+     "card_text": "THRUSTER TROUBLE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "HELIUM LEAKS"
+    },
+    {
+     "narration": "NASA ruled it too risky to fly them home. Starliner returned empty that September.",
+     "image_prompt": "Cartoon frame in the International Space Station: Suni looks sad, holding something up with a laptop, with the idea 'sent home empty' front and center.",
+     "setting": "space",
+     "background": "inside the International Space Station with floating cables, laptops and a round window showing Earth",
+     "actors": [
+      {
+       "name": "Suni",
+       "pose": "hold",
+       "expression": "sad",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Suni"
+     ],
+     "card_text": "SENT HOME EMPTY",
+     "icon": "chart_down",
+     "sfx": "paper_flip",
+     "popup": "SEPT 2024"
+    },
+    {
+     "narration": "They were never truly stranded. They joined the station crew, running experiments and even doing spacewalks.",
+     "image_prompt": "Cartoon frame in the International Space Station: Butch looks smiling, holding something up with a wrench while Suni looks smiling, pointing, with the idea 'staying busy' front and center.",
+     "setting": "space",
+     "background": "inside the International Space Station with floating cables, laptops and a round window showing Earth",
+     "actors": [
+      {
+       "name": "Butch",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "left",
+       "prop": "wrench"
+      },
+      {
+       "name": "Suni",
+       "pose": "point",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Butch",
+      "Suni"
+     ],
+     "card_text": "STAYING BUSY",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Their ride home, a SpaceX Crew Dragon, had to wait for the next crew swap.",
+     "image_prompt": "Cartoon frame in the International Space Station: Suni looks thinking, hand on chin, with the idea 'waiting for a ride' front and center.",
+     "setting": "space",
+     "background": "inside the International Space Station with floating cables, laptops and a round window showing Earth",
+     "actors": [
+      {
+       "name": "Suni",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Suni"
+     ],
+     "card_text": "WAITING FOR A RIDE",
+     "icon": "clock",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "On March eighteenth, twenty twenty five, they finally splashed down off Florida, after more than four thousand five hundred orbits.",
+     "image_prompt": "Cartoon frame in the sea off Florida: Butch looks smiling, cheering while Suni looks smiling, cheering, with the idea 'splashdown' front and center.",
+     "setting": "beach",
+     "background": "calm water off the Florida coast with a capsule bobbing under parachutes and recovery boats nearby",
+     "actors": [
+      {
+       "name": "Butch",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Suni",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Butch",
+      "Suni"
+     ],
+     "card_text": "SPLASHDOWN",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "4,576 ORBITS"
+    },
+    {
+     "narration": "An eight day trip that stretched to more than nine months. Follow for a new tech story every day.",
+     "image_prompt": "Cartoon frame in the sea off Florida: Suni looks smiling, waving, with the idea 'nine months later' front and center.",
+     "setting": "beach",
+     "background": "calm water off the Florida coast with a capsule bobbing under parachutes and recovery boats nearby",
+     "actors": [
+      {
+       "name": "Suni",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Suni"
+     ],
+     "card_text": "NINE MONTHS LATER",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": ""
+    }
+   ]
+  }
+ ]
+}

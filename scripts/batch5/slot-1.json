@@ -1,0 +1,4192 @@
+{
+  "topic": "Why Rolex Refuses to Make Enough Watches",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "Why Rolex Refuses to Make Enough Watches",
+    "alt_titles": [
+      "Rolex Made Fewer Watches and Earned More Money",
+      "The Watch Company Owned by No One",
+      "Why You Can't Just Walk In and Buy a Rolex",
+      "How Rolex Turned a Waiting List Into Billions"
+    ],
+    "description": "Analysts estimate Rolex sold around eleven billion Swiss francs of watches in twenty twenty five while making fewer of them. How an orphan's charitable foundation, invisible waiting lists, a grey market boom and bust, and a move into resale built the most profitable shortage in luxury. All Rolex financial figures are third party estimates; Rolex does not publish its results.",
+    "hashtags": [
+      "#rolex",
+      "#watches",
+      "#money"
+    ],
+    "tags": [
+      "rolex",
+      "why rolex is hard to buy",
+      "rolex waitlist",
+      "rolex waiting list",
+      "rolex daytona",
+      "rolex grey market",
+      "rolex prices",
+      "hans wilsdorf",
+      "hans wilsdorf foundation",
+      "who owns rolex",
+      "rolex certified pre owned",
+      "rolex bucherer",
+      "luxury watches",
+      "scarcity marketing",
+      "luxury business",
+      "watch market crash",
+      "business explained",
+      "money explained",
+      "animated explainer",
+      "business story"
+    ],
+    "thumbnail_prompt": "A smug boutique sales associate guarding a glowing gold watch inside an empty glass display case while a frustrated buyer waves cash at the window and a long line stretches outside.",
+    "thumbnail_text": "SOLD OUT ON PURPOSE?",
+    "thumbnail_icon": "clock",
+    "thumb": {
+      "top": "THEY WON'T SELL",
+      "red": "YOU ONE",
+      "prop": "clock",
+      "setting": "store",
+      "expression": "smug"
+    },
+    "characters": [
+      {
+        "name": "Hans",
+        "look": "Real Rolex founder Hans Wilsdorf shown as an early twentieth century businessman with short grey hair, a neat moustache and round glasses in a dark three piece suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": true,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#2B2B3A",
+        "bottom": "#1C1C24",
+        "hat": "none"
+      },
+      {
+        "name": "Maya",
+        "look": "Composite first-time watch buyer and hopeful saver with a dark brown ponytail in a teal hoodie and jeans",
+        "skin": "tan",
+        "hair": "ponytail",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#00897B",
+        "bottom": "#1E3A5F",
+        "hat": "none"
+      },
+      {
+        "name": "Claire",
+        "look": "Composite authorized dealer sales associate with a blonde bun in a crisp black suit",
+        "skin": "fair",
+        "hair": "bun",
+        "hair_color": "blonde",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#212121",
+        "bottom": "#2E2E2E",
+        "hat": "none"
+      },
+      {
+        "name": "Leo",
+        "look": "Composite grey market watch dealer with spiky black hair and a short beard in a flashy purple vest",
+        "skin": "medium",
+        "hair": "spiky",
+        "hair_color": "black",
+        "beard": true,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#6A1B9A",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Priya",
+        "look": "Composite luxury industry analyst with long black hair and glasses in a green blazer suit",
+        "skin": "brown",
+        "hair": "long",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#2E7D32",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Otto",
+        "look": "Composite Swiss watchmaker with curly white hair in a white lab coat",
+        "skin": "light",
+        "hair": "curly",
+        "hair_color": "white",
+        "beard": false,
+        "glasses": true,
+        "outfit": "labcoat",
+        "top": "#F5F5F5",
+        "bottom": "#455A64",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Watch You Can't Buy",
+      "The Orphan Who Named Rolex",
+      "Owned by No One",
+      "The Waitlist Game",
+      "The Grey Market Gold Rush",
+      "The Crash",
+      "Rolex Takes Back the Resale",
+      "Why Less Is More"
+    ],
+    "scenes": [
+      {
+        "narration": "In twenty twenty two, a steel Rolex Daytona with a store price of about fourteen and a half thousand dollars was reportedly reselling for nearly forty eight thousand.",
+        "image_prompt": "Cartoon frame in a neon city at night: Maya looks shocked, pointing with a phone, with the idea 'triple the price' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TRIPLE THE PRICE",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "$47,600",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 1
+      },
+      {
+        "narration": "Same watch. Same steel. The only difference was that one buyer got it from a Rolex store, and the other buyer couldn't.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks worried, shrugging, Leo nearby, with the idea 'same watch' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Leo"
+        ],
+        "card_text": "SAME WATCH",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 2
+      },
+      {
+        "narration": "Meet Maya. She saved for three years, walked into an official Rolex dealer with her money ready, and asked to buy one.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks smiling, holding something up with a money, Claire nearby, with the idea 'ready to pay' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Claire",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Claire"
+        ],
+        "card_text": "READY TO PAY",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 3
+      },
+      {
+        "narration": "The sales associate smiled politely. There were no steel sports models in the case. There hadn't been for months.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks calm, shrugging, Maya nearby, with the idea 'empty cases' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          },
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire",
+          "Maya"
+        ],
+        "card_text": "EMPTY CASES",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 4
+      },
+      {
+        "narration": "She could join a waiting list. How long would it take? Nobody would say. Maybe a year. Maybe never.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks thoughtful, thinking with a paper, with the idea 'maybe never' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "MAYBE NEVER",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "WAITLIST",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 5
+      },
+      {
+        "narration": "She left with nothing but a business card, and a strange feeling that the store didn't actually want her money.",
+        "image_prompt": "Cartoon frame in an old European street: Maya looks sad, standing with a paper, with the idea 'no sale' front and center.",
+        "setting": "city_street",
+        "background": "a cobbled early twentieth century European street with horse carts, gas lamps and small shopfronts",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "NO SALE",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 6
+      },
+      {
+        "narration": "Meanwhile, analysts estimate Rolex sold around eleven billion Swiss francs worth of watches in twenty twenty five. That's roughly a third of the entire Swiss watch industry by value.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks shocked, pointing with a laptop, with the idea 'eleven billion francs' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "ELEVEN BILLION FRANCS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "CHF 11 BILLION",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 7
+      },
+      {
+        "narration": "By some estimates, that's roughly as much as its next five biggest competitors combined. One brand, outselling a whole crowd of famous names.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks shocked, holding something up with a paper, with the idea 'bigger than five rivals' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "BIGGER THAN FIVE RIVALS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "5 RIVALS",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 8
+      },
+      {
+        "narration": "That number is an estimate from Morgan Stanley and the consultancy LuxeConsult, because Rolex is private and doesn't publish anything. Not sales, not profits, not how many watches it makes.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, shrugging with a paper, with the idea 'only estimates' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "ONLY ESTIMATES",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "popup": "ESTIMATE",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 9
+      },
+      {
+        "narration": "And here's the strange part. By those same estimates, Rolex made fewer watches in twenty twenty five than the year before. For the second year in a row.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks worried, holding something up with a paper, with the idea 'fewer watches' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FEWER WATCHES",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "FEWER WATCHES",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 10
+      },
+      {
+        "narration": "A company with a line out the door, choosing to make less. To understand why, we need to go back to an orphan from Bavaria, and the unusual plan he left behind.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks thoughtful, thinking, with the idea 'why make less?' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "WHY MAKE LESS?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Watch You Can't Buy",
+        "scene_number": 11
+      },
+      {
+        "narration": "Hans Wilsdorf was born in Bavaria in eighteen eighty one. By the time he was twelve, he had lost both of his parents.",
+        "image_prompt": "Cartoon frame in an old European street: Hans looks sad, standing, with the idea 'an orphan at twelve' front and center.",
+        "setting": "city_street",
+        "background": "a cobbled early twentieth century European street with horse carts, gas lamps and small shopfronts",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "AN ORPHAN AT TWELVE",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 12
+      },
+      {
+        "narration": "Around the age of nineteen, he went to work for a watch exporter in Switzerland, learning the business of buying, selling and shipping watches from the inside.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Hans looks thoughtful, thinking, Otto nearby, with the idea 'learning the trade' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Otto",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans",
+          "Otto"
+        ],
+        "card_text": "LEARNING THE TRADE",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 13
+      },
+      {
+        "narration": "As a young man he moved to London, and in nineteen oh five he started a watch business with his brother in law, Alfred Davis.",
+        "image_prompt": "Cartoon frame in an old European street: Hans looks smiling, waving with a briefcase, with the idea 'london start' front and center.",
+        "setting": "city_street",
+        "background": "a cobbled early twentieth century European street with horse carts, gas lamps and small shopfronts",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "LONDON START",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "LONDON, 1905",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 14
+      },
+      {
+        "narration": "Back then, wristwatches were seen as delicate jewelry. Serious men carried pocket watches. Hans bet that would change.",
+        "image_prompt": "Cartoon frame in an old European street: Hans looks smug, pointing, with the idea 'a risky bet' front and center.",
+        "setting": "city_street",
+        "background": "a cobbled early twentieth century European street with horse carts, gas lamps and small shopfronts",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "A RISKY BET",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 15
+      },
+      {
+        "narration": "In nineteen oh eight, he registered a short, punchy name that he hoped would be easy to say in any language. Rolex.",
+        "image_prompt": "Cartoon frame in a formal hall: Hans looks smiling, holding something up with a paper, with the idea 'a name is born' front and center.",
+        "setting": "courtroom",
+        "background": "a formal wood-panelled hall with a long table, legal papers and a gavel",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "A NAME IS BORN",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "ROLEX",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 16
+      },
+      {
+        "narration": "After the First World War, he moved the company to Geneva, the heart of Swiss watchmaking.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks smiling, waving, with the idea 'moving to geneva' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "MOVING TO GENEVA",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "GENEVA",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 17
+      },
+      {
+        "narration": "In nineteen twenty six came the Oyster, one of the first wristwatch cases designed to keep out water and dust.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks smiling, holding something up with a magnifier, with the idea 'the oyster' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "THE OYSTER",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "OYSTER, 1926",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 18
+      },
+      {
+        "narration": "A year later, a swimmer named Mercedes Gleitze wore one during an attempt to swim the English Channel. Rolex turned it into a front page newspaper ad.",
+        "image_prompt": "Cartoon frame in a stormy seashore: Hans looks smug, holding something up with a paper, with the idea 'free headlines' front and center.",
+        "setting": "beach",
+        "background": "a windswept English Channel shoreline with grey waves and a swimmer's towel on the pebbles",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "FREE HEADLINES",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 19
+      },
+      {
+        "narration": "The ad worked. Rolex became linked with explorers, divers and pilots, people who did hard things in hard places.",
+        "image_prompt": "Cartoon frame in a construction site in green hills: Hans looks smiling, cheering, with the idea 'tough and precise' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a huge modern factory under construction among green Swiss hills with cranes and mountains behind",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "TOUGH AND PRECISE",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 20
+      },
+      {
+        "narration": "From the start, Hans wasn't just selling a machine. He was selling a story about toughness, precision and success.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks smug, pointing, with the idea 'selling a story' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "SELLING A STORY",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 21
+      },
+      {
+        "narration": "But his most important decision had nothing to do with watches. It came after the hardest year of his life.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks sad, standing, with the idea 'the big decision' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "THE BIG DECISION",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Orphan Who Named Rolex",
+        "scene_number": 22
+      },
+      {
+        "narration": "In nineteen forty four, his wife Florence died. The couple had no children to inherit the company.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks sad, standing, with the idea 'no heirs' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "NO HEIRS",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 23
+      },
+      {
+        "narration": "The next year, Hans set up a private charitable foundation in Geneva. It carries his name. The Hans Wilsdorf Foundation.",
+        "image_prompt": "Cartoon frame in a formal hall: Hans looks calm, holding something up with a paper, with the idea 'the foundation' front and center.",
+        "setting": "courtroom",
+        "background": "a formal wood-panelled hall with a long table, legal papers and a gavel",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "THE FOUNDATION",
+        "icon": "bank",
+        "sfx": "paper_flip",
+        "popup": "1945",
+        "chapter": "Owned by No One",
+        "scene_number": 24
+      },
+      {
+        "narration": "When he died in nineteen sixty, his stake in Rolex passed to that foundation. And it has stayed there ever since.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Priya looks thoughtful, pointing with a paper, with the idea 'owned by a foundation' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "OWNED BY A FOUNDATION",
+        "icon": "bank",
+        "sfx": "none",
+        "popup": "1960",
+        "chapter": "Owned by No One",
+        "scene_number": 25
+      },
+      {
+        "narration": "Hans lived to see Rolex become a worldwide symbol of success. But he made sure no family heir or stock market buyer would ever control it.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks smug, standing, with the idea 'no one in control' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "NO ONE IN CONTROL",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 26
+      },
+      {
+        "narration": "That means Rolex has no shares on any stock exchange. No outside shareholders. No quarterly earnings calls.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smug, shrugging with a laptop, with the idea 'no shareholders' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "NO SHAREHOLDERS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "NO STOCK",
+        "chapter": "Owned by No One",
+        "scene_number": 27
+      },
+      {
+        "narration": "No one can buy Rolex. No rival can take it over. No activist investor can storm in and demand a shake up.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smug, hands on hips, with the idea 'not for sale' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "NOT FOR SALE",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 28
+      },
+      {
+        "narration": "Profits flow to the foundation, which reportedly supports social and educational causes in Geneva, while keeping its own finances private.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Priya looks thoughtful, thinking with a paper, with the idea 'quiet money' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "QUIET MONEY",
+        "icon": "bank",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 29
+      },
+      {
+        "narration": "Even the foundation's giving is kept quiet. It doesn't publish how much it donates, or exactly who receives it.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Priya looks thoughtful, shrugging with a laptop, with the idea 'secret giving' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "SECRET GIVING",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "PRIVATE",
+        "chapter": "Owned by No One",
+        "scene_number": 30
+      },
+      {
+        "narration": "Now picture a normal public company in Rolex's position. Huge demand, long lines, waiting lists everywhere.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks talking, pointing with a laptop, Claire nearby, with the idea 'picture this' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Claire",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya",
+          "Claire"
+        ],
+        "card_text": "PICTURE THIS",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 31
+      },
+      {
+        "narration": "Investors would be screaming for growth. Build more factories. Make twice as many watches. Hit the numbers this quarter.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks angry, cheering with a paper, with the idea 'grow! grow! grow!' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "cheer",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "GROW! GROW! GROW!",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "MORE!",
+        "chapter": "Owned by No One",
+        "scene_number": 32
+      },
+      {
+        "narration": "Rolex doesn't have to answer to any of that. It can think in decades instead of quarters.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks smiling, holding something up with a magnifier, with the idea 'decades, not quarters' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "DECADES, NOT QUARTERS",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 33
+      },
+      {
+        "narration": "And over those decades, it seems to have learned a lesson that sounds completely backwards. Sometimes the most valuable watch is the one you don't make.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks smug, thinking, with the idea 'make less, earn more' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "MAKE LESS, EARN MORE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Owned by No One",
+        "scene_number": 34
+      },
+      {
+        "narration": "Rolex doesn't sell most of its new watches itself. It ships them to authorized dealers, jewelers that Rolex chooses and closely controls.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smiling, waving, with the idea 'authorized dealers' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "AUTHORIZED DEALERS",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 35
+      },
+      {
+        "narration": "Each store gets a limited allocation. And the most wanted models, like the Daytona, the Submariner and the GMT Master Two, arrive in tiny numbers.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks worried, holding something up with a box, with the idea 'tiny allocations' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "TINY ALLOCATIONS",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "ALLOCATION",
+        "chapter": "The Waitlist Game",
+        "scene_number": 36
+      },
+      {
+        "narration": "Dealers can't simply order more. A store that upsets Rolex reportedly risks a smaller allocation, or losing its license altogether.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks worried, standing with a phone, with the idea 'don't upset rolex' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "DON'T UPSET ROLEX",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 37
+      },
+      {
+        "narration": "So who gets the watches? Officially, there's a waiting list. In practice, many buyers say it works more like a relationship.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smug, thinking, Maya nearby, with the idea 'it's a relationship' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "think",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          },
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire",
+          "Maya"
+        ],
+        "card_text": "IT'S A RELATIONSHIP",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "RELATIONSHIP",
+        "chapter": "The Waitlist Game",
+        "scene_number": 38
+      },
+      {
+        "narration": "Picture Claire, a sales associate. When a Daytona arrives, she might not call the next name on the list. She might call her best client.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smug, holding something up with a phone, with the idea 'who gets the call?' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "WHO GETS THE CALL?",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 39
+      },
+      {
+        "narration": "Buyers have described being nudged to buy other pieces first, like jewelry or less popular watches, to build what's often called purchase history.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks worried, holding something up with a box, Claire nearby, with the idea 'purchase history' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Claire",
+            "pose": "point",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Claire"
+        ],
+        "card_text": "PURCHASE HISTORY",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "BUY THIS FIRST",
+        "chapter": "The Waitlist Game",
+        "scene_number": 40
+      },
+      {
+        "narration": "Rolex has never published this as a rule, and practices vary from store to store. But stories like Maya's became incredibly common.",
+        "image_prompt": "Cartoon frame in a cozy living room: Maya looks sad, thinking with a laptop, with the idea 'varies by store' front and center.",
+        "setting": "home",
+        "background": "a cozy apartment living room with a sofa, a laptop on the coffee table and a savings jar",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "VARIES BY STORE",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 41
+      },
+      {
+        "narration": "Some dealers reportedly asked buyers to promise not to resell for a while, and kept an eye out for known flippers.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks calm, holding something up with a paper, with the idea 'no flipping' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "NO FLIPPING",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 42
+      },
+      {
+        "narration": "In September twenty twenty one, as frustration boiled over, Rolex made a rare public comment. It said the scarcity of its products was not a strategy.",
+        "image_prompt": "Cartoon frame in a formal hall: Priya looks shocked, holding something up with a paper, with the idea 'not a strategy' front and center.",
+        "setting": "courtroom",
+        "background": "a formal wood-panelled hall with a long table, legal papers and a gavel",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "NOT A STRATEGY",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "RARE STATEMENT",
+        "chapter": "The Waitlist Game",
+        "scene_number": 43
+      },
+      {
+        "narration": "The company explained that its watches are assembled by hand in Switzerland, and that it would not sacrifice quality just to make more.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks calm, holding something up with a magnifier, with the idea 'made by hand' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "MADE BY HAND",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 44
+      },
+      {
+        "narration": "Rolex makes many of its own parts in house, down to the gold it casts in its own foundry. That makes ramping up production slow and expensive.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks calm, pointing with a wrench, with the idea 'slow to scale' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "point",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "SLOW TO SCALE",
+        "icon": "factory",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 45
+      },
+      {
+        "narration": "Critics pointed out something, though. Scarcity might not be the plan, but Rolex didn't seem to be in any hurry to fix it.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smug, shrugging, with the idea 'no hurry' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "NO HURRY",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 46
+      },
+      {
+        "narration": "Because when a watch is impossible to get at the store, something else always pops up right around the corner.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smug, waving, with the idea 'right around the corner' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "RIGHT AROUND THE CORNER",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Waitlist Game",
+        "scene_number": 47
+      },
+      {
+        "narration": "Meet Leo, a grey market dealer. He sells new Rolex watches without being an authorized dealer. It's legal, and for a while it was wildly profitable.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smug, hands on hips with a money, with the idea 'the grey market' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE GREY MARKET",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "GREY MARKET",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 48
+      },
+      {
+        "narration": "Where does he get them? Often from buyers who reached the top of a waiting list and flipped the watch right away. And sometimes, reportedly, from dealers' back doors.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smug, holding something up with a box, Maya nearby, with the idea 'where do they come from?' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Maya"
+        ],
+        "card_text": "WHERE DO THEY COME FROM?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 49
+      },
+      {
+        "narration": "During the pandemic, the grey market exploded. People were stuck at home with stimulus checks, soaring stock portfolios and crypto fortunes.",
+        "image_prompt": "Cartoon frame in a cozy living room: Maya looks shocked, pointing with a laptop, with the idea 'a flood of cash' front and center.",
+        "setting": "home",
+        "background": "a cozy apartment living room with a sofa, a laptop on the coffee table and a savings jar",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A FLOOD OF CASH",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 50
+      },
+      {
+        "narration": "Luxury watches started being treated like an asset class. Online, the steel Daytona became a status symbol that people traded almost like a stock.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smiling, pointing with a phone, with the idea 'watches as assets' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "WATCHES AS ASSETS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 51
+      },
+      {
+        "narration": "Prices on resale sites climbed month after month. Some watches gained thousands of dollars in value before they were even taken out of the box.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smiling, cheering with a laptop, with the idea 'up and up' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "UP AND UP",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 52
+      },
+      {
+        "narration": "Waiting lists ballooned. Some buyers signed up at several stores at once, hoping that just one of them would call.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks worried, holding something up with a paper, Claire nearby, with the idea 'lists everywhere' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Claire",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Claire"
+        ],
+        "card_text": "LISTS EVERYWHERE",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 53
+      },
+      {
+        "narration": "By early twenty twenty two, the Daytona was reportedly trading at more than three times its store price.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smiling, cheering with a money, with the idea 'three times retail' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THREE TIMES RETAIL",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "3X RETAIL",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 54
+      },
+      {
+        "narration": "Popular Submariner and GMT models also sold well above retail, in some cases for around double.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks smug, holding something up with a box, with the idea 'double retail' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "DOUBLE RETAIL",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "2X",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 55
+      },
+      {
+        "narration": "For Maya, it was maddening. The watch she couldn't buy for fourteen thousand dollars was sitting in Leo's window for over forty.",
+        "image_prompt": "Cartoon frame in a neon city at night: Maya looks angry, pointing, Leo nearby, with the idea 'maddening' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "right",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Leo"
+        ],
+        "card_text": "MADDENING",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 56
+      },
+      {
+        "narration": "But for Rolex, the grey market did something useful. Every crazy resale price was free advertising, proof that a Rolex holds its value.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, pointing with a laptop, with the idea 'free advertising' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FREE ADVERTISING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 57
+      },
+      {
+        "narration": "Rolex didn't earn a cent of Leo's markup. But it gained something maybe worth more. The belief that getting one at the store was like winning the lottery.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smiling, holding something up with a box, with the idea 'like winning the lottery' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "LIKE WINNING THE LOTTERY",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 58
+      },
+      {
+        "narration": "Of course, prices driven by hype have a way of falling back to earth. And in twenty twenty two, the floor gave way.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks worried, standing, with the idea 'the floor gives way' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE FLOOR GIVES WAY",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Grey Market Gold Rush",
+        "scene_number": 59
+      },
+      {
+        "narration": "In the spring of twenty twenty two, interest rates started climbing. Tech stocks slid. Then crypto collapsed.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks shocked, pointing with a laptop, with the idea 'everything falls' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "EVERYTHING FALLS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 60
+      },
+      {
+        "narration": "Many newly rich buyers who had been paying fifty thousand dollars for a steel watch suddenly needed cash.",
+        "image_prompt": "Cartoon frame in a cozy living room: Maya looks thoughtful, shrugging with a phone, with the idea 'cash needed' front and center.",
+        "setting": "home",
+        "background": "a cozy apartment living room with a sofa, a laptop on the coffee table and a savings jar",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "CASH NEEDED",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 61
+      },
+      {
+        "narration": "Watches flooded onto resale sites. Fans tracked the falling prices every week, like stock charts during a market crash.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks worried, holding something up with a phone, with the idea 'prices falling' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "PRICES FALLING",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 62
+      },
+      {
+        "narration": "According to the tracker WatchCharts, average prices for used luxury watches fell about thirty one percent from their March twenty twenty two peak by the summer of twenty twenty three.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks worried, holding something up with a paper, with the idea 'thirty one percent drop' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "THIRTY ONE PERCENT DROP",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "-31%",
+        "chapter": "The Crash",
+        "scene_number": 63
+      },
+      {
+        "narration": "The Daytona was hit hard too. By WatchCharts' measure, it fell about twenty three percent from its high.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks shocked, pointing with a laptop, with the idea 'daytona down' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "DAYTONA DOWN",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "-23%",
+        "chapter": "The Crash",
+        "scene_number": 64
+      },
+      {
+        "narration": "Leo was stuck with a vault full of watches bought near the peak. Some dealers were reportedly losing money on sales.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks sad, shrugging with a box, with the idea 'stuck at the peak' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "STUCK AT THE PEAK",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 65
+      },
+      {
+        "narration": "Grey dealers who had looked like geniuses a year earlier were now cutting prices just to move their stock.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks worried, holding something up with a paper, with the idea 'price cuts' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "PRICE CUTS",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "SALE",
+        "chapter": "The Crash",
+        "scene_number": 66
+      },
+      {
+        "narration": "But here's the twist. Even after the crash, a steel Daytona was still reselling for close to double its store price in twenty twenty three.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smug, holding something up with a paper, with the idea 'still double' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "STILL DOUBLE",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "STILL ~2X",
+        "chapter": "The Crash",
+        "scene_number": 67
+      },
+      {
+        "narration": "The bubble popped, but the scarcity didn't. Rolex kept its production tight, and the waiting lists never fully disappeared.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks calm, holding something up with a paper, with the idea 'still scarce' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "STILL SCARCE",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 68
+      },
+      {
+        "narration": "And the crash revealed something else. Huge amounts of money were flowing through a resale market Rolex didn't control. That was about to change.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, thinking, with the idea 'a market to win' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "A MARKET TO WIN",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Crash",
+        "scene_number": 69
+      },
+      {
+        "narration": "In December twenty twenty two, Rolex launched something new for the brand. A Certified Pre Owned program.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smiling, waving with a box, with the idea 'certified pre owned' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "CERTIFIED PRE OWNED",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "CERTIFIED",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 70
+      },
+      {
+        "narration": "Selected authorized dealers could now sell used Rolex watches that had been checked and certified, with a fresh two year guarantee.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks smiling, holding something up with a magnifier, with the idea 'checked and certified' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "CHECKED AND CERTIFIED",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "2-YEAR WARRANTY",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 71
+      },
+      {
+        "narration": "For buyers like Maya, it meant a safer way to get a used watch. For Rolex, it meant a slice of a market that used to belong to people like Leo.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks smiling, holding something up with a box, Leo nearby, with the idea 'a slice of resale' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Leo"
+        ],
+        "card_text": "A SLICE OF RESALE",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 72
+      },
+      {
+        "narration": "Then, in August twenty twenty three, Rolex announced it would buy Bucherer, one of its biggest retail partners, and the first to sell its certified pre owned watches.",
+        "image_prompt": "Cartoon frame in a formal hall: Priya looks shocked, pointing with a paper, with the idea 'rolex buys a retailer' front and center.",
+        "setting": "courtroom",
+        "background": "a formal wood-panelled hall with a long table, legal papers and a gavel",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "ROLEX BUYS A RETAILER",
+        "icon": "house",
+        "sfx": "bass_thud",
+        "popup": "BUCHERER",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 73
+      },
+      {
+        "narration": "Rolex said the deal was about preserving a long partnership, and that Bucherer would keep running under its own name.",
+        "image_prompt": "Cartoon frame in a formal hall: Priya looks calm, holding something up with a paper, with the idea 'a long partnership' front and center.",
+        "setting": "courtroom",
+        "background": "a formal wood-panelled hall with a long table, legal papers and a gavel",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "A LONG PARTNERSHIP",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 74
+      },
+      {
+        "narration": "For decades, Rolex had kept retail at arm's length. Now it owned one of the biggest watch retailers in the world.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smiling, cheering, with the idea 'owning the shop' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "OWNING THE SHOP",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 75
+      },
+      {
+        "narration": "The Swiss bank Vontobel estimated that Rolex's certified pre owned sales reached around five hundred million Swiss francs in twenty twenty five.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smiling, holding something up with a laptop, with the idea 'five hundred million' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FIVE HUNDRED MILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "CHF 500M",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 76
+      },
+      {
+        "narration": "Think about what that means. Rolex can now earn money from the same watch twice. Once when it's new, and again when it comes back.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smug, pointing with a box, with the idea 'paid twice' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "PAID TWICE",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 77
+      },
+      {
+        "narration": "It also gives Rolex a much closer view of how its watches change hands after they leave the store.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, thinking with a magnifier, with the idea 'a closer view' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "A CLOSER VIEW",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 78
+      },
+      {
+        "narration": "Over the same years, Rolex kept nudging its store prices up, while many resale prices drifted closer to retail. The gap that fed the grey market began to shrink.",
+        "image_prompt": "Cartoon frame in a neon city at night: Leo looks sad, shrugging, with the idea 'the gap shrinks' front and center.",
+        "setting": "night_city",
+        "background": "a glittering city skyline at night with neon signs and a street-level watch shop window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE GAP SHRINKS",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 79
+      },
+      {
+        "narration": "Which raises a big question. If Rolex can get these prices, why not finally just make more watches?",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, shrugging, with the idea 'why not make more?' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "WHY NOT MAKE MORE?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Rolex Takes Back the Resale",
+        "scene_number": 80
+      },
+      {
+        "narration": "Rolex is building. A huge new site in Bulle, Switzerland, is under construction, with more than two thousand employees planned and a partial opening scheduled for twenty twenty nine.",
+        "image_prompt": "Cartoon frame in a construction site in green hills: Otto looks smiling, pointing with a wrench, with the idea 'a new site' front and center.",
+        "setting": "outdoors_grass",
+        "background": "a huge modern factory under construction among green Swiss hills with cranes and mountains behind",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "A NEW SITE",
+        "icon": "factory",
+        "sfx": "bass_thud",
+        "popup": "BULLE, 2029",
+        "chapter": "Why Less Is More",
+        "scene_number": 81
+      },
+      {
+        "narration": "But building more doesn't mean flooding the market. Morgan Stanley and LuxeConsult estimate Rolex made around one point one five million watches in twenty twenty five, down for a second straight year.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, holding something up with a paper, with the idea 'about one point one five million' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "ABOUT ONE POINT ONE FIVE MILLION",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "1.15M WATCHES",
+        "chapter": "Why Less Is More",
+        "scene_number": 82
+      },
+      {
+        "narration": "And yet, by their estimate, Rolex's sales still rose about four percent. Fewer watches. More money.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks shocked, cheering with a laptop, with the idea 'fewer watches, more money' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FEWER WATCHES, MORE MONEY",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "+4%",
+        "chapter": "Why Less Is More",
+        "scene_number": 83
+      },
+      {
+        "narration": "Here's the logic. A Daytona sitting unsold in every display case would whisper something dangerous to buyers. You don't need to hurry for this.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks worried, standing, with the idea 'no need to hurry' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "NO NEED TO HURRY",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 84
+      },
+      {
+        "narration": "Brands that overproduce often end up discounting. Discounts teach buyers to wait for a sale, and that slowly drains the magic.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Leo looks sad, holding something up with a paper, with the idea 'discounts drain magic' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "DISCOUNTS DRAIN MAGIC",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 85
+      },
+      {
+        "narration": "Rolex dealers rarely discount the most wanted models. Tight supply lets the brand raise prices instead of cutting them.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smug, hands on hips, with the idea 'no discounts' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "NO DISCOUNTS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 86
+      },
+      {
+        "narration": "Scarcity also protects resale value. And strong resale value convinces new buyers that a Rolex is money well spent, not money burned.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks smiling, pointing with a paper, with the idea 'value that holds' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "VALUE THAT HOLDS",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 87
+      },
+      {
+        "narration": "Even the dealers win. A store that gets a few Daytonas can use them to bring its best clients back again and again.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Claire looks smiling, waving with a phone, with the idea 'dealers win too' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Claire",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Claire"
+        ],
+        "card_text": "DEALERS WIN TOO",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 88
+      },
+      {
+        "narration": "Brands that chase volume risk the opposite. Watches pile up at dealers, and buyers learn that if they just wait, the price will fall.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Leo looks sad, shrugging with a box, with the idea 'the volume trap' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE VOLUME TRAP",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 89
+      },
+      {
+        "narration": "That loop only works if someone is patient enough to leave money on the table today. A public company chasing quarterly growth might not be.",
+        "image_prompt": "Cartoon frame in a finance office: Priya looks thoughtful, thinking, with the idea 'leaving money on the table' front and center.",
+        "setting": "office",
+        "background": "a sleek finance office with glowing market charts on wall screens and stacks of research reports",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "LEAVING MONEY ON THE TABLE",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 90
+      },
+      {
+        "narration": "A foundation with no shareholders can afford that patience. Hans Wilsdorf's plan quietly created a near perfect owner for a scarcity machine.",
+        "image_prompt": "Cartoon frame in a grand Geneva villa: Hans looks smug, standing, with the idea 'the perfect owner' front and center.",
+        "setting": "castle",
+        "background": "a grand old Geneva villa with tall windows overlooking the lake and a portrait on the wall",
+        "actors": [
+          {
+            "name": "Hans",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hans"
+        ],
+        "card_text": "THE PERFECT OWNER",
+        "icon": "bank",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 91
+      },
+      {
+        "narration": "Rolex still says scarcity isn't the strategy. Whatever the intent, the result looks the same. Demand stays bigger than supply.",
+        "image_prompt": "Cartoon frame in a Swiss watch workshop: Otto looks calm, shrugging, with the idea 'demand beats supply' front and center.",
+        "setting": "factory",
+        "background": "a spotless Swiss watchmaking workshop with rows of benches, magnifying lamps and tiny gears",
+        "actors": [
+          {
+            "name": "Otto",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Otto"
+        ],
+        "card_text": "DEMAND BEATS SUPPLY",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 92
+      },
+      {
+        "narration": "As for Maya, after about a year and a half of waiting, her phone finally rang. A watch had come in for her.",
+        "image_prompt": "Cartoon frame in a cozy living room: Maya looks shocked, holding something up with a phone, with the idea 'the call' front and center.",
+        "setting": "home",
+        "background": "a cozy apartment living room with a sofa, a laptop on the coffee table and a savings jar",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE CALL",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 93
+      },
+      {
+        "narration": "She paid the full store price, and walked out feeling like she had won something. That feeling is exactly what Rolex is selling.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks smiling, cheering with a box, Claire nearby, with the idea 'she won?' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Claire",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Claire"
+        ],
+        "card_text": "SHE WON?",
+        "icon": "coin",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 94
+      },
+      {
+        "narration": "Not a watch you can buy whenever you like, but a watch you have to wait for. And that's why Rolex may never make quite enough.",
+        "image_prompt": "Cartoon frame in a luxury watch boutique: Maya looks smug, waving with a box, with the idea 'never quite enough' front and center.",
+        "setting": "store",
+        "background": "a hushed luxury watch boutique with glass display cases, soft spotlights and mostly empty velvet trays",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "NEVER QUITE ENOUGH",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Why Less Is More",
+        "scene_number": 95
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Why You Can't Just Walk In and Buy a Birkin",
+      "description": "Jane Birkin's original Hermès bag sold for about ten million dollars in twenty twenty five. Here is how Hermès turned a handbag into a waiting game.",
+      "tags": [
+        "hermes",
+        "birkin",
+        "birkin bag",
+        "hermes birkin",
+        "luxury",
+        "scarcity",
+        "luxury business",
+        "money explained"
+      ],
+      "hashtags": [
+        "#hermes",
+        "#luxury",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Nina",
+          "look": "Composite luxury shopper with long red hair in a cream suit",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#F5E6CC",
+          "bottom": "#5D4037",
+          "hat": "none"
+        },
+        {
+          "name": "Marc",
+          "look": "Composite luxury boutique sales associate with short black hair in an orange vest",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#E65100",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In July twenty twenty five, a single Hermès handbag sold at auction for about ten million dollars.",
+          "image_prompt": "Cartoon frame in a fancy shopping street: Nina looks shocked, pointing, with the idea 'ten million dollars' front and center.",
+          "setting": "city_street",
+          "background": "a fancy shopping street with designer storefronts and shoppers carrying bags",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "TEN MILLION DOLLARS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$10.1 MILLION"
+        },
+        {
+          "narration": "The original Birkin, made for Jane Birkin. It shows how Hermès plays the scarcity game.",
+          "image_prompt": "Cartoon frame in a luxury boutique: Nina looks thoughtful, thinking, with the idea 'the original birkin' front and center.",
+          "setting": "store",
+          "background": "an elegant orange-toned luxury boutique with scarves on display and a locked back room",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "THE ORIGINAL BIRKIN",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The story goes she sat beside Hermès boss Jean Louis Dumas on a flight and complained about her bag.",
+          "image_prompt": "Cartoon frame in a fancy shopping street: Marc looks talking, pointing with a paper, with the idea 'born on a flight' front and center.",
+          "setting": "city_street",
+          "background": "a fancy shopping street with designer storefronts and shoppers carrying bags",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "BORN ON A FLIGHT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "New Birkins can cost over ten thousand dollars. But money usually isn't enough.",
+          "image_prompt": "Cartoon frame in a luxury boutique: Nina looks worried, holding something up with a money, Marc nearby, with the idea 'money isn't enough' front and center.",
+          "setting": "store",
+          "background": "an elegant orange-toned luxury boutique with scarves on display and a locked back room",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Marc",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina",
+            "Marc"
+          ],
+          "card_text": "MONEY ISN'T ENOUGH",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$10,000+"
+        },
+        {
+          "narration": "Shoppers say staff decide who gets offered one.",
+          "image_prompt": "Cartoon frame in a luxury boutique: Marc looks smug, hands on hips, with the idea 'staff decide' front and center.",
+          "setting": "store",
+          "background": "an elegant orange-toned luxury boutique with scarves on display and a locked back room",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "STAFF DECIDE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In twenty twenty four, two California shoppers sued, claiming Hermès only offers Birkins to buyers with enough purchase history.",
+          "image_prompt": "Cartoon frame in a courtroom: Nina looks angry, holding something up with a paper, with the idea 'a lawsuit' front and center.",
+          "setting": "courtroom",
+          "background": "a California courtroom with wooden benches and a judge's bench",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "A LAWSUIT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "CLASS ACTION"
+        },
+        {
+          "narration": "Scarves, shoes and jewelry first. Unproven claims, but many buyers describe the same.",
+          "image_prompt": "Cartoon frame in a luxury boutique: Nina looks worried, holding something up with a box, Marc nearby, with the idea 'buy this first' front and center.",
+          "setting": "store",
+          "background": "an elegant orange-toned luxury boutique with scarves on display and a locked back room",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "box"
+            },
+            {
+              "name": "Marc",
+              "pose": "point",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina",
+            "Marc"
+          ],
+          "card_text": "BUY THIS FIRST",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So some Birkins resell for more than new, because people pay extra to skip the line.",
+          "image_prompt": "Cartoon frame in a fancy shopping street: Nina looks smiling, cheering with a briefcase, with the idea 'paying to skip' front and center.",
+          "setting": "city_street",
+          "background": "a fancy shopping street with designer storefronts and shoppers carrying bags",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "PAYING TO SKIP",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Hermès sells the bag. The waiting sells the dream. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a luxury boutique: Marc looks smiling, waving, with the idea 'the wait is the product' front and center.",
+          "setting": "store",
+          "background": "an elegant orange-toned luxury boutique with scarves on display and a locked back room",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "THE WAIT IS THE PRODUCT",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How De Beers Made Diamonds Seem Rare",
+      "description": "Diamonds are not as rare as their price suggests. How one company controlled supply for decades and used a four word slogan to keep people from ever selling.",
+      "tags": [
+        "de beers",
+        "diamonds",
+        "a diamond is forever",
+        "diamond prices",
+        "engagement ring",
+        "lab grown diamonds",
+        "scarcity",
+        "money explained"
+      ],
+      "hashtags": [
+        "#diamonds",
+        "#debeers",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Ruth",
+          "look": "Composite diamond company executive with a grey bun and glasses in a dark suit",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#263238",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Sam",
+          "look": "Composite young man shopping for an engagement ring with curly black hair in a blue shirt",
+          "skin": "brown",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#1565C0",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "For most of the twentieth century, De Beers reportedly controlled most of the world's rough diamonds.",
+          "image_prompt": "Cartoon frame in a 1940s boardroom: Ruth looks smug, hands on hips, with the idea 'one company' front and center.",
+          "setting": "office",
+          "background": "a wood-panelled nineteen forties boardroom with a world map dotted with mine locations",
+          "actors": [
+            {
+              "name": "Ruth",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ruth"
+          ],
+          "card_text": "ONE COMPANY",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "DE BEERS"
+        },
+        {
+          "narration": "Diamonds aren't as rare as their price suggests. The trick was controlling the flow.",
+          "image_prompt": "Cartoon frame in a diamond mine: Ruth looks smug, pointing with a box, with the idea 'control the flow' front and center.",
+          "setting": "desert",
+          "background": "a vast open pit diamond mine under a hot sun",
+          "actors": [
+            {
+              "name": "Ruth",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ruth"
+          ],
+          "card_text": "CONTROL THE FLOW",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "De Beers often bought up output from new mines and stockpiled it, releasing stones slowly to keep prices high.",
+          "image_prompt": "Cartoon frame in a 1940s boardroom: Ruth looks smug, holding something up with a box, with the idea 'the stockpile' front and center.",
+          "setting": "office",
+          "background": "a wood-panelled nineteen forties boardroom with a world map dotted with mine locations",
+          "actors": [
+            {
+              "name": "Ruth",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ruth"
+          ],
+          "card_text": "THE STOCKPILE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "STOCKPILE"
+        },
+        {
+          "narration": "But people also had to want diamonds, and never let them go.",
+          "image_prompt": "Cartoon frame in a 1940s boardroom: Ruth looks thoughtful, thinking, with the idea 'half the plan' front and center.",
+          "setting": "office",
+          "background": "a wood-panelled nineteen forties boardroom with a world map dotted with mine locations",
+          "actors": [
+            {
+              "name": "Ruth",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ruth"
+          ],
+          "card_text": "HALF THE PLAN",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen forty seven, copywriter Frances Gerety wrote four famous words. A diamond is forever.",
+          "image_prompt": "Cartoon frame in a 1940s boardroom: Ruth looks smiling, holding something up with a paper, with the idea 'a diamond is forever' front and center.",
+          "setting": "office",
+          "background": "a wood-panelled nineteen forties boardroom with a world map dotted with mine locations",
+          "actors": [
+            {
+              "name": "Ruth",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ruth"
+          ],
+          "card_text": "A DIAMOND IS FOREVER",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": "1947"
+        },
+        {
+          "narration": "If a diamond is forever, you never sell it. And if nobody sells, used diamonds can't flood the market.",
+          "image_prompt": "Cartoon frame in a jewelry store: Sam looks thoughtful, thinking, with the idea 'never sell' front and center.",
+          "setting": "store",
+          "background": "a sparkling jewelry store with glass cases full of rings",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "NEVER SELL",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Decades of ads tied the diamond ring to true love, and it became an American tradition.",
+          "image_prompt": "Cartoon frame in a jewelry store: Sam looks smiling, holding something up with a box, with the idea 'a ring for love' front and center.",
+          "setting": "store",
+          "background": "a sparkling jewelry store with glass cases full of rings",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "A RING FOR LOVE",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Now lab grown diamonds, chemically the same stone, have pushed prices down and cracked that story.",
+          "image_prompt": "Cartoon frame in a diamond lab: Sam looks shocked, pointing with a magnifier, with the idea 'lab grown' front and center.",
+          "setting": "lab",
+          "background": "a modern lab growing gem crystals in glowing machines",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "LAB GROWN",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "LAB GROWN"
+        },
+        {
+          "narration": "The rarest thing about diamonds was the marketing. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a jewelry store: Sam looks smug, waving, with the idea 'rare marketing' front and center.",
+          "setting": "store",
+          "background": "a sparkling jewelry store with glass cases full of rings",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "RARE MARKETING",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How Supreme Made Selling Out Its Business Model",
+      "description": "Supreme was bought for about two point one billion dollars by selling small batches of clothing that vanish in minutes. Then it sold for far less.",
+      "tags": [
+        "supreme",
+        "supreme drop",
+        "streetwear",
+        "hype",
+        "resale",
+        "vf corp",
+        "essilorluxottica",
+        "money explained"
+      ],
+      "hashtags": [
+        "#supreme",
+        "#streetwear",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Jay",
+          "look": "Composite streetwear fan with spiky black hair in a red hoodie",
+          "skin": "dark",
+          "hair": "spiky",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#C62828",
+          "bottom": "#212121",
+          "hat": "cap"
+        },
+        {
+          "name": "Kim",
+          "look": "Composite sneaker and streetwear reseller with a black ponytail in a grey hoodie",
+          "skin": "light",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#757575",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In twenty twenty, VF paid about two point one billion dollars for a skate brand selling hoodies. Supreme.",
+          "image_prompt": "Cartoon frame in a corporate boardroom: Kim looks shocked, pointing with a paper, with the idea 'two point one billion' front and center.",
+          "setting": "office",
+          "background": "a corporate boardroom with deal papers and a big screen showing a falling price",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "TWO POINT ONE BILLION",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$2.1 BILLION"
+        },
+        {
+          "narration": "James Jebbia opened the first Supreme shop in New York in nineteen ninety four.",
+          "image_prompt": "Cartoon frame in a New York sidewalk: Jay looks smiling, waving, with the idea 'new york, nineteen ninety four' front and center.",
+          "setting": "city_street",
+          "background": "a New York sidewalk with a long line of young fans outside a small skate shop",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "NEW YORK, NINETEEN NINETY FOUR",
+          "icon": "house",
+          "sfx": "none",
+          "popup": "1994"
+        },
+        {
+          "narration": "Its secret was the drop. Small batches release on a set day, and hot pieces sell out in minutes.",
+          "image_prompt": "Cartoon frame in a New York sidewalk: Jay looks shocked, pointing with a phone, with the idea 'the drop' front and center.",
+          "setting": "city_street",
+          "background": "a New York sidewalk with a long line of young fans outside a small skate shop",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "THE DROP",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "SOLD OUT"
+        },
+        {
+          "narration": "Fans line up for hours or race online. Once it's gone, it's usually gone for good.",
+          "image_prompt": "Cartoon frame in a New York sidewalk: Jay looks worried, holding something up with a phone, Kim nearby, with the idea 'gone for good' front and center.",
+          "setting": "city_street",
+          "background": "a New York sidewalk with a long line of young fans outside a small skate shop",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Kim",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay",
+            "Kim"
+          ],
+          "card_text": "GONE FOR GOOD",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Selling out isn't failure. It's the point. Every sellout hypes the next drop.",
+          "image_prompt": "Cartoon frame in a New York sidewalk: Jay looks smiling, cheering with a box, with the idea 'sold out is the point' front and center.",
+          "setting": "city_street",
+          "background": "a New York sidewalk with a long line of young fans outside a small skate shop",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "SOLD OUT IS THE POINT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Resellers flip pieces far above store prices, like trading cards.",
+          "image_prompt": "Cartoon frame in a reseller's bedroom: Kim looks smug, holding something up with a box, with the idea 'flipped for profit' front and center.",
+          "setting": "home",
+          "background": "a reseller's bedroom crammed with boxes, hoodies on racks and a laptop",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "FLIPPED FOR PROFIT",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Supreme even sold a red brick stamped with its logo. People bought those too.",
+          "image_prompt": "Cartoon frame in a reseller's bedroom: Kim looks smiling, holding something up with a box, with the idea 'a logo brick' front and center.",
+          "setting": "home",
+          "background": "a reseller's bedroom crammed with boxes, hoodies on racks and a laptop",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "A LOGO BRICK",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "A BRICK"
+        },
+        {
+          "narration": "But in twenty twenty four, VF sold Supreme to EssilorLuxottica for one point five billion dollars, roughly thirty percent less than it paid.",
+          "image_prompt": "Cartoon frame in a corporate boardroom: Kim looks worried, shrugging with a paper, with the idea 'sold for less' front and center.",
+          "setting": "office",
+          "background": "a corporate boardroom with deal papers and a big screen showing a falling price",
+          "actors": [
+            {
+              "name": "Kim",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kim"
+          ],
+          "card_text": "SOLD FOR LESS",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "$1.5 BILLION"
+        },
+        {
+          "narration": "Scarcity can build a brand, but hype can cool. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a New York sidewalk: Jay looks smug, waving, with the idea 'hype can cool' front and center.",
+          "setting": "city_street",
+          "background": "a New York sidewalk with a long line of young fans outside a small skate shop",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "HYPE CAN COOL",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Ferrari Sells Fewer Cars and Makes More",
+      "description": "Ferrari delivered fewer cars in twenty twenty five than the year before, and still grew its profit. Here is why the carmaker keeps buyers waiting on purpose.",
+      "tags": [
+        "ferrari",
+        "ferrari profit",
+        "ferrari waiting list",
+        "supercars",
+        "luxury cars",
+        "scarcity",
+        "luxury business",
+        "money explained"
+      ],
+      "hashtags": [
+        "#ferrari",
+        "#cars",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Gio",
+          "look": "Composite Ferrari salesman with short black hair and a beard in a red suit",
+          "skin": "tan",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#B71C1C",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Ava",
+          "look": "Composite wealthy car collector with blonde long hair and sunglasses-style glasses in a white suit",
+          "skin": "light",
+          "hair": "long",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#FAFAFA",
+          "bottom": "#424242",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In twenty twenty five, Ferrari delivered thirteen thousand six hundred forty cars, fewer than the year before. Its profit still went up.",
+          "image_prompt": "Cartoon frame in a finance office: Gio looks smug, pointing with a paper, with the idea 'fewer cars, more profit' front and center.",
+          "setting": "office",
+          "background": "a finance office with a profit chart climbing on a screen",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "FEWER CARS, MORE PROFIT",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "13,640 CARS"
+        },
+        {
+          "narration": "Net profit hit about one point six billion euros. Roughly one hundred seventeen thousand euros per car delivered.",
+          "image_prompt": "Cartoon frame in a finance office: Gio looks smiling, holding something up with a money, with the idea 'profit per car' front and center.",
+          "setting": "office",
+          "background": "a finance office with a profit chart climbing on a screen",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "PROFIT PER CAR",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "~€117K / CAR"
+        },
+        {
+          "narration": "Mass market carmakers sell millions of vehicles a year. Ferrari deliberately stays small.",
+          "image_prompt": "Cartoon frame in a car factory: Gio looks smug, hands on hips, with the idea 'staying small' front and center.",
+          "setting": "factory",
+          "background": "an Italian supercar factory with red car bodies on a quiet assembly line",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "STAYING SMALL",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "There's a famous saying often credited to founder Enzo Ferrari. Always build one car fewer than the market wants.",
+          "image_prompt": "Cartoon frame in a car factory: Gio looks thoughtful, thinking, with the idea 'one fewer' front and center.",
+          "setting": "factory",
+          "background": "an Italian supercar factory with red car bodies on a quiet assembly line",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "ONE FEWER",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": "ONE FEWER"
+        },
+        {
+          "narration": "The rarest limited models are reportedly offered first to loyal, longtime owners.",
+          "image_prompt": "Cartoon frame in a supercar showroom: Ava looks smug, holding something up with a phone, Gio nearby, with the idea 'loyalty first' front and center.",
+          "setting": "store",
+          "background": "a gleaming red supercar showroom with polished floors",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Gio",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava",
+            "Gio"
+          ],
+          "card_text": "LOYALTY FIRST",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Owners who flip a new car too fast have reportedly been skipped for future specials.",
+          "image_prompt": "Cartoon frame in a supercar showroom: Ava looks worried, shrugging, with the idea 'no flipping' front and center.",
+          "setting": "store",
+          "background": "a gleaming red supercar showroom with polished floors",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "NO FLIPPING",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "With demand running ahead of the factory, Ferrari can raise prices instead of offering discounts.",
+          "image_prompt": "Cartoon frame in a finance office: Gio looks smug, pointing with a laptop, with the idea 'no discounts' front and center.",
+          "setting": "office",
+          "background": "a finance office with a profit chart climbing on a screen",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "NO DISCOUNTS",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Custom paint, leather and carbon fiber options pile thousands more onto the bill.",
+          "image_prompt": "Cartoon frame in a supercar showroom: Ava looks smiling, holding something up with a money, with the idea 'custom extras' front and center.",
+          "setting": "store",
+          "background": "a gleaming red supercar showroom with polished floors",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "CUSTOM EXTRAS",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Ferrari sells speed, but it profits from patience. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a supercar showroom: Gio looks smiling, waving, with the idea 'profit from patience' front and center.",
+          "setting": "store",
+          "background": "a gleaming red supercar showroom with polished floors",
+          "actors": [
+            {
+              "name": "Gio",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gio"
+          ],
+          "card_text": "PROFIT FROM PATIENCE",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Burberry Burned Millions of Pounds of Its Own Stock",
+      "description": "In twenty eighteen Burberry revealed it destroyed about twenty eight point six million pounds of unsold goods in a year. Why luxury brands would rather burn stock than discount it.",
+      "tags": [
+        "burberry",
+        "luxury brands",
+        "unsold stock",
+        "burning clothes",
+        "fashion waste",
+        "scarcity",
+        "luxury business",
+        "money explained"
+      ],
+      "hashtags": [
+        "#burberry",
+        "#fashion",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Ellie",
+          "look": "Composite fashion journalist with short brown hair in a beige trench-style vest",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#C8A97E",
+          "bottom": "#4E342E",
+          "hat": "none"
+        },
+        {
+          "name": "Rex",
+          "look": "Composite luxury brand warehouse manager with bald head and beard in a navy uniform",
+          "skin": "medium",
+          "hair": "bald",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In twenty eighteen, Burberry revealed it destroyed about twenty eight point six million pounds of its own unsold products in one year.",
+          "image_prompt": "Cartoon frame in a warehouse: Rex looks worried, holding something up with a box, with the idea 'burned stock' front and center.",
+          "setting": "factory",
+          "background": "a large warehouse with stacks of boxed designer clothes and a glowing incinerator door",
+          "actors": [
+            {
+              "name": "Rex",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rex"
+          ],
+          "card_text": "BURNED STOCK",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "£28.6 MILLION"
+        },
+        {
+          "narration": "Clothes, accessories and perfume. Not damaged. Just unsold.",
+          "image_prompt": "Cartoon frame in a warehouse: Rex looks sad, shrugging with a box, with the idea 'just unsold' front and center.",
+          "setting": "factory",
+          "background": "a large warehouse with stacks of boxed designer clothes and a glowing incinerator door",
+          "actors": [
+            {
+              "name": "Rex",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rex"
+          ],
+          "card_text": "JUST UNSOLD",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Why? For a luxury brand, a deep discount can feel more dangerous than a fire.",
+          "image_prompt": "Cartoon frame in a luxury store: Ellie looks thoughtful, thinking with a paper, with the idea 'worse than a fire' front and center.",
+          "setting": "store",
+          "background": "a luxury fashion store with neatly folded trench coats",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "WORSE THAN A FIRE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Dumping stock cheaply can make a brand look common, or leak into the grey market. Burberry said it was protecting its brand.",
+          "image_prompt": "Cartoon frame in a luxury store: Ellie looks talking, pointing, with the idea 'protecting the brand' front and center.",
+          "setting": "store",
+          "background": "a luxury fashion store with neatly folded trench coats",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "PROTECTING THE BRAND",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Burberry said the energy was captured. Critics weren't impressed.",
+          "image_prompt": "Cartoon frame in a newsroom: Ellie looks angry, holding something up with a paper, with the idea 'not impressed' front and center.",
+          "setting": "office",
+          "background": "a busy newsroom with screens showing angry headlines",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "NOT IMPRESSED",
+          "icon": "warning",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "The backlash was fierce. Within months, Burberry announced it would stop destroying unsold goods.",
+          "image_prompt": "Cartoon frame in a newsroom: Ellie looks smiling, cheering with a laptop, with the idea 'the u turn' front and center.",
+          "setting": "office",
+          "background": "a busy newsroom with screens showing angry headlines",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "THE U TURN",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "STOPPED"
+        },
+        {
+          "narration": "France went further. Its anti waste law banned destroying many unsold non food goods, starting in twenty twenty two.",
+          "image_prompt": "Cartoon frame in a parliament chamber: Ellie looks smiling, pointing with a paper, with the idea 'france bans it' front and center.",
+          "setting": "courtroom",
+          "background": "a French government chamber with a podium and flags",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "FRANCE BANS IT",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "BANNED"
+        },
+        {
+          "narration": "Brands now resell, recycle or donate more leftovers, and try not to overproduce.",
+          "image_prompt": "Cartoon frame in a warehouse: Rex looks smiling, holding something up with a box, with the idea 'make less' front and center.",
+          "setting": "factory",
+          "background": "a large warehouse with stacks of boxed designer clothes and a glowing incinerator door",
+          "actors": [
+            {
+              "name": "Rex",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rex"
+          ],
+          "card_text": "MAKE LESS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In luxury, too much supply can be worse than none. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a luxury store: Ellie looks smug, waving, with the idea 'too much is dangerous' front and center.",
+          "setting": "store",
+          "background": "a luxury fashion store with neatly folded trench coats",
+          "actors": [
+            {
+              "name": "Ellie",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ellie"
+          ],
+          "card_text": "TOO MUCH IS DANGEROUS",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Pappy Van Winkle Bourbon Costs Thousands",
+      "description": "A bottle of Pappy Van Winkle twenty three year has a suggested price of about five hundred dollars, yet resells for thousands. How scarcity turned bourbon into a treasure hunt.",
+      "tags": [
+        "pappy van winkle",
+        "bourbon",
+        "whiskey",
+        "buffalo trace",
+        "pappygate",
+        "scarcity",
+        "collectibles",
+        "money explained"
+      ],
+      "hashtags": [
+        "#bourbon",
+        "#whiskey",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Walt",
+          "look": "Composite bourbon hunter with grey short hair and a beard in a flannel-style brown shirt",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#6D4C41",
+          "bottom": "#3E2723",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Dee",
+          "look": "Composite liquor store owner with curly black hair in a green apron",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "apron",
+          "top": "#2E7D32",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Pappy Van Winkle twenty three year bourbon has a suggested price of about five hundred dollars. Good luck finding it.",
+          "image_prompt": "Cartoon frame in a liquor store: Walt looks shocked, pointing with a money, with the idea 'five hundred dollars' front and center.",
+          "setting": "store",
+          "background": "a liquor store with bourbon shelves and one locked glass case",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "FIVE HUNDRED DOLLARS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$499.99"
+        },
+        {
+          "narration": "Resale? Often well over two thousand dollars.",
+          "image_prompt": "Cartoon frame in a liquor store: Walt looks worried, holding something up with a money, with the idea 'over two thousand' front and center.",
+          "setting": "store",
+          "background": "a liquor store with bourbon shelves and one locked glass case",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "OVER TWO THOUSAND",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "$2,000+"
+        },
+        {
+          "narration": "Very little is made. The whole lineup is reportedly around seven thousand cases a year.",
+          "image_prompt": "Cartoon frame in a bourbon warehouse: Dee looks talking, pointing with a box, with the idea 'tiny supply' front and center.",
+          "setting": "factory",
+          "background": "a Kentucky bourbon rickhouse with rows of aging barrels",
+          "actors": [
+            {
+              "name": "Dee",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dee"
+          ],
+          "card_text": "TINY SUPPLY",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": "~7,000 CASES"
+        },
+        {
+          "narration": "You can't rush it. Today's bottle went into the barrel over two decades ago.",
+          "image_prompt": "Cartoon frame in a bourbon warehouse: Dee looks thoughtful, thinking, with the idea 'can't rush it' front and center.",
+          "setting": "factory",
+          "background": "a Kentucky bourbon rickhouse with rows of aging barrels",
+          "actors": [
+            {
+              "name": "Dee",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dee"
+          ],
+          "card_text": "CAN'T RUSH IT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Stores sell it by lottery or save it for their best customers.",
+          "image_prompt": "Cartoon frame in a liquor store: Dee looks smug, holding something up with a paper, Walt nearby, with the idea 'lottery only' front and center.",
+          "setting": "store",
+          "background": "a liquor store with bourbon shelves and one locked glass case",
+          "actors": [
+            {
+              "name": "Dee",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "right",
+              "prop": "paper"
+            },
+            {
+              "name": "Walt",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "left",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dee",
+            "Walt"
+          ],
+          "card_text": "LOTTERY ONLY",
+          "icon": "coin",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "In twenty thirteen, cases of Pappy vanished from the Buffalo Trace distillery in Kentucky. Pappygate.",
+          "image_prompt": "Cartoon frame in a bourbon warehouse: Walt looks shocked, pointing with a magnifier, with the idea 'pappygate' front and center.",
+          "setting": "factory",
+          "background": "a Kentucky bourbon rickhouse with rows of aging barrels",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "PAPPYGATE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "PAPPYGATE"
+        },
+        {
+          "narration": "Investigators eventually traced it to a theft ring that included distillery workers.",
+          "image_prompt": "Cartoon frame in a bourbon warehouse: Walt looks angry, holding something up with a paper, with the idea 'an inside job' front and center.",
+          "setting": "factory",
+          "background": "a Kentucky bourbon rickhouse with rows of aging barrels",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "AN INSIDE JOB",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Store prices stay far below resale, so the hunt gets more frantic.",
+          "image_prompt": "Cartoon frame in a bar: Walt looks smiling, holding something up with a food, with the idea 'the hunt' front and center.",
+          "setting": "night_city",
+          "background": "a dim whiskey bar at night with a glowing back bar",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "THE HUNT",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The bourbon ages for decades, and the hype keeps maturing too. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a bar: Walt looks smug, waving, with the idea 'hype keeps maturing' front and center.",
+          "setting": "night_city",
+          "background": "a dim whiskey bar at night with a glowing back bar",
+          "actors": [
+            {
+              "name": "Walt",
+              "pose": "wave",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Walt"
+          ],
+          "card_text": "HYPE KEEPS MATURING",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

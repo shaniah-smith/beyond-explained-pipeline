@@ -1,0 +1,4075 @@
+{
+  "topic": "How Self-Driving Cars Actually See the Road",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "How Self-Driving Cars Actually See the Road",
+    "alt_titles": [
+      "In 2004 No Robot Car Could Go 8 Miles. Now They Drive Millions",
+      "The Desert Race That Created the Self-Driving Car",
+      "Why a Self-Driving Car Saw a Pedestrian for 5.6 Seconds and Still Didn't Stop",
+      "Lidar, Radar and Cameras: How Robotaxis Really Work"
+    ],
+    "description": "In two thousand four, fifteen robot vehicles tried to cross the Mojave Desert and none finished. Today Waymo says it gives around half a million paid driverless rides a week. How self-driving cars see with lidar, radar and cameras, how they decide what to do, and what the two thousand eighteen Uber crash in Tempe and Cruise's two thousand twenty three crash in San Francisco taught the whole industry.",
+    "hashtags": [
+      "#selfdrivingcars",
+      "#ai",
+      "#technology"
+    ],
+    "tags": [
+      "self driving cars",
+      "how self driving cars work",
+      "autonomous vehicles",
+      "waymo",
+      "robotaxi",
+      "lidar",
+      "lidar vs cameras",
+      "darpa grand challenge",
+      "stanford stanley",
+      "sebastian thrun",
+      "uber self driving crash",
+      "elaine herzberg",
+      "cruise robotaxi",
+      "tesla full self driving",
+      "sensor fusion",
+      "ai explained",
+      "technology explained",
+      "animated explainer",
+      "tech history",
+      "driverless cars"
+    ],
+    "thumbnail_prompt": "A shocked engineer pointing at a white robotaxi with a spinning roof sensor on a dark street, glowing laser lines sweeping out from the car and a pedestrian outline lit up in the dot cloud.",
+    "thumbnail_text": "IT SAW HER. IT DIDN'T STOP",
+    "thumbnail_icon": "robot",
+    "thumb": {
+      "top": "NO ONE IS",
+      "red": "DRIVING THIS CAR",
+      "prop": "brain",
+      "setting": "night_city",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Maya",
+        "look": "Composite robotics engineer who first fell for self-driving cars as a student, with a black ponytail in a teal hoodie",
+        "skin": "medium",
+        "hair": "ponytail",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#00897B",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Thrun",
+        "look": "Real Stanford computer science professor Sebastian Thrun shown in two thousand five with short brown hair in a light blue shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#81D4FA",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Leo",
+        "look": "Composite federal crash investigator with short grey hair and glasses in a navy suit",
+        "skin": "brown",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#1F3A68",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Rosa",
+        "look": "Composite Phoenix commuter and robotaxi rider with curly brown hair in an orange shirt",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#EF6C00",
+        "bottom": "#1E3A5F",
+        "hat": "none"
+      },
+      {
+        "name": "Ray",
+        "look": "Composite safety test driver with a buzz cut in a grey company uniform and cap",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "blonde",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#607D8B",
+        "bottom": "#37474F",
+        "hat": "cap"
+      }
+    ],
+    "chapters": [
+      "The Race Nobody Finished",
+      "Stanley Crosses the Desert",
+      "Google's Secret Car",
+      "How a Robot Car Sees",
+      "Six Seconds in Tempe",
+      "Twenty Feet in San Francisco",
+      "How a Robot Car Decides",
+      "Half a Million Rides a Week"
+    ],
+    "scenes": [
+      {
+        "narration": "On March thirteenth, two thousand four, fifteen robot vehicles lined up in the Mojave Desert to race about one hundred forty two miles with nobody inside. Not one of them finished.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks shocked, shrugging, with the idea 'zero finishers' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ZERO FINISHERS",
+        "icon": "robot",
+        "sfx": "bass_thud",
+        "popup": "0 OF 15",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 1
+      },
+      {
+        "narration": "The best of them was a converted Humvee from Carnegie Mellon called Sandstorm. It made it about seven point four miles.",
+        "image_prompt": "Cartoon frame in a desert race course: Maya looks worried, pointing, with the idea 'seven point four miles' front and center.",
+        "setting": "desert",
+        "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SEVEN POINT FOUR MILES",
+        "icon": "chart_down",
+        "sfx": "crayon_scribble",
+        "popup": "7.4 MILES",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 2
+      },
+      {
+        "narration": "Then it misjudged a hairpin turn on a mountain trail, slid its wheels off the edge, and got stuck for good.",
+        "image_prompt": "Cartoon frame in a desert race course: Maya looks sad, hand on chin, with the idea 'stuck on a hairpin' front and center.",
+        "setting": "desert",
+        "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "STUCK ON A HAIRPIN",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 3
+      },
+      {
+        "narration": "The rest did even worse. One robot motorcycle tipped over right at the start. Others stalled, wandered off course, or got tangled up within a few miles.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks worried, shrugging, with the idea 'robots everywhere, stuck' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ROBOTS EVERYWHERE, STUCK",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 4
+      },
+      {
+        "narration": "Within a few hours, the entire field was out. The one million dollar prize went home with nobody.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks sad, standing, with the idea 'nobody wins' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "NOBODY WINS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$1M UNCLAIMED",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 5
+      },
+      {
+        "narration": "Now jump ahead about twenty years. Cars with nobody behind the wheel are carrying roughly half a million paying passengers a week on American streets.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks smiling, waving, with the idea 'half a million a week' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "HALF A MILLION A WEEK",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "500K RIDES/WEEK",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 6
+      },
+      {
+        "narration": "Getting from that desert to those streets took a famous blue robot, a secret Google project, and a tragedy on a dark road in Arizona.",
+        "image_prompt": "Cartoon frame in a dark city road: Maya looks thoughtful, hand on chin, with the idea 'the road between' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE ROAD BETWEEN",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 7
+      },
+      {
+        "narration": "So how does a car with no driver actually see the road? And how does it decide what to do next?",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks talking, pointing, with the idea 'see and decide' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SEE AND DECIDE",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 8
+      },
+      {
+        "narration": "Picture Maya, a robotics student watching those robots fail on the news. Like a lot of engineers, she can't stop asking what went wrong.",
+        "image_prompt": "Cartoon frame in a living room: Maya looks thoughtful, hand on chin, with the idea 'what went wrong' front and center.",
+        "setting": "home",
+        "background": "a cozy living room with a TV showing a robot race on the news",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHAT WENT WRONG",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 9
+      },
+      {
+        "narration": "The race had been run by DARPA, the Pentagon's research agency. Congress wanted a third of the military's ground combat vehicles to be unmanned by twenty fifteen.",
+        "image_prompt": "Cartoon frame in a tech campus office: Leo looks talking, holding something up with a paper, with the idea 'a third unmanned' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "A THIRD UNMANNED",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "popup": "1/3 BY 2015",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 10
+      },
+      {
+        "narration": "So instead of giving up, DARPA announced a second race, and doubled the prize to two million dollars.",
+        "image_prompt": "Cartoon frame in a tech campus office: Leo looks smiling, cheering, with the idea 'double or nothing' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "DOUBLE OR NOTHING",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$2 MILLION",
+        "chapter": "The Race Nobody Finished",
+        "scene_number": 11
+      },
+      {
+        "narration": "In October two thousand five, twenty three finalists rolled back into the desert for a new course of about one hundred thirty two miles.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks smiling, hands on hips, with the idea 'round two' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hips",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ROUND TWO",
+        "icon": "robot",
+        "sfx": "bass_thud",
+        "popup": "132 MILES",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 12
+      },
+      {
+        "narration": "One of them was a blue Volkswagen Touareg named Stanley, built by a Stanford team led by computer science professor Sebastian Thrun.",
+        "image_prompt": "Cartoon frame in a robotics lab: Thrun looks smiling, pointing with a laptop while Maya looks smiling, standing, with the idea 'meet stanley' front and center.",
+        "setting": "lab",
+        "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun",
+          "Maya"
+        ],
+        "card_text": "MEET STANLEY",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 13
+      },
+      {
+        "narration": "Stanley wore five laser scanners on its roof, plus a color camera, radar and satellite navigation.",
+        "image_prompt": "Cartoon frame in a robotics lab: Thrun looks talking, holding something up with a laptop, with the idea 'five lasers on the roof' front and center.",
+        "setting": "lab",
+        "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun"
+        ],
+        "card_text": "FIVE LASERS ON THE ROOF",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "popup": "5 LASERS",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 14
+      },
+      {
+        "narration": "But the lasers only reached about twenty five meters ahead. At racing speed, that's barely two seconds of warning.",
+        "image_prompt": "Cartoon frame in a robotics lab: Maya looks worried, hand on chin, with the idea 'too short a view' front and center.",
+        "setting": "lab",
+        "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TOO SHORT A VIEW",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "~25 METERS",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 15
+      },
+      {
+        "narration": "So the team gave Stanley a clever trick. It used the lasers to find safe ground right in front of it, then searched the camera image for road that looked the same, much farther away.",
+        "image_prompt": "Cartoon frame in a robotics lab: Thrun looks talking, pointing with a laptop while Maya looks thoughtful, hand on chin, with the idea 'learn the road' front and center.",
+        "setting": "lab",
+        "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun",
+          "Maya"
+        ],
+        "card_text": "LEARN THE ROAD",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 16
+      },
+      {
+        "narration": "In other words, Stanley taught itself what drivable road looked like, mile after mile, and could drive faster with confidence.",
+        "image_prompt": "Cartoon frame in a desert race course: Maya looks smiling, cheering, with the idea 'a car that learns' front and center.",
+        "setting": "desert",
+        "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A CAR THAT LEARNS",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 17
+      },
+      {
+        "narration": "Stanley crossed the finish line in six hours and fifty three minutes, averaging around nineteen miles per hour, over dirt, gravel and narrow mountain passes.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Thrun looks smiling, cheering while Maya looks smiling, cheering, with the idea 'first across the line' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun",
+          "Maya"
+        ],
+        "card_text": "FIRST ACROSS THE LINE",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "6H 53M",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 18
+      },
+      {
+        "narration": "Carnegie Mellon's Sandstorm and its sister robot, Highlander, took second and third. In all, five vehicles finished.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks smiling, pointing, with the idea 'five finishers' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "FIVE FINISHERS",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "popup": "5 FINISHED",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 19
+      },
+      {
+        "narration": "Nineteen months earlier, no robot had made it past eight miles. Now five had crossed the whole desert.",
+        "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks shocked, shrugging, with the idea 'zero to five' front and center.",
+        "setting": "desert",
+        "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ZERO TO FIVE",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 20
+      },
+      {
+        "narration": "Stanley took home the two million dollars, and today it sits in the Smithsonian.",
+        "image_prompt": "Cartoon frame in a tech campus office: Thrun looks smug, holding something up with a trophy, with the idea 'two million dollars' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun"
+        ],
+        "card_text": "TWO MILLION DOLLARS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$2M",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 21
+      },
+      {
+        "narration": "Two years later, DARPA moved the race into a mock city with traffic and intersections. Carnegie Mellon's robot, Boss, won that one.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Maya looks thoughtful, hand on chin, with the idea 'the city test' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE CITY TEST",
+        "icon": "house",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 22
+      },
+      {
+        "narration": "The desert was solved. Real cities, full of real people, would be a far harder test. And Google was watching.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks worried, hand on chin, with the idea 'google was watching' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "GOOGLE WAS WATCHING",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Stanley Crosses the Desert",
+        "scene_number": 23
+      },
+      {
+        "narration": "In January two thousand nine, Google quietly started a self-driving car project inside its secret research lab, the one later called X.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks smug, holding something up with a laptop, with the idea 'a secret project' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A SECRET PROJECT",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "2009",
+        "chapter": "Google's Secret Car",
+        "scene_number": 24
+      },
+      {
+        "narration": "It recruited veterans of the desert races, and Sebastian Thrun helped launch and lead it.",
+        "image_prompt": "Cartoon frame in a tech campus office: Thrun looks smiling, waving while Maya looks smiling, standing, with the idea 'the desert veterans' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Thrun",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Thrun",
+          "Maya"
+        ],
+        "card_text": "THE DESERT VETERANS",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Google's Secret Car",
+        "scene_number": 25
+      },
+      {
+        "narration": "The team's first goal sounded almost impossible: drive ten different routes around California, each about one hundred miles, without a human taking over.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks talking, pointing with a paper, with the idea 'ten routes, hundred miles' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TEN ROUTES, HUNDRED MILES",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "popup": "10 x 100 MILES",
+        "chapter": "Google's Secret Car",
+        "scene_number": 26
+      },
+      {
+        "narration": "By the time the world found out in twenty ten, Google's cars had already logged more than a hundred thousand miles, with trained drivers ready to grab the wheel.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Ray looks smug, holding something up with a coffee, with the idea 'a hundred thousand miles' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Ray",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ray"
+        ],
+        "card_text": "A HUNDRED THOUSAND MILES",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "100,000+ MILES",
+        "chapter": "Google's Secret Car",
+        "scene_number": 27
+      },
+      {
+        "narration": "In twenty fifteen, Google gave a ride through Austin, Texas, to Steve Mahan, a man who is legally blind, in a little pod car with no steering wheel and no pedals.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Maya looks smiling, cheering, with the idea 'no wheel, no pedals' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "NO WHEEL, NO PEDALS",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Google's Secret Car",
+        "scene_number": 28
+      },
+      {
+        "narration": "In December twenty sixteen, the project became its own company under Google's parent, Alphabet. Its new name was Waymo.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks smiling, holding something up with a paper, with the idea 'hello, waymo' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "HELLO, WAYMO",
+        "icon": "bank",
+        "sfx": "paper_flip",
+        "popup": "DEC 2016",
+        "chapter": "Google's Secret Car",
+        "scene_number": 29
+      },
+      {
+        "narration": "Then, in October twenty twenty, Waymo opened fully driverless rides to the public around Phoenix. No safety driver. Nobody in the front seat at all.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks shocked, pointing with a phone, with the idea 'nobody up front' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "NOBODY UP FRONT",
+        "icon": "robot",
+        "sfx": "bass_thud",
+        "popup": "NO DRIVER",
+        "chapter": "Google's Secret Car",
+        "scene_number": 30
+      },
+      {
+        "narration": "Picture Rosa, a commuter in the Phoenix suburbs, tapping an app and watching a car with an empty driver's seat pull up to her curb.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks worried, holding something up with a phone, with the idea 'the empty seat' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "THE EMPTY SEAT",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Google's Secret Car",
+        "scene_number": 31
+      },
+      {
+        "narration": "But how did that car know where the curb was, or that a dog was about to dart out? It needed eyes. And it had three kinds.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks thoughtful, hand on chin, with the idea 'three kinds of eyes' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "THREE KINDS OF EYES",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Google's Secret Car",
+        "scene_number": 32
+      },
+      {
+        "narration": "A self-driving car sees the world with three main senses: lasers, radio waves, and cameras.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks talking, pointing, with the idea 'three senses' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THREE SENSES",
+        "icon": "chip",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 33
+      },
+      {
+        "narration": "The lasers are called lidar. The car fires out laser pulses, more than a million every second, and times how long each one takes to bounce back.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks talking, holding something up with a laptop, with the idea 'lidar' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "LIDAR",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "1M+ PULSES/SEC",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 34
+      },
+      {
+        "narration": "From those echoes, it builds a three D cloud of dots showing the exact shape and distance of everything nearby: curbs, poles, people, pets.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks smiling, pointing, with the idea 'a cloud of dots' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A CLOUD OF DOTS",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 35
+      },
+      {
+        "narration": "Lidar works in total darkness, because it brings its own light. But heavy rain, fog and snow can scatter its beams.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks worried, shrugging, with the idea 'bad weather blur' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "BAD WEATHER BLUR",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 36
+      },
+      {
+        "narration": "Then there's radar, the same basic technology that tracks airplanes. It sends out radio waves. It's blurrier than lidar, but it sees through fog and rain, and instantly measures how fast something is moving.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks thoughtful, hand on chin, with the idea 'radar' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "RADAR",
+        "icon": "power",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 37
+      },
+      {
+        "narration": "Cameras are the only sense that can read. Traffic lights, stop signs, brake lights, and a police officer waving you through.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks talking, pointing, with the idea 'cameras can read' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "CAMERAS CAN READ",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 38
+      },
+      {
+        "narration": "But cameras struggle with glare and darkness, and a flat picture doesn't directly say how far away anything is.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks worried, shrugging, with the idea 'flat pictures' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "FLAT PICTURES",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 39
+      },
+      {
+        "narration": "So most robotaxi companies use all three at once, and blend them together. Engineers call that sensor fusion.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks smiling, cheering, with the idea 'sensor fusion' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SENSOR FUSION",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 40
+      },
+      {
+        "narration": "Waymo's sixth generation system carries thirteen cameras, four lidars and six radars, plus outside microphones that can pick up sirens.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks smug, holding something up with a laptop, with the idea 'thirteen, four, six' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THIRTEEN, FOUR, SIX",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "popup": "13/4/6",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 41
+      },
+      {
+        "narration": "Tesla made the opposite bet. Its newer cars rely on cameras alone, arguing that people drive with nothing but two eyes.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks thoughtful, hand on chin, with the idea 'cameras only' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "CAMERAS ONLY",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 42
+      },
+      {
+        "narration": "But seeing is only step one. A car can spot a person clearly and still get it badly wrong.",
+        "image_prompt": "Cartoon frame in a sensor lab: Maya looks worried, standing, with the idea 'seeing isn't knowing' front and center.",
+        "setting": "lab",
+        "background": "a high-tech lab with a robotaxi on a turntable, a glowing 3D dot cloud of a street on a giant screen",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SEEING ISN'T KNOWING",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 43
+      },
+      {
+        "narration": "On a dark road in Tempe, Arizona, that's exactly what happened.",
+        "image_prompt": "Cartoon frame in a dark city road: Maya looks sad, standing, with the idea 'tempe, arizona' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TEMPE, ARIZONA",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "How a Robot Car Sees",
+        "scene_number": 44
+      },
+      {
+        "narration": "On the night of March eighteenth, twenty eighteen, Elaine Herzberg, a forty nine year old woman, was walking her bicycle across a wide, dimly lit road in Tempe.",
+        "image_prompt": "Cartoon frame in a dark city road: Leo looks sad, standing, with the idea 'march eighteenth' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "MARCH EIGHTEENTH",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "MARCH 18, 2018",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 45
+      },
+      {
+        "narration": "An Uber test car, a Volvo SUV running Uber's self-driving software, was coming toward her at about forty miles per hour. A safety driver sat behind the wheel.",
+        "image_prompt": "Cartoon frame in a dark city road: Ray looks calm, standing with a phone, with the idea 'an uber test car' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Ray",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ray"
+        ],
+        "card_text": "AN UBER TEST CAR",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "~40 MPH",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 46
+      },
+      {
+        "narration": "Federal investigators later found the car's sensors first detected her about five point six seconds before impact. That was enough time to stop.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks talking, pointing with a paper, with the idea 'five point six seconds' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "FIVE POINT SIX SECONDS",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "5.6 SECONDS",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 47
+      },
+      {
+        "narration": "But the software couldn't decide what she was. It called her a vehicle, then a bicycle, then something unknown, flipping back and forth.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks worried, shrugging, with the idea 'what is that?' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "WHAT IS THAT?",
+        "icon": "question",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 48
+      },
+      {
+        "narration": "Each time the label changed, the system lost track of where she had been moving. So it never predicted she was crossing into its lane.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks thoughtful, hand on chin with a paper, with the idea 'lost the path' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "LOST THE PATH",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 49
+      },
+      {
+        "narration": "It finally recognized the danger only about one point two seconds before impact. Far too late.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks sad, standing, with the idea 'too late' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "TOO LATE",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "1.2 SECONDS",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 50
+      },
+      {
+        "narration": "Uber had switched off the Volvo's own emergency braking while its software was driving, and had built in a delay before its system would brake hard.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks angry, holding something up with a paper, with the idea 'brakes switched off' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "BRAKES SWITCHED OFF",
+        "icon": "power",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 51
+      },
+      {
+        "narration": "The safety driver was there to catch exactly this. Investigators found she had been looking down at her phone. Police said she was streaming a TV show.",
+        "image_prompt": "Cartoon frame in a dark city road: Ray looks shocked, holding something up with a phone, with the idea 'eyes off the road' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Ray",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ray"
+        ],
+        "card_text": "EYES OFF THE ROAD",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 52
+      },
+      {
+        "narration": "Elaine Herzberg died at the hospital. She is widely recognized as the first pedestrian killed by a self-driving car.",
+        "image_prompt": "Cartoon frame in a dark city road: Leo looks sad, standing, with the idea 'a life lost' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "A LIFE LOST",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 53
+      },
+      {
+        "narration": "She was simply crossing a street at night, something people do millions of times a day. The machine that was supposed to be more careful than a person failed her.",
+        "image_prompt": "Cartoon frame in a dark city road: Maya looks sad, standing, with the idea 'she deserved better' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SHE DESERVED BETTER",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 54
+      },
+      {
+        "narration": "The National Transportation Safety Board blamed the distracted safety driver, and also pointed to Uber's weak safety culture and Arizona's light oversight.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks angry, pointing with a paper, with the idea 'many failures' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "MANY FAILURES",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 55
+      },
+      {
+        "narration": "Uber paused its testing and settled with her family. In twenty twenty, it sold its self-driving unit to a startup called Aurora.",
+        "image_prompt": "Cartoon frame in a tech campus office: Leo looks calm, holding something up with a briefcase, with the idea 'uber steps back' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "UBER STEPS BACK",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 56
+      },
+      {
+        "narration": "The safety driver later pleaded guilty to endangerment and was sentenced to three years of probation.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks calm, standing, with the idea 'three years probation' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THREE YEARS PROBATION",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 57
+      },
+      {
+        "narration": "For the whole industry, the lesson was brutal. Seeing something is not the same as understanding it. And that lesson would come back, in another city, five years later.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks sad, hand on chin, with the idea 'seeing isn't understanding' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SEEING ISN'T UNDERSTANDING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Six Seconds in Tempe",
+        "scene_number": 58
+      },
+      {
+        "narration": "By twenty twenty three, two companies were running driverless taxis around San Francisco: Waymo, and Cruise, which was owned by General Motors.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Maya looks talking, pointing, with the idea 'two robotaxi rivals' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TWO ROBOTAXI RIVALS",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 59
+      },
+      {
+        "narration": "That August, California regulators let both charge for rides across the city, around the clock.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks calm, holding something up with a paper, with the idea 'open all night' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "OPEN ALL NIGHT",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "24/7",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 60
+      },
+      {
+        "narration": "Not everyone cheered. Robotaxis had been freezing in intersections, getting in the way of fire trucks, and one Cruise car even drove into wet concrete.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks angry, hands on hips, with the idea 'growing pains' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "GROWING PAINS",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 61
+      },
+      {
+        "narration": "Then, on the night of October second, twenty twenty three, a hit and run driver struck a woman in a crosswalk downtown.",
+        "image_prompt": "Cartoon frame in downtown San Francisco at night: Leo looks shocked, standing, with the idea 'october second' front and center.",
+        "setting": "night_city",
+        "background": "downtown San Francisco at night with a crosswalk, flashing lights and a stopped robotaxi",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "OCTOBER SECOND",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "OCT 2, 2023",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 62
+      },
+      {
+        "narration": "The impact threw her into the path of a Cruise robotaxi. It braked hard, but still ran over her and stopped.",
+        "image_prompt": "Cartoon frame in downtown San Francisco at night: Leo looks worried, shrugging, with the idea 'no time to stop' front and center.",
+        "setting": "night_city",
+        "background": "downtown San Francisco at night with a crosswalk, flashing lights and a stopped robotaxi",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "NO TIME TO STOP",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 63
+      },
+      {
+        "narration": "Then the robotaxi made it worse. It believed it had been hit from the side, so it tried to pull over, dragging her about twenty feet.",
+        "image_prompt": "Cartoon frame in downtown San Francisco at night: Leo looks shocked, hand on chin, with the idea 'twenty feet' front and center.",
+        "setting": "night_city",
+        "background": "downtown San Francisco at night with a crosswalk, flashing lights and a stopped robotaxi",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "TWENTY FEET",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "~20 FEET",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 64
+      },
+      {
+        "narration": "She survived, with serious injuries.",
+        "image_prompt": "Cartoon frame in downtown San Francisco at night: Leo looks sad, standing, with the idea 'she survived' front and center.",
+        "setting": "night_city",
+        "background": "downtown San Francisco at night with a crosswalk, flashing lights and a stopped robotaxi",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "SHE SURVIVED",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 65
+      },
+      {
+        "narration": "California's DMV said Cruise didn't show it the part of the video with the dragging at first. On October twenty fourth, it suspended Cruise's driverless permits.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks angry, pointing with a paper, with the idea 'permits suspended' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "PERMITS SUSPENDED",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "SUSPENDED",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 66
+      },
+      {
+        "narration": "Days later, Cruise pulled every one of its driverless cars off the road, across the country.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Maya looks shocked, shrugging, with the idea 'the whole fleet parked' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE WHOLE FLEET PARKED",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 67
+      },
+      {
+        "narration": "Cruise later paid federal penalties over how it reported the crash. And in December twenty twenty four, GM shut the robotaxi business down, after investing around ten billion dollars.",
+        "image_prompt": "Cartoon frame in a tech campus office: Leo looks sad, holding something up with a money, with the idea 'ten billion, gone' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "TEN BILLION, GONE",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "~$10 BILLION",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 68
+      },
+      {
+        "narration": "Two cities. Two crashes. Both times, the car detected a person, and both times it didn't understand what that meant. To see why, you need to know how a robot car decides.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks thoughtful, hand on chin, with the idea 'how it decides' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "HOW IT DECIDES",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty Feet in San Francisco",
+        "scene_number": 69
+      },
+      {
+        "narration": "Many times every second, a self-driving car runs the same loop. Where am I? What's around me? What will it do next? And what should I do?",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks talking, pointing, with the idea 'the loop' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE LOOP",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 70
+      },
+      {
+        "narration": "Step one is localization. The car compares what its lidar sees with a detailed map made in advance, to pin down its spot within inches.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks talking, holding something up with a laptop, with the idea 'where am i?' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHERE AM I?",
+        "icon": "globe",
+        "sfx": "crayon_scribble",
+        "popup": "STEP 1",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 71
+      },
+      {
+        "narration": "Step two is perception. Neural networks sort the sensor data into things: car, cyclist, pedestrian, traffic cone, plastic bag.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks smiling, pointing, with the idea 'what's around me?' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHAT'S AROUND ME?",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "popup": "STEP 2",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 72
+      },
+      {
+        "narration": "Step three is prediction. For every object, the car imagines several possible futures. Will that cyclist swerve? Will that kid chase the ball?",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks thoughtful, hand on chin, with the idea 'what happens next?' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHAT HAPPENS NEXT?",
+        "icon": "question",
+        "sfx": "crayon_scribble",
+        "popup": "STEP 3",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 73
+      },
+      {
+        "narration": "Step four is planning. The car picks a path and speed that stays safe across all those futures, then steers, brakes or speeds up.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks smiling, cheering, with the idea 'what do i do?' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHAT DO I DO?",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "STEP 4",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 74
+      },
+      {
+        "narration": "In Tempe, the loop broke at steps two and three. The label kept changing, so a useful prediction never formed.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks sad, pointing with a paper, with the idea 'broken at step two' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "BROKEN AT STEP TWO",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 75
+      },
+      {
+        "narration": "In San Francisco, it broke at step four. The plan to pull over didn't account for a person trapped beneath the car.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks sad, shrugging, with the idea 'broken at step four' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "BROKEN AT STEP FOUR",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 76
+      },
+      {
+        "narration": "And sometimes the loop works exactly as designed, and still looks ridiculous.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smug, shrugging, with the idea 'working as designed' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "WORKING AS DESIGNED",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 77
+      },
+      {
+        "narration": "In the summer of twenty twenty three, protesters in San Francisco found they could stall an empty robotaxi just by setting a traffic cone on its hood.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smug, pointing, with the idea 'the cone trick' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "THE CONE TRICK",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 78
+      },
+      {
+        "narration": "The car wouldn't drive off with something blocking its sensors, so it simply sat there until a worker came to reset it.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, hand on chin, with the idea 'stuck until help came' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "think",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "STUCK UNTIL HELP CAME",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 79
+      },
+      {
+        "narration": "A year later, Waymo cars parked in a crowded San Francisco lot started honking at each other in the middle of the night, because their software honked whenever another car crept too close.",
+        "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks angry, hands on hips, with the idea 'honk, honk, honk' front and center.",
+        "setting": "night_city",
+        "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "HONK, HONK, HONK",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 80
+      },
+      {
+        "narration": "Neighbors were not amused. Waymo pushed out a software fix. These moments are funny, but they show how literal a robot driver is.",
+        "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks smug, shrugging, with the idea 'very literal drivers' front and center.",
+        "setting": "night_city",
+        "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "VERY LITERAL DRIVERS",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 81
+      },
+      {
+        "narration": "So after the crashes and the quirks, the big question remains. Are these cars actually any good?",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks thoughtful, hand on chin, with the idea 'any good?' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ANY GOOD?",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "How a Robot Car Decides",
+        "scene_number": 82
+      },
+      {
+        "narration": "Waymo kept going while others stopped. By spring twenty twenty six, it said it was giving around five hundred thousand paid rides every week.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks smiling, cheering with a phone, with the idea 'five hundred thousand' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "FIVE HUNDRED THOUSAND",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "500K/WEEK",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 83
+      },
+      {
+        "narration": "That's about ten times what it was doing in May twenty twenty four.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks smiling, pointing with a laptop, with the idea 'ten times bigger' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TEN TIMES BIGGER",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "10X",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 84
+      },
+      {
+        "narration": "Its cars now carry riders across at least ten American cities, with nobody behind the wheel.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, waving, with the idea 'ten cities and counting' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "TEN CITIES AND COUNTING",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "10+ CITIES",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 85
+      },
+      {
+        "narration": "Through June twenty twenty six, Waymo said its cars had driven more than two hundred seventy million miles with no human driver.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks smug, holding something up with a paper, with the idea 'two hundred seventy million miles' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TWO HUNDRED SEVENTY MILLION MILES",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "popup": "271M MILES",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 86
+      },
+      {
+        "narration": "Waymo's own analysis claims about eighty percent fewer injury causing crashes than human drivers on the same kinds of roads.",
+        "image_prompt": "Cartoon frame in a tech campus office: Maya looks talking, pointing with a paper, with the idea 'about eighty percent fewer' front and center.",
+        "setting": "office",
+        "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ABOUT EIGHTY PERCENT FEWER",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "~80% FEWER",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 87
+      },
+      {
+        "narration": "Those are the company's own numbers, and comparing robots to people is tricky. But a peer reviewed study of an earlier batch of miles also found lower crash rates.",
+        "image_prompt": "Cartoon frame in a hearing room: Leo looks thoughtful, hand on chin with a paper, with the idea 'check the math' front and center.",
+        "setting": "courtroom",
+        "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "CHECK THE MATH",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 88
+      },
+      {
+        "narration": "The cars still make mistakes. Waymo has issued software recalls, and robotaxis can still get confused by flooded streets, police scenes and strange construction zones.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Leo looks worried, shrugging, with the idea 'still learning' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "STILL LEARNING",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 89
+      },
+      {
+        "narration": "Tesla, meanwhile, launched a small robotaxi service in Austin in June twenty twenty five, at first with a company employee riding along in the passenger seat.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Maya looks thoughtful, hand on chin, with the idea 'tesla joins in' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TESLA JOINS IN",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "JUNE 2025",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 90
+      },
+      {
+        "narration": "Back in Phoenix, Rosa doesn't think about lidar or prediction anymore. She taps the app, the empty car shows up, and she reads on her phone the whole way.",
+        "image_prompt": "Cartoon frame in a sunny suburban street: Rosa looks smiling, holding something up with a phone, with the idea 'just another ride' front and center.",
+        "setting": "city_street",
+        "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "JUST ANOTHER RIDE",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 91
+      },
+      {
+        "narration": "Twenty two years ago, the best robot in the desert couldn't go eight miles.",
+        "image_prompt": "Cartoon frame in a desert race course: Maya looks smiling, hand on chin, with the idea 'under eight miles' front and center.",
+        "setting": "desert",
+        "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "UNDER EIGHT MILES",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "7.4 MILES",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 92
+      },
+      {
+        "narration": "Today, robot drivers cover millions of miles every week, on real streets full of real people.",
+        "image_prompt": "Cartoon frame in a San Francisco street: Maya looks smiling, cheering, with the idea 'millions of miles' front and center.",
+        "setting": "city_street",
+        "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "MILLIONS OF MILES",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 93
+      },
+      {
+        "narration": "Every one of those miles runs on the same loop: see, understand, predict, decide. When any step fails, a person can pay for it.",
+        "image_prompt": "Cartoon frame in a classroom: Maya looks thoughtful, pointing, with the idea 'see, understand, decide' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SEE, UNDERSTAND, DECIDE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 94
+      },
+      {
+        "narration": "That's why Elaine Herzberg's name still comes up whenever engineers talk about safety. A self-driving car is only as good as its worst second on the road.",
+        "image_prompt": "Cartoon frame in a dark city road: Maya looks sad, standing, with the idea 'its worst second' front and center.",
+        "setting": "night_city",
+        "background": "a wide dark multi-lane road at night with dim streetlights and a test SUV with roof sensors approaching",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ITS WORST SECOND",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Half a Million Rides a Week",
+        "scene_number": 95
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The Robot Race Where the Best Car Went 7 Miles",
+      "description": "In 2004 the Pentagon offered one million dollars to any robot that could cross the Mojave Desert. The best one made it about 7.4 miles.",
+      "tags": [
+        "darpa grand challenge",
+        "self driving cars",
+        "robot race",
+        "autonomous vehicles",
+        "sandstorm carnegie mellon",
+        "ai history",
+        "robotics",
+        "tech history"
+      ],
+      "hashtags": [
+        "#ai",
+        "#robots",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Maya",
+          "look": "Composite robotics student with a black ponytail in a teal hoodie",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Leo",
+          "look": "Composite race official with short grey hair in a khaki uniform and cap",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#A1887F",
+          "bottom": "#4E342E",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In two thousand four, the Pentagon offered a million dollars to any robot car that could cross the desert alone. Nobody won.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks shocked, shrugging, with the idea 'nobody won' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "NOBODY WON",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$1,000,000"
+        },
+        {
+          "narration": "The course ran about one hundred forty two miles through the Mojave, with no humans inside.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Leo looks talking, pointing with a paper, with the idea 'one hundred forty two miles' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "ONE HUNDRED FORTY TWO MILES",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": "~142 MILES"
+        },
+        {
+          "narration": "Fifteen robot vehicles made it to the starting line.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Leo looks calm, holding something up with a paper, with the idea 'fifteen robots' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "FIFTEEN ROBOTS",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": "15 ROBOTS"
+        },
+        {
+          "narration": "One robot motorcycle fell over at the start. Others stalled or wandered off course.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks worried, shrugging, with the idea 'instant chaos' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "INSTANT CHAOS",
+          "icon": "warning",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "The champion, Carnegie Mellon's Sandstorm, drove about seven point four miles.",
+          "image_prompt": "Cartoon frame in a desert race course: Maya looks smiling, pointing, with the idea 'the best: seven miles' front and center.",
+          "setting": "desert",
+          "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "THE BEST: SEVEN MILES",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "7.4 MILES"
+        },
+        {
+          "narration": "Then it misjudged a hairpin turn and got stuck for good.",
+          "image_prompt": "Cartoon frame in a desert race course: Maya looks sad, hand on chin, with the idea 'stuck for good' front and center.",
+          "setting": "desert",
+          "background": "a winding desert mountain trail with a steep drop-off, dust clouds and a robot SUV covered in roof sensors",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "think",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "STUCK FOR GOOD",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Within a few hours, every robot was out. The prize went unclaimed.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Leo looks sad, shrugging, with the idea 'prize unclaimed' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "PRIZE UNCLAIMED",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "But a year later, a Stanford robot named Stanley finished a new desert course, and four other robots finished too.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks smiling, cheering, with the idea 'one year later' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "ONE YEAR LATER",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "5 FINISHED"
+        },
+        {
+          "narration": "That failed race helped kick off the self-driving car industry. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks smiling, waving, with the idea 'where it started' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "WHERE IT STARTED",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Waymo Robotaxis Honked at Each Other All Night",
+      "description": "In August 2024, driverless Waymo cars parked in a San Francisco lot kept honking at each other at night. The cause was one very literal rule.",
+      "tags": [
+        "waymo",
+        "waymo honking",
+        "robotaxi",
+        "self driving cars",
+        "driverless cars",
+        "san francisco",
+        "ai fails",
+        "autonomous vehicles"
+      ],
+      "hashtags": [
+        "#ai",
+        "#waymo",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Rosa",
+          "look": "Composite San Francisco apartment resident with curly brown hair in a purple hoodie",
+          "skin": "tan",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#6A1B9A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Maya",
+          "look": "Composite robotaxi software engineer with a black ponytail in a teal hoodie",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In August twenty twenty four, San Francisco neighbors kept waking up at four in the morning to honking. Nobody was in the cars.",
+          "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks angry, hands on hips, with the idea 'honking at dawn' front and center.",
+          "setting": "night_city",
+          "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "HONKING AT DAWN",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "4 AM"
+        },
+        {
+          "narration": "The noise came from a lot full of Waymo robotaxis waiting between rides.",
+          "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks shocked, pointing, with the idea 'a lot full of robots' front and center.",
+          "setting": "night_city",
+          "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "A LOT FULL OF ROBOTS",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Neighbors filmed empty driverless cars honking at each other, over and over.",
+          "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks angry, holding something up with a phone, with the idea 'caught on video' front and center.",
+          "setting": "night_city",
+          "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "angry",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "CAUGHT ON VIDEO",
+          "icon": "phone",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "Why? The cars were following a safety rule: if another car creeps too close, honk.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks talking, pointing with a laptop, with the idea 'the honk rule' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "THE HONK RULE",
+          "icon": "chip",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "On a real street, that warns a human driver who's about to bump you.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Maya looks thoughtful, hand on chin, with the idea 'sensible on the road' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "SENSIBLE ON THE ROAD",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But in a cramped lot, robotaxis kept pulling in and out right beside each other.",
+          "image_prompt": "Cartoon frame in a parking lot at night: Maya looks worried, shrugging, with the idea 'too close for comfort' front and center.",
+          "setting": "night_city",
+          "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "TOO CLOSE FOR COMFORT",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Every robot saw every other robot as a car getting too close. So they all honked.",
+          "image_prompt": "Cartoon frame in a parking lot at night: Rosa looks smug, shrugging, with the idea 'robots honking at robots' front and center.",
+          "setting": "night_city",
+          "background": "a crowded parking lot at night packed with white robotaxis under orange streetlights next to apartment windows",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "ROBOTS HONKING AT ROBOTS",
+          "icon": "robot",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Waymo pushed out software fixes, and the honking finally stopped.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks smiling, cheering with a laptop, with the idea 'software fix' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "SOFTWARE FIX",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A robot driver does exactly what it's told, even with nobody around to hear it. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, waving, with the idea 'very literal' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "VERY LITERAL",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How a Traffic Cone Stopped a Robotaxi",
+      "description": "In 2023, San Francisco activists found they could stall driverless cars with a single orange traffic cone placed on the hood.",
+      "tags": [
+        "traffic cone robotaxi",
+        "safe street rebel",
+        "waymo",
+        "cruise",
+        "self driving cars",
+        "robotaxi protest",
+        "san francisco",
+        "autonomous vehicles"
+      ],
+      "hashtags": [
+        "#ai",
+        "#robotaxi",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Rosa",
+          "look": "Composite San Francisco street activist with curly brown hair in an orange vest",
+          "skin": "tan",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#EF6C00",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Leo",
+          "look": "Composite robotaxi field technician with short grey hair in a grey uniform and cap",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#607D8B",
+          "bottom": "#37474F",
+          "hat": "cap"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A robotaxi packed with lasers, radar and cameras can be stopped by one orange traffic cone.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smug, holding something up, with the idea 'one orange cone' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "ONE ORANGE CONE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "In summer twenty twenty three, a San Francisco activist group called Safe Street Rebel tried it on Waymo and Cruise robotaxis.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smug, pointing, with the idea 'safe street rebel' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "SAFE STREET REBEL",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "SUMMER 2023"
+        },
+        {
+          "narration": "The trick: set a cone gently on the hood of an empty robotaxi.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, holding something up, with the idea 'cone on the hood' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "CONE ON THE HOOD",
+          "icon": "robot",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "Its hazard lights would blink, and it would just sit there.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smug, shrugging, with the idea 'frozen' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "FROZEN",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The group suspected the cone partly blocked its sensors. So the car refused to drive.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Leo looks thoughtful, hand on chin, with the idea 'blocked sensors' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "BLOCKED SENSORS",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It stayed stuck until a worker came to remove the cone and reset it.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Leo looks angry, hands on hips, with the idea 'waiting for help' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "WAITING FOR HELP",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "They called it the Week of Cone, timed before California voted on letting robotaxis expand.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, cheering, with the idea 'week of cone' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "WEEK OF CONE",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Waymo called it vandalism. Weeks later, the expansion was approved anyway.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Leo looks calm, shrugging, with the idea 'approved anyway' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "APPROVED ANYWAY",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "But it proved one thing. When a robot car is unsure, it's built to stop. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in a San Francisco street: Rosa looks smiling, waving, with the idea 'when unsure, stop' front and center.",
+          "setting": "city_street",
+          "background": "a steep San Francisco street with cable car tracks and white robotaxis lined up at a light",
+          "actors": [
+            {
+              "name": "Rosa",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Rosa"
+          ],
+          "card_text": "WHEN UNSURE, STOP",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why California Made Tesla Stop Saying Autopilot",
+      "description": "A California judge found Tesla's Autopilot and Full Self-Driving names misleading. Tesla faced a possible sales suspension until it changed its marketing.",
+      "tags": [
+        "tesla autopilot",
+        "tesla full self driving",
+        "california dmv tesla",
+        "self driving cars",
+        "tesla fsd",
+        "autonomous vehicles",
+        "ai explained",
+        "tesla"
+      ],
+      "hashtags": [
+        "#ai",
+        "#tesla",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Leo",
+          "look": "Composite California administrative judge with short grey hair and glasses in a black suit",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#212121",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Maya",
+          "look": "Composite Tesla owner and tech fan with a black ponytail in a red shirt",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#C62828",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Tesla nearly lost its license to sell cars in California for thirty days. Not over a crash, but over two names.",
+          "image_prompt": "Cartoon frame in a hearing room: Leo looks angry, pointing with a paper, with the idea 'thirty days' front and center.",
+          "setting": "courtroom",
+          "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "point",
+              "expression": "angry",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "THIRTY DAYS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "30 DAYS"
+        },
+        {
+          "narration": "The names were Autopilot and Full Self-Driving.",
+          "image_prompt": "Cartoon frame in a hearing room: Maya looks worried, shrugging, with the idea 'two names' front and center.",
+          "setting": "courtroom",
+          "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "TWO NAMES",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Both can steer, brake and change lanes. But Tesla says a human must watch the road and be ready to take over.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Maya looks calm, holding something up with a phone, with the idea 'eyes still required' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "EYES STILL REQUIRED",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "California's DMV argued those names made buyers think the car drove itself.",
+          "image_prompt": "Cartoon frame in a hearing room: Leo looks talking, holding something up with a paper, with the idea 'misleading?' front and center.",
+          "setting": "courtroom",
+          "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "MISLEADING?",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In December twenty twenty five, a judge agreed, and the DMV adopted the ruling.",
+          "image_prompt": "Cartoon frame in a hearing room: Leo looks talking, pointing, with the idea 'ruled misleading' front and center.",
+          "setting": "courtroom",
+          "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "RULED MISLEADING",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "DEC 2025"
+        },
+        {
+          "narration": "Tesla got sixty days to fix its marketing, or face a thirty day sales suspension.",
+          "image_prompt": "Cartoon frame in a hearing room: Leo looks calm, hands on hips, with the idea 'sixty days to fix it' front and center.",
+          "setting": "courtroom",
+          "background": "a government hearing room with a long panel table, microphones and a big screen showing a crash diagram",
+          "actors": [
+            {
+              "name": "Leo",
+              "pose": "hips",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Leo"
+          ],
+          "card_text": "SIXTY DAYS TO FIX IT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "60 DAYS"
+        },
+        {
+          "narration": "Tesla had already renamed its feature Full Self-Driving, Supervised.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks thoughtful, pointing with a laptop, with the idea 'supervised' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "SUPERVISED",
+          "icon": "chip",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Then it dropped the word Autopilot from its California marketing. In February twenty twenty six, the DMV said Tesla had complied.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks smug, shrugging, with the idea 'autopilot dropped' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "AUTOPILOT DROPPED",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "The lesson? A name can promise more than the software delivers. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Maya looks smiling, waving, with the idea 'what's in a name' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "WHAT'S IN A NAME",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The Little Robots That Made 10 Million Deliveries",
+      "description": "Starship Technologies' six-wheeled sidewalk robots have made over 10 million autonomous deliveries, mostly on college campuses.",
+      "tags": [
+        "starship robots",
+        "delivery robots",
+        "sidewalk robots",
+        "autonomous delivery",
+        "robots",
+        "self driving",
+        "ai explained",
+        "college campus robots"
+      ],
+      "hashtags": [
+        "#ai",
+        "#robots",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Theo",
+          "look": "Composite college student who orders snacks by app, with short black hair in a green hoodie",
+          "skin": "dark",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#2E7D32",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Maya",
+          "look": "Composite delivery robot engineer with a black ponytail in a teal hoodie",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Six wheeled robots the size of a cooler have made more than ten million deliveries on their own.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Theo looks shocked, pointing with a phone, with the idea 'ten million deliveries' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "TEN MILLION DELIVERIES",
+          "icon": "robot",
+          "sfx": "bass_thud",
+          "popup": "10M+"
+        },
+        {
+          "narration": "They're built by Starship Technologies, started by two of Skype's co-founders.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks smug, holding something up with a laptop, with the idea 'from the skype founders' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "FROM THE SKYPE FOUNDERS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "You order food on an app, and a robot rolls down the sidewalk to bring it.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Theo looks smiling, holding something up with a phone, with the idea 'order, roll, deliver' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "ORDER, ROLL, DELIVER",
+          "icon": "phone",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "They use cameras, radar and other sensors to stop for people and wait at crosswalks.",
+          "image_prompt": "Cartoon frame in a robotics lab: Maya looks talking, pointing with a laptop, with the idea 'tiny robotaxis' front and center.",
+          "setting": "lab",
+          "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "TINY ROBOTAXIS",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "When one gets confused, a remote human operator can help it through.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks thoughtful, hand on chin with a laptop, with the idea 'a human on call' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "A HUMAN ON CALL",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Many busy routes are on college campuses, where students order coffee and snacks between classes.",
+          "image_prompt": "Cartoon frame in a classroom: Theo looks smiling, cheering with a coffee, with the idea 'campus favorite' front and center.",
+          "setting": "classroom",
+          "background": "a classroom with a chalkboard diagram of a car surrounded by circles labeled see, predict, plan",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "CAMPUS FAVORITE",
+          "icon": "house",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Together, they've rolled more than ten million miles.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Maya looks smiling, holding something up with a paper, with the idea 'ten million miles' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "TEN MILLION MILES",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "10M MILES"
+        },
+        {
+          "narration": "People have kicked them and tipped them over. But the lid stays locked until the customer opens it in the app.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Theo looks worried, shrugging, with the idea 'locked lid' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "LOCKED LID",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The first driverless vehicle you meet might not be a car. It might be your lunch. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in a sunny suburban street: Theo looks smiling, waving with a food, with the idea 'your lunch, driverless' front and center.",
+          "setting": "city_street",
+          "background": "a sunny Phoenix suburb with palm trees and a white robotaxi with a spinning roof sensor pulling up to the curb",
+          "actors": [
+            {
+              "name": "Theo",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Theo"
+          ],
+          "card_text": "YOUR LUNCH, DRIVERLESS",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The First Big Rig With Nobody in the Cab",
+      "description": "In 2025, Aurora began running fully driverless semi trucks between Dallas and Houston, the first regular service of its kind in the US.",
+      "tags": [
+        "driverless trucks",
+        "aurora driverless",
+        "self driving trucks",
+        "autonomous trucks",
+        "semi truck",
+        "texas",
+        "ai explained",
+        "autonomous vehicles"
+      ],
+      "hashtags": [
+        "#ai",
+        "#trucking",
+        "#shorts"
+      ],
+      "characters": [
+        {
+          "name": "Ray",
+          "look": "Composite veteran long-haul trucker with short brown hair and a beard in a plaid shirt and cap",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#B71C1C",
+          "bottom": "#37474F",
+          "hat": "cap"
+        },
+        {
+          "name": "Maya",
+          "look": "Composite autonomous truck engineer with a black ponytail in a teal hoodie",
+          "skin": "medium",
+          "hair": "ponytail",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In spring twenty twenty five, an eighteen wheeler drove a Texas highway with nobody in the cab. Its first load: pastries.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Ray looks shocked, shrugging, with the idea 'nobody in the cab' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "NOBODY IN THE CAB",
+          "icon": "robot",
+          "sfx": "bass_thud",
+          "popup": "TEXAS 2025"
+        },
+        {
+          "narration": "It belonged to Aurora, the company that had bought Uber's self-driving unit.",
+          "image_prompt": "Cartoon frame in a tech campus office: Maya looks talking, holding something up with a laptop, with the idea 'meet aurora' front and center.",
+          "setting": "office",
+          "background": "a bright tech campus office with whiteboards full of maps and a parked white robot car outside the window",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "MEET AURORA",
+          "icon": "bank",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The route ran between Dallas and Houston, about two hundred forty miles.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks talking, pointing with a paper, with the idea 'dallas to houston' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "DALLAS TO HOUSTON",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": "~240 MILES"
+        },
+        {
+          "narration": "Aurora called it the first regular driverless trucking service on US public roads.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks smiling, cheering, with the idea 'a us first' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "A US FIRST",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Aurora says its lidar can spot objects more than four hundred meters ahead.",
+          "image_prompt": "Cartoon frame in a robotics lab: Maya looks smug, pointing with a laptop, with the idea 'seeing far ahead' front and center.",
+          "setting": "lab",
+          "background": "a university robotics garage with a sensor-covered SUV on a lift, laptops and cables everywhere",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "SEEING FAR AHEAD",
+          "icon": "chip",
+          "sfx": "crayon_scribble",
+          "popup": "400+ METERS"
+        },
+        {
+          "narration": "Highways are easier for robots than cities. No kids, no crosswalks, just long steady lanes.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Maya looks thoughtful, hand on chin, with the idea 'highways are easier' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Maya",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Maya"
+          ],
+          "card_text": "HIGHWAYS ARE EASIER",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "But a loaded truck needs a long way to stop, so it must see trouble early.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Ray looks worried, hand on chin, with the idea 'hard to stop' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "HARD TO STOP",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "LONG STOP"
+        },
+        {
+          "narration": "Truckers are watching. The industry says it's short of drivers, but many drivers fear for their jobs.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Ray looks worried, hands on hips, with the idea 'jobs on the line' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hips",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "JOBS ON THE LINE",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The robot revolution might not reach your car first. It might roll past you on the highway. Follow for a new AI story every day.",
+          "image_prompt": "Cartoon frame in the Mojave Desert: Ray looks calm, waving, with the idea 'on the highway' front and center.",
+          "setting": "desert",
+          "background": "the Mojave Desert at dawn with a dusty dirt trail, rocks, creosote bushes and a start line banner",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "wave",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "ON THE HIGHWAY",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

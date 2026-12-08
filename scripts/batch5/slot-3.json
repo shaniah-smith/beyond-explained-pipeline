@@ -1,0 +1,4040 @@
+{
+  "topic": "The CrowdStrike Outage of July 19, 2024",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "How One Bad Update Crashed 8.5 Million Computers",
+    "alt_titles": [
+      "The 78 Minutes That Broke Airports, Hospitals and Banks",
+      "How a Missing Box on a Form Crashed 8.5 Million PCs",
+      "The CrowdStrike Outage: The Biggest IT Crash in History",
+      "Why Fixing the CrowdStrike Crash Took Days, Not Minutes"
+    ],
+    "description": "On July 19, 2024, a faulty CrowdStrike Falcon content update crashed about 8.5 million Windows computers in roughly 78 minutes. Flights were grounded, hospitals and 911 lines were disrupted, and Delta canceled around 7,000 flights before suing. Here is how one file broke the world, why fixing it took days of hands-on work, and what it revealed about single points of failure.",
+    "hashtags": [
+      "#crowdstrike",
+      "#tech",
+      "#outage"
+    ],
+    "tags": [
+      "crowdstrike",
+      "crowdstrike outage",
+      "crowdstrike outage explained",
+      "blue screen of death",
+      "windows outage",
+      "july 19 2024 outage",
+      "falcon sensor",
+      "channel file 291",
+      "delta crowdstrike lawsuit",
+      "delta meltdown",
+      "biggest it outage in history",
+      "george kurtz",
+      "microsoft outage",
+      "single point of failure",
+      "kernel driver",
+      "bitlocker recovery key",
+      "tech explained",
+      "tech disasters",
+      "animated explainer",
+      "tech story"
+    ],
+    "thumbnail_prompt": "A shocked office worker holding a laptop showing a bright blue crash screen, surrounded by rows of identical blue screens stretching to the horizon while a departure board behind her is full of red canceled flights.",
+    "thumbnail_text": "8.5 MILLION PCs CRASHED",
+    "thumbnail_icon": "warning",
+    "thumb": {
+      "top": "ONE BAD UPDATE",
+      "red": "8.5 MILLION PCs",
+      "prop": "laptop",
+      "setting": "office",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "George",
+        "look": "Real CrowdStrike co-founder and CEO George Kurtz shown as a tech executive with short dark hair in a black suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#212121",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Ed",
+        "look": "Real Delta Air Lines CEO Ed Bastian shown as an airline executive with short grey hair in a navy suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#1A237E",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Priya",
+        "look": "Composite corporate IT technician with a black ponytail and glasses in a blue hoodie",
+        "skin": "medium",
+        "hair": "ponytail",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "hoodie",
+        "top": "#1565C0",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Marcus",
+        "look": "Composite airline gate agent with short black hair in a navy uniform",
+        "skin": "dark",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "uniform",
+        "top": "#0D47A1",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Nora",
+        "look": "Composite emergency room nurse with a brown bun in teal scrubs",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "scrubs",
+        "top": "#00897B",
+        "bottom": "#00695C",
+        "hat": "none"
+      },
+      {
+        "name": "Leo",
+        "look": "Composite security software engineer with spiky red hair in a grey shirt",
+        "skin": "fair",
+        "hair": "spiky",
+        "hair_color": "red",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#616161",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Sam",
+        "look": "Composite stranded traveler with curly black hair in an orange vest carrying a backpack",
+        "skin": "brown",
+        "hair": "curly",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#EF6C00",
+        "bottom": "#37474F",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Blue Screen Friday",
+      "The Guard With the Master Key",
+      "Seventy Eight Minutes",
+      "The World Goes Blue",
+      "The Fix Nobody Could Download",
+      "Delta's Five Day Meltdown",
+      "Twenty One Boxes, Twenty Answers",
+      "One Key, Many Doors"
+    ],
+    "scenes": [
+      {
+        "narration": "On one Friday in July twenty twenty four, about eight and a half million computers crashed at almost the same moment. Not from a hack. From an update.",
+        "image_prompt": "Cartoon frame in a city at night: Priya looks shocked, holding something up with a laptop, with the idea 'eight and a half million' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "EIGHT AND A HALF MILLION",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "8.5 MILLION",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 1
+      },
+      {
+        "narration": "Airport screens froze. Hospital systems went dark. Some emergency phone lines stopped answering. And on millions of desks, the same bright blue error screen appeared.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks worried, shrugging, with the idea 'the blue screen' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "THE BLUE SCREEN",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 2
+      },
+      {
+        "narration": "Restart the machine, and it crashed again. Restart it again, and it crashed again. Millions of computers were stuck in a loop they could not escape on their own.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks shocked, hand on chin with a laptop, with the idea 'stuck in a loop' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "STUCK IN A LOOP",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 3
+      },
+      {
+        "narration": "The cause was a single file, sent out by a company most people had never heard of. A company whose whole job was keeping computers safe.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks worried, holding something up with a paper, with the idea 'one single file' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "ONE SINGLE FILE",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 4
+      },
+      {
+        "narration": "That company was CrowdStrike. Its update didn't wait for anyone to click install. It simply arrived, automatically, on machines all over the planet.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks talking, pointing with a laptop, with the idea 'it just arrived' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "IT JUST ARRIVED",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 5
+      },
+      {
+        "narration": "It's been called the largest IT outage in history. One insurer estimated America's biggest companies lost around five point four billion dollars.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks worried, hand on chin, with the idea 'five point four billion' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "FIVE POINT FOUR BILLION",
+        "icon": "chart_down",
+        "sfx": "cash_register",
+        "popup": "$5.4 BILLION",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 6
+      },
+      {
+        "narration": "One airline would cancel thousands of flights and end up in court. And the cleanup would mean someone touching crashed computers, one at a time.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks sad, shrugging with a paper while Sam looks angry, standing with a phone, with the idea 'one at a time' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Sam",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Sam"
+        ],
+        "card_text": "ONE AT A TIME",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 7
+      },
+      {
+        "narration": "It started with a file meant to make computers safer. It ended with surgeons, pilots and nine one one dispatchers working blind.",
+        "image_prompt": "Cartoon frame in a hospital ward: Nora looks worried, shrugging, with the idea 'safer turned dangerous' front and center.",
+        "setting": "hospital",
+        "background": "a busy hospital ward with nurses' station computers all showing blue crash screens",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "SAFER TURNED DANGEROUS",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 8
+      },
+      {
+        "narration": "So how does one file crash eight and a half million computers? And why couldn't anyone just send another file to undo it?",
+        "image_prompt": "Cartoon frame in a living room: Sam looks thoughtful, hand on chin with a phone, with the idea 'why not just undo it?' front and center.",
+        "setting": "home",
+        "background": "a cozy living room with a TV showing breaking news of a global computer outage",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "WHY NOT JUST UNDO IT?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 9
+      },
+      {
+        "narration": "To understand that, you have to understand what CrowdStrike actually sells. Because it isn't a normal app. It's a guard with a master key.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks smug, holding something up, with the idea 'a guard with a master key' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "A GUARD WITH A MASTER KEY",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "The Blue Screen Friday",
+        "scene_number": 10
+      },
+      {
+        "narration": "CrowdStrike was co-founded by George Kurtz, a longtime security executive. Remember that he once worked at the antivirus giant McAfee. It matters later.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks smug, hands on hips, with the idea 'remember mcafee' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "REMEMBER MCAFEE",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 11
+      },
+      {
+        "narration": "Its main product is called Falcon. Big organizations install it on their computers to spot hackers and stop attacks while they happen.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks smiling, pointing with a laptop, with the idea 'meet falcon' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "MEET FALCON",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 12
+      },
+      {
+        "narration": "By twenty twenty four, Falcon was guarding machines at many of the world's biggest companies. Airlines, banks, hospitals, retailers and TV networks.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks smiling, cheering, with the idea 'guarding the giants' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "GUARDING THE GIANTS",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 13
+      },
+      {
+        "narration": "To catch the nastiest attacks, Falcon doesn't just sit on top of Windows like a normal app. Part of it runs deep inside, in a layer called the kernel.",
+        "image_prompt": "Cartoon frame in a server room: Leo looks talking, pointing, with the idea 'inside the kernel' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "INSIDE THE KERNEL",
+        "icon": "chip",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 14
+      },
+      {
+        "narration": "Think of the kernel as the engine room of the computer. Code down there can see everything and control everything. Hackers love it for the same reason.",
+        "image_prompt": "Cartoon frame in a server room: Leo looks talking, holding something up with a wrench, with the idea 'the engine room' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE ENGINE ROOM",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 15
+      },
+      {
+        "narration": "But the engine room has a brutal rule. If a normal app crashes, the app closes. If something in the kernel crashes, the entire computer goes down with it.",
+        "image_prompt": "Cartoon frame in a server room: Leo looks worried, hand on chin, with the idea 'a brutal rule' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "A BRUTAL RULE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 16
+      },
+      {
+        "narration": "That's what the blue screen is. Windows stopping everything on purpose, because something in the engine room broke and carrying on could be worse.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks talking, pointing with a laptop, with the idea 'stop everything' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "STOP EVERYTHING",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 17
+      },
+      {
+        "narration": "Falcon's driver also starts very early when the computer boots, before most of Windows is even awake. That way it can watch for attacks from the very first second.",
+        "image_prompt": "Cartoon frame in a server room: Leo looks smug, pointing with a laptop, with the idea 'first to wake up' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "FIRST TO WAKE UP",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 18
+      },
+      {
+        "narration": "There's one more piece. Hackers change tactics constantly, so CrowdStrike routinely pushes small instruction updates called channel files to keep Falcon current.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks talking, holding something up with a paper, with the idea 'channel files' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "CHANNEL FILES",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 19
+      },
+      {
+        "narration": "Customers could choose to hold back big software upgrades. But these small content files went out to machines automatically, and fast. That speed was the whole point.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks smiling, pointing with a laptop while Priya looks calm, standing, with the idea 'automatic and fast' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Priya",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo",
+          "Priya"
+        ],
+        "card_text": "AUTOMATIC AND FAST",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 20
+      },
+      {
+        "narration": "Deep, early, and everywhere at once. For years, that combination was Falcon's superpower. On July nineteenth, it became the problem.",
+        "image_prompt": "Cartoon frame in a city at night: George looks worried, hand on chin, with the idea 'superpower to problem' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "SUPERPOWER TO PROBLEM",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Guard With the Master Key",
+        "scene_number": 21
+      },
+      {
+        "narration": "At four oh nine in the morning, universal time, CrowdStrike sent out a new version of one of those files. Channel file two ninety one.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks calm, holding something up with a laptop, with the idea 'channel file two ninety one' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "CHANNEL FILE TWO NINETY ONE",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "04:09 UTC",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 22
+      },
+      {
+        "narration": "On America's East Coast it was just after midnight. In Australia it was Friday afternoon. Across Asia, the workday was in full swing.",
+        "image_prompt": "Cartoon frame in a city at night: Sam looks calm, standing with a phone, with the idea 'midnight in new york' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "MIDNIGHT IN NEW YORK",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 23
+      },
+      {
+        "narration": "The new file was meant to help Falcon spot a sneaky trick attackers use, hiding inside the channels that Windows programs use to talk to each other.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks talking, pointing with a magnifier, with the idea 'catch a sneaky trick' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "CATCH A SNEAKY TRICK",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 24
+      },
+      {
+        "narration": "Windows machines running Falcon that were switched on and online started pulling it down. And the moment Falcon read the new file, the machine crashed.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks shocked, holding something up with a laptop, with the idea 'read it, crash' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "READ IT, CRASH",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 25
+      },
+      {
+        "narration": "Blue screen. Reboot. Falcon loads early, reads the same file, and crashes again. The computer was now trapped in a boot loop.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks angry, shrugging with a laptop, with the idea 'the boot loop' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "angry",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "THE BOOT LOOP",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 26
+      },
+      {
+        "narration": "Australia and Asia were hit first. Banks, supermarkets, airlines and broadcasters in Australia began reporting failures as the afternoon went on.",
+        "image_prompt": "Cartoon frame in a supermarket: Sam looks worried, shrugging with a money, with the idea 'australia goes first' front and center.",
+        "setting": "store",
+        "background": "a supermarket checkout line where the card terminals are frozen and a handwritten cash only sign hangs",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "AUSTRALIA GOES FIRST",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 27
+      },
+      {
+        "narration": "Inside CrowdStrike, engineers found the problem and pulled the file. At five twenty seven, universal time, a fixed version replaced it.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks smiling, cheering with a laptop, with the idea 'file pulled' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "FILE PULLED",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "05:27 UTC",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 28
+      },
+      {
+        "narration": "From the bad file going out to the fix: seventy eight minutes. Fast, by most standards. But here's the cruel twist.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks worried, hand on chin, with the idea 'seventy eight minutes' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "SEVENTY EIGHT MINUTES",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "78 MINUTES",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 29
+      },
+      {
+        "narration": "The fix could only reach computers that were still working. The millions that had already crashed couldn't stay up long enough to download anything.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks sad, hand on chin with a laptop, with the idea 'too late to download' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "TOO LATE TO DOWNLOAD",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 30
+      },
+      {
+        "narration": "Every one of them was now an island. Frozen on a blue screen, waiting for a human to come and rescue it by hand.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks sad, shrugging, with the idea 'waiting for a human' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "WAITING FOR A HUMAN",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 31
+      },
+      {
+        "narration": "And Windows machines don't just sit on desks. They run check-in kiosks, departure boards, cash registers and hospital records.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks worried, pointing, with the idea 'they run everything' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "THEY RUN EVERYTHING",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 32
+      },
+      {
+        "narration": "As the sun rose over Europe, and then America, people started arriving at work. And the blue screens were waiting for them.",
+        "image_prompt": "Cartoon frame in a city at night: Priya looks shocked, standing with a coffee, with the idea 'waiting at work' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "WAITING AT WORK",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Seventy Eight Minutes",
+        "scene_number": 33
+      },
+      {
+        "narration": "In the United States, Delta, United and American Airlines all grounded flights for a time that morning. Thousands of flights worldwide were canceled that day.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks shocked, shrugging with a phone while Sam looks angry, standing, with the idea 'flights grounded' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Sam",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Sam"
+        ],
+        "card_text": "FLIGHTS GROUNDED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 34
+      },
+      {
+        "narration": "Departure boards went blank or blue. Some agents wrote boarding passes by hand. Travelers settled in to sleep on terminal floors.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks worried, holding something up with a paper while Sam looks sad, standing, with the idea 'handwritten passes' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Sam",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Sam"
+        ],
+        "card_text": "HANDWRITTEN PASSES",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 35
+      },
+      {
+        "narration": "Hospitals were hit too. Major hospital systems in Boston and New York warned the outage was affecting patient care. Some German hospitals canceled non-urgent operations.",
+        "image_prompt": "Cartoon frame in a hospital ward: Nora looks worried, shrugging with a paper, with the idea 'patient care hit' front and center.",
+        "setting": "hospital",
+        "background": "a busy hospital ward with nurses' station computers all showing blue crash screens",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "PATIENT CARE HIT",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 36
+      },
+      {
+        "narration": "In Alaska, state troopers warned that nine one one and non-emergency lines were down statewide. In New Hampshire, dispatchers could see calls coming in but couldn't answer them.",
+        "image_prompt": "Cartoon frame in a hospital ward: Nora looks shocked, holding something up with a phone, with the idea 'nine one one down' front and center.",
+        "setting": "hospital",
+        "background": "a busy hospital ward with nurses' station computers all showing blue crash screens",
+        "actors": [
+          {
+            "name": "Nora",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Nora"
+        ],
+        "card_text": "NINE ONE ONE DOWN",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 37
+      },
+      {
+        "narration": "In Britain, Sky News went off the air for a time. The London Stock Exchange's news service stopped working.",
+        "image_prompt": "Cartoon frame in a TV newsroom: Priya looks shocked, pointing, with the idea 'off the air' front and center.",
+        "setting": "office",
+        "background": "a television newsroom with dark studio cameras and a blank broadcast screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "OFF THE AIR",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 38
+      },
+      {
+        "narration": "Payment terminals, supermarkets, TV stations, train systems. Some shops went cash only. Some just put up a sign and closed.",
+        "image_prompt": "Cartoon frame in a supermarket: Sam looks angry, holding something up with a money, with the idea 'cash only' front and center.",
+        "setting": "store",
+        "background": "a supermarket checkout line where the card terminals are frozen and a handwritten cash only sign hangs",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "CASH ONLY",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 39
+      },
+      {
+        "narration": "And yet on the very same morning, Macs and Linux machines kept running normally. The bad file only affected Windows.",
+        "image_prompt": "Cartoon frame in a living room: Sam looks smug, shrugging with a laptop, with the idea 'windows only' front and center.",
+        "setting": "home",
+        "background": "a cozy living room with a TV showing breaking news of a global computer outage",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "WINDOWS ONLY",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 40
+      },
+      {
+        "narration": "Microsoft later estimated about eight and a half million Windows devices were hit. That was less than one percent of all Windows machines.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks talking, holding something up with a paper, with the idea 'less than one percent' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "LESS THAN ONE PERCENT",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "UNDER 1%",
+        "chapter": "The World Goes Blue",
+        "scene_number": 41
+      },
+      {
+        "narration": "Less than one percent. So how did it freeze so much of the world? Because that one percent was packed into the places that matter most.",
+        "image_prompt": "Cartoon frame in a city at night: Sam looks thoughtful, hand on chin, with the idea 'the one percent' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "THE ONE PERCENT",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 42
+      },
+      {
+        "narration": "Big organizations buy serious security. Airlines, hospitals and banks were exactly the customers most likely to have Falcon on nearly every machine.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Ed looks worried, hand on chin, with the idea 'the most important one percent' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed"
+        ],
+        "card_text": "THE MOST IMPORTANT ONE PERCENT",
+        "icon": "bank",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 43
+      },
+      {
+        "narration": "That morning, CrowdStrike's CEO George Kurtz publicly confirmed it was not a cyberattack, apologized, and said a fix had been deployed.",
+        "image_prompt": "Cartoon frame in a living room: George looks sad, hand on chin, with the idea 'not a cyberattack' front and center.",
+        "setting": "home",
+        "background": "a cozy living room with a TV showing breaking news of a global computer outage",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "NOT A CYBERATTACK",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 44
+      },
+      {
+        "narration": "The fix was out. Problem solved, right? Not even close. The hardest part of this disaster was only just beginning.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks angry, hands on hips, with the idea 'not even close' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "NOT EVEN CLOSE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The World Goes Blue",
+        "scene_number": 45
+      },
+      {
+        "narration": "Here's what fixing one crashed computer looked like. Someone had to be physically there, or have special remote access to the machine's screen.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks talking, pointing with a laptop, with the idea 'be there in person' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "BE THERE IN PERSON",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 46
+      },
+      {
+        "narration": "They forced it into Safe Mode or the Windows recovery screen, a stripped-down startup where Falcon doesn't load.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks thoughtful, holding something up with a laptop, with the idea 'safe mode' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "SAFE MODE",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 47
+      },
+      {
+        "narration": "Then they dug into Falcon's system folder, found the bad channel file, deleted it, and restarted. Fixed. For that one machine.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks smiling, cheering with a laptop, with the idea 'delete one file' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "DELETE ONE FILE",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 48
+      },
+      {
+        "narration": "But many company computers use encryption called BitLocker. To reach that folder, you first had to type in a recovery key. Forty eight digits long.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks worried, holding something up with a paper, with the idea 'forty eight digits' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FORTY EIGHT DIGITS",
+        "icon": "warning",
+        "sfx": "paper_flip",
+        "popup": "48 DIGITS",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 49
+      },
+      {
+        "narration": "And where were the recovery keys stored? In some companies, on servers that had crashed with the very same blue screen.",
+        "image_prompt": "Cartoon frame in a server room: Priya looks shocked, shrugging, with the idea 'the keys were locked up' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "THE KEYS WERE LOCKED UP",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 50
+      },
+      {
+        "narration": "So IT teams had to fix the servers holding the keys, just to unlock the laptops, just to delete one file.",
+        "image_prompt": "Cartoon frame in a server room: Priya looks angry, pointing with a wrench, with the idea 'fix, unlock, delete' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "wrench"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "FIX, UNLOCK, DELETE",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 51
+      },
+      {
+        "narration": "Now multiply that by thousands of computers at a single company. Technicians went desk to desk, kiosk to kiosk, reading recovery keys off long lists.",
+        "image_prompt": "Cartoon frame in an office of crashed computers: Priya looks sad, holding something up with a paper while Leo looks worried, standing with a laptop, with the idea 'desk by desk' front and center.",
+        "setting": "office",
+        "background": "an open-plan office where every monitor shows the same bright blue crash screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya",
+          "Leo"
+        ],
+        "card_text": "DESK BY DESK",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 52
+      },
+      {
+        "narration": "Microsoft released a recovery tool that ran from a USB stick. Some cloud machines reportedly came back only after being restarted many times in a row.",
+        "image_prompt": "Cartoon frame in a server room: Priya looks smiling, holding something up with a box, with the idea 'usb rescue tool' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "USB RESCUE TOOL",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 53
+      },
+      {
+        "narration": "Many companies were back up within days. Some needed longer, and the tech workers doing the fixing barely slept.",
+        "image_prompt": "Cartoon frame in a city at night: Priya looks sad, standing with a coffee, with the idea 'barely sleeping' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "BARELY SLEEPING",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 54
+      },
+      {
+        "narration": "Days later, CrowdStrike sent some partners and staff a ten dollar Uber Eats gift card as a thank you. Some of the codes reportedly failed, flagged as fraud.",
+        "image_prompt": "Cartoon frame in a living room: Priya looks angry, holding something up with a phone, with the idea 'a ten dollar thank you' front and center.",
+        "setting": "home",
+        "background": "a cozy living room with a TV showing breaking news of a global computer outage",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "A TEN DOLLAR THANK YOU",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$10 GIFT CARD",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 55
+      },
+      {
+        "narration": "For most of the world, the blue screens slowly faded. But for one airline, the real disaster was just getting started.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks worried, hand on chin, with the idea 'just getting started' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "JUST GETTING STARTED",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Fix Nobody Could Download",
+        "scene_number": 56
+      },
+      {
+        "narration": "By the weekend, most American airlines were climbing back to normal. Delta Air Lines was not. It kept canceling flights. Saturday, Sunday, Monday, Tuesday.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Ed looks worried, hand on chin, with the idea 'still canceling' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed"
+        ],
+        "card_text": "STILL CANCELING",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 57
+      },
+      {
+        "narration": "The outage had knocked out a key Delta tool: the system that tracks where every pilot and flight attendant is, and which flights they're allowed to work.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Marcus looks worried, pointing with a laptop, with the idea 'the crew tracker' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "THE CREW TRACKER",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 58
+      },
+      {
+        "narration": "Without it, Delta couldn't match crews to planes. Planes sat ready with no crew. Crews sat in hotels with no assignment.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks sad, shrugging while Sam looks angry, standing with a phone, with the idea 'planes without crews' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Sam",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Sam"
+        ],
+        "card_text": "PLANES WITHOUT CREWS",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 59
+      },
+      {
+        "narration": "Every canceled flight scrambled the puzzle even more. Crews ran out of legal working hours. People ended up in the wrong cities. Phone lines jammed.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Marcus looks shocked, holding something up with a phone, with the idea 'a scrambled puzzle' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "A SCRAMBLED PUZZLE",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 60
+      },
+      {
+        "narration": "In the end, Delta canceled around seven thousand flights. The US Transportation Department opened an investigation into how it treated stranded passengers.",
+        "image_prompt": "Cartoon frame in an airport terminal: Sam looks angry, holding something up with a paper, with the idea 'seven thousand flights' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "SEVEN THOUSAND FLIGHTS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "~7,000 FLIGHTS",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 61
+      },
+      {
+        "narration": "Delta CEO Ed Bastian said in a TV interview that the outage cost the airline about five hundred million dollars.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Ed looks angry, holding something up with a money, with the idea 'five hundred million' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed"
+        ],
+        "card_text": "FIVE HUNDRED MILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$500 MILLION",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 62
+      },
+      {
+        "narration": "In October twenty twenty four, Delta sued CrowdStrike in a Georgia court, accusing it of gross negligence and of pushing out an untested update.",
+        "image_prompt": "Cartoon frame in a courtroom: Ed looks angry, pointing with a paper while George looks worried, standing, with the idea 'delta sues' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "George",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed",
+          "George"
+        ],
+        "card_text": "DELTA SUES",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 63
+      },
+      {
+        "narration": "Delta argued that testing the update on even one computer would have revealed the crash before it ever reached customers.",
+        "image_prompt": "Cartoon frame in a courtroom: Ed looks talking, pointing with a paper, with the idea 'just one test' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed"
+        ],
+        "card_text": "JUST ONE TEST",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 64
+      },
+      {
+        "narration": "CrowdStrike sued back. It argued Delta's slow recovery came from Delta's own outdated technology, since other airlines bounced back in a day or two.",
+        "image_prompt": "Cartoon frame in a courtroom: George looks angry, pointing with a paper while Ed looks angry, standing, with the idea 'crowdstrike sues back' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "point",
+            "expression": "angry",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Ed",
+            "pose": "idle",
+            "expression": "angry",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George",
+          "Ed"
+        ],
+        "card_text": "CROWDSTRIKE SUES BACK",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 65
+      },
+      {
+        "narration": "CrowdStrike also pointed to its contract, arguing that anything it owed Delta should be limited to the single-digit millions.",
+        "image_prompt": "Cartoon frame in a courtroom: George looks smug, holding something up with a paper, with the idea 'single-digit millions' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "SINGLE-DIGIT MILLIONS",
+        "icon": "money",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 66
+      },
+      {
+        "narration": "In May twenty twenty five, a Georgia judge let key parts of Delta's case move forward. As of the latest public filings, the fight is still unresolved.",
+        "image_prompt": "Cartoon frame in a courtroom: Ed looks thoughtful, hand on chin while George looks worried, hand on chin, with the idea 'still unresolved' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "George",
+            "pose": "think",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed",
+          "George"
+        ],
+        "card_text": "STILL UNRESOLVED",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 67
+      },
+      {
+        "narration": "So who was really to blame? To answer that, we have to look at what was actually inside channel file two ninety one.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks thoughtful, hand on chin with a magnifier, with the idea 'what was inside?' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "WHAT WAS INSIDE?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Delta's Five Day Meltdown",
+        "scene_number": 68
+      },
+      {
+        "narration": "In August twenty twenty four, CrowdStrike published its root cause analysis. And the core mistake was almost painfully small.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks worried, holding something up with a paper, with the idea 'root cause' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "ROOT CAUSE",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 69
+      },
+      {
+        "narration": "The new detection was built from a template that defined twenty one input fields. Picture a form with twenty one boxes to fill in.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks talking, pointing with a paper, with the idea 'twenty one boxes' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "TWENTY ONE BOXES",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "21 BOXES",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 70
+      },
+      {
+        "narration": "But the sensor code that fed information into that template only ever supplied twenty values. One box was always left empty.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks worried, pointing, with the idea 'only twenty answers' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "ONLY TWENTY ANSWERS",
+        "icon": "question",
+        "sfx": "crayon_scribble",
+        "popup": "20 ANSWERS",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 71
+      },
+      {
+        "narration": "For months, that didn't matter. Earlier files simply ignored the twenty first box. They treated it as a wildcard that matched anything.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks calm, shrugging, with the idea 'the ignored box' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE IGNORED BOX",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 72
+      },
+      {
+        "narration": "Channel file two ninety one was the first to actually look inside box twenty one. Falcon reached for it, and grabbed memory that wasn't there.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks shocked, holding something up with a magnifier, with the idea 'reaching into nothing' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "REACHING INTO NOTHING",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 73
+      },
+      {
+        "narration": "In a normal app, that's a crash and a quick restart. In the kernel, it's a blue screen for the entire machine.",
+        "image_prompt": "Cartoon frame in a server room: Leo looks sad, shrugging, with the idea 'crash in the engine room' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "CRASH IN THE ENGINE ROOM",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 74
+      },
+      {
+        "narration": "CrowdStrike did have a checker that tested new files before release. But the checker had its own bug, and it waved the bad file through.",
+        "image_prompt": "Cartoon frame in a software testing lab: Leo looks angry, hand on chin with a paper, with the idea 'the checker missed it' front and center.",
+        "setting": "lab",
+        "background": "a software testing lab with a whiteboard showing a form with twenty one boxes and one empty box",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "think",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE CHECKER MISSED IT",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 75
+      },
+      {
+        "narration": "And the file went to everyone at once. No small test group first. No slow rollout. Every Falcon machine on Windows that was online got it.",
+        "image_prompt": "Cartoon frame in a security operations center: Leo looks worried, pointing with a laptop, with the idea 'everyone at once' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "EVERYONE AT ONCE",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 76
+      },
+      {
+        "narration": "Now, remember George Kurtz and McAfee? In April twenty ten, while he was McAfee's chief technology officer, a faulty McAfee update flagged a vital Windows file as a virus.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks worried, hand on chin, with the idea 'flashback to twenty ten' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "FLASHBACK TO TWENTY TEN",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "APRIL 2010",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 77
+      },
+      {
+        "narration": "Corporate computers running Windows XP got stuck in reboot loops around the world. Fourteen years later, a security update did it again, on a far bigger scale.",
+        "image_prompt": "Cartoon frame in a city at night: Priya looks shocked, shrugging with a laptop, with the idea 'it happened before' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "IT HAPPENED BEFORE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 78
+      },
+      {
+        "narration": "Different company, different bug, same lesson. The software trusted to protect computers can be the very thing that knocks them out.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks sad, standing while Leo looks worried, standing, with the idea 'the protector strikes' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Leo",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George",
+          "Leo"
+        ],
+        "card_text": "THE PROTECTOR STRIKES",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Twenty One Boxes, Twenty Answers",
+        "scene_number": 79
+      },
+      {
+        "narration": "Engineers have a name for this: a single point of failure. One part that, if it breaks, takes everything else down with it.",
+        "image_prompt": "Cartoon frame in a server room: Priya looks talking, pointing, with the idea 'single point of failure' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "SINGLE POINT OF FAILURE",
+        "icon": "warning",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 80
+      },
+      {
+        "narration": "Companies had backup power, backup data centers and backup servers. But the backups often ran the same security software, updated at the same moment.",
+        "image_prompt": "Cartoon frame in a server room: Priya looks thoughtful, hand on chin with a laptop, with the idea 'backups crashed too' front and center.",
+        "setting": "lab",
+        "background": "a humming server room with rows of blinking racks, cables and one rack flashing a blue error screen",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "BACKUPS CRASHED TOO",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 81
+      },
+      {
+        "narration": "So the backups went down too. When every door uses the same key, one bad key can lock you out of the whole building.",
+        "image_prompt": "Cartoon frame in a city at night: Sam looks worried, shrugging, with the idea 'one key, many doors' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "ONE KEY, MANY DOORS",
+        "icon": "house",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 82
+      },
+      {
+        "narration": "Afterward, Microsoft pointed to a two thousand nine agreement with European regulators, which requires it to give outside security companies the same Windows access its own tools get.",
+        "image_prompt": "Cartoon frame in a courtroom: Leo looks talking, holding something up with a paper, with the idea 'the europe agreement' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "THE EUROPE AGREEMENT",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 83
+      },
+      {
+        "narration": "Critics argued that wasn't the real issue, and that the blame belonged to CrowdStrike's testing. Either way, a lot of hands were working in the engine room.",
+        "image_prompt": "Cartoon frame in a courtroom: Leo looks thoughtful, shrugging, with the idea 'too many hands' front and center.",
+        "setting": "courtroom",
+        "background": "a wood-paneled courtroom with stacks of legal binders and a big screen showing a blue crash screen",
+        "actors": [
+          {
+            "name": "Leo",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Leo"
+        ],
+        "card_text": "TOO MANY HANDS",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 84
+      },
+      {
+        "narration": "CrowdStrike promised changes: staged rollouts that start with small groups of machines, more testing, and letting customers choose when content updates arrive.",
+        "image_prompt": "Cartoon frame in a security operations center: George looks talking, pointing, with the idea 'slower, safer rollouts' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "George",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "George"
+        ],
+        "card_text": "SLOWER, SAFER ROLLOUTS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 85
+      },
+      {
+        "narration": "Microsoft launched a plan to let security tools run outside the kernel, plus a feature that lets IT teams fix machines that can't boot, remotely.",
+        "image_prompt": "Cartoon frame in a security operations center: Priya looks smiling, cheering with a laptop, with the idea 'out of the engine room' front and center.",
+        "setting": "office",
+        "background": "a cybersecurity operations center at night with walls of screens showing a glowing world map and update counters",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "OUT OF THE ENGINE ROOM",
+        "icon": "lightbulb",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 86
+      },
+      {
+        "narration": "One insurer estimated only about ten to twenty percent of the Fortune five hundred's losses would be covered by insurance. Most of the bill landed on the companies.",
+        "image_prompt": "Cartoon frame in an airline operations war room: Ed looks sad, holding something up with a paper, with the idea 'mostly uninsured' front and center.",
+        "setting": "office",
+        "background": "an airline operations war room with a giant screen of flight routes covered in red canceled flights",
+        "actors": [
+          {
+            "name": "Ed",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Ed"
+        ],
+        "card_text": "MOSTLY UNINSURED",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "10-20% INSURED",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 87
+      },
+      {
+        "narration": "And remember that one percent? It's a warning. Much of the modern world runs on a handful of companies whose code sits underneath everything.",
+        "image_prompt": "Cartoon frame in a city at night: Sam looks thoughtful, hand on chin with a phone, with the idea 'code under everything' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Sam",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sam"
+        ],
+        "card_text": "CODE UNDER EVERYTHING",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 88
+      },
+      {
+        "narration": "On July nineteenth, twenty twenty four, the world learned that one empty box on a digital form could ground planes, delay surgeries and silence emergency lines.",
+        "image_prompt": "Cartoon frame in an airport terminal: Marcus looks sad, standing while Nora looks worried, standing, with the idea 'one empty box' front and center.",
+        "setting": "city_street",
+        "background": "a crowded airport terminal with departure boards full of red canceled rows and travelers sitting on the floor",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Nora",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Nora"
+        ],
+        "card_text": "ONE EMPTY BOX",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 89
+      },
+      {
+        "narration": "The fix took seventy eight minutes to ship. The cleanup took days, and for one airline, a fight that's still in court. That's how one bad update crashed eight and a half million computers.",
+        "image_prompt": "Cartoon frame in a city at night: Priya looks smiling, waving with a laptop, with the idea 'one bad update' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline where office windows glow blue one after another",
+        "actors": [
+          {
+            "name": "Priya",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Priya"
+        ],
+        "card_text": "ONE BAD UPDATE",
+        "icon": "power",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "One Key, Many Doors",
+        "scene_number": 90
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "Facebook Vanished for Six Hours and Locked Out Its Staff",
+      "description": "On October 4, 2021, Facebook, Instagram and WhatsApp disappeared for about six hours after one maintenance command cut off Facebook's own network, reportedly even its door badges.",
+      "tags": [
+        "facebook outage",
+        "facebook outage 2021",
+        "bgp",
+        "dns",
+        "whatsapp down",
+        "instagram down",
+        "internet outage",
+        "tech explained"
+      ],
+      "hashtags": [
+        "#facebook",
+        "#tech",
+        "#outage"
+      ],
+      "characters": [
+        {
+          "name": "Raj",
+          "look": "Composite network engineer with short black hair and glasses in a green hoodie",
+          "skin": "brown",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "hoodie",
+          "top": "#2E7D32",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Ava",
+          "look": "Composite social media user with long blonde hair in a pink shirt",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#EC407A",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "On October fourth, twenty twenty one, Facebook, Instagram and WhatsApp vanished from the internet for about six hours.",
+          "image_prompt": "Cartoon frame in a city at night: Ava looks shocked, holding something up with a phone, with the idea 'gone for six hours' front and center.",
+          "setting": "night_city",
+          "background": "a night city where phone screens everywhere show loading spinners",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "GONE FOR SIX HOURS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "6 HOURS"
+        },
+        {
+          "narration": "It wasn't a hack. A maintenance command meant to check network capacity accidentally cut off all of Facebook's data centers.",
+          "image_prompt": "Cartoon frame in a data center: Raj looks shocked, holding something up with a laptop, with the idea 'one command' front and center.",
+          "setting": "lab",
+          "background": "a giant data center hallway with rows of server racks and a locked security door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "ONE COMMAND",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Its routes vanished from the internet, along with the servers telling phones where Facebook lives.",
+          "image_prompt": "Cartoon frame in a data center: Raj looks worried, pointing, with the idea 'no route home' front and center.",
+          "setting": "lab",
+          "background": "a giant data center hallway with rows of server racks and a locked security door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "NO ROUTE HOME",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "To the world, Facebook simply stopped existing.",
+          "image_prompt": "Cartoon frame in a living room: Ava looks angry, shrugging with a phone, with the idea 'facebook disappeared' front and center.",
+          "setting": "home",
+          "background": "a living room where a phone shows a social app that will not load",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "shrug",
+              "expression": "angry",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "FACEBOOK DISAPPEARED",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Worse, Facebook's own internal tools ran on that same network. Reportedly, so did some employee door badges.",
+          "image_prompt": "Cartoon frame in a tech company office: Raj looks shocked, shrugging, with the idea 'locked out' front and center.",
+          "setting": "office",
+          "background": "a tech company office with dark screens and a badge reader glowing red at the door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "LOCKED OUT",
+          "icon": "house",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "The remote tools engineers needed to undo the change were down too.",
+          "image_prompt": "Cartoon frame in a tech company office: Raj looks worried, hand on chin with a laptop, with the idea 'tools went down too' front and center.",
+          "setting": "office",
+          "background": "a tech company office with dark screens and a badge reader glowing red at the door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "TOOLS WENT DOWN TOO",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "So engineers went to the data centers in person, where hardware is deliberately hard to access.",
+          "image_prompt": "Cartoon frame in a data center: Raj looks talking, pointing with a wrench, with the idea 'drive to the data center' front and center.",
+          "setting": "lab",
+          "background": "a giant data center hallway with rows of server racks and a locked security door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "DRIVE TO THE DATA CENTER",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Even switching back on was risky. A traffic surge could strain power systems, so they restored it carefully.",
+          "image_prompt": "Cartoon frame in a data center: Raj looks thoughtful, holding something up with a laptop, with the idea 'slowly back on' front and center.",
+          "setting": "lab",
+          "background": "a giant data center hallway with rows of server racks and a locked security door",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "SLOWLY BACK ON",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The company that connects billions locked itself out with one command. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a city at night: Ava looks smiling, waving with a phone, with the idea 'locked out by one command' front and center.",
+          "setting": "night_city",
+          "background": "a night city where phone screens everywhere show loading spinners",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "LOCKED OUT BY ONE COMMAND",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Sharks Aren't What Breaks the Internet's Undersea Cables",
+      "description": "Over 99% of intercontinental data travels through cables on the sea floor. A viral video blamed sharks, but fishing gear and ship anchors cause most of the 150 to 200 cable faults each year.",
+      "tags": [
+        "undersea cables",
+        "submarine cables",
+        "shark bites cable",
+        "internet cables",
+        "how the internet works",
+        "internet infrastructure",
+        "tech explained",
+        "ocean"
+      ],
+      "hashtags": [
+        "#internet",
+        "#tech",
+        "#ocean"
+      ],
+      "characters": [
+        {
+          "name": "Mia",
+          "look": "Composite marine cable engineer with a red ponytail in an orange vest",
+          "skin": "light",
+          "hair": "ponytail",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#EF6C00",
+          "bottom": "#263238",
+          "hat": "hardhat"
+        },
+        {
+          "name": "Kofi",
+          "look": "Composite cable ship captain with short grey hair and a beard in a navy uniform",
+          "skin": "dark",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1A237E",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Over ninety nine percent of data crossing between continents travels through cables on the ocean floor.",
+          "image_prompt": "Cartoon frame in a marine research lab: Mia looks talking, pointing, with the idea 'under the ocean' front and center.",
+          "setting": "lab",
+          "background": "a marine research lab with a world map covered in glowing lines of undersea cables",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "UNDER THE OCEAN",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": "99% OF DATA"
+        },
+        {
+          "narration": "By early twenty twenty five, about five hundred seventy of them were in service.",
+          "image_prompt": "Cartoon frame in a marine research lab: Mia looks smiling, holding something up with a paper, with the idea 'five hundred seventy cables' front and center.",
+          "setting": "lab",
+          "background": "a marine research lab with a world map covered in glowing lines of undersea cables",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "FIVE HUNDRED SEVENTY CABLES",
+          "icon": "globe",
+          "sfx": "paper_flip",
+          "popup": "570 CABLES"
+        },
+        {
+          "narration": "Out in the deep ocean, some are about garden hose thick.",
+          "image_prompt": "Cartoon frame in a seaside cable landing: Mia looks smug, holding something up, with the idea 'garden hose thin' front and center.",
+          "setting": "beach",
+          "background": "a beach where a thick undersea cable comes out of the waves into a small landing station",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "GARDEN HOSE THIN",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A viral video once showed a shark biting one, and the myth stuck.",
+          "image_prompt": "Cartoon frame in a seaside cable landing: Kofi looks shocked, shrugging with a phone, with the idea 'sharks vs the internet' front and center.",
+          "setting": "beach",
+          "background": "a beach where a thick undersea cable comes out of the waves into a small landing station",
+          "actors": [
+            {
+              "name": "Kofi",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kofi"
+          ],
+          "card_text": "SHARKS VS THE INTERNET",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "But one industry record of faults from two thousand seven to two thousand fourteen found zero caused by fish bites.",
+          "image_prompt": "Cartoon frame in a marine research lab: Mia looks smug, pointing with a paper, with the idea 'zero fish bites' front and center.",
+          "setting": "lab",
+          "background": "a marine research lab with a world map covered in glowing lines of undersea cables",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "ZERO FISH BITES",
+          "icon": "chart_down",
+          "sfx": "paper_flip",
+          "popup": "0 FROM BITES"
+        },
+        {
+          "narration": "So what breaks them? Mostly us. Fishing gear and dragging anchors.",
+          "image_prompt": "Cartoon frame in a cable repair ship deck: Kofi looks worried, pointing, with the idea 'fishing and anchors' front and center.",
+          "setting": "beach",
+          "background": "the deck of a cable repair ship at sea with a huge spool of black cable and a crane",
+          "actors": [
+            {
+              "name": "Kofi",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kofi"
+          ],
+          "card_text": "FISHING AND ANCHORS",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "There are roughly one hundred fifty to two hundred cable faults a year. Several every week.",
+          "image_prompt": "Cartoon frame in a cable repair ship deck: Kofi looks talking, holding something up with a paper, with the idea 'several every week' front and center.",
+          "setting": "beach",
+          "background": "the deck of a cable repair ship at sea with a huge spool of black cable and a crane",
+          "actors": [
+            {
+              "name": "Kofi",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kofi"
+          ],
+          "card_text": "SEVERAL EVERY WEEK",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "150-200 A YEAR"
+        },
+        {
+          "narration": "You rarely notice. Traffic reroutes while repair ships haul up the broken cable and splice it.",
+          "image_prompt": "Cartoon frame in a cable repair ship deck: Mia looks smiling, holding something up with a wrench while Kofi looks talking, pointing, with the idea 'repair ships' front and center.",
+          "setting": "beach",
+          "background": "the deck of a cable repair ship at sea with a huge spool of black cable and a crane",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "wrench"
+            },
+            {
+              "name": "Kofi",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia",
+            "Kofi"
+          ],
+          "card_text": "REPAIR SHIPS",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "The internet isn't in the cloud. It's on the sea floor, and sharks are the least of its worries. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a seaside cable landing: Mia looks smiling, waving, with the idea 'on the sea floor' front and center.",
+          "setting": "beach",
+          "background": "a beach where a thick undersea cable comes out of the waves into a small landing station",
+          "actors": [
+            {
+              "name": "Mia",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mia"
+          ],
+          "card_text": "ON THE SEA FLOOR",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How Eleven Lines of Code Broke Thousands of Projects",
+      "description": "In March 2016, a developer unpublished his packages from npm, including left-pad, an 11-line function. Builds for tools like Babel broke around the world until npm restored it.",
+      "tags": [
+        "left-pad",
+        "npm left-pad",
+        "left pad incident",
+        "javascript",
+        "npm",
+        "open source",
+        "software dependencies",
+        "tech explained"
+      ],
+      "hashtags": [
+        "#coding",
+        "#tech",
+        "#javascript"
+      ],
+      "characters": [
+        {
+          "name": "Azer",
+          "look": "Real developer Azer Koçulu shown as a programmer with short brown hair and a beard in a grey hoodie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": true,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#757575",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Tess",
+          "look": "Composite software developer at a big company with curly brown hair in a purple shirt",
+          "skin": "medium",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#6A1B9A",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In March twenty sixteen, one developer removed eleven lines of code, and projects worldwide stopped building.",
+          "image_prompt": "Cartoon frame in a tech company office: Tess looks shocked, holding something up with a laptop, with the idea 'eleven lines' front and center.",
+          "setting": "office",
+          "background": "a tech company office where every screen shows a red build failed error",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "ELEVEN LINES",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "11 LINES"
+        },
+        {
+          "narration": "The code was called left-pad. It just added spaces to the start of a piece of text.",
+          "image_prompt": "Cartoon frame in a developer's home desk: Tess looks talking, pointing with a laptop, with the idea 'that's all it did' front and center.",
+          "setting": "home",
+          "background": "a developer's cluttered home desk with two monitors full of code and a mug",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "THAT'S ALL IT DID",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It lived on npm, a giant public JavaScript library that projects pull from automatically.",
+          "image_prompt": "Cartoon frame in a giant code library: Tess looks smiling, holding something up with a box, with the idea 'the code library' front and center.",
+          "setting": "office",
+          "background": "a huge digital library with shelves of glowing code packages stacked like blocks",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "THE CODE LIBRARY",
+          "icon": "house",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Its author, Azer Koçulu, clashed with the company Kik over a package he'd named kik. npm sided with Kik.",
+          "image_prompt": "Cartoon frame in a developer's home desk: Azer looks angry, hand on chin with a laptop, with the idea 'the name fight' front and center.",
+          "setting": "home",
+          "background": "a developer's cluttered home desk with two monitors full of code and a mug",
+          "actors": [
+            {
+              "name": "Azer",
+              "pose": "think",
+              "expression": "angry",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Azer"
+          ],
+          "card_text": "THE NAME FIGHT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "In protest, he removed more than two hundred and fifty of his packages, including left-pad.",
+          "image_prompt": "Cartoon frame in a developer's home desk: Azer looks angry, hands on hips, with the idea 'all of them, gone' front and center.",
+          "setting": "home",
+          "background": "a developer's cluttered home desk with two monitors full of code and a mug",
+          "actors": [
+            {
+              "name": "Azer",
+              "pose": "hips",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Azer"
+          ],
+          "card_text": "ALL OF THEM, GONE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "250+ PACKAGES"
+        },
+        {
+          "narration": "Big tools like Babel depended on it, often layers deep. Installs failed everywhere.",
+          "image_prompt": "Cartoon frame in a tech company office: Tess looks angry, shrugging with a laptop, with the idea 'build failed' front and center.",
+          "setting": "office",
+          "background": "a tech company office where every screen shows a red build failed error",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "shrug",
+              "expression": "angry",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "BUILD FAILED",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Major companies learned their software relied on a stranger's eleven lines.",
+          "image_prompt": "Cartoon frame in a tech company office: Tess looks shocked, hand on chin, with the idea 'who wrote this?' front and center.",
+          "setting": "office",
+          "background": "a tech company office where every screen shows a red build failed error",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "think",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "WHO WROTE THIS?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "npm took the unprecedented step of restoring left-pad, then changed its rules so older packages can't just vanish.",
+          "image_prompt": "Cartoon frame in a giant code library: Tess looks smiling, cheering with a laptop, with the idea 'new rules' front and center.",
+          "setting": "office",
+          "background": "a huge digital library with shelves of glowing code packages stacked like blocks",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "NEW RULES",
+          "icon": "lightbulb",
+          "sfx": "crayon_scribble",
+          "popup": ""
+        },
+        {
+          "narration": "Software is a tower of borrowed blocks. Pull one out, and it wobbles. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a giant code library: Tess looks smiling, waving, with the idea 'a tower of blocks' front and center.",
+          "setting": "office",
+          "background": "a huge digital library with shelves of glowing code packages stacked like blocks",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "A TOWER OF BLOCKS",
+          "icon": "chip",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "One Customer's Setting Knocked Major Websites Offline",
+      "description": "On June 8, 2021, one Fastly customer pushed a valid settings change that triggered a hidden bug, and 85% of Fastly's network returned errors, briefly breaking sites like Amazon and Reddit.",
+      "tags": [
+        "fastly outage",
+        "fastly outage 2021",
+        "cdn",
+        "content delivery network",
+        "internet outage",
+        "websites down",
+        "tech explained",
+        "internet infrastructure"
+      ],
+      "hashtags": [
+        "#internet",
+        "#tech",
+        "#outage"
+      ],
+      "characters": [
+        {
+          "name": "Omar",
+          "look": "Composite network engineer with short black hair and a beard in a navy hoodie",
+          "skin": "tan",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#283593",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Lily",
+          "look": "Composite news reader with a black bun in a yellow shirt",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#FBC02D",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "On June eighth, twenty twenty one, Amazon, Reddit, the New York Times and the UK government's website all broke at once.",
+          "image_prompt": "Cartoon frame in a busy sidewalk: Lily looks shocked, holding something up with a phone, with the idea 'everything broke at once' front and center.",
+          "setting": "city_street",
+          "background": "a busy city sidewalk where people stare at phones showing error messages",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "EVERYTHING BROKE AT ONCE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Visitors got blank pages and error messages.",
+          "image_prompt": "Cartoon frame in a living room: Lily looks angry, shrugging with a laptop, with the idea 'error pages' front and center.",
+          "setting": "home",
+          "background": "a living room where a laptop shows a blank error page instead of a news website",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "shrug",
+              "expression": "angry",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "ERROR PAGES",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The common link was Fastly, a company most people had never heard of.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks talking, pointing, with the idea 'meet fastly' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "MEET FASTLY",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Fastly stores copies of websites on servers around the world, close to you, so pages load fast.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks smiling, pointing with a laptop, with the idea 'copies close to you' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "COPIES CLOSE TO YOU",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "On May twelfth, Fastly rolled out software with a hidden bug. For almost four weeks, nothing happened.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks calm, standing with a coffee, with the idea 'a hidden bug' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "idle",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "A HIDDEN BUG",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "MAY 12"
+        },
+        {
+          "narration": "Then one customer pushed a perfectly valid settings change that happened to trigger it.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks shocked, holding something up with a laptop, with the idea 'one valid setting' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "ONE VALID SETTING",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "About eighty five percent of Fastly's network started returning errors. Fastly says it spotted the problem within a minute.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks shocked, pointing, with the idea 'eighty five percent down' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "EIGHTY FIVE PERCENT DOWN",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "85% ERRORS"
+        },
+        {
+          "narration": "Within forty nine minutes, ninety five percent of its network was back to normal.",
+          "image_prompt": "Cartoon frame in a network operations center: Omar looks smiling, cheering with a laptop, with the idea 'back in forty nine minutes' front and center.",
+          "setting": "office",
+          "background": "a network operations center with a world map of glowing server locations turning red",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "BACK IN FORTY NINE MINUTES",
+          "icon": "chart_up",
+          "sfx": "crayon_scribble",
+          "popup": "49 MINUTES"
+        },
+        {
+          "narration": "One normal setting from one customer briefly broke some of the biggest sites online. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a busy sidewalk: Lily looks smiling, waving with a phone, with the idea 'one setting' front and center.",
+          "setting": "city_street",
+          "background": "a busy city sidewalk where people stare at phones showing error messages",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "ONE SETTING",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The Typo That Knocked Amazon's Cloud Offline in 2017",
+      "description": "On February 28, 2017, one incorrectly entered command input removed far more Amazon S3 servers than intended, knocking out storage in Northern Virginia for about four hours.",
+      "tags": [
+        "aws outage",
+        "amazon s3 outage",
+        "s3 outage 2017",
+        "aws typo",
+        "cloud computing",
+        "us-east-1",
+        "tech explained",
+        "internet outage"
+      ],
+      "hashtags": [
+        "#aws",
+        "#tech",
+        "#outage"
+      ],
+      "characters": [
+        {
+          "name": "Ben",
+          "look": "Composite cloud engineer with short blond hair in a grey hoodie",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#546E7A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Zoe",
+          "look": "Composite app developer with long black hair and glasses in a red shirt",
+          "skin": "brown",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#C62828",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "On February twenty eighth, twenty seventeen, one mistyped command knocked out a huge part of Amazon's cloud.",
+          "image_prompt": "Cartoon frame in a cloud data center: Ben looks shocked, holding something up with a laptop, with the idea 'one mistyped command' front and center.",
+          "setting": "lab",
+          "background": "a vast cloud data center with rows of storage racks going dark one by one",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "ONE MISTYPED COMMAND",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "An engineer was checking why the billing system for Amazon's storage service, S three, was slow.",
+          "image_prompt": "Cartoon frame in a cloud company operations room: Ben looks thoughtful, hand on chin with a laptop, with the idea 'a slow billing system' front and center.",
+          "setting": "office",
+          "background": "a cloud company operations room with a big status dashboard showing everything green",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "A SLOW BILLING SYSTEM",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The plan was to remove a few servers. But one part of the command was entered incorrectly.",
+          "image_prompt": "Cartoon frame in a cloud company operations room: Ben looks calm, pointing with a laptop, with the idea 'one wrong input' front and center.",
+          "setting": "office",
+          "background": "a cloud company operations room with a big status dashboard showing everything green",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "ONE WRONG INPUT",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It removed a much bigger set, including servers that two key storage systems needed.",
+          "image_prompt": "Cartoon frame in a cloud data center: Ben looks shocked, shrugging, with the idea 'way too many servers' front and center.",
+          "setting": "lab",
+          "background": "a vast cloud data center with rows of storage racks going dark one by one",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "WAY TOO MANY SERVERS",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Those systems had to fully restart, which Amazon admitted it hadn't done in larger regions for years.",
+          "image_prompt": "Cartoon frame in a cloud data center: Ben looks worried, hand on chin, with the idea 'a full restart' front and center.",
+          "setting": "lab",
+          "background": "a vast cloud data center with rows of storage racks going dark one by one",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "A FULL RESTART",
+          "icon": "power",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In northern Virginia, the storage service stopped answering. Sites like Trello and Quora broke.",
+          "image_prompt": "Cartoon frame in a home office: Zoe looks angry, shrugging with a laptop, with the idea 'sites broke' front and center.",
+          "setting": "home",
+          "background": "a home office where a laptop shows a broken web app with missing images",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "shrug",
+              "expression": "angry",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "SITES BROKE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Even Amazon's status dashboard couldn't be updated at first, because it relied on the same storage.",
+          "image_prompt": "Cartoon frame in a cloud company operations room: Ben looks shocked, pointing, with the idea 'the dashboard broke too' front and center.",
+          "setting": "office",
+          "background": "a cloud company operations room with a big status dashboard showing everything green",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "THE DASHBOARD BROKE TOO",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Full recovery took about four hours. Amazon then made its tool remove servers slower.",
+          "image_prompt": "Cartoon frame in a cloud company operations room: Ben looks smiling, holding something up with a wrench, with the idea 'about four hours' front and center.",
+          "setting": "office",
+          "background": "a cloud company operations room with a big status dashboard showing everything green",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "ABOUT FOUR HOURS",
+          "icon": "clock",
+          "sfx": "crayon_scribble",
+          "popup": "~4 HOURS"
+        },
+        {
+          "narration": "One slip on one keyboard took down a slice of the internet. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a home office: Zoe looks smiling, waving with a laptop, with the idea 'one slip' front and center.",
+          "setting": "home",
+          "background": "a home office where a laptop shows a broken web app with missing images",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "ONE SLIP",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "The Blank Record That Broke Amazon's Cloud for 14 Hours",
+      "description": "In October 2025, a race condition left DynamoDB's DNS record in AWS us-east-1 empty. The disruption rippled through apps like Snapchat and Slack for roughly fourteen and a half hours.",
+      "tags": [
+        "aws outage",
+        "aws outage october 2025",
+        "us-east-1",
+        "dynamodb",
+        "dns",
+        "cloud outage",
+        "tech explained",
+        "internet infrastructure"
+      ],
+      "hashtags": [
+        "#aws",
+        "#tech",
+        "#outage"
+      ],
+      "characters": [
+        {
+          "name": "Nina",
+          "look": "Composite cloud reliability engineer with short black hair in a teal hoodie",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#00838F",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Jay",
+          "look": "Composite phone app user with spiky brown hair in a red hoodie",
+          "skin": "light",
+          "hair": "spiky",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#D32F2F",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In October twenty twenty five, apps from Snapchat to Slack started failing, because of one empty record inside Amazon's cloud.",
+          "image_prompt": "Cartoon frame in a city at night: Jay looks shocked, holding something up with a phone, with the idea 'one empty record' front and center.",
+          "setting": "night_city",
+          "background": "a night city where phone apps everywhere show error messages",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "ONE EMPTY RECORD",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "It began just before midnight, Pacific time, in Amazon's original region in northern Virginia.",
+          "image_prompt": "Cartoon frame in a cloud operations room: Nina looks worried, pointing with a laptop, with the idea 'northern virginia' front and center.",
+          "setting": "office",
+          "background": "a cloud operations room at night with alarms flashing on a map of northern Virginia",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "NORTHERN VIRGINIA",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "US-EAST-1"
+        },
+        {
+          "narration": "The trouble hit DynamoDB, a database countless apps and Amazon services depend on.",
+          "image_prompt": "Cartoon frame in a cloud data center: Nina looks talking, holding something up with a laptop, with the idea 'dynamodb' front and center.",
+          "setting": "lab",
+          "background": "a cloud data center with server racks and a giant glowing address book with one blank page",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "DYNAMODB",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Apps find it using DNS, the internet's address book. And its address book entry had gone blank.",
+          "image_prompt": "Cartoon frame in a cloud data center: Nina looks shocked, pointing, with the idea 'a blank address' front and center.",
+          "setting": "lab",
+          "background": "a cloud data center with server racks and a giant glowing address book with one blank page",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "A BLANK ADDRESS",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Two automated systems updating that entry got out of sync, and a cleanup process deleted the one in use.",
+          "image_prompt": "Cartoon frame in a cloud data center: Nina looks thoughtful, hand on chin with a paper, with the idea 'out of sync' front and center.",
+          "setting": "lab",
+          "background": "a cloud data center with server racks and a giant glowing address book with one blank page",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "OUT OF SYNC",
+          "icon": "robot",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "DynamoDB was back within about three hours, but the damage had spread.",
+          "image_prompt": "Cartoon frame in a cloud operations room: Nina looks worried, holding something up with a laptop, with the idea 'the damage spread' front and center.",
+          "setting": "office",
+          "background": "a cloud operations room at night with alarms flashing on a map of northern Virginia",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "THE DAMAGE SPREAD",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Other Amazon systems that relied on it struggled to launch servers and route traffic.",
+          "image_prompt": "Cartoon frame in a cloud operations room: Nina looks sad, shrugging, with the idea 'tangled up' front and center.",
+          "setting": "office",
+          "background": "a cloud operations room at night with alarms flashing on a map of northern Virginia",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "TANGLED UP",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Amazon said the event didn't fully end until mid-afternoon the next day. Roughly fourteen and a half hours.",
+          "image_prompt": "Cartoon frame in a cloud operations room: Nina looks smiling, cheering with a laptop, with the idea 'fourteen and a half hours' front and center.",
+          "setting": "office",
+          "background": "a cloud operations room at night with alarms flashing on a map of northern Virginia",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "FOURTEEN AND A HALF HOURS",
+          "icon": "clock",
+          "sfx": "crayon_scribble",
+          "popup": "~14.5 HOURS"
+        },
+        {
+          "narration": "One blank entry in one region rippled across the internet. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a city at night: Jay looks smiling, waving with a phone, with the idea 'one blank entry' front and center.",
+          "setting": "night_city",
+          "background": "a night city where phone apps everywhere show error messages",
+          "actors": [
+            {
+              "name": "Jay",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jay"
+          ],
+          "card_text": "ONE BLANK ENTRY",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

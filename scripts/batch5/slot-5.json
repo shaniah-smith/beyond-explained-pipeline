@@ -1,0 +1,4271 @@
+{
+ "topic": "WeWork: from a forty seven billion dollar valuation to bankruptcy",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "long_form": {
+  "title": "How WeWork Went From $47 Billion to Bankrupt",
+  "alt_titles": [
+   "WeWork Was Worth $47 Billion. Then It Went Bankrupt",
+   "The Office Startup That Lost $40 Billion in Nine Months",
+   "How a Desk Rental Company Fooled Itself Into $47 Billion",
+   "WeWork's IPO Filing Revealed Everything"
+  ],
+  "description": "In January twenty nineteen, WeWork was valued at forty seven billion dollars. Nine months later its IPO was pulled, and in November twenty twenty three it filed for bankruptcy. The story of SoftBank's billions, a filing that opened the books, a famous exit package, a SPAC, and the math of long leases and short memberships.",
+  "hashtags": [
+   "#wework",
+   "#business",
+   "#money"
+  ],
+  "tags": [
+   "wework",
+   "wework bankruptcy",
+   "wework ipo",
+   "adam neumann",
+   "softbank",
+   "masayoshi son",
+   "vision fund",
+   "we company",
+   "community adjusted ebitda",
+   "wework s-1",
+   "wework spac",
+   "bowx",
+   "startup collapse",
+   "startup valuation",
+   "coworking",
+   "business explained",
+   "money explained",
+   "animated explainer",
+   "business story",
+   "unicorn startup"
+  ],
+  "thumbnail_prompt": "A stunned founder in a black t-shirt standing in an empty coworking office as a giant glowing forty seven billion price tag cracks and crumbles into a red downward arrow, with a FOR LEASE sign in the window.",
+  "thumbnail_text": "$47 BILLION TO ZERO",
+  "thumbnail_icon": "chart_down",
+  "thumb": {
+   "top": "FROM $47 BILLION",
+   "red": "TO BANKRUPT",
+   "prop": "chart_down",
+   "setting": "office",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Adam",
+    "look": "Real WeWork co-founder Adam Neumann shown as a tall energetic entrepreneur with long dark hair in a black t-shirt",
+    "skin": "light",
+    "hair": "long",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#212121",
+    "bottom": "#37474F",
+    "hat": "none"
+   },
+   {
+    "name": "Miguel",
+    "look": "Real WeWork co-founder Miguel McKelvey shown as a tall architect with short brown hair in a grey shirt",
+    "skin": "tan",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#78909C",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Masa",
+    "look": "Real SoftBank founder Masayoshi Son shown as a calm investor, mostly bald, in a dark navy suit",
+    "skin": "light",
+    "hair": "bald",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "suit",
+    "top": "#1A237E",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Priya",
+    "look": "Composite freelance designer and coworking member with a black ponytail in a teal hoodie",
+    "skin": "brown",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#00897B",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Nora",
+    "look": "Composite Wall Street analyst with short red hair and glasses in a charcoal suit",
+    "skin": "fair",
+    "hair": "short",
+    "hair_color": "red",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#424242",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Frank",
+    "look": "Composite office building landlord with grey hair and a grey beard in a brown vest and flat cap",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": true,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#6D4C41",
+    "bottom": "#3E2723",
+    "hat": "flatcap"
+   }
+  ],
+  "chapters": [
+   "The Forty Seven Billion Dollar Question",
+   "A Desk in SoHo",
+   "The Tech Company That Rented Offices",
+   "SoftBank's Big Bet",
+   "The Filing That Opened the Books",
+   "Six Days in September",
+   "The Exit Package",
+   "The Long Way Down"
+  ],
+  "scenes": [
+   {
+    "narration": "In January twenty nineteen, a company that mostly rented out office desks was valued at forty seven billion dollars.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smiling, cheering with a money, with the idea 'forty seven billion' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "FORTY SEVEN BILLION",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "popup": "$47 BILLION",
+    "scene_number": 1,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "On paper, that made it one of the most valuable private startups in America, worth more than many famous companies you could buy on the stock market.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, pointing with a paper, with the idea 'worth more than giants' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "WORTH MORE THAN GIANTS",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 2,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "Less than five years later, in November twenty twenty three, the very same company filed for bankruptcy.",
+    "image_prompt": "Cartoon frame in a bankruptcy court: Adam looks sad, standing, with the idea 'bankrupt' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled New Jersey bankruptcy courtroom with a judge's bench and stacks of lease papers",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "BANKRUPT",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "NOV 2023",
+    "scene_number": 3,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "Its name was WeWork. And its story is about what happens when a brilliant pitch runs straight into cold, hard math.",
+    "image_prompt": "Cartoon frame in a Manhattan street: Adam looks smug, waving while Nora looks worried, hand on chin with a paper, with the idea 'pitch versus math' front and center.",
+    "setting": "city_street",
+    "background": "a busy Manhattan street with glass towers and a big glowing WeWork-style sign on an old brick building",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "wave",
+      "expression": "smug",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "worried",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam",
+     "Nora"
+    ],
+    "card_text": "PITCH VERSUS MATH",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 4,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "Because WeWork didn't own some magic new technology. Mostly, it signed long leases on office space, fixed it up beautifully, and rented it out again in smaller pieces.",
+    "image_prompt": "Cartoon frame in a coworking space: Priya looks smiling, holding something up with a coffee, with the idea 'rent, split, re-rent' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "RENT, SPLIT, RE-RENT",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 5,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "So how does a middleman for office space become worth forty seven billion dollars? And how does that number fall apart so fast?",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks thoughtful, shrugging, with the idea 'how did it happen' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "HOW DID IT HAPPEN",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 6,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "To answer that, we have to go back to one small building in New York, two founders, and a very big dream.",
+    "image_prompt": "Cartoon frame in a Manhattan street: Adam looks smiling, pointing while Miguel looks smiling, standing, with the idea 'one small building' front and center.",
+    "setting": "city_street",
+    "background": "a busy Manhattan street with glass towers and a big glowing WeWork-style sign on an old brick building",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "point",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Miguel",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam",
+     "Miguel"
+    ],
+    "card_text": "ONE SMALL BUILDING",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 7,
+    "chapter": "The Forty Seven Billion Dollar Question"
+   },
+   {
+    "narration": "In two thousand eight, Adam Neumann, an Israeli entrepreneur living in New York, teamed up with an architect named Miguel McKelvey.",
+    "image_prompt": "Cartoon frame in a Manhattan street: Adam looks smiling, waving while Miguel looks smiling, waving, with the idea 'two founders' front and center.",
+    "setting": "city_street",
+    "background": "a busy Manhattan street with glass towers and a big glowing WeWork-style sign on an old brick building",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Miguel",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam",
+     "Miguel"
+    ],
+    "card_text": "TWO FOUNDERS",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "2008",
+    "scene_number": 8,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "Their first shared office business, in Brooklyn, was called Green Desk. It rented eco friendly workspace to small companies and freelancers.",
+    "image_prompt": "Cartoon frame in a coworking space: Miguel looks talking, pointing while Priya looks smiling, holding something up with a laptop, with the idea 'green desk' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Miguel",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Miguel",
+     "Priya"
+    ],
+    "card_text": "GREEN DESK",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 9,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "They sold their stake in Green Desk, and in twenty ten, they opened the first WeWork in Manhattan's SoHo neighborhood.",
+    "image_prompt": "Cartoon frame in a Manhattan street: Adam looks smiling, cheering while Miguel looks smiling, cheering, with the idea 'the first wework' front and center.",
+    "setting": "city_street",
+    "background": "a busy Manhattan street with glass towers and a big glowing WeWork-style sign on an old brick building",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Miguel",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam",
+     "Miguel"
+    ],
+    "card_text": "THE FIRST WEWORK",
+    "icon": "house",
+    "sfx": "cash_register",
+    "popup": "SOHO, 2010",
+    "scene_number": 10,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "The idea was simple. Take a big empty floor, split it into small glass offices and open desks, then add free coffee, beer on tap, and lots of events.",
+    "image_prompt": "Cartoon frame in a coworking space: Priya looks smiling, holding something up with a coffee, with the idea 'glass, coffee, beer' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "GLASS, COFFEE, BEER",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 11,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "Freelancers and tiny startups loved it. They could rent one desk by the month, instead of signing a lease for years on an entire office.",
+    "image_prompt": "Cartoon frame in a coworking space: Priya looks smiling, cheering with a laptop, with the idea 'one desk a month' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "ONE DESK A MONTH",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 12,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "And Neumann was a gifted salesman. He didn't pitch square feet. He pitched community, energy, and the feeling of belonging to something bigger.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks talking, pointing, with the idea 'selling community' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "SELLING COMMUNITY",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 13,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "Investors started to listen. By twenty fifteen, reports put WeWork's value at around ten billion dollars.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smug, holding something up with a money, with the idea 'ten billion' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "TEN BILLION",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "~$10 BILLION",
+    "scene_number": 14,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "For a company that was only five years old, and that rented space it didn't own, that was already an astonishing number. And it was only the beginning.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks thoughtful, hand on chin with a paper, with the idea 'only the beginning' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "ONLY THE BEGINNING",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 15,
+    "chapter": "A Desk in SoHo"
+   },
+   {
+    "narration": "Here's where the tension starts. Renting out office space is an old business, with thin profits. Investors don't usually pay sky high prices for landlords.",
+    "image_prompt": "Cartoon frame in a landlord's office: Frank looks calm, shrugging with a paper, with the idea 'an old business' front and center.",
+    "setting": "office",
+    "background": "a building owner's office with blueprints of office towers and a wall of long lease contracts",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "AN OLD BUSINESS",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 16,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "But tech companies get huge valuations, because software can grow fast without costing much more to run. One more user costs almost nothing.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks talking, pointing, with the idea 'why tech gets more' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "WHY TECH GETS MORE",
+    "icon": "chip",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 17,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "So WeWork described itself as much more than real estate. It talked about technology, data, and a global community platform.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smiling, pointing with a laptop, with the idea 'more than real estate' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "MORE THAN REAL ESTATE",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 18,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "Underneath all the branding, the model worked like this. WeWork signed leases on whole floors, or even entire buildings, often lasting ten years or more.",
+    "image_prompt": "Cartoon frame in a landlord's office: Frank looks smiling, holding something up with a paper while Adam looks smiling, holding something up with a paper, with the idea 'long leases' front and center.",
+    "setting": "office",
+    "background": "a building owner's office with blueprints of office towers and a wall of long lease contracts",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Adam"
+    ],
+    "card_text": "LONG LEASES",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 19,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "Then it rented that space out to members, on contracts that could be as short as a single month.",
+    "image_prompt": "Cartoon frame in a coworking space: Priya looks smiling, holding something up with a phone, with the idea 'short memberships' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "SHORT MEMBERSHIPS",
+    "icon": "person",
+    "sfx": "crayon_scribble",
+    "popup": "MONTH TO MONTH",
+    "scene_number": 20,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "In good times, that's a great spread. You pay the landlord less per desk than your members pay you, and you pocket the difference.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks smiling, pointing, with the idea 'the spread' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "THE SPREAD",
+    "icon": "scale",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 21,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "But notice the danger. WeWork's costs were locked in for years. Much of its income could walk out the door in a matter of weeks.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks worried, pointing, with the idea 'locked costs' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "LOCKED COSTS",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 22,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "If a recession hit, members could simply leave. The rent bills would keep coming, every single month.",
+    "image_prompt": "Cartoon frame in an empty coworking space: Frank looks smug, holding something up with a paper while Adam looks worried, standing, with the idea 'the bills keep coming' front and center.",
+    "setting": "office",
+    "background": "an empty coworking floor with stacked chairs, dark glass offices and a FOR LEASE sign in the window",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Adam",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Adam"
+    ],
+    "card_text": "THE BILLS KEEP COMING",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 23,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "Still, WeWork grew at an incredible pace, opening location after location, in city after city, all around the world.",
+    "image_prompt": "Cartoon frame in the Manhattan skyline at night: Adam looks smiling, cheering, with the idea 'city after city' front and center.",
+    "setting": "night_city",
+    "background": "the Manhattan skyline at night with glowing office towers and empty lit floors",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "CITY AFTER CITY",
+    "icon": "globe",
+    "sfx": "cash_register",
+    "popup": "",
+    "scene_number": 24,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "By the middle of twenty nineteen, its filing would list more than five hundred locations, in over a hundred cities, across dozens of countries. In some big cities, it grew into one of the biggest names in office space.",
+    "image_prompt": "Cartoon frame in the Manhattan skyline at night: Nora looks shocked, pointing with a paper, with the idea 'hundreds of locations' front and center.",
+    "setting": "night_city",
+    "background": "the Manhattan skyline at night with glowing office towers and empty lit floors",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "HUNDREDS OF LOCATIONS",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "500+ LOCATIONS",
+    "scene_number": 25,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "And growing that fast required something WeWork never seemed to have enough of. Cash. Mountains of it.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks worried, shrugging with a money, with the idea 'it needed cash' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "IT NEEDED CASH",
+    "icon": "money",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 26,
+    "chapter": "The Tech Company That Rented Offices"
+   },
+   {
+    "narration": "Enter Masayoshi Son, the founder of Japan's SoftBank, and one of the boldest tech investors on the planet.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks smug, standing, with the idea 'enter softbank' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "ENTER SOFTBANK",
+    "icon": "bank",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 27,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "In twenty seventeen, SoftBank and its giant new Vision Fund began pouring billions of dollars into WeWork.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks smiling, holding something up with a money while Adam looks smiling, cheering, with the idea 'billions pour in' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Adam",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "BILLIONS POUR IN",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "2017",
+    "scene_number": 28,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "Accounts of the deal say the first meeting that led to it was remarkably short. Son was famous for big, fast bets on founders he believed in.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks talking, pointing while Adam looks smiling, hand on chin, with the idea 'a very short meeting' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Adam",
+      "pose": "think",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "A VERY SHORT MEETING",
+    "icon": "clock",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 29,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "With that money, WeWork's ambitions kept expanding. A school for kids. Apartment buildings. Even a gym, all under the We brand.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smiling, pointing, with the idea 'schools, homes, gyms' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "SCHOOLS, HOMES, GYMS",
+    "icon": "house",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 30,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "Late in twenty eighteen, SoftBank reportedly discussed a deal of around sixteen billion dollars that would have given it control of the company.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks thoughtful, hand on chin with a paper, with the idea 'a sixteen billion plan' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "A SIXTEEN BILLION PLAN",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "popup": "~$16 BILLION",
+    "scene_number": 31,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "But SoftBank's own shares had been falling, and its investors were nervous. The giant plan was sharply scaled back.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks worried, pointing with a paper, with the idea 'plan scaled back' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "PLAN SCALED BACK",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 32,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "Instead, in January twenty nineteen, SoftBank put in about two billion dollars more, in a round that valued WeWork at forty seven billion.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks smug, holding something up with a money while Adam looks smiling, cheering, with the idea 'the forty seven billion round' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Adam",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "THE FORTY SEVEN BILLION ROUND",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "$47 BILLION",
+    "scene_number": 33,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "WeWork even renamed its parent company The We Company, to show it was about far more than offices.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smug, waving, with the idea 'the we company' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "wave",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "THE WE COMPANY",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 34,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "By then, SoftBank and its fund had committed more than ten billion dollars since twenty seventeen.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks calm, standing, with the idea 'over ten billion in' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "OVER TEN BILLION IN",
+    "icon": "bank",
+    "sfx": "cash_register",
+    "popup": "$10B+",
+    "scene_number": 35,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "But a forty seven billion dollar price tag has a catch. Sooner or later, somebody else has to agree it's worth that much.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks thoughtful, hand on chin, with the idea 'the catch' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "THE CATCH",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 36,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "For investors to cash out, WeWork needed to go public, and sell its shares on the stock market. And to do that, it had to open its books to everyone.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks calm, holding something up with a paper, with the idea 'time to go public' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "TIME TO GO PUBLIC",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "IPO",
+    "scene_number": 37,
+    "chapter": "SoftBank's Big Bet"
+   },
+   {
+    "narration": "In August twenty nineteen, WeWork's parent filed its S one. That's the long document a company must publish before selling shares to the public.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks calm, holding something up with a paper, with the idea 'the s one' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "THE S ONE",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "S-1 FILED",
+    "scene_number": 38,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "Suddenly, anyone could read the real numbers. And a lot of people did, line by line.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks thoughtful, hand on chin with a magnifier, with the idea 'the real numbers' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "magnifier"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "THE REAL NUMBERS",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 39,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "In twenty eighteen, revenue had roughly doubled, to about one point eight billion dollars. Impressive growth.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks smiling, pointing with a paper, with the idea 'revenue doubled' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "REVENUE DOUBLED",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "$1.8 BILLION",
+    "scene_number": 40,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "But the net loss was even bigger. About one point nine billion dollars. The company lost more money than it brought in.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, pointing with a paper, with the idea 'lost more than it made' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "LOST MORE THAN IT MADE",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "-$1.9 BILLION",
+    "scene_number": 41,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "And there was a strange number from a year earlier. When WeWork sold bonds, it had promoted a measure it called community adjusted EBITDA.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks thoughtful, pointing, with the idea 'community adjusted' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "COMMUNITY ADJUSTED",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 42,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "It took profit and stripped out many costs, like marketing, design, and the expense of opening new locations. By that yardstick, twenty eighteen showed a gain of about four hundred sixty seven million dollars.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks smug, holding something up with a paper, with the idea 'a profit, sort of' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A PROFIT, SORT OF",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "+$467 MILLION",
+    "scene_number": 43,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "Critics mocked it. Leaving out the cost of growing, for a company whose whole plan was growing, made the business look much healthier than it was.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks angry, shrugging, with the idea 'critics mocked it' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "shrug",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "CRITICS MOCKED IT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 44,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "The S one didn't use that phrase. But it showed something bigger. Future lease payments of about forty seven billion dollars.",
+    "image_prompt": "Cartoon frame in a landlord's office: Frank looks smug, holding something up with a paper, with the idea 'forty seven billion in leases' front and center.",
+    "setting": "office",
+    "background": "a building owner's office with blueprints of office towers and a wall of long lease contracts",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "FORTY SEVEN BILLION IN LEASES",
+    "icon": "house",
+    "sfx": "bass_thud",
+    "popup": "$47B LEASES",
+    "scene_number": 45,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "Almost exactly the size of the company's valuation. Except one was a hope investors were betting on. The other was a bill.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks worried, pointing, with the idea 'a hope and a bill' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A HOPE AND A BILL",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 46,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "Then readers found the details about who controlled the company. Neumann's special shares were set to carry twenty votes each.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, pointing with a paper while Adam looks smug, standing, with the idea 'twenty votes a share' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Adam",
+      "pose": "idle",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora",
+     "Adam"
+    ],
+    "card_text": "TWENTY VOTES A SHARE",
+    "icon": "power",
+    "sfx": "paper_flip",
+    "popup": "20 VOTES",
+    "scene_number": 47,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "That meant he could keep control of WeWork even after ordinary investors bought in.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks worried, hand on chin, with the idea 'founder control' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "FOUNDER CONTROL",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 48,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "The filing showed WeWork had leased space in buildings Neumann had invested in, and that the company had made loans to him.",
+    "image_prompt": "Cartoon frame in a landlord's office: Nora looks worried, holding something up with a magnifier while Adam looks calm, shrugging, with the idea 'conflicts of interest' front and center.",
+    "setting": "office",
+    "background": "a building owner's office with blueprints of office towers and a wall of long lease contracts",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "left",
+      "prop": "magnifier"
+     },
+     {
+      "name": "Adam",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora",
+     "Adam"
+    ],
+    "card_text": "CONFLICTS OF INTEREST",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 49,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "It also showed the company had paid an entity he controlled about five point nine million dollars in stock, for the rights to the word We.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, pointing with a paper, with the idea 'paid for the word we' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "PAID FOR THE WORD WE",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$5.9 MILLION",
+    "scene_number": 50,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "After a wave of criticism, Neumann gave that payment back.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks calm, holding something up with a paper, with the idea 'payment returned' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "PAYMENT RETURNED",
+    "icon": "money",
+    "sfx": "paper_flip",
+    "popup": "RETURNED",
+    "scene_number": 51,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "The filing even opened with a lofty mission, to elevate the world's consciousness. From an office company, Wall Street wasn't sure what to make of that.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks thoughtful, shrugging with a paper, with the idea 'elevate consciousness' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "ELEVATE CONSCIOUSNESS",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 52,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "The books were open. And investors did not like the story they told.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks angry, hands on hips, with the idea 'investors said no' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "INVESTORS SAID NO",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 53,
+    "chapter": "The Filing That Opened the Books"
+   },
+   {
+    "narration": "Some bankers had reportedly pitched valuations far above forty seven billion dollars. Now, demand from big investors looked weak.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks worried, pointing with a paper, with the idea 'weak demand' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "WEAK DEMAND",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 54,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "Reports said WeWork was considering cutting its target valuation by more than half, just to get the deal done.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, holding something up with a paper, with the idea 'cut by half' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "CUT BY HALF",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "-50%+",
+    "scene_number": 55,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "The company rushed to make changes. It reduced Neumann's voting power, and said he would hand back any profits from real estate deals with the company.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks worried, shrugging with a paper, with the idea 'rushed changes' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "RUSHED CHANGES",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 56,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "It also removed his wife, Rebekah, from a role in choosing a future chief executive.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Nora looks calm, holding something up with a paper, with the idea 'succession rewritten' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "SUCCESSION REWRITTEN",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 57,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "It wasn't enough. Press coverage of how the company was run kept piling up, and investors kept asking a simple question.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks worried, hand on chin with a paper, with the idea 'the coverage piled up' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "THE COVERAGE PILED UP",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 58,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "If one founder controls everything, who holds him accountable when things go wrong?",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks thoughtful, shrugging, with the idea 'who is accountable' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "shrug",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "WHO IS ACCOUNTABLE",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "Then the biggest outside shareholder turned against the plan. SoftBank, which had the most money on the line, reportedly pushed for a change at the top.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks angry, hands on hips, with the idea 'softbank turns' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "SOFTBANK TURNS",
+    "icon": "bank",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 60,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "On September twenty fourth, twenty nineteen, Neumann stepped down as chief executive and gave up majority voting control. He stayed on as non executive chairman.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks sad, standing, with the idea 'the ceo steps down' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "THE CEO STEPS DOWN",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "popup": "SEPT 24, 2019",
+    "scene_number": 61,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "Six days later, on September thirtieth, the company officially withdrew its IPO.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, holding something up with a paper, with the idea 'ipo withdrawn' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "IPO WITHDRAWN",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "SEPT 30, 2019",
+    "scene_number": 62,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "Think about how fast that was. In about six weeks, WeWork went from filing to go public, to losing its chief executive, to cancelling the whole thing.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks shocked, pointing, with the idea 'six weeks' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "SIX WEEKS",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "~6 WEEKS",
+    "scene_number": 63,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "And without the IPO, a six billion dollar loan deal that depended on it was in danger too.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks worried, pointing, with the idea 'six billion at risk' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "SIX BILLION AT RISK",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "$6 BILLION",
+    "scene_number": 64,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "WeWork had been spending cash at a ferocious pace, and its runway was getting short. Without fresh money, it could reportedly run out within months.",
+    "image_prompt": "Cartoon frame in an empty coworking space: Adam looks worried, hand on chin, with the idea 'running out of cash' front and center.",
+    "setting": "office",
+    "background": "an empty coworking floor with stacked chairs, dark glass offices and a FOR LEASE sign in the window",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "RUNNING OUT OF CASH",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 65,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "The company valued at forty seven billion dollars in January was, by October, desperately looking for a rescue.",
+    "image_prompt": "Cartoon frame in the Manhattan skyline at night: Adam looks sad, shrugging, with the idea 'looking for a rescue' front and center.",
+    "setting": "night_city",
+    "background": "the Manhattan skyline at night with glowing office towers and empty lit floors",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "shrug",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "LOOKING FOR A RESCUE",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 66,
+    "chapter": "Six Days in September"
+   },
+   {
+    "narration": "The rescuer turned out to be the same investor that had pumped up the valuation in the first place. SoftBank.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks calm, holding something up with a briefcase, with the idea 'the rescuer' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "THE RESCUER",
+    "icon": "bank",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 67,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "On October twenty second, twenty nineteen, they announced a bailout. About five billion dollars in new financing, plus speeding up a one and a half billion dollar investment.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks calm, holding something up with a money, with the idea 'the bailout' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "THE BAILOUT",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "~$5B + $1.5B",
+    "scene_number": 68,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "In return, SoftBank would take control. Reports said the deal valued WeWork at less than eight billion dollars.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, pointing with a paper, with the idea 'under eight billion' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "UNDER EIGHT BILLION",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "<$8 BILLION",
+    "scene_number": 69,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "From forty seven billion to under eight, in roughly nine months. One of the steepest falls in startup history.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks shocked, pointing, with the idea 'forty seven to eight' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "FORTY SEVEN TO EIGHT",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "$47B TO <$8B",
+    "scene_number": 70,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "Soon after, WeWork announced thousands of layoffs, reportedly about two thousand four hundred jobs, as it tried to stop the bleeding.",
+    "image_prompt": "Cartoon frame in an empty coworking space: Priya looks sad, standing with a box, with the idea 'thousands let go' front and center.",
+    "setting": "office",
+    "background": "an empty coworking floor with stacked chairs, dark glass offices and a FOR LEASE sign in the window",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "THOUSANDS LET GO",
+    "icon": "person",
+    "sfx": "paper_flip",
+    "popup": "~2,400 JOBS",
+    "scene_number": 71,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "Then came the part that made headlines everywhere. Neumann's own exit package.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Adam looks smug, holding something up with a briefcase, with the idea 'the exit package' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "center",
+      "prop": "briefcase"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "THE EXIT PACKAGE",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 72,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "SoftBank agreed to let him sell it about nine hundred seventy million dollars worth of his shares.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks calm, holding something up with a money while Adam looks smiling, holding something up with a paper, with the idea 'a share sale' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "money"
+     },
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "A SHARE SALE",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$970 MILLION",
+    "scene_number": 73,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "It also offered a five hundred million dollar credit line to help pay off his bank loans, and a one hundred eighty five million dollar consulting fee.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks calm, pointing while Adam looks smug, holding something up with a money, with the idea 'credit and a fee' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "point",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Adam",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "right",
+      "prop": "money"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "CREDIT AND A FEE",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "$500M + $185M",
+    "scene_number": 74,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "Some headlines added it all up to as much as one point seven billion dollars.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks angry, holding something up with a paper, with the idea 'up to one point seven billion' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "UP TO ONE POINT SEVEN BILLION",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "popup": "UP TO $1.7B",
+    "scene_number": 75,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "To be fair, the full deal never played out as first written. In twenty twenty, SoftBank backed out of a larger share purchase, and Neumann's side sued.",
+    "image_prompt": "Cartoon frame in a bankruptcy court: Masa looks calm, shrugging while Adam looks angry, pointing, with the idea 'the deal unravels' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled New Jersey bankruptcy courtroom with a judge's bench and stacks of lease papers",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Adam",
+      "pose": "point",
+      "expression": "angry",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa",
+     "Adam"
+    ],
+    "card_text": "THE DEAL UNRAVELS",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 76,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "They settled in twenty twenty one, with a smaller, revised deal. But for many people, the picture had already stuck.",
+    "image_prompt": "Cartoon frame in a bankruptcy court: Nora looks thoughtful, hand on chin with a paper, with the idea 'a smaller settlement' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled New Jersey bankruptcy courtroom with a judge's bench and stacks of lease papers",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A SMALLER SETTLEMENT",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 77,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "Employees were losing their jobs, while the founder's exit deal was reported to be worth more than a billion dollars. That contrast became the symbol of the whole saga.",
+    "image_prompt": "Cartoon frame in a city sidewalk: Priya looks sad, standing with a box while Adam looks smug, waving, with the idea 'the symbol' front and center.",
+    "setting": "city_street",
+    "background": "a city sidewalk lined with office buildings and FOR LEASE signs in some windows",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left",
+      "prop": "box"
+     },
+     {
+      "name": "Adam",
+      "pose": "wave",
+      "expression": "smug",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya",
+     "Adam"
+    ],
+    "card_text": "THE SYMBOL",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 78,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "But WeWork itself wasn't finished. It had new bosses, fresh money from SoftBank, and a plan to finally make the business work.",
+    "image_prompt": "Cartoon frame in a startup headquarters: Masa looks thoughtful, pointing, with the idea 'not finished yet' front and center.",
+    "setting": "office",
+    "background": "a flashy startup headquarters with a giant valuation number on a screen and bean bags everywhere",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "NOT FINISHED YET",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 79,
+    "chapter": "The Exit Package"
+   },
+   {
+    "narration": "Under new management, WeWork cut costs, closed weaker locations, and sold or shut down side businesses.",
+    "image_prompt": "Cartoon frame in an empty coworking space: Masa looks calm, pointing with a paper, with the idea 'cutting back' front and center.",
+    "setting": "office",
+    "background": "an empty coworking floor with stacked chairs, dark glass offices and a FOR LEASE sign in the window",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "point",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "CUTTING BACK",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 80,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "Then, in early twenty twenty, the pandemic hit, and offices around the world emptied almost overnight.",
+    "image_prompt": "Cartoon frame in an empty coworking space: Priya looks worried, standing with a laptop, with the idea 'offices empty' front and center.",
+    "setting": "office",
+    "background": "an empty coworking floor with stacked chairs, dark glass offices and a FOR LEASE sign in the window",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "OFFICES EMPTY",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "2020",
+    "scene_number": 81,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "For a company whose whole income depended on people coming into shared offices, it was a nightmare.",
+    "image_prompt": "Cartoon frame in a small apartment: Priya looks sad, holding something up with a laptop, with the idea 'a nightmare' front and center.",
+    "setting": "home",
+    "background": "a small apartment with a laptop on the kitchen table and a video call frozen on screen",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "sad",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "A NIGHTMARE",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 82,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "Yet, in October twenty twenty one, WeWork finally made it onto the stock market. Not through a classic IPO, but through something called a SPAC.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks thoughtful, pointing with a paper, with the idea 'enter the spac' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "ENTER THE SPAC",
+    "icon": "chart_up",
+    "sfx": "paper_flip",
+    "popup": "OCT 2021",
+    "scene_number": 83,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "A SPAC is a shell company. It lists on the stock market first, with no business of its own, and then merges with a private company to take it public.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks talking, pointing, with the idea 'what is a spac' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "WHAT IS A SPAC",
+    "icon": "question",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 84,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "WeWork merged with one called BowX, in a deal that valued it at about nine billion dollars, including debt. A fifth of its old peak.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks calm, holding something up with a paper, with the idea 'nine billion' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "NINE BILLION",
+    "icon": "money",
+    "sfx": "cash_register",
+    "popup": "~$9 BILLION",
+    "scene_number": 85,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "And its first day of trading actually went well. The shares jumped more than thirteen percent.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks smiling, cheering, with the idea 'a good first day' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A GOOD FIRST DAY",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "+13%",
+    "scene_number": 86,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "But the core problem had never gone away. Long, expensive leases on one side. Short, uncertain memberships on the other.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Frank looks smug, holding something up with a paper while Priya looks worried, shrugging with a phone, with the idea 'the same problem' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "smug",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Priya",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "right",
+      "prop": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Priya"
+    ],
+    "card_text": "THE SAME PROBLEM",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 87,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "Remote and hybrid work stuck around long after lockdowns ended. Interest rates climbed, making money more expensive. And WeWork kept losing money, quarter after quarter.",
+    "image_prompt": "Cartoon frame in a city sidewalk: Nora looks worried, pointing with a paper, with the idea 'still losing money' front and center.",
+    "setting": "city_street",
+    "background": "a city sidewalk lined with office buildings and FOR LEASE signs in some windows",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "STILL LOSING MONEY",
+    "icon": "chart_down",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 88,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "In August twenty twenty three, the company warned there was substantial doubt it could keep going. Its share price had collapsed, and it soon did a one for forty reverse stock split.",
+    "image_prompt": "Cartoon frame in a Wall Street office: Nora looks shocked, holding something up with a paper, with the idea 'substantial doubt' front and center.",
+    "setting": "office",
+    "background": "a Wall Street analyst's office with glowing stock charts and stacks of thick filings",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "hold",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "SUBSTANTIAL DOUBT",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "1-FOR-40",
+    "scene_number": 89,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "On November sixth, twenty twenty three, WeWork filed for Chapter eleven bankruptcy protection in New Jersey.",
+    "image_prompt": "Cartoon frame in a bankruptcy court: Frank looks angry, holding something up with a paper, with the idea 'chapter eleven' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled New Jersey bankruptcy courtroom with a judge's bench and stacks of lease papers",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hold",
+      "expression": "angry",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank"
+    ],
+    "card_text": "CHAPTER ELEVEN",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "NOV 6, 2023",
+    "scene_number": 90,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "The company that once carried a forty seven billion dollar price tag was now asking a judge to let it walk away from leases it couldn't afford.",
+    "image_prompt": "Cartoon frame in a bankruptcy court: Frank looks angry, hands on hips with a paper while Nora looks sad, standing, with the idea 'walking away from leases' front and center.",
+    "setting": "courtroom",
+    "background": "a wood-paneled New Jersey bankruptcy courtroom with a judge's bench and stacks of lease papers",
+    "actors": [
+     {
+      "name": "Frank",
+      "pose": "hips",
+      "expression": "angry",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Nora",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Frank",
+     "Nora"
+    ],
+    "card_text": "WALKING AWAY FROM LEASES",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 91,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "It came out of bankruptcy in June twenty twenty four, much smaller, with around four billion dollars of debt wiped away, and with property software company Yardi as its new majority owner.",
+    "image_prompt": "Cartoon frame in a city sidewalk: Nora looks calm, pointing with a paper, with the idea 'a smaller wework' front and center.",
+    "setting": "city_street",
+    "background": "a city sidewalk lined with office buildings and FOR LEASE signs in some windows",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A SMALLER WEWORK",
+    "icon": "chart_up",
+    "sfx": "cash_register",
+    "popup": "JUNE 2024",
+    "scene_number": 92,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "And Neumann? He moved on to a new housing startup called Flow, which reportedly drew a big investment from the venture firm Andreessen Horowitz.",
+    "image_prompt": "Cartoon frame in a Manhattan street: Adam looks smiling, waving, with the idea 'a new startup' front and center.",
+    "setting": "city_street",
+    "background": "a busy Manhattan street with glass towers and a big glowing WeWork-style sign on an old brick building",
+    "actors": [
+     {
+      "name": "Adam",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Adam"
+    ],
+    "card_text": "A NEW STARTUP",
+    "icon": "house",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 93,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "SoftBank, meanwhile, had poured many billions of dollars into WeWork over the years. Most of that value was gone, one of the most painful bets in the history of venture investing.",
+    "image_prompt": "Cartoon frame in a Tokyo boardroom: Masa looks sad, standing, with the idea 'a painful bet' front and center.",
+    "setting": "office",
+    "background": "a sleek Tokyo investment firm boardroom with a long table and a huge screen of startup logos",
+    "actors": [
+     {
+      "name": "Masa",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Masa"
+    ],
+    "card_text": "A PAINFUL BET",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 94,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "So what's the lesson? A great story can raise a fortune. But a story can't pay the rent.",
+    "image_prompt": "Cartoon frame in an explainer classroom: Nora looks talking, pointing, with the idea 'stories don't pay rent' front and center.",
+    "setting": "classroom",
+    "background": "a bright classroom with a chalkboard covered in arrows, dollar signs and simple diagrams",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "STORIES DON'T PAY RENT",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 95,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "Flexible offices weren't a bad idea. Plenty of people still use them every day. The trouble was pricing a landlord like a tech miracle, and growing faster than the math allowed.",
+    "image_prompt": "Cartoon frame in a coworking space: Priya looks smiling, holding something up with a coffee, with the idea 'priced like a miracle' front and center.",
+    "setting": "office",
+    "background": "a trendy coworking floor with glass phone booths, long shared tables, neon slogans and a free beer tap",
+    "actors": [
+     {
+      "name": "Priya",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "coffee"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Priya"
+    ],
+    "card_text": "PRICED LIKE A MIRACLE",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 96,
+    "chapter": "The Long Way Down"
+   },
+   {
+    "narration": "Forty seven billion dollars was never cash sitting in a vault. It was a belief. And beliefs can vanish a lot faster than leases end.",
+    "image_prompt": "Cartoon frame in the Manhattan skyline at night: Nora looks thoughtful, hand on chin, with the idea 'a belief, not cash' front and center.",
+    "setting": "night_city",
+    "background": "the Manhattan skyline at night with glowing office towers and empty lit floors",
+    "actors": [
+     {
+      "name": "Nora",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Nora"
+    ],
+    "card_text": "A BELIEF, NOT CASH",
+    "icon": "money",
+    "sfx": "bass_thud",
+    "popup": "",
+    "scene_number": 97,
+    "chapter": "The Long Way Down"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "The $400 Juicer You Could Beat With Your Bare Hands",
+   "description": "Juicero raised around one hundred twenty million dollars for a Wi-Fi juice press. Then reporters squeezed its juice packs by hand.",
+   "tags": [
+    "juicero",
+    "startup fail",
+    "silicon valley",
+    "juicer",
+    "startup collapse",
+    "business story",
+    "money explained",
+    "tech flop"
+   ],
+   "hashtags": [
+    "#juicero",
+    "#startup",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Kit",
+     "look": "Composite startup engineer with spiky blonde hair in a grey hoodie",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#9E9E9E",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Rosa",
+     "look": "Composite tech reporter with long brown hair in a red shirt",
+     "skin": "medium",
+     "hair": "long",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#C62828",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "A startup raised around one hundred twenty million dollars for a juicer. Then reporters squeezed its packs by hand.",
+     "image_prompt": "Cartoon frame in a bright kitchen: Rosa looks shocked, holding something up with a food, with the idea 'squeezed by hand' front and center.",
+     "setting": "kitchen",
+     "background": "a bright modern kitchen with a sleek white countertop juice press and a pile of juice packs",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "SQUEEZED BY HAND",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "~$120 MILLION"
+    },
+    {
+     "narration": "The company was Juicero. Its Wi-Fi juice press launched in twenty sixteen for around seven hundred dollars.",
+     "image_prompt": "Cartoon frame in a bright kitchen: Kit looks smiling, pointing, with the idea 'a wi-fi juicer' front and center.",
+     "setting": "kitchen",
+     "background": "a bright modern kitchen with a sleek white countertop juice press and a pile of juice packs",
+     "actors": [
+      {
+       "name": "Kit",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kit"
+     ],
+     "card_text": "A WI-FI JUICER",
+     "icon": "chip",
+     "sfx": "cash_register",
+     "popup": "~$700"
+    },
+    {
+     "narration": "It pressed sealed packs of chopped fruit and vegetables, sold separately for several dollars each.",
+     "image_prompt": "Cartoon frame in a bright kitchen: Kit looks smiling, holding something up with a food, with the idea 'juice packs' front and center.",
+     "setting": "kitchen",
+     "background": "a bright modern kitchen with a sleek white countertop juice press and a pile of juice packs",
+     "actors": [
+      {
+       "name": "Kit",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kit"
+     ],
+     "card_text": "JUICE PACKS",
+     "icon": "money",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Inside, powerful plates crushed each pack with enormous force.",
+     "image_prompt": "Cartoon frame in an engineering lab: Kit looks smug, hand on chin with a wrench, with the idea 'serious engineering' front and center.",
+     "setting": "lab",
+     "background": "a startup hardware lab with juicer prototypes, gears and pressure gauges",
+     "actors": [
+      {
+       "name": "Kit",
+       "pose": "think",
+       "expression": "smug",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kit"
+     ],
+     "card_text": "SERIOUS ENGINEERING",
+     "icon": "factory",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "Then, in April twenty seventeen, Bloomberg reporters tried something simple. They squeezed the packs with their bare hands.",
+     "image_prompt": "Cartoon frame in a newsroom: Rosa looks thoughtful, holding something up with a food, with the idea 'the hand test' front and center.",
+     "setting": "office",
+     "background": "a busy newsroom with reporters at desks and a juice pack being squeezed over a glass",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "THE HAND TEST",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "APRIL 2017"
+    },
+    {
+     "narration": "Juice poured out. Nearly as much as the machine made, and even faster.",
+     "image_prompt": "Cartoon frame in a newsroom: Rosa looks shocked, cheering with a food, with the idea 'nearly as much juice' front and center.",
+     "setting": "office",
+     "background": "a busy newsroom with reporters at desks and a juice pack being squeezed over a glass",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "cheer",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "NEARLY AS MUCH JUICE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "The internet exploded with jokes. Juicero had already cut the price to four hundred dollars, but the damage was done.",
+     "image_prompt": "Cartoon frame in a bright kitchen: Kit looks sad, shrugging while Rosa looks smiling, pointing with a phone, with the idea 'the internet laughed' front and center.",
+     "setting": "kitchen",
+     "background": "a bright modern kitchen with a sleek white countertop juice press and a pile of juice packs",
+     "actors": [
+      {
+       "name": "Kit",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Rosa",
+       "pose": "point",
+       "expression": "happy",
+       "position": "right",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kit",
+      "Rosa"
+     ],
+     "card_text": "THE INTERNET LAUGHED",
+     "icon": "chart_down",
+     "sfx": "crayon_scribble",
+     "popup": "$400"
+    },
+    {
+     "narration": "In September twenty seventeen, Juicero shut down and offered buyers refunds.",
+     "image_prompt": "Cartoon frame in a startup office: Kit looks sad, standing with a box, with the idea 'shut down' front and center.",
+     "setting": "office",
+     "background": "a quiet startup office with packed boxes and a closing-down sign",
+     "actors": [
+      {
+       "name": "Kit",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Kit"
+     ],
+     "card_text": "SHUT DOWN",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "SEPT 2017"
+    },
+    {
+     "narration": "Clever engineering can't save a product your own hands can replace. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in a bright kitchen: Rosa looks smiling, waving with a food, with the idea 'hands beat hardware' front and center.",
+     "setting": "kitchen",
+     "background": "a bright modern kitchen with a sleek white countertop juice press and a pile of juice packs",
+     "actors": [
+      {
+       "name": "Rosa",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "food"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Rosa"
+     ],
+     "card_text": "HANDS BEAT HARDWARE",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Quibi Raised $1.75 Billion and Lasted About Six Months",
+   "description": "Quibi raised one point seven five billion dollars for short shows made for phones, launched in April twenty twenty, and announced it was shutting down that October.",
+   "tags": [
+    "quibi",
+    "quibi shutdown",
+    "streaming",
+    "jeffrey katzenberg",
+    "meg whitman",
+    "startup fail",
+    "business story",
+    "money explained"
+   ],
+   "hashtags": [
+    "#quibi",
+    "#streaming",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Lena",
+     "look": "Composite Hollywood producer with a blonde bun in a black suit",
+     "skin": "light",
+     "hair": "bun",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#212121",
+     "bottom": "#424242",
+     "hat": "none"
+    },
+    {
+     "name": "Marcus",
+     "look": "Composite streaming viewer with curly black hair in a yellow hoodie",
+     "skin": "dark",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#F9A825",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "One streaming app raised one point seven five billion dollars before launch. It lasted about six months.",
+     "image_prompt": "Cartoon frame in a Hollywood studio office: Lena looks smug, holding something up with a money, with the idea 'one point seven five billion' front and center.",
+     "setting": "office",
+     "background": "a glossy Hollywood studio office with movie posters and a giant phone-shaped screen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "ONE POINT SEVEN FIVE BILLION",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "$1.75 BILLION"
+    },
+    {
+     "narration": "Quibi, short for quick bites, was founded by Hollywood mogul Jeffrey Katzenberg and run by Meg Whitman.",
+     "image_prompt": "Cartoon frame in a Hollywood studio office: Lena looks smiling, pointing, with the idea 'quick bites' front and center.",
+     "setting": "office",
+     "background": "a glossy Hollywood studio office with movie posters and a giant phone-shaped screen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "QUICK BITES",
+     "icon": "person",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "The plan: big budget shows in episodes under ten minutes, made only for phones.",
+     "image_prompt": "Cartoon frame in a Hollywood studio office: Lena looks smiling, holding something up with a phone, with the idea 'made for phones' front and center.",
+     "setting": "office",
+     "background": "a glossy Hollywood studio office with movie posters and a giant phone-shaped screen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "MADE FOR PHONES",
+     "icon": "phone",
+     "sfx": "crayon_scribble",
+     "popup": "<10 MIN"
+    },
+    {
+     "narration": "Famous stars signed on. Major studios invested. Expectations were sky high.",
+     "image_prompt": "Cartoon frame in a Hollywood studio office: Lena looks smiling, cheering, with the idea 'sky high hopes' front and center.",
+     "setting": "office",
+     "background": "a glossy Hollywood studio office with movie posters and a giant phone-shaped screen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "SKY HIGH HOPES",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "Quibi launched on April sixth, twenty twenty, right as the pandemic kept millions of commuters at home.",
+     "image_prompt": "Cartoon frame in a quiet city street: Marcus looks calm, shrugging with a phone, with the idea 'no more commutes' front and center.",
+     "setting": "city_street",
+     "background": "a quiet city street during lockdown with closed shops and empty bus stops",
+     "actors": [
+      {
+       "name": "Marcus",
+       "pose": "shrug",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marcus"
+     ],
+     "card_text": "NO MORE COMMUTES",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "APRIL 2020"
+    },
+    {
+     "narration": "People had big TVs and free time. And at launch, Quibi couldn't easily be shared or watched on a TV.",
+     "image_prompt": "Cartoon frame in a living room: Marcus looks thoughtful, hand on chin with a phone, with the idea 'stuck on the phone' front and center.",
+     "setting": "home",
+     "background": "a cozy living room with a huge TV and a phone lying on the couch",
+     "actors": [
+      {
+       "name": "Marcus",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marcus"
+     ],
+     "card_text": "STUCK ON THE PHONE",
+     "icon": "phone",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Viewers didn't stick. In October twenty twenty, the founders announced Quibi would shut down.",
+     "image_prompt": "Cartoon frame in an investor's office: Lena looks sad, standing, with the idea 'shutting down' front and center.",
+     "setting": "office",
+     "background": "an investor's office with a big screen showing a crashing subscriber chart",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "SHUTTING DOWN",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "OCT 2020"
+    },
+    {
+     "narration": "Its shows were later sold to Roku, reportedly for under one hundred million dollars.",
+     "image_prompt": "Cartoon frame in an investor's office: Lena looks worried, holding something up with a paper, with the idea 'sold for a fraction' front and center.",
+     "setting": "office",
+     "background": "an investor's office with a big screen showing a crashing subscriber chart",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "SOLD FOR A FRACTION",
+     "icon": "money",
+     "sfx": "paper_flip",
+     "popup": "<$100M"
+    },
+    {
+     "narration": "Money can buy stars and studios. It can't buy a habit nobody wanted. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in a living room: Marcus looks smiling, waving with a phone, with the idea 'you can't buy habits' front and center.",
+     "setting": "home",
+     "background": "a cozy living room with a huge TV and a phone lying on the couch",
+     "actors": [
+      {
+       "name": "Marcus",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Marcus"
+     ],
+     "card_text": "YOU CAN'T BUY HABITS",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Pets.com Went From IPO to Shutting Down in Months",
+   "description": "Pets.com had a famous sock puppet, a Super Bowl ad and a February two thousand IPO. By November it was shutting down.",
+   "tags": [
+    "pets.com",
+    "dot com bubble",
+    "sock puppet",
+    "startup fail",
+    "super bowl ad",
+    "business story",
+    "money explained",
+    "dotcom crash"
+   ],
+   "hashtags": [
+    "#dotcom",
+    "#startup",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Dale",
+     "look": "Composite dot-com marketing boss with short brown hair in a blue shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#1E88E5",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "June",
+     "look": "Composite warehouse worker with a red ponytail in an orange uniform",
+     "skin": "fair",
+     "hair": "ponytail",
+     "hair_color": "red",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#EF6C00",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In two thousand, a pet website had a famous sock puppet, a Super Bowl ad, and a stock listing. By November, it was shutting down.",
+     "image_prompt": "Cartoon frame in a living room: Dale looks smiling, cheering, with the idea 'famous, then gone' front and center.",
+     "setting": "home",
+     "background": "a two thousands living room with a chunky TV showing a sock puppet ad",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "FAMOUS, THEN GONE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Pets.com sold pet supplies online at the peak of the dot-com boom.",
+     "image_prompt": "Cartoon frame in a dot-com office: Dale looks smiling, pointing with a laptop, with the idea 'pet food online' front and center.",
+     "setting": "office",
+     "background": "a colorful dot-com office with a sock puppet mascot poster and piles of dog food bags",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "PET FOOD ONLINE",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Its sock puppet mascot became a celebrity, even appearing in a famous parade.",
+     "image_prompt": "Cartoon frame in a living room: Dale looks smiling, waving, with the idea 'a celebrity sock' front and center.",
+     "setting": "home",
+     "background": "a two thousands living room with a chunky TV showing a sock puppet ad",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "A CELEBRITY SOCK",
+     "icon": "person",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "It reportedly paid about one point two million dollars for a Super Bowl ad.",
+     "image_prompt": "Cartoon frame in a living room: Dale looks smug, holding something up with a money, with the idea 'a super bowl ad' front and center.",
+     "setting": "home",
+     "background": "a two thousands living room with a chunky TV showing a sock puppet ad",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "A SUPER BOWL AD",
+     "icon": "money",
+     "sfx": "cash_register",
+     "popup": "~$1.2 MILLION"
+    },
+    {
+     "narration": "Weeks later, its IPO raised around eighty two million dollars.",
+     "image_prompt": "Cartoon frame in a stock trading office: Dale looks smiling, cheering with a money, with the idea 'the ipo' front and center.",
+     "setting": "office",
+     "background": "a two thousands stock trading office with chunky monitors showing a crashing chart",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "THE IPO",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "~$82 MILLION"
+    },
+    {
+     "narration": "But dog food is heavy and cheap. Shipping cost a fortune, and Pets.com often sold below cost.",
+     "image_prompt": "Cartoon frame in a warehouse: June looks worried, holding something up with a box, with the idea 'heavy and cheap' front and center.",
+     "setting": "factory",
+     "background": "a warehouse stacked with heavy bags of dog food and kitty litter next to shipping boxes",
+     "actors": [
+      {
+       "name": "June",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "June"
+     ],
+     "card_text": "HEAVY AND CHEAP",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "The more it sold, the more it lost. And the dot-com bubble was bursting.",
+     "image_prompt": "Cartoon frame in a stock trading office: Dale looks worried, shrugging, with the idea 'selling at a loss' front and center.",
+     "setting": "office",
+     "background": "a two thousands stock trading office with chunky monitors showing a crashing chart",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "SELLING AT A LOSS",
+     "icon": "chart_down",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "In November two thousand, Pets.com announced it was shutting down. Its stock had sunk to around nineteen cents.",
+     "image_prompt": "Cartoon frame in a stock trading office: Dale looks sad, standing with a paper, with the idea 'nineteen cents' front and center.",
+     "setting": "office",
+     "background": "a two thousands stock trading office with chunky monitors showing a crashing chart",
+     "actors": [
+      {
+       "name": "Dale",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Dale"
+     ],
+     "card_text": "NINETEEN CENTS",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "$0.19"
+    },
+    {
+     "narration": "The puppet was a hit. The math never was. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in a dot-com office: June looks smiling, waving, with the idea 'the math never worked' front and center.",
+     "setting": "office",
+     "background": "a colorful dot-com office with a sock puppet mascot poster and piles of dog food bags",
+     "actors": [
+      {
+       "name": "June",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "June"
+     ],
+     "card_text": "THE MATH NEVER WORKED",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "Webvan Bet $1 Billion on Grocery Delivery in 1999",
+   "description": "In nineteen ninety nine, Webvan hired Bechtel to build automated warehouses in a deal worth about a billion dollars. By July two thousand one it was bankrupt.",
+   "tags": [
+    "webvan",
+    "dot com bubble",
+    "grocery delivery",
+    "startup fail",
+    "bechtel",
+    "business story",
+    "money explained",
+    "dotcom crash"
+   ],
+   "hashtags": [
+    "#webvan",
+    "#startup",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Ray",
+     "look": "Composite dot-com executive with short black hair in a navy suit",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "suit",
+     "top": "#1A237E",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Tess",
+     "look": "Composite delivery driver with curly brown hair in a green uniform and cap",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#2E7D32",
+     "bottom": "#263238",
+     "hat": "cap"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In nineteen ninety nine, a grocery startup ordered about a billion dollars of robotic warehouses, before proving people wanted them.",
+     "image_prompt": "Cartoon frame in a robotic warehouse: Ray looks smug, pointing, with the idea 'a billion in warehouses' front and center.",
+     "setting": "factory",
+     "background": "a giant automated grocery warehouse with conveyor belts, robotic arms and towering shelves",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "point",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "A BILLION IN WAREHOUSES",
+     "icon": "factory",
+     "sfx": "bass_thud",
+     "popup": "~$1 BILLION"
+    },
+    {
+     "narration": "Webvan let you order groceries online, delivered within a short time window.",
+     "image_prompt": "Cartoon frame in a home kitchen: Tess looks smiling, holding something up with a box, with the idea 'groceries to your door' front and center.",
+     "setting": "kitchen",
+     "background": "a home kitchen with a desktop computer showing an online grocery order and bags on the counter",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "GROCERIES TO YOUR DOOR",
+     "icon": "house",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "Its IPO that November raised around three hundred seventy five million dollars.",
+     "image_prompt": "Cartoon frame in a dot-com office: Ray looks smiling, cheering with a money, with the idea 'a hot ipo' front and center.",
+     "setting": "office",
+     "background": "a late nineteen-nineties startup office with a big map of US cities covered in pins",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "A HOT IPO",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "~$375 MILLION"
+    },
+    {
+     "narration": "It hired engineering giant Bechtel to build up to twenty six automated warehouses.",
+     "image_prompt": "Cartoon frame in a robotic warehouse: Ray looks smiling, holding something up with a paper, with the idea 'twenty six warehouses' front and center.",
+     "setting": "factory",
+     "background": "a giant automated grocery warehouse with conveyor belts, robotic arms and towering shelves",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "TWENTY SIX WAREHOUSES",
+     "icon": "factory",
+     "sfx": "crayon_scribble",
+     "popup": "26 WAREHOUSES"
+    },
+    {
+     "narration": "Each warehouse needed a flood of orders to pay for itself. But customers signed up slowly.",
+     "image_prompt": "Cartoon frame in a robotic warehouse: Tess looks worried, shrugging with a box, with the idea 'not enough orders' front and center.",
+     "setting": "factory",
+     "background": "a giant automated grocery warehouse with conveyor belts, robotic arms and towering shelves",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "NOT ENOUGH ORDERS",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Groceries have thin profits, and delivery is expensive. Half empty vans burned cash.",
+     "image_prompt": "Cartoon frame in a suburban street: Tess looks sad, standing, with the idea 'burning cash' front and center.",
+     "setting": "city_street",
+     "background": "a suburban street with a bright green grocery delivery van parked outside a house",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "BURNING CASH",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Webvan kept expanding into new cities anyway.",
+     "image_prompt": "Cartoon frame in a dot-com office: Ray looks smiling, pointing, with the idea 'too fast' front and center.",
+     "setting": "office",
+     "background": "a late nineteen-nineties startup office with a big map of US cities covered in pins",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "TOO FAST",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "In July two thousand one, Webvan shut down and filed for bankruptcy. About two thousand people lost their jobs.",
+     "image_prompt": "Cartoon frame in a dot-com office: Ray looks sad, standing with a box, with the idea 'bankrupt' front and center.",
+     "setting": "office",
+     "background": "a late nineteen-nineties startup office with a big map of US cities covered in pins",
+     "actors": [
+      {
+       "name": "Ray",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ray"
+     ],
+     "card_text": "BANKRUPT",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "JULY 2001"
+    },
+    {
+     "narration": "Today grocery delivery is everywhere. Webvan wasn't wrong, just too big, too early. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in a suburban street: Tess looks smiling, waving with a box, with the idea 'too big, too early' front and center.",
+     "setting": "city_street",
+     "background": "a suburban street with a bright green grocery delivery van parked outside a house",
+     "actors": [
+      {
+       "name": "Tess",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Tess"
+     ],
+     "card_text": "TOO BIG, TOO EARLY",
+     "icon": "clock",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "The Segway Was Supposed to Be Bigger Than the Internet",
+   "description": "Before its reveal in two thousand one, the Segway was hyped as world changing. In twenty twenty, the original model was retired after selling a tiny fraction of what fans predicted.",
+   "tags": [
+    "segway",
+    "dean kamen",
+    "ginger",
+    "tech hype",
+    "startup fail",
+    "business story",
+    "money explained",
+    "invention flop"
+   ],
+   "hashtags": [
+    "#segway",
+    "#tech",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Omar",
+     "look": "Composite inventor with short grey hair and glasses in a white lab coat",
+     "skin": "medium",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": true,
+     "outfit": "labcoat",
+     "top": "#ECEFF1",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Bea",
+     "look": "Composite city commuter with long black hair in a purple shirt",
+     "skin": "light",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#7B1FA2",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Before anyone saw it, a famous investor reportedly said this invention could matter more than the internet.",
+     "image_prompt": "Cartoon frame in a TV newsroom: Bea looks shocked, holding something up with a phone, with the idea 'bigger than the internet' front and center.",
+     "setting": "office",
+     "background": "a TV newsroom with a big screen showing a mystery invention and a question mark",
+     "actors": [
+      {
+       "name": "Bea",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bea"
+     ],
+     "card_text": "BIGGER THAN THE INTERNET",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Code named Ginger, inventor Dean Kamen's secret machine was hyped for months.",
+     "image_prompt": "Cartoon frame in a secret invention lab: Omar looks smug, hand on chin, with the idea 'code name ginger' front and center.",
+     "setting": "lab",
+     "background": "a secret invention lab with a covered machine under a sheet and blueprints on the walls",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "think",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "CODE NAME GINGER",
+     "icon": "question",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "In December two thousand one, it was revealed. The Segway, a self balancing scooter.",
+     "image_prompt": "Cartoon frame in a secret invention lab: Omar looks smiling, cheering, with the idea 'the segway' front and center.",
+     "setting": "lab",
+     "background": "a secret invention lab with a covered machine under a sheet and blueprints on the walls",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "THE SEGWAY",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": "DEC 2001"
+    },
+    {
+     "narration": "Backers predicted it would reach a billion dollars in sales faster than any company in history.",
+     "image_prompt": "Cartoon frame in a TV newsroom: Omar looks smiling, pointing with a money, with the idea 'a billion, fast' front and center.",
+     "setting": "office",
+     "background": "a TV newsroom with a big screen showing a mystery invention and a question mark",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "A BILLION, FAST",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": "$1 BILLION?"
+    },
+    {
+     "narration": "The tech was clever. Lean forward to go, lean back to slow down.",
+     "image_prompt": "Cartoon frame in a city sidewalk: Bea looks smiling, standing, with the idea 'lean to go' front and center.",
+     "setting": "city_street",
+     "background": "a busy city sidewalk with pedestrians staring at a rider on a two-wheeled scooter",
+     "actors": [
+      {
+       "name": "Bea",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bea"
+     ],
+     "card_text": "LEAN TO GO",
+     "icon": "robot",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "But it cost around five thousand dollars. Cities argued over sidewalks or roads. And riders felt silly.",
+     "image_prompt": "Cartoon frame in a city sidewalk: Bea looks worried, shrugging with a money, with the idea 'pricey and awkward' front and center.",
+     "setting": "city_street",
+     "background": "a busy city sidewalk with pedestrians staring at a rider on a two-wheeled scooter",
+     "actors": [
+      {
+       "name": "Bea",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "money"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bea"
+     ],
+     "card_text": "PRICEY AND AWKWARD",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "~$5,000"
+    },
+    {
+     "narration": "Instead of replacing walking, it found a niche with tour groups, police patrols, and mall security.",
+     "image_prompt": "Cartoon frame in a shopping mall: Omar looks sad, shrugging, with the idea 'a small niche' front and center.",
+     "setting": "store",
+     "background": "a shiny shopping mall atrium with a security guard rolling past stores",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "A SMALL NICHE",
+     "icon": "person",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "In twenty twenty, production of the original Segway ended. Reports say only around one hundred forty thousand were ever sold.",
+     "image_prompt": "Cartoon frame in a TV newsroom: Omar looks sad, standing with a paper, with the idea 'retired' front and center.",
+     "setting": "office",
+     "background": "a TV newsroom with a big screen showing a mystery invention and a question mark",
+     "actors": [
+      {
+       "name": "Omar",
+       "pose": "idle",
+       "expression": "sad",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Omar"
+     ],
+     "card_text": "RETIRED",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "~140,000 SOLD"
+    },
+    {
+     "narration": "Hype can launch an invention. Only usefulness keeps it rolling. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in a city sidewalk: Bea looks smiling, waving, with the idea 'useful beats hyped' front and center.",
+     "setting": "city_street",
+     "background": "a busy city sidewalk with pedestrians staring at a rider on a two-wheeled scooter",
+     "actors": [
+      {
+       "name": "Bea",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Bea"
+     ],
+     "card_text": "USEFUL BEATS HYPED",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  },
+  {
+   "title": "How FTX Went From $32 Billion to Bankrupt in Nine Days",
+   "description": "FTX was valued at thirty two billion dollars. After a news report on November second, twenty twenty two, it was bankrupt by November eleventh.",
+   "tags": [
+    "ftx",
+    "ftx collapse",
+    "sam bankman-fried",
+    "crypto",
+    "bank run",
+    "startup collapse",
+    "business story",
+    "money explained"
+   ],
+   "hashtags": [
+    "#ftx",
+    "#crypto",
+    "#money"
+   ],
+   "characters": [
+    {
+     "name": "Sid",
+     "look": "Composite crypto trader with spiky brown hair in a green hoodie",
+     "skin": "fair",
+     "hair": "spiky",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#43A047",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Ana",
+     "look": "Composite crypto reporter with a black bun and glasses in a white shirt",
+     "skin": "tan",
+     "hair": "bun",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#FAFAFA",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Ben",
+     "look": "Composite everyday exchange customer with short blonde hair in a blue hoodie",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#1565C0",
+     "bottom": "#263238",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "A crypto exchange valued at thirty two billion dollars went bankrupt in about nine days.",
+     "image_prompt": "Cartoon frame in a trading office: Sid looks shocked, holding something up with a laptop, with the idea 'thirty two billion' front and center.",
+     "setting": "office",
+     "background": "a crypto trading office with screens full of falling red charts",
+     "actors": [
+      {
+       "name": "Sid",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sid"
+     ],
+     "card_text": "THIRTY TWO BILLION",
+     "icon": "money",
+     "sfx": "bass_thud",
+     "popup": "$32 BILLION"
+    },
+    {
+     "narration": "FTX, run by Sam Bankman-Fried, had celebrity ads and its name on an arena.",
+     "image_prompt": "Cartoon frame in a city at night: Sid looks smiling, cheering, with the idea 'a crypto darling' front and center.",
+     "setting": "night_city",
+     "background": "a city at night with a giant basketball arena wearing a glowing crypto exchange logo",
+     "actors": [
+      {
+       "name": "Sid",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sid"
+     ],
+     "card_text": "A CRYPTO DARLING",
+     "icon": "chart_up",
+     "sfx": "cash_register",
+     "popup": ""
+    },
+    {
+     "narration": "On November second, twenty twenty two, CoinDesk reported on Alameda Research, his trading firm.",
+     "image_prompt": "Cartoon frame in a newsroom: Ana looks thoughtful, holding something up with a paper, with the idea 'the report' front and center.",
+     "setting": "office",
+     "background": "a crypto newsroom with a reporter's screen showing a leaked balance sheet",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "THE REPORT",
+     "icon": "question",
+     "sfx": "paper_flip",
+     "popup": "NOV 2, 2022"
+    },
+    {
+     "narration": "Much of Alameda's assets was FTT, a token FTX itself created.",
+     "image_prompt": "Cartoon frame in a newsroom: Ana looks worried, pointing with a laptop, with the idea 'built on its own token' front and center.",
+     "setting": "office",
+     "background": "a crypto newsroom with a reporter's screen showing a leaked balance sheet",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "point",
+       "expression": "worried",
+       "position": "center",
+       "prop": "laptop"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "BUILT ON ITS OWN TOKEN",
+     "icon": "coin",
+     "sfx": "crayon_scribble",
+     "popup": ""
+    },
+    {
+     "narration": "Days later, rival exchange Binance said it would sell its FTT. Panic spread.",
+     "image_prompt": "Cartoon frame in a trading office: Sid looks worried, hand on chin with a phone, with the idea 'panic' front and center.",
+     "setting": "office",
+     "background": "a crypto trading office with screens full of falling red charts",
+     "actors": [
+      {
+       "name": "Sid",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sid"
+     ],
+     "card_text": "PANIC",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Customers rushed to pull their money out. Reportedly around six billion dollars in about seventy two hours.",
+     "image_prompt": "Cartoon frame in an apartment: Ben looks shocked, holding something up with a phone, with the idea 'a bank run' front and center.",
+     "setting": "home",
+     "background": "an apartment where a customer stares at a phone showing a frozen withdrawal button",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "A BANK RUN",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "~$6B IN 72 HRS"
+    },
+    {
+     "narration": "FTX couldn't pay everyone back. Binance agreed to buy it, then backed out the very next day.",
+     "image_prompt": "Cartoon frame in a trading office: Sid looks sad, shrugging, with the idea 'no rescue' front and center.",
+     "setting": "office",
+     "background": "a crypto trading office with screens full of falling red charts",
+     "actors": [
+      {
+       "name": "Sid",
+       "pose": "shrug",
+       "expression": "sad",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sid"
+     ],
+     "card_text": "NO RESCUE",
+     "icon": "chart_down",
+     "sfx": "paper_flip",
+     "popup": ""
+    },
+    {
+     "narration": "On November eleventh, FTX filed for bankruptcy. Bankman-Fried was later convicted of fraud and sentenced to twenty five years in prison.",
+     "image_prompt": "Cartoon frame in a courtroom: Ana looks calm, holding something up with a paper, with the idea 'bankrupt' front and center.",
+     "setting": "courtroom",
+     "background": "a federal courtroom with a judge's bench and stacks of bankruptcy papers",
+     "actors": [
+      {
+       "name": "Ana",
+       "pose": "hold",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ana"
+     ],
+     "card_text": "BANKRUPT",
+     "icon": "scale",
+     "sfx": "bass_thud",
+     "popup": "NOV 11, 2022"
+    },
+    {
+     "narration": "An exchange is only as safe as the money it really holds. Follow for a new money story every day.",
+     "image_prompt": "Cartoon frame in an apartment: Ben looks smiling, waving with a phone, with the idea 'only as safe as its vault' front and center.",
+     "setting": "home",
+     "background": "an apartment where a customer stares at a phone showing a frozen withdrawal button",
+     "actors": [
+      {
+       "name": "Ben",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ben"
+     ],
+     "card_text": "ONLY AS SAFE AS ITS VAULT",
+     "icon": "lightbulb",
+     "sfx": "cash_register",
+     "popup": ""
+    }
+   ]
+  }
+ ]
+}
