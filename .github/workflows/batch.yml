@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
       shorts_per_slot:
-        description: "Shorts per slot (6 slots)"
+        description: "Shorts per slot (6 slots, or 7 when the batch has slot-7.json)"
         default: "5"
       long_minutes:
         description: "Long video length in minutes"
@@ -64,6 +64,8 @@ jobs:
             focus: "technology, AI, space, aviation, nature and extreme places on Earth"
           - slot: 6
             focus: "food, animals, sports, pop culture, brand origins, travel and strange laws"
+          - slot: 7  # only runs when the batch has a pre-written slot-7.json
+            focus: "technology, AI and money"
     env:
       TOPIC_FOCUS: ${{ matrix.focus }}
     steps:
@@ -89,16 +91,19 @@ jobs:
           if [ -f "$f" ]; then
             mkdir -p "$WORK_DIR" && cp "$f" "$WORK_DIR/script.json" && python validate_script.py "$f"
             echo "have=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ matrix.slot }}" -gt 6 ]; then
+            echo "No $f: slot ${{ matrix.slot }} is only for batches that have it"
+            echo "have=skip" >> "$GITHUB_OUTPUT"
           else
             echo "have=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Stagger slots (stay under Gemini free-tier rate limits)
-        if: steps.pre.outputs.have != 'true'
+        if: steps.pre.outputs.have == 'false'
         run: sleep $(( (${{ matrix.slot }} - 1) * 75 ))
 
       - name: Write scripts
-        if: steps.pre.outputs.have != 'true'
+        if: steps.pre.outputs.have == 'false'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -107,6 +112,7 @@ jobs:
         run: python main.py --mode PLAN --script-out "$WORK_DIR/script.json"
 
       - name: Render + upload Shorts
+        if: steps.pre.outputs.have != 'skip'
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -116,7 +122,7 @@ jobs:
         run: python main.py --mode SHORTS --script "$WORK_DIR/script.json"
 
       - name: Render + upload long video
-        if: always()
+        if: always() && steps.pre.outputs.have != 'skip'
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
