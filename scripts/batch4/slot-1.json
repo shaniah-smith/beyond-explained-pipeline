@@ -1,0 +1,4406 @@
+{
+  "topic": "How Costco Makes Money Without Really Selling Anything",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "How Costco Makes Money Without Really Selling Anything",
+    "alt_titles": [
+      "Costco Barely Profits on Groceries. Here's What It Really Sells",
+      "Why Costco's Real Product Is the Card in Your Wallet",
+      "The 14% Rule That Made Costco Unstoppable",
+      "Costco Earns About Half Its Profit From One Plastic Card"
+    ],
+    "description": "Costco sold almost three hundred billion dollars of goods last year, yet membership fees made up roughly half of its operating profit. How a fee charged at the door of an old airplane hangar, a stubborn markup rule and a store brand called Kirkland built one of the strangest money machines in retail.",
+    "hashtags": [
+      "#costco",
+      "#business",
+      "#money"
+    ],
+    "tags": [
+      "costco",
+      "how costco makes money",
+      "costco business model",
+      "costco membership",
+      "costco membership fee",
+      "costco executive membership",
+      "kirkland signature",
+      "jim sinegal",
+      "sol price",
+      "price club",
+      "costco markup",
+      "costco rotisserie chicken",
+      "costco hot dog",
+      "warehouse club",
+      "membership model",
+      "retail business model",
+      "business explained",
+      "money explained",
+      "animated explainer",
+      "business story"
+    ],
+    "thumbnail_prompt": "A smug shopper holding up a glowing golden membership card in a giant warehouse store while a huge pallet of groceries behind her is tagged with a tiny price, and a pile of cash flows only from the card.",
+    "thumbnail_text": "THE CARD IS THE PRODUCT",
+    "thumbnail_icon": "money",
+    "thumb": {
+      "top": "NOT THE GROCERIES.",
+      "red": "IT'S THE CARD",
+      "prop": "money",
+      "setting": "store",
+      "expression": "smug"
+    },
+    "characters": [
+      {
+        "name": "Jim",
+        "look": "Real Costco co-founder Jim Sinegal shown as a down-to-earth retail executive with short white hair in a light blue shirt with a name tag",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "white",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#90CAF9",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Jeff",
+        "look": "Real Costco co-founder Jeff Brotman shown as a Seattle businessman with short grey hair in a navy suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#1F3A68",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Sol",
+        "look": "Real Price Club founder Sol Price shown as an older San Diego businessman, bald with grey sides and glasses, in a brown suit",
+        "skin": "light",
+        "hair": "bald",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#6D4C41",
+        "bottom": "#3E2723",
+        "hat": "none"
+      },
+      {
+        "name": "Dana",
+        "look": "Composite warehouse club shopper and busy parent with a brown ponytail in a red hoodie and jeans",
+        "skin": "medium",
+        "hair": "ponytail",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#C62828",
+        "bottom": "#1E3A5F",
+        "hat": "none"
+      },
+      {
+        "name": "Theo",
+        "look": "Composite business student who loves store math, with curly black hair and glasses in a green vest",
+        "skin": "brown",
+        "hair": "curly",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "vest",
+        "top": "#2E7D32",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Hank",
+        "look": "Composite food supplier sales rep with short brown hair and a beard in a grey suit",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": true,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#757575",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Rosa",
+        "look": "Composite warehouse store floor worker with a dark bun in a red work vest",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "vest",
+        "top": "#B71C1C",
+        "bottom": "#212121",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Store That Barely Profits",
+      "The Man Who Charged at the Door",
+      "The Fourteen Percent Rule",
+      "Fewer Choices, Bigger Carts",
+      "The Card Is the Product",
+      "Kirkland, the Secret Weapon",
+      "The Chicken and the Door Scanner",
+      "The Loop That Never Stops"
+    ],
+    "scenes": [
+      {
+        "narration": "In its latest fiscal year, Costco sold almost three hundred billion dollars worth of stuff. Groceries, tires, TVs, even caskets. And yet, selling all of it barely made money.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks shocked, holding something up with a box, with the idea 'three hundred billion' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THREE HUNDRED BILLION",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "$297 BILLION",
+        "scene_number": 1,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "Strip out one special line on its income statement, and Costco's operating profit from selling goods was only around two cents for every dollar of sales.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks shocked, pointing with a paper, with the idea 'two cents per dollar' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "TWO CENTS PER DOLLAR",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "2 CENTS",
+        "scene_number": 2,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "That special line is membership fees. In its fiscal year ending August twenty twenty six, those fees brought in about five point nine billion dollars.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smiling, holding something up with a money, with the idea 'five point nine billion' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "FIVE POINT NINE BILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$5.9 BILLION",
+        "scene_number": 3,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "That's roughly half of Costco's entire operating profit, from little plastic cards that cost almost nothing to make.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks thinking, holding something up with a paper, with the idea 'half the profit' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "HALF THE PROFIT",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "HALF",
+        "scene_number": 4,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "Costco's total net income that year was about nine point two billion dollars. Without the fees, that number would shrink dramatically.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks worried, shrugging with a laptop, with the idea 'without the fees' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "WITHOUT THE FEES",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "$9.2B",
+        "scene_number": 5,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "So what is Costco really selling? The answer isn't on any shelf. It's in your wallet.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks thinking, hand on chin, with the idea 'the real product' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE REAL PRODUCT",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 6,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "Meet Dana. She just paid sixty five dollars for the right to push a giant cart around a warehouse, and she's sure she got a bargain.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks smiling, cheering, with the idea 'meet dana' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "MEET DANA",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "$65 CARD",
+        "scene_number": 7,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "The twist is, she probably did. And that's exactly how the machine works. Costco wins when Dana wins, as long as she keeps coming back.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks smug, holding something up with a food, with the idea 'everybody wins?' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "EVERYBODY WINS?",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 8,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "To understand it, we need an old man who invented the idea, a young employee who copied it, and one stubborn rule about prices.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks neutral, standing while Sol looks smug, standing, with the idea 'three ingredients' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Sol",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Sol"
+        ],
+        "card_text": "THREE INGREDIENTS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 9,
+        "chapter": "The Store That Barely Profits"
+      },
+      {
+        "narration": "Our story starts in San Diego. A retailer named Sol Price had built a discount chain called FedMart. In nineteen seventy five, he was pushed out of it.",
+        "image_prompt": "Cartoon frame in a nineteen seventies office: Sol looks sad, shrugging, with the idea 'pushed out' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies San Diego office with wood paneling, a rotary phone and a desk calculator",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "PUSHED OUT",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "FIRED",
+        "scene_number": 10,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Most people in his position might have retired. Sol decided to try something stranger, and much riskier.",
+        "image_prompt": "Cartoon frame in a nineteen seventies office: Sol looks thinking, hand on chin, with the idea 'something stranger' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies San Diego office with wood paneling, a rotary phone and a desk calculator",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "SOMETHING STRANGER",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 11,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "In July nineteen seventy six, he opened Price Club inside an old airplane hangar. Bare concrete floors, metal racks, and almost no decoration.",
+        "image_prompt": "Cartoon frame in San Diego, nineteen seventy six: Sol looks smug, pointing, with the idea 'a store in a hangar' front and center.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies San Diego street outside an old airplane hangar turned into a bare warehouse store",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "A STORE IN A HANGAR",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "PRICE CLUB",
+        "scene_number": 12,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Here was the strange part. At first it only served small business owners, and they had to pay a yearly fee just to shop there.",
+        "image_prompt": "Cartoon frame in San Diego, nineteen seventy six: Sol looks talking, holding something up with a paper, with the idea 'pay to get in' front and center.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies San Diego street outside an old airplane hangar turned into a bare warehouse store",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "PAY TO GET IN",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "PAY TO ENTER",
+        "scene_number": 13,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "It didn't take off right away. The company reportedly lost about seven hundred fifty thousand dollars in its first year.",
+        "image_prompt": "Cartoon frame in a nineteen seventies office: Sol looks worried, hands on hips, with the idea 'a rough start' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies San Diego office with wood paneling, a rotary phone and a desk calculator",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "hips",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "A ROUGH START",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "-$750K",
+        "scene_number": 14,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "But Sol kept prices brutally low and opened the doors to more kinds of members. Soon the hangar was packed.",
+        "image_prompt": "Cartoon frame in San Diego, nineteen seventy six: Sol looks smiling, cheering, with the idea 'packed' front and center.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies San Diego street outside an old airplane hangar turned into a bare warehouse store",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "PACKED",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 15,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Someone was watching closely. Jim Sinegal had started at FedMart at about eighteen, bagging and doing grunt work, and Sol became his mentor.",
+        "image_prompt": "Cartoon frame in a nineteen seventies office: Jim looks smiling, standing while Sol looks talking, pointing, with the idea 'the student' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies San Diego office with wood paneling, a rotary phone and a desk calculator",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Sol",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Sol"
+        ],
+        "card_text": "THE STUDENT",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 16,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Jim worked his way up in retail and later joined Sol at Price Club. He learned one lesson above all: keep prices as low as you possibly can.",
+        "image_prompt": "Cartoon frame in a nineteen seventies office: Jim looks thinking, hand on chin while Sol looks smug, hands on hips, with the idea 'the big lesson' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen seventies San Diego office with wood paneling, a rotary phone and a desk calculator",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Sol",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Sol"
+        ],
+        "card_text": "THE BIG LESSON",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "popup": "",
+        "scene_number": 17,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Then, in September nineteen eighty three, Jim teamed up with Seattle businessman Jeff Brotman. They opened the very first Costco warehouse in Seattle.",
+        "image_prompt": "Cartoon frame in Seattle, nineteen eighty three: Jim looks smiling, cheering while Jeff looks smiling, waving, with the idea 'costco is born' front and center.",
+        "setting": "city_street",
+        "background": "a rainy Seattle street in nineteen eighty three with a huge new warehouse store and a grand opening banner",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jeff",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Jeff"
+        ],
+        "card_text": "COSTCO IS BORN",
+        "icon": "house",
+        "sfx": "bass_thud",
+        "popup": "SEATTLE, 1983",
+        "scene_number": 18,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "They have been open about it. The plan was basically to copy Price Club, membership fee and all.",
+        "image_prompt": "Cartoon frame in Seattle, nineteen eighty three: Jim looks smug, shrugging while Jeff looks smiling, standing, with the idea 'the copycat' front and center.",
+        "setting": "city_street",
+        "background": "a rainy Seattle street in nineteen eighty three with a huge new warehouse store and a grand opening banner",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jeff",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Jeff"
+        ],
+        "card_text": "THE COPYCAT",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 19,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "The first Costco looked a lot like Price Club. Bare floors, towering racks, giant packs, and a membership card required at the door.",
+        "image_prompt": "Cartoon frame in Seattle, nineteen eighty three: Jeff looks talking, pointing while Dana looks smiling, holding something up with a box, with the idea 'a familiar formula' front and center.",
+        "setting": "city_street",
+        "background": "a rainy Seattle street in nineteen eighty three with a huge new warehouse store and a grand opening banner",
+        "actors": [
+          {
+            "name": "Jeff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jeff",
+          "Dana"
+        ],
+        "card_text": "A FAMILIAR FORMULA",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 20,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Ten years later, the copy and the original joined forces. Price Club and Costco merged, and the combined company eventually took the Costco name.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smiling, waving while Sol looks neutral, waving, with the idea 'the merger' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Sol",
+            "pose": "wave",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim",
+          "Sol"
+        ],
+        "card_text": "THE MERGER",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "1993",
+        "scene_number": 21,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "But the hangar and the fee were only half the formula. The other half was a promise about prices that Jim refused to break.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smug, hands on hips, with the idea 'the promise' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "THE PROMISE",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 22,
+        "chapter": "The Man Who Charged at the Door"
+      },
+      {
+        "narration": "Most stores set prices by asking, what will shoppers pay? Costco is known for asking a different question. What did this cost us?",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks talking, pointing with a paper, with the idea 'a different question' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "A DIFFERENT QUESTION",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 23,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "The rule, as it's been widely reported for years, is simple. Brand name items get marked up no more than about fourteen percent over cost.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks talking, holding something up with a paper, with the idea 'fourteen percent cap' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "FOURTEEN PERCENT CAP",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "14% MAX",
+        "scene_number": 24,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Costco's own Kirkland Signature products get a cap of about fifteen percent.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smug, holding something up with a box, with the idea 'fifteen for kirkland' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "FIFTEEN FOR KIRKLAND",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "15% MAX",
+        "scene_number": 25,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Plenty of ordinary retailers mark items up twenty five percent, fifty percent, or more.",
+        "image_prompt": "Cartoon frame in a normal supermarket: Dana looks worried, shrugging, with the idea 'normal markups' front and center.",
+        "setting": "store",
+        "background": "an ordinary supermarket aisle crammed with dozens of brands and sizes of the same ketchup",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "NORMAL MARKUPS",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "25-50%",
+        "scene_number": 26,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "And many Costco items sell below the cap. In fiscal twenty twenty six, Costco kept only about eleven cents of each sales dollar after paying for the goods.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks talking, pointing, with the idea 'eleven cents' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "ELEVEN CENTS",
+        "icon": "coin",
+        "sfx": "crayon_scribble",
+        "popup": "11%",
+        "scene_number": 27,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Here's an example to picture it. Imagine Costco buys a TV for one hundred dollars.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks talking, holding something up with a box, with the idea 'a hundred dollar tv' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "A HUNDRED DOLLAR TV",
+        "icon": "money",
+        "sfx": "crayon_scribble",
+        "popup": "COST: $100",
+        "scene_number": 28,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "A typical store might sell that TV for one hundred thirty dollars or more. Costco sells it for something closer to one hundred ten.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks smug, pointing with a box while Dana looks smiling, standing, with the idea 'thirty versus ten' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "smug",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Dana",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo",
+          "Dana"
+        ],
+        "card_text": "THIRTY VERSUS TEN",
+        "icon": "scale",
+        "sfx": "crayon_scribble",
+        "popup": "$130 VS $110",
+        "scene_number": 29,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Out of that thin margin, Costco still has to pay workers, rent, power, trucks and card fees. Very little is left.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks worried, shrugging, with the idea 'very little left' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "VERY LITTLE LEFT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 30,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Executives reportedly once pointed out that small price bumps across the store would barely be noticed, but could lift profits a lot.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jeff looks talking, pointing with a paper while Jim looks thinking, hand on chin, with the idea 'the temptation' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jeff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Jim",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jeff",
+          "Jim"
+        ],
+        "card_text": "THE TEMPTATION",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 31,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "According to a widely shared account, Jim compared that kind of quiet price creep to a drug habit. Do it once, and you'll keep doing it.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks angry, hands on hips, with the idea 'a bad habit' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "A BAD HABIT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "NOPE",
+        "scene_number": 32,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "His bet was that trust is worth more than a few extra cents. Once shoppers believe everything is cheap, they stop comparing prices. They just load the cart.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks smiling, cheering with a box, with the idea 'trust over cents' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "TRUST OVER CENTS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 33,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "But that bet created a serious problem. If the stuff on the shelves barely makes money, how does the company survive?",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks worried, hand on chin, with the idea 'the problem' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "THE PROBLEM",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 34,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Part of the answer is how Costco runs its warehouses. And the biggest part is sitting right at the front door.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Rosa looks smug, pointing, with the idea 'the front door' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "THE FRONT DOOR",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 35,
+        "chapter": "The Fourteen Percent Rule"
+      },
+      {
+        "narration": "Walk into a normal supermarket and you might see around thirty thousand different products. Costco carries about four thousand.",
+        "image_prompt": "Cartoon frame in a normal supermarket: Dana looks shocked, shrugging, with the idea 'thirty thousand vs four' front and center.",
+        "setting": "store",
+        "background": "an ordinary supermarket aisle crammed with dozens of brands and sizes of the same ketchup",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THIRTY THOUSAND VS FOUR",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "4,000 ITEMS",
+        "scene_number": 36,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Instead of a dozen ketchups, you might find two. One famous brand, and often a Kirkland version beside it.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks thinking, holding something up with a food, with the idea 'only two choices' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "ONLY TWO CHOICES",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 37,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "That sounds like a downgrade for shoppers. For Costco, it's a superpower, and here's why.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks smug, hands on hips, with the idea 'a superpower' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "A SUPERPOWER",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 38,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Meet Hank, a supplier. If his product wins one of those rare spots, it can land in hundreds of warehouses at once.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks smiling, waving with a briefcase, with the idea 'meet hank' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "MEET HANK",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 39,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "So suppliers compete hard for that spot, and Costco uses the competition to push for rock bottom prices.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks worried, shrugging with a paper, with the idea 'the squeeze' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "THE SQUEEZE",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "LOWER!",
+        "scene_number": 40,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "For Hank, the deal is still worth it. A slightly smaller profit per box, multiplied across millions of boxes, can be a fortune.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks thinking, hand on chin with a box, with the idea 'small margin, huge volume' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "SMALL MARGIN, HUGE VOLUME",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 41,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Fewer items also means each one sells in enormous volumes. Costco buys by the truckload and sells by the pallet.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks smiling, pointing with a box, with the idea 'by the pallet' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "BY THE PALLET",
+        "icon": "factory",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 42,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Products often arrive already stacked on pallets and roll straight onto the floor. Less handling, fewer people moving boxes, lower costs.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks talking, holding something up with a box, with the idea 'straight to the floor' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "STRAIGHT TO THE FLOOR",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 43,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "No fancy displays. No piped in music. Often no bags. Every saved penny gets pushed back into prices.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks smiling, shrugging, with the idea 'no frills' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "NO FRILLS",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 44,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Goods sell so fast that Costco often gets paid by shoppers before its bill to the supplier is even due.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks smug, pointing with a paper, with the idea 'paid before paying' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "PAID BEFORE PAYING",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 45,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Rosa sees it every day on the floor. A mountain of the same item in the morning, nearly gone by the afternoon.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks shocked, pointing, with the idea 'gone by afternoon' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "GONE BY AFTERNOON",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 46,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Still, even with every trick in the book, the margins on goods stay razor thin. The real money comes from somewhere else.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks thinking, hand on chin, with the idea 'somewhere else' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "SOMEWHERE ELSE",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 47,
+        "chapter": "Fewer Choices, Bigger Carts"
+      },
+      {
+        "narration": "Here's the heart of the whole business. Before you can buy anything at Costco, you have to buy the right to shop.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Rosa looks talking, pointing while Dana looks neutral, holding something up with a paper, with the idea 'buy the right to shop' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa",
+          "Dana"
+        ],
+        "card_text": "BUY THE RIGHT TO SHOP",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 48,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "In the United States, a basic Gold Star membership costs sixty five dollars a year. The Executive tier costs one hundred thirty.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks talking, holding something up with a paper, with the idea 'two tiers' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "TWO TIERS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$65 / $130",
+        "scene_number": 49,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Costco finished fiscal twenty twenty six with about eighty four million paid memberships and more than one hundred fifty million cardholders.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks shocked, pointing, with the idea 'eighty four million' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "EIGHTY FOUR MILLION",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "84 MILLION",
+        "scene_number": 50,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Add it all up, and membership fees came to about five point nine billion dollars in a single year.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smiling, holding something up with a money, with the idea 'five point nine billion' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "FIVE POINT NINE BILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$5.9B",
+        "scene_number": 51,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Now here's the magic. Every TV Costco sells has to be bought first. A membership fee costs almost nothing extra to collect.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks talking, pointing, with the idea 'no cost of goods' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "NO COST OF GOODS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 52,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "So nearly all of that money flows toward profit. That's how fees end up worth roughly half of Costco's operating income.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks smiling, cheering, with the idea 'pure profit' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "PURE PROFIT",
+        "icon": "chart_up",
+        "sfx": "crayon_scribble",
+        "popup": "~50%",
+        "scene_number": 53,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Put simply, Costco sells groceries with tiny margins, and sells the membership card at a very healthy one.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smug, holding something up with a paper, with the idea 'the card is the product' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "THE CARD IS THE PRODUCT",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 54,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Wall Street loves how dependable it is. In the US and Canada, about ninety two percent of members renew. Worldwide, it's close to ninety percent.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smiling, holding something up with a laptop, with the idea 'ninety two percent' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "NINETY TWO PERCENT",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "92% RENEW",
+        "scene_number": 55,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "It's a subscription that people actually want to keep, and it brings in steady money whether the economy is booming or struggling.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smug, hand on chin, with the idea 'a happy subscription' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "A HAPPY SUBSCRIPTION",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 56,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Then there's the Executive membership. It costs double, but pays back two percent on most purchases, up to twelve hundred fifty dollars a year.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks thinking, holding something up with a money, with the idea 'two percent back' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "TWO PERCENT BACK",
+        "icon": "coin",
+        "sfx": "paper_flip",
+        "popup": "2% BACK",
+        "scene_number": 57,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Spend enough and the reward covers the upgrade. So big spenders upgrade, then spend even more to earn it back.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks smiling, cheering with a box, with the idea 'spend more, get more' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "SPEND MORE, GET MORE",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 58,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Executive members now number over forty two million, and Costco has said they make up roughly three quarters of its sales.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks shocked, pointing, with the idea 'three quarters of sales' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "THREE QUARTERS OF SALES",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "42 MILLION",
+        "scene_number": 59,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "In twenty twenty five, Costco even gave Executive members their own early shopping hours. One more perk, one more reason to upgrade.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Rosa looks smiling, waving while Dana looks smiling, cheering, with the idea 'early hours' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Dana",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa",
+          "Dana"
+        ],
+        "card_text": "EARLY HOURS",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "EXEC HOURS",
+        "scene_number": 60,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "Back in her kitchen, Dana does the math. If she saves more than sixty five dollars a year, the card pays for itself. For lots of families, it does.",
+        "image_prompt": "Cartoon frame in a family kitchen: Dana looks thinking, hand on chin with a paper, with the idea 'dana does the math' front and center.",
+        "setting": "kitchen",
+        "background": "a family kitchen with a fridge stuffed with bulk packs and a giant tower of paper towels on the counter",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "DANA DOES THE MATH",
+        "icon": "scale",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "scene_number": 61,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "And every bargain makes her more certain she'll renew. The low prices aren't the product. They're the reason to keep paying for the product.",
+        "image_prompt": "Cartoon frame in a family kitchen: Dana looks smug, holding something up with a food, with the idea 'the real reason' front and center.",
+        "setting": "kitchen",
+        "background": "a family kitchen with a fridge stuffed with bulk packs and a giant tower of paper towels on the counter",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE REAL REASON",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 62,
+        "chapter": "The Card Is the Product"
+      },
+      {
+        "narration": "In nineteen ninety five, Costco pulled its scattered house brands together under one name. Kirkland Signature.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smiling, holding something up with a box, with the idea 'kirkland signature' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "KIRKLAND SIGNATURE",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "1995",
+        "scene_number": 63,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "The name came from Kirkland, Washington, a suburb of Seattle where Costco's headquarters sat at the time.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jeff looks talking, pointing, with the idea 'named after a town' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jeff",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jeff"
+        ],
+        "card_text": "NAMED AFTER A TOWN",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 64,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "According to several accounts, the company first considered calling it Seattle Signature, but that name didn't work out.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jeff looks thinking, shrugging while Jim looks neutral, hand on chin, with the idea 'almost seattle' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jeff",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jim",
+            "pose": "think",
+            "expression": "neutral",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jeff",
+          "Jim"
+        ],
+        "card_text": "ALMOST SEATTLE",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 65,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "Some of the very first Kirkland products were shampoo and vitamins. Today the label covers coffee, batteries, golf balls and much more.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks smiling, holding something up with a box, with the idea 'everything kirkland' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "EVERYTHING KIRKLAND",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 66,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "Costco has said private label is about a third of its sales. Some estimates put Kirkland at around ninety billion dollars a year.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks shocked, pointing with a laptop, with the idea 'a third of sales' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "A THIRD OF SALES",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "~$90B?",
+        "scene_number": 67,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "That would make one store brand, sold in only one chain of stores, bigger than many famous name brands you know.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smug, shrugging, with the idea 'bigger than brands' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "BIGGER THAN BRANDS",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 68,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "Kirkland is also a negotiating tool. If a big brand won't lower its price, Costco can put a cheaper Kirkland version right beside it.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks worried, hands on hips while Jim looks smug, pointing with a box, with the idea 'the bargaining chip' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "hips",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jim",
+            "pose": "point",
+            "expression": "smug",
+            "position": "right",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank",
+          "Jim"
+        ],
+        "card_text": "THE BARGAINING CHIP",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 69,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "For suppliers like Hank, that's a quiet warning. Sharpen your price, or watch shoppers switch.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks sad, shrugging with a paper, with the idea 'a quiet warning' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "A QUIET WARNING",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 70,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "And because Kirkland's reported cap is a bit higher, Costco can earn slightly more per item while still charging less than the brand.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks talking, pointing, with the idea 'a little more margin' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "A LITTLE MORE MARGIN",
+        "icon": "coin",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "scene_number": 71,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "Best of all, you can only get Kirkland at Costco. Love the coffee? You need the card.",
+        "image_prompt": "Cartoon frame in a family kitchen: Dana looks smiling, holding something up with a coffee, with the idea 'you need the card' front and center.",
+        "setting": "kitchen",
+        "background": "a family kitchen with a fridge stuffed with bulk packs and a giant tower of paper towels on the counter",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "YOU NEED THE CARD",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 72,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "So Kirkland doesn't just sell products. It quietly sells memberships.",
+        "image_prompt": "Cartoon frame in a family kitchen: Dana looks smug, hands on hips with a coffee, with the idea 'selling memberships' front and center.",
+        "setting": "kitchen",
+        "background": "a family kitchen with a fridge stuffed with bulk packs and a giant tower of paper towels on the counter",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "coffee"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "SELLING MEMBERSHIPS",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 73,
+        "chapter": "Kirkland, the Secret Weapon"
+      },
+      {
+        "narration": "Some Costco prices are so low they barely make sense. The famous hot dog and soda combo has been one dollar fifty since nineteen eighty five.",
+        "image_prompt": "Cartoon frame in a warehouse food court: Dana looks shocked, holding something up with a food, with the idea 'the hot dog' front and center.",
+        "setting": "store",
+        "background": "a warehouse store food court with red umbrellas, hot dog combos, pizza slices and soda cups",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE HOT DOG",
+        "icon": "clock",
+        "sfx": "cash_register",
+        "popup": "$1.50",
+        "scene_number": 74,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "But the bigger story might be the chicken. The rotisserie chicken has been four dollars and ninety nine cents since two thousand nine.",
+        "image_prompt": "Cartoon frame in the rotisserie chicken aisle: Rosa looks smiling, holding something up with a food, with the idea 'the chicken' front and center.",
+        "setting": "store",
+        "background": "the back wall of a warehouse store lined with heated racks of golden rotisserie chickens in clear domes",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "THE CHICKEN",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "$4.99",
+        "scene_number": 75,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "When rivals raised their chicken prices, Costco's longtime finance chief said the company was willing to give up tens of millions of dollars a year in margin.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smug, shrugging with a paper, with the idea 'eating the cost' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "EATING THE COST",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 76,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "To keep that price, Costco even built its own huge chicken operation in Fremont, Nebraska, reportedly costing hundreds of millions of dollars.",
+        "image_prompt": "Cartoon frame in a Nebraska chicken plant: Rosa looks shocked, pointing, with the idea 'its own chicken plant' front and center.",
+        "setting": "factory",
+        "background": "a huge chicken processing plant in Nebraska with stainless steel conveyor lines and workers in hairnets",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "ITS OWN CHICKEN PLANT",
+        "icon": "factory",
+        "sfx": "none",
+        "popup": "NEBRASKA",
+        "scene_number": 77,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "And it reportedly sells well over one hundred fifty million rotisserie chickens a year.",
+        "image_prompt": "Cartoon frame in the rotisserie chicken aisle: Dana looks shocked, cheering with a food, with the idea 'millions of chickens' front and center.",
+        "setting": "store",
+        "background": "the back wall of a warehouse store lined with heated racks of golden rotisserie chickens in clear domes",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "food"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "MILLIONS OF CHICKENS",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "150M+",
+        "scene_number": 78,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Notice where the chicken usually sits. At the very back of the warehouse. To reach it, you walk past everything else.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks thinking, pointing, with the idea 'the long walk' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE LONG WALK",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 79,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Along the way, some items appear for just a few weeks, then vanish. Shoppers call it the treasure hunt. Buy it now, or miss it.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks smiling, holding something up with a box while Rosa looks smug, pointing, with the idea 'the treasure hunt' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "box"
+          },
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Rosa"
+        ],
+        "card_text": "THE TREASURE HUNT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 80,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Cheap gas does the same job outside. It pulls members to the lot, and many of them walk inside to shop.",
+        "image_prompt": "Cartoon frame in a warehouse club parking lot: Dana looks smiling, waving, with the idea 'cheap gas' front and center.",
+        "setting": "city_street",
+        "background": "a packed warehouse club parking lot with a cheap gas station and long lines of cars",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "CHEAP GAS",
+        "icon": "power",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 81,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "The bargains are bait. Not to trick you into overpaying, but to make the card feel impossible to give up.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Theo looks talking, pointing, with the idea 'the bait' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "THE BAIT",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 82,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Which explains why Costco got serious about card sharing. In twenty twenty four, it rolled out membership scanners at the entrance.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Rosa looks smug, pointing while Dana looks worried, holding something up with a paper, with the idea 'the door scanner' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "right",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa",
+          "Dana"
+        ],
+        "card_text": "THE DOOR SCANNER",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "popup": "SCAN TO ENTER",
+        "scene_number": 83,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "It started with tests at a few warehouses, including one in Issaquah, Washington, near Costco's headquarters. Then it went nationwide.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Rosa looks talking, pointing, with the idea 'tested, then everywhere' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "TESTED, THEN EVERYWHERE",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 84,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Now members scan before walking in. Borrowing a friend's card got a lot harder, and some borrowers reportedly signed up for their own.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks sad, shrugging, with the idea 'no more borrowing' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "NO MORE BORROWING",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 85,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "That same year, Costco raised its fees for the first time since twenty seventeen. Gold Star went from sixty to sixty five dollars.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks worried, holding something up with a money, with the idea 'the first hike in years' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE FIRST HIKE IN YEARS",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "$60 TO $65",
+        "scene_number": 86,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Renewal rates barely moved. When people pay more just to get in, and keep coming anyway, you know what the real product is.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smug, cheering, with the idea 'they stayed' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "cheer",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "THEY STAYED",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "",
+        "scene_number": 87,
+        "chapter": "The Chicken and the Door Scanner"
+      },
+      {
+        "narration": "Put it all together, and Costco isn't really a store at all. It's a loop that feeds itself.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks talking, pointing, with the idea 'the loop' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "THE LOOP",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 88,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "Low prices attract members. Members pay fees. Fees let Costco keep prices low. And low prices keep members renewing.",
+        "image_prompt": "Cartoon frame in a classroom: Theo looks smiling, holding something up with a paper, with the idea 'around and around' front and center.",
+        "setting": "classroom",
+        "background": "a classroom with a chalkboard covered in simple store math, price tags and arrows",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "AROUND AND AROUND",
+        "icon": "globe",
+        "sfx": "crayon_scribble",
+        "popup": "",
+        "scene_number": 89,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "More members means more buying power. More buying power means suppliers like Hank offer even lower prices.",
+        "image_prompt": "Cartoon frame in a supplier's factory: Hank looks neutral, shrugging with a box, with the idea 'more buying power' front and center.",
+        "setting": "factory",
+        "background": "a supplier's packaging factory with shrink-wrapped pallets, forklifts and stacks of boxes",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "MORE BUYING POWER",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 90,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "And the fees keep climbing. Membership fees grew from about four point eight billion dollars in fiscal twenty twenty four to about five point nine billion two years later.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks smiling, pointing with a laptop, with the idea 'fees keep climbing' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "FEES KEEP CLIMBING",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "$4.8B TO $5.9B",
+        "scene_number": 91,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "Costco is also known for paying workers more than many rival retailers, which helps keep experienced people like Rosa around for years.",
+        "image_prompt": "Cartoon frame in a warehouse club: Rosa looks smiling, cheering, with the idea 'happy workers' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Rosa",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Rosa"
+        ],
+        "card_text": "HAPPY WORKERS",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 92,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "Today Costco runs roughly nine hundred forty warehouses, from the United States and Canada to Japan, Korea and Sweden.",
+        "image_prompt": "Cartoon frame in a Wall Street office: Theo looks shocked, holding something up with a laptop, with the idea 'nine hundred forty warehouses' front and center.",
+        "setting": "office",
+        "background": "a Wall Street analyst's office with glowing stock charts and a big screen showing a rising line",
+        "actors": [
+          {
+            "name": "Theo",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Theo"
+        ],
+        "card_text": "NINE HUNDRED FORTY WAREHOUSES",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "939",
+        "scene_number": 93,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "Remember Sol Price, charging a fee at the door of an old hangar? That odd idea now brings in billions of dollars every single year.",
+        "image_prompt": "Cartoon frame in San Diego, nineteen seventy six: Sol looks smug, hands on hips, with the idea 'the hangar idea' front and center.",
+        "setting": "city_street",
+        "background": "a sunny nineteen seventies San Diego street outside an old airplane hangar turned into a bare warehouse store",
+        "actors": [
+          {
+            "name": "Sol",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Sol"
+        ],
+        "card_text": "THE HANGAR IDEA",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 94,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "And Jim's stubborn markup rule? It's the reason people are happy to keep paying that fee.",
+        "image_prompt": "Cartoon frame in a no-frills head office: Jim looks smiling, waving, with the idea 'the stubborn rule' front and center.",
+        "setting": "office",
+        "background": "a plain, no-frills corporate office in Washington state with folding tables, stacks of price sheets and a rainy window",
+        "actors": [
+          {
+            "name": "Jim",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jim"
+        ],
+        "card_text": "THE STUBBORN RULE",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 95,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "So does Costco make money without really selling anything? Not quite. It sells a mountain of stuff. It just earns much of its profit from one thing.",
+        "image_prompt": "Cartoon frame in a warehouse club: Dana looks thinking, hand on chin while Theo looks talking, pointing, with the idea 'one thing' front and center.",
+        "setting": "store",
+        "background": "a giant warehouse store with towering steel shelves, shrink-wrapped pallets of bulk goods and flatbed carts",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Theo",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Theo"
+        ],
+        "card_text": "ONE THING",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "scene_number": 96,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "Trust. Packed into a plastic card that people happily pay for, year after year.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks smug, holding something up with a paper, with the idea 'trust in a card' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "TRUST IN A CARD",
+        "icon": "lightbulb",
+        "sfx": "bass_thud",
+        "popup": "TRUST",
+        "scene_number": 97,
+        "chapter": "The Loop That Never Stops"
+      },
+      {
+        "narration": "So next time you scan your card at the door, remember. You're not just a shopper. You're the customer for Costco's real product.",
+        "image_prompt": "Cartoon frame in a warehouse club entrance: Dana looks smiling, waving while Rosa looks smiling, waving, with the idea 'you are the customer' front and center.",
+        "setting": "store",
+        "background": "the entrance of a big warehouse club with a membership card scanner, a greeter and a wall of TVs behind",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Rosa",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Rosa"
+        ],
+        "card_text": "YOU ARE THE CUSTOMER",
+        "icon": "person",
+        "sfx": "cash_register",
+        "popup": "",
+        "scene_number": 98,
+        "chapter": "The Loop That Never Stops"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "How Spotify Pays Artists Fractions of a Cent",
+      "description": "Spotify paid the music business more than eleven billion dollars in twenty twenty five, yet many artists say streaming barely pays. Here is how the money actually gets split.",
+      "tags": [
+        "spotify",
+        "spotify royalties",
+        "how spotify pays artists",
+        "music streaming",
+        "streaming royalties",
+        "music business",
+        "business model",
+        "money explained"
+      ],
+      "hashtags": [
+        "#spotify",
+        "#music",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Jade",
+          "look": "Composite independent musician with curly black hair in a purple hoodie",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#6A1B9A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Felix",
+          "look": "Composite streaming company analyst with short blond hair and glasses in a green shirt",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#2E7D32",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Marta",
+          "look": "Composite record label boss with a grey bun in a black suit",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#212121",
+          "bottom": "#424242",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Spotify paid the music business over eleven billion dollars in twenty twenty five. So why do artists say they earn almost nothing?",
+          "image_prompt": "Cartoon frame in a bedroom studio: Jade looks shocked, shrugging with a phone, with the idea 'eleven billion' front and center.",
+          "setting": "home",
+          "background": "a small bedroom recording studio with a microphone, headphones and a laptop showing a streaming counter",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "ELEVEN BILLION",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$11 BILLION"
+        },
+        {
+          "narration": "Spotify doesn't pay a fixed price per stream.",
+          "image_prompt": "Cartoon frame in a streaming company office: Felix looks smug, pointing, with the idea 'no fixed price' front and center.",
+          "setting": "office",
+          "background": "a sleek music streaming office with a giant screen of glowing play counts and album covers",
+          "actors": [
+            {
+              "name": "Felix",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Felix"
+          ],
+          "card_text": "NO FIXED PRICE",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Each month, roughly two thirds of its music revenue goes into one big pot.",
+          "image_prompt": "Cartoon frame in a streaming company office: Felix looks talking, holding something up with a money, with the idea 'one big pot' front and center.",
+          "setting": "office",
+          "background": "a sleek music streaming office with a giant screen of glowing play counts and album covers",
+          "actors": [
+            {
+              "name": "Felix",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Felix"
+          ],
+          "card_text": "ONE BIG POT",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "~2/3 TO MUSIC"
+        },
+        {
+          "narration": "That pot is split by stream share. Get one percent of all streams, get about one percent of the pot.",
+          "image_prompt": "Cartoon frame in a streaming company office: Felix looks talking, pointing with a laptop, with the idea 'split by stream share' front and center.",
+          "setting": "office",
+          "background": "a sleek music streaming office with a giant screen of glowing play counts and album covers",
+          "actors": [
+            {
+              "name": "Felix",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Felix"
+          ],
+          "card_text": "SPLIT BY STREAM SHARE",
+          "icon": "scale",
+          "sfx": "crayon_scribble",
+          "popup": "1% = 1%"
+        },
+        {
+          "narration": "Estimates often land around a third to half a cent per stream.",
+          "image_prompt": "Cartoon frame in a bedroom studio: Jade looks sad, holding something up with a phone, with the idea 'fractions of a cent' front and center.",
+          "setting": "home",
+          "background": "a small bedroom recording studio with a microphone, headphones and a laptop showing a streaming counter",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "FRACTIONS OF A CENT",
+          "icon": "coin",
+          "sfx": "bass_thud",
+          "popup": "~0.3-0.5¢"
+        },
+        {
+          "narration": "That money usually goes to labels and distributors first. Artists get whatever their contract says.",
+          "image_prompt": "Cartoon frame in a record label office: Marta looks smug, holding something up with a paper while Jade looks worried, shrugging, with the idea 'labels get it first' front and center.",
+          "setting": "office",
+          "background": "a record label office with gold records on the wall and stacks of contracts on the desk",
+          "actors": [
+            {
+              "name": "Marta",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Jade",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marta",
+            "Jade"
+          ],
+          "card_text": "LABELS GET IT FIRST",
+          "icon": "bank",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Since twenty twenty four, tracks need at least a thousand streams a year to earn recording royalties.",
+          "image_prompt": "Cartoon frame in a bedroom studio: Jade looks worried, hand on chin, with the idea 'the thousand stream rule' front and center.",
+          "setting": "home",
+          "background": "a small bedroom recording studio with a microphone, headphones and a laptop showing a streaming counter",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "THE THOUSAND STREAM RULE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "1,000 MIN"
+        },
+        {
+          "narration": "So a million streams might bring a few thousand dollars, split among everyone who owns the song.",
+          "image_prompt": "Cartoon frame in a record label office: Marta looks talking, pointing while Jade looks shocked, holding something up with a paper, with the idea 'a million streams' front and center.",
+          "setting": "office",
+          "background": "a record label office with gold records on the wall and stacks of contracts on the desk",
+          "actors": [
+            {
+              "name": "Marta",
+              "pose": "point",
+              "expression": "talk",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Jade",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marta",
+            "Jade"
+          ],
+          "card_text": "A MILLION STREAMS",
+          "icon": "chart_down",
+          "sfx": "cash_register",
+          "popup": "1M = $3K-$5K"
+        },
+        {
+          "narration": "The pot is huge. It's just shared by millions of songs. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a busy sidewalk: Jade looks smiling, waving with a phone, with the idea 'a huge, crowded pot' front and center.",
+          "setting": "city_street",
+          "background": "a busy city sidewalk where people walk with headphones on",
+          "actors": [
+            {
+              "name": "Jade",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jade"
+          ],
+          "card_text": "A HUGE, CROWDED POT",
+          "icon": "globe",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Disney's Parks Earn More Than Its Movies",
+      "description": "Disney is famous for movies, but its parks, cruises and merchandise division earned more than twice as much as its movie, TV and streaming side in fiscal twenty twenty five.",
+      "tags": [
+        "disney",
+        "disney parks",
+        "disney world",
+        "disneyland",
+        "how disney makes money",
+        "theme park business",
+        "business model",
+        "money explained"
+      ],
+      "hashtags": [
+        "#disney",
+        "#money",
+        "#business"
+      ],
+      "characters": [
+        {
+          "name": "Kai",
+          "look": "Composite theme park dad with spiky brown hair in a yellow shirt and cap",
+          "skin": "light",
+          "hair": "spiky",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#FBC02D",
+          "bottom": "#1E3A5F",
+          "hat": "cap"
+        },
+        {
+          "name": "Mila",
+          "look": "Composite movie studio executive with a red ponytail in a black suit",
+          "skin": "fair",
+          "hair": "ponytail",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#212121",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Ava",
+          "look": "Composite theme park worker with curly brown hair in a blue uniform",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1565C0",
+          "bottom": "#0D47A1",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Disney's movies grab headlines. But in fiscal twenty twenty five, its parks side earned over twice as much.",
+          "image_prompt": "Cartoon frame in a theme park: Kai looks shocked, pointing, with the idea 'parks beat movies' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny theme park with a fairytale castle, a roller coaster and crowds holding balloons",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai"
+          ],
+          "card_text": "PARKS BEAT MOVIES",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "2X"
+        },
+        {
+          "narration": "Its Experiences division, parks, cruises and merchandise, made about ten billion dollars in operating income.",
+          "image_prompt": "Cartoon frame in a theme park: Ava looks smiling, cheering, with the idea 'ten billion' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny theme park with a fairytale castle, a roller coaster and crowds holding balloons",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "TEN BILLION",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$10 BILLION"
+        },
+        {
+          "narration": "Its entertainment division, movies, TV and streaming, made about four point seven billion.",
+          "image_prompt": "Cartoon frame in a movie studio office: Mila looks worried, shrugging with a paper, with the idea 'four point seven' front and center.",
+          "setting": "office",
+          "background": "a movie studio office with film posters, a clapperboard and a box office chart on the wall",
+          "actors": [
+            {
+              "name": "Mila",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mila"
+          ],
+          "card_text": "FOUR POINT SEVEN",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "$4.7 BILLION"
+        },
+        {
+          "narration": "Why? A movie is a gamble. One flop can lose a fortune. A park sells tickets every day.",
+          "image_prompt": "Cartoon frame in a movie studio office: Mila looks thinking, hand on chin, with the idea 'a gamble vs a gate' front and center.",
+          "setting": "office",
+          "background": "a movie studio office with film posters, a clapperboard and a box office chart on the wall",
+          "actors": [
+            {
+              "name": "Mila",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Mila"
+          ],
+          "card_text": "A GAMBLE VS A GATE",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "And the ticket is only the start. Hotels, food, souvenirs, photos, even paid passes to skip lines.",
+          "image_prompt": "Cartoon frame in a theme park gift shop: Kai looks worried, holding something up with a money while Ava looks smug, pointing, with the idea 'it all adds up' front and center.",
+          "setting": "store",
+          "background": "a theme park gift shop packed with plush toys, mouse ears and princess costumes",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Ava",
+              "pose": "point",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Ava"
+          ],
+          "card_text": "IT ALL ADDS UP",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "The clever part? Movies feed the parks. Every hit creates characters kids beg to meet.",
+          "image_prompt": "Cartoon frame in a fairytale castle: Kai looks smiling, holding something up with a phone, with the idea 'movies feed parks' front and center.",
+          "setting": "castle",
+          "background": "a fairytale castle courtyard with costumed characters and families taking photos",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai"
+          ],
+          "card_text": "MOVIES FEED PARKS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Then the parks sell toys of those characters, keeping fans hyped for the next movie.",
+          "image_prompt": "Cartoon frame in a theme park gift shop: Ava looks smiling, holding something up with a box, with the idea 'the loop' front and center.",
+          "setting": "store",
+          "background": "a theme park gift shop packed with plush toys, mouse ears and princess costumes",
+          "actors": [
+            {
+              "name": "Ava",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ava"
+          ],
+          "card_text": "THE LOOP",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In fiscal twenty twenty six, the parks division reportedly set another record, above eleven billion dollars.",
+          "image_prompt": "Cartoon frame in a theme park: Kai looks shocked, cheering, with the idea 'another record' front and center.",
+          "setting": "outdoors_grass",
+          "background": "a sunny theme park with a fairytale castle, a roller coaster and crowds holding balloons",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai"
+          ],
+          "card_text": "ANOTHER RECORD",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "$11B+"
+        },
+        {
+          "narration": "Disney makes movies so it can sell you a vacation. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a fairytale castle: Kai looks smiling, waving while Ava looks smiling, waving, with the idea 'selling the vacation' front and center.",
+          "setting": "castle",
+          "background": "a fairytale castle courtyard with costumed characters and families taking photos",
+          "actors": [
+            {
+              "name": "Kai",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ava",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Kai",
+            "Ava"
+          ],
+          "card_text": "SELLING THE VACATION",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Why Google Paid Apple About $20 Billion in One Year",
+      "description": "Court documents showed Google paid Apple around twenty billion dollars in twenty twenty two, not for a product, but to stay the default search engine on iPhones.",
+      "tags": [
+        "google",
+        "apple",
+        "google apple deal",
+        "default search",
+        "safari",
+        "antitrust",
+        "how apple makes money",
+        "money explained"
+      ],
+      "hashtags": [
+        "#google",
+        "#apple",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Nia",
+          "look": "Composite phone user with long black hair in a purple hoodie",
+          "skin": "dark",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#6A1B9A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Ben",
+          "look": "Composite tech business analyst with short blond hair and glasses in a white shirt",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#FFFFFF",
+          "bottom": "#37474F",
+          "hat": "none"
+        },
+        {
+          "name": "Judge",
+          "look": "Composite federal judge with grey hair in black robes",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#111111",
+          "bottom": "#111111",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In twenty twenty two, Google reportedly paid Apple about twenty billion dollars. Not for a product. For a setting.",
+          "image_prompt": "Cartoon frame in a living room: Nia looks shocked, holding something up with a phone, with the idea 'twenty billion' front and center.",
+          "setting": "home",
+          "background": "a cozy living room couch with a phone screen glowing with a search bar",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "TWENTY BILLION",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$20 BILLION"
+        },
+        {
+          "narration": "When you search in Safari on an iPhone, Google answers by default.",
+          "image_prompt": "Cartoon frame in a living room: Nia looks thinking, pointing with a phone, with the idea 'the default' front and center.",
+          "setting": "home",
+          "background": "a cozy living room couch with a phone screen glowing with a search bar",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "point",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "THE DEFAULT",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "DEFAULT"
+        },
+        {
+          "narration": "That spot is gold, because most people never change their defaults.",
+          "image_prompt": "Cartoon frame in a tech campus office: Ben looks talking, pointing, with the idea 'nobody changes it' front and center.",
+          "setting": "office",
+          "background": "a glass tech campus office with colorful furniture and a giant search bar on the wall",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "NOBODY CHANGES IT",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Every search can show ads, and search ads are how Google makes most of its money.",
+          "image_prompt": "Cartoon frame in a tech campus office: Ben looks smiling, holding something up with a laptop, with the idea 'search ads' front and center.",
+          "setting": "office",
+          "background": "a glass tech campus office with colorful furniture and a giant search bar on the wall",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "SEARCH ADS",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "Court testimony revealed Google shares a reported thirty six percent of Safari search ad revenue with Apple.",
+          "image_prompt": "Cartoon frame in a federal courtroom: Ben looks shocked, holding something up with a paper, with the idea 'a thirty six percent cut' front and center.",
+          "setting": "courtroom",
+          "background": "a wood-paneled federal courtroom with a judge's bench and stacks of evidence binders",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "A THIRTY SIX PERCENT CUT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "36%"
+        },
+        {
+          "narration": "For Apple, that's close to pure profit.",
+          "image_prompt": "Cartoon frame in a minimalist boardroom: Ben looks smug, hands on hips, with the idea 'almost pure profit' front and center.",
+          "setting": "office",
+          "background": "a minimalist boardroom with a long white table and a big glowing phone on the screen",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "ALMOST PURE PROFIT",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The US government sued, calling it part of an illegal monopoly. In twenty twenty four, a judge agreed.",
+          "image_prompt": "Cartoon frame in a federal courtroom: Judge looks angry, pointing, with the idea 'the monopoly case' front and center.",
+          "setting": "courtroom",
+          "background": "a wood-paneled federal courtroom with a judge's bench and stacks of evidence binders",
+          "actors": [
+            {
+              "name": "Judge",
+              "pose": "point",
+              "expression": "angry",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Judge"
+          ],
+          "card_text": "THE MONOPOLY CASE",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "GUILTY"
+        },
+        {
+          "narration": "But in twenty twenty five, the judge let the payments continue. Only exclusive deals were banned.",
+          "image_prompt": "Cartoon frame in a federal courtroom: Judge looks neutral, shrugging while Ben looks thinking, hand on chin, with the idea 'the money keeps flowing' front and center.",
+          "setting": "courtroom",
+          "background": "a wood-paneled federal courtroom with a judge's bench and stacks of evidence binders",
+          "actors": [
+            {
+              "name": "Judge",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Ben",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Judge",
+            "Ben"
+          ],
+          "card_text": "THE MONEY KEEPS FLOWING",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The most valuable thing on your phone might be a setting you never touch. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a living room: Nia looks smiling, waving with a phone, with the idea 'the price of a setting' front and center.",
+          "setting": "home",
+          "background": "a cozy living room couch with a phone screen glowing with a search bar",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "THE PRICE OF A SETTING",
+          "icon": "phone",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Amazon's Real Money Machine Isn't the Store",
+      "description": "Amazon sold over seven hundred billion dollars of goods and services in twenty twenty five, but more than half of its operating profit came from a business most shoppers never see.",
+      "tags": [
+        "amazon",
+        "aws",
+        "amazon web services",
+        "cloud computing",
+        "how amazon makes money",
+        "jeff bezos",
+        "business model",
+        "money explained"
+      ],
+      "hashtags": [
+        "#amazon",
+        "#aws",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Sam",
+          "look": "Composite online shopper with short brown hair in an orange hoodie",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#EF6C00",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Ivy",
+          "look": "Composite cloud engineer with a black bun and glasses in a grey hoodie",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "hoodie",
+          "top": "#616161",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Raj",
+          "look": "Composite startup founder with spiky black hair in a blue shirt",
+          "skin": "brown",
+          "hair": "spiky",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#1976D2",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Amazon sold over seven hundred billion dollars of stuff in twenty twenty five. Most of its profit didn't come from the store.",
+          "image_prompt": "Cartoon frame in a front porch: Sam looks shocked, holding something up with a box, with the idea 'not the store' front and center.",
+          "setting": "home",
+          "background": "a front porch stacked with brown delivery boxes and a doorbell camera",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "NOT THE STORE",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "$717 BILLION"
+        },
+        {
+          "narration": "It came from Amazon Web Services, or A W S.",
+          "image_prompt": "Cartoon frame in a data center: Ivy looks smug, pointing, with the idea 'the hidden business' front and center.",
+          "setting": "lab",
+          "background": "a vast data center with rows of blinking server racks and cold blue light",
+          "actors": [
+            {
+              "name": "Ivy",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ivy"
+          ],
+          "card_text": "THE HIDDEN BUSINESS",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": "AWS"
+        },
+        {
+          "narration": "A W S rents computing power, servers, storage and software, to companies of every size.",
+          "image_prompt": "Cartoon frame in a data center: Ivy looks talking, holding something up with a laptop, with the idea 'renting computers' front and center.",
+          "setting": "lab",
+          "background": "a vast data center with rows of blinking server racks and cold blue light",
+          "actors": [
+            {
+              "name": "Ivy",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ivy"
+          ],
+          "card_text": "RENTING COMPUTERS",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "It launched in two thousand six, growing out of tech Amazon built for its own website.",
+          "image_prompt": "Cartoon frame in a fulfillment warehouse: Ivy looks thinking, hand on chin, with the idea 'born in two thousand six' front and center.",
+          "setting": "factory",
+          "background": "a huge fulfillment warehouse with conveyor belts, robots and stacks of brown boxes",
+          "actors": [
+            {
+              "name": "Ivy",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ivy"
+          ],
+          "card_text": "BORN IN TWO THOUSAND SIX",
+          "icon": "clock",
+          "sfx": "paper_flip",
+          "popup": "2006"
+        },
+        {
+          "narration": "Companies rent Amazon's servers and pay for what they use.",
+          "image_prompt": "Cartoon frame in a startup office: Raj looks smiling, cheering with a laptop, with the idea 'pay as you go' front and center.",
+          "setting": "office",
+          "background": "a startup office with laptops, sticky notes and a cloud diagram on a whiteboard",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "PAY AS YOU GO",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "In twenty twenty five, A W S was less than a fifth of Amazon's sales.",
+          "image_prompt": "Cartoon frame in a startup office: Raj looks thinking, holding something up with a paper, with the idea 'under a fifth' front and center.",
+          "setting": "office",
+          "background": "a startup office with laptops, sticky notes and a cloud diagram on a whiteboard",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "UNDER A FIFTH",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "18% OF SALES"
+        },
+        {
+          "narration": "But it earned about forty five point six billion dollars in operating income. Roughly fifty seven percent of Amazon's total.",
+          "image_prompt": "Cartoon frame in a data center: Ivy looks shocked, cheering, with the idea 'fifty seven percent' front and center.",
+          "setting": "lab",
+          "background": "a vast data center with rows of blinking server racks and cold blue light",
+          "actors": [
+            {
+              "name": "Ivy",
+              "pose": "cheer",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ivy"
+          ],
+          "card_text": "FIFTY SEVEN PERCENT",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "57% OF PROFIT"
+        },
+        {
+          "narration": "That cloud cash helps fund fast shipping and giant bets on A I data centers.",
+          "image_prompt": "Cartoon frame in a fulfillment warehouse: Sam looks talking, pointing with a box, with the idea 'funding everything' front and center.",
+          "setting": "factory",
+          "background": "a huge fulfillment warehouse with conveyor belts, robots and stacks of brown boxes",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "FUNDING EVERYTHING",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The store is what you see. The money machine is in the cloud. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a front porch: Sam looks smiling, waving with a box, with the idea 'the cloud cash machine' front and center.",
+          "setting": "home",
+          "background": "a front porch stacked with brown delivery boxes and a doorbell camera",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "box"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "THE CLOUD CASH MACHINE",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "How Arm Got Paid for Chips It Never Made",
+      "description": "Over three hundred fifty billion chips have shipped using Arm's designs. For most of its history, Arm didn't sell a single chip. It sold blueprints and collected royalties.",
+      "tags": [
+        "arm",
+        "arm holdings",
+        "chip design",
+        "semiconductors",
+        "smartphone chips",
+        "royalties",
+        "business model",
+        "money explained"
+      ],
+      "hashtags": [
+        "#arm",
+        "#chips",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Eli",
+          "look": "Composite British chip designer with curly red hair and glasses in a white lab coat",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#F5F5F5",
+          "bottom": "#455A64",
+          "hat": "none"
+        },
+        {
+          "name": "Jun",
+          "look": "Composite chip factory boss with short black hair in a grey suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#616161",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Zoe",
+          "look": "Composite phone user with a blonde ponytail in a pink hoodie",
+          "skin": "light",
+          "hair": "ponytail",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#EC407A",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Over three hundred fifty billion chips use one British company's designs. For decades, it sold no chips at all.",
+          "image_prompt": "Cartoon frame in a busy street: Zoe looks shocked, holding something up with a phone, with the idea 'three hundred fifty billion' front and center.",
+          "setting": "city_street",
+          "background": "a busy city street where everyone is looking at their phones",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "THREE HUNDRED FIFTY BILLION",
+          "icon": "chip",
+          "sfx": "bass_thud",
+          "popup": "350B CHIPS"
+        },
+        {
+          "narration": "The company is Arm, founded in nineteen ninety near Cambridge, England.",
+          "image_prompt": "Cartoon frame in a chip design lab: Eli looks smiling, waving, with the idea 'meet arm' front and center.",
+          "setting": "lab",
+          "background": "a chip design lab in Cambridge, England with giant blueprints of a processor on the walls",
+          "actors": [
+            {
+              "name": "Eli",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Eli"
+          ],
+          "card_text": "MEET ARM",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "1990"
+        },
+        {
+          "narration": "Instead of building chips, Arm designs the blueprints processors are built on.",
+          "image_prompt": "Cartoon frame in a chip design lab: Eli looks talking, pointing with a paper, with the idea 'selling blueprints' front and center.",
+          "setting": "lab",
+          "background": "a chip design lab in Cambridge, England with giant blueprints of a processor on the walls",
+          "actors": [
+            {
+              "name": "Eli",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Eli"
+          ],
+          "card_text": "SELLING BLUEPRINTS",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Chipmakers pay to license those designs, then pay Arm a small royalty on every chip they ship.",
+          "image_prompt": "Cartoon frame in a chip factory: Jun looks worried, holding something up with a money while Eli looks smug, hands on hips, with the idea 'a fee plus a royalty' front and center.",
+          "setting": "factory",
+          "background": "a clean room chip factory with workers in white suits and glowing silicon wafers",
+          "actors": [
+            {
+              "name": "Jun",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "left",
+              "prop": "money"
+            },
+            {
+              "name": "Eli",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jun",
+            "Eli"
+          ],
+          "card_text": "A FEE PLUS A ROYALTY",
+          "icon": "coin",
+          "sfx": "cash_register",
+          "popup": "ROYALTY"
+        },
+        {
+          "narration": "Each royalty is small, reportedly under a dollar on some chips. But Arm is in virtually every smartphone.",
+          "image_prompt": "Cartoon frame in a busy street: Zoe looks thinking, pointing with a phone, with the idea 'tiny but everywhere' front and center.",
+          "setting": "city_street",
+          "background": "a busy city street where everyone is looking at their phones",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "point",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "TINY BUT EVERYWHERE",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In its fiscal year ending March twenty twenty six, Arm brought in about four point nine billion dollars.",
+          "image_prompt": "Cartoon frame in a modern office: Eli looks smiling, cheering, with the idea 'four point nine billion' front and center.",
+          "setting": "office",
+          "background": "a modern office with a big screen showing a royalty chart climbing",
+          "actors": [
+            {
+              "name": "Eli",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Eli"
+          ],
+          "card_text": "FOUR POINT NINE BILLION",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "$4.9 BILLION"
+        },
+        {
+          "narration": "About two point six billion came from royalties on chips other companies built.",
+          "image_prompt": "Cartoon frame in a modern office: Jun looks shocked, shrugging, with the idea 'other people's chips' front and center.",
+          "setting": "office",
+          "background": "a modern office with a big screen showing a royalty chart climbing",
+          "actors": [
+            {
+              "name": "Jun",
+              "pose": "shrug",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jun"
+          ],
+          "card_text": "OTHER PEOPLE'S CHIPS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$2.6B ROYALTIES"
+        },
+        {
+          "narration": "Recently Arm began selling complete chips of its own for data centers. But royalties built the empire.",
+          "image_prompt": "Cartoon frame in a chip factory: Eli looks thinking, hand on chin, with the idea 'a new chapter' front and center.",
+          "setting": "factory",
+          "background": "a clean room chip factory with workers in white suits and glowing silicon wafers",
+          "actors": [
+            {
+              "name": "Eli",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Eli"
+          ],
+          "card_text": "A NEW CHAPTER",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Arm got rich by drawing the map, not paving the roads. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a busy street: Zoe looks smiling, waving with a phone, with the idea 'drawing the map' front and center.",
+          "setting": "city_street",
+          "background": "a busy city street where everyone is looking at their phones",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "DRAWING THE MAP",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    },
+    {
+      "title": "Marriott Owns Almost None of Its Hotels",
+      "description": "Marriott's system has nearly ten thousand properties, yet it owns or leases less than one percent of them. Here is how a hotel giant makes billions by renting out its name.",
+      "tags": [
+        "marriott",
+        "marriott bonvoy",
+        "hotel business",
+        "franchising",
+        "asset light",
+        "how hotels make money",
+        "business model",
+        "money explained"
+      ],
+      "hashtags": [
+        "#marriott",
+        "#hotels",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Tess",
+          "look": "Composite traveler with long brown hair in a green shirt",
+          "skin": "medium",
+          "hair": "long",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#43A047",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Victor",
+          "look": "Composite hotel property investor with grey hair and a beard in a navy suit",
+          "skin": "tan",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#1F3A68",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Lena",
+          "look": "Composite hotel front desk manager with a black bun in a burgundy uniform",
+          "skin": "dark",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#880E4F",
+          "bottom": "#311B92",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Marriott has nearly ten thousand hotels worldwide. It owns or leases under one percent of them.",
+          "image_prompt": "Cartoon frame in a street of hotel towers: Tess looks shocked, pointing, with the idea 'less than one percent' front and center.",
+          "setting": "city_street",
+          "background": "a city street lined with tall hotel towers with bright brand signs",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "LESS THAN ONE PERCENT",
+          "icon": "house",
+          "sfx": "bass_thud",
+          "popup": "UNDER 1%"
+        },
+        {
+          "narration": "So who owns the buildings? Mostly investors and real estate companies.",
+          "image_prompt": "Cartoon frame in an investor's boardroom: Victor looks smug, hands on hips, with the idea 'who owns them?' front and center.",
+          "setting": "office",
+          "background": "an investor's boardroom with property deeds and a model of a hotel tower on the table",
+          "actors": [
+            {
+              "name": "Victor",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Victor"
+          ],
+          "card_text": "WHO OWNS THEM?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Marriott sells them the name on the sign, the booking system, the loyalty program, and often management.",
+          "image_prompt": "Cartoon frame in a hotel lobby: Lena looks talking, pointing, with the idea 'selling the name' front and center.",
+          "setting": "office",
+          "background": "a grand hotel lobby with a chandelier, a check-in desk and a glowing brand sign",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "SELLING THE NAME",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In return, owners pay franchise fees, management fees, and bonus fees when profits are strong.",
+          "image_prompt": "Cartoon frame in an investor's boardroom: Victor looks worried, holding something up with a money, with the idea 'fees, fees, fees' front and center.",
+          "setting": "office",
+          "background": "an investor's boardroom with property deeds and a model of a hotel tower on the table",
+          "actors": [
+            {
+              "name": "Victor",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Victor"
+          ],
+          "card_text": "FEES, FEES, FEES",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "FEES"
+        },
+        {
+          "narration": "In a bad year, the owner usually takes the biggest hit. Marriott still collects fees.",
+          "image_prompt": "Cartoon frame in an investor's boardroom: Victor looks sad, shrugging, with the idea 'owner takes the hit' front and center.",
+          "setting": "office",
+          "background": "an investor's boardroom with property deeds and a model of a hotel tower on the table",
+          "actors": [
+            {
+              "name": "Victor",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Victor"
+          ],
+          "card_text": "OWNER TAKES THE HIT",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In nineteen ninety three, the old Marriott split in two. One company took the real estate, the other kept the brands.",
+          "image_prompt": "Cartoon frame in a hotel lobby: Lena looks talking, holding something up with a paper, with the idea 'the big split' front and center.",
+          "setting": "office",
+          "background": "a grand hotel lobby with a chandelier, a check-in desk and a glowing brand sign",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "THE BIG SPLIT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "1993"
+        },
+        {
+          "narration": "Even banks pay Marriott, for credit cards tied to Bonvoy points.",
+          "image_prompt": "Cartoon frame in a resort beach: Tess looks smiling, holding something up with a phone, with the idea 'card fees too' front and center.",
+          "setting": "beach",
+          "background": "a resort beach with a big hotel behind the palm trees",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "CARD FEES TOO",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "BONVOY"
+        },
+        {
+          "narration": "In twenty twenty five, Marriott collected about five point four billion dollars in fees, and about two point six billion in profit.",
+          "image_prompt": "Cartoon frame in a hotel lobby: Lena looks smiling, cheering, with the idea 'five point four billion' front and center.",
+          "setting": "office",
+          "background": "a grand hotel lobby with a chandelier, a check-in desk and a glowing brand sign",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "FIVE POINT FOUR BILLION",
+          "icon": "chart_up",
+          "sfx": "cash_register",
+          "popup": "$5.4B FEES"
+        },
+        {
+          "narration": "Marriott doesn't sell rooms. It rents out its name. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a street of hotel towers: Tess looks smiling, waving, with the idea 'renting the name' front and center.",
+          "setting": "city_street",
+          "background": "a city street lined with tall hotel towers with bright brand signs",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "RENTING THE NAME",
+          "icon": "lightbulb",
+          "sfx": "bass_thud",
+          "popup": ""
+        }
+      ]
+    }
+  ]
+}

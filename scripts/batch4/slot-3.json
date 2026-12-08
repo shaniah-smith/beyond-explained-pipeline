@@ -1,0 +1,4083 @@
+{
+  "topic": "How TSMC Became the Most Important Chip Company",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "How One Company in Taiwan Makes the Chips That Run the World",
+    "alt_titles": [
+      "Passed Over in Texas, He Built the World's Most Important Chip Company",
+      "Why the World Depends on One Factory in Taiwan",
+      "TSMC: The Company Nobody Knows That Powers Everything",
+      "What Is Taiwan's Silicon Shield?"
+    ],
+    "description": "After Texas Instruments passed him over, Morris Chang moved to Taiwan in his fifties and founded TSMC, a factory that only makes other companies' chips. Today it builds the chips inside iPhones and AI servers, and some believe it helps protect Taiwan itself. Here is how it happened, and why it matters.",
+    "hashtags": [
+      "#tsmc",
+      "#tech",
+      "#semiconductors"
+    ],
+    "tags": [
+      "tsmc",
+      "tsmc explained",
+      "morris chang",
+      "taiwan semiconductor",
+      "silicon shield",
+      "how tsmc became so important",
+      "chip shortage",
+      "semiconductors explained",
+      "taiwan chips",
+      "foundry",
+      "fabless",
+      "nvidia tsmc",
+      "apple tsmc",
+      "texas instruments",
+      "broken nest",
+      "tsmc arizona",
+      "chips act",
+      "tech history",
+      "business explained",
+      "animated explainer"
+    ],
+    "thumbnail_prompt": "A shocked engineer in a white lab coat holding a single glowing computer chip in front of a giant map with Taiwan glowing bright, a gleaming chip factory behind her and the whole world's phones and laptops connected to the island by glowing lines.",
+    "thumbnail_text": "ONE ISLAND RUNS IT ALL",
+    "thumbnail_icon": "chip",
+    "thumb": {
+      "top": "ONE ISLAND.",
+      "red": "92% OF TOP CHIPS",
+      "prop": "phone",
+      "setting": "factory",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Morris",
+        "look": "Real TSMC founder Morris Chang shown as a Chinese American executive with neat short grey hair and glasses in a dark navy suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#1F2A44",
+        "bottom": "#1B1B1B",
+        "hat": "none"
+      },
+      {
+        "name": "KT",
+        "look": "Real Taiwanese minister K. T. Li shown as an elderly government official with short white hair and glasses in a grey suit",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "white",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#5A5A5A",
+        "bottom": "#2B2B2B",
+        "hat": "none"
+      },
+      {
+        "name": "Jensen",
+        "look": "Real Nvidia co-founder and chief executive Jensen Huang shown with short black hair in a black leather jacket",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#1A1A1A",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Grove",
+        "look": "Real Intel leader Andy Grove shown as a nineteen-eighties executive with short curly brown hair and glasses in an open-collar blue shirt",
+        "skin": "light",
+        "hair": "curly",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": true,
+        "outfit": "shirt",
+        "top": "#2F5D8A",
+        "bottom": "#333333",
+        "hat": "none"
+      },
+      {
+        "name": "Mia",
+        "look": "Made up modern chip engineer with a black ponytail in a white cleanroom-style lab coat",
+        "skin": "medium",
+        "hair": "ponytail",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "labcoat",
+        "top": "#F2F2F2",
+        "bottom": "#3C4A5C",
+        "hat": "none"
+      },
+      {
+        "name": "Hank",
+        "look": "Made up nineteen-eighties Texas corporate board member with short brown hair in a brown suit",
+        "skin": "fair",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "suit",
+        "top": "#6B4A2B",
+        "bottom": "#2B2B2B",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Chip Inside Everything",
+      "Passed Over in Texas",
+      "A Call From Taiwan",
+      "Nobody Wanted to Invest",
+      "The Factory With No Products",
+      "Winning the Apple Bet",
+      "One Island, One Weak Spot",
+      "The Silicon Shield"
+    ],
+    "scenes": [
+      {
+        "narration": "On an island roughly a hundred miles off the coast of China, one company makes the chips inside every new iPhone and most of the world's artificial intelligence processors.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks talking, pointing, with the idea 'one company' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "ONE COMPANY",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 1,
+        "chapter": "The Chip Inside Everything",
+        "popup": "ONE COMPANY"
+      },
+      {
+        "narration": "Its name is TSMC. Most people have never heard of it. Yet in twenty twenty five, it took in roughly seventy percent of all the money the world paid to contract chipmakers.",
+        "image_prompt": "Cartoon frame in a city of glowing stock screens: Mia looks shocked, holding something up with a phone, with the idea 'seventy percent' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline covered in glowing stock ticker screens showing a soaring line",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "SEVENTY PERCENT",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 2,
+        "chapter": "The Chip Inside Everything",
+        "popup": "70% OF IT"
+      },
+      {
+        "narration": "Generals study it. Presidents talk about it. Some analysts even believe it helps keep a war from starting.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, hand on chin, with the idea 'more than a company' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "MORE THAN A COMPANY",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 3,
+        "chapter": "The Chip Inside Everything",
+        "popup": ""
+      },
+      {
+        "narration": "And the whole story begins with a rejection. In nineteen eighty three, a company in Texas decided one of its top executives was not getting the top job.",
+        "image_prompt": "Cartoon frame in a Texas boardroom: Hank looks smug, shrugging while Morris looks sad, standing, with the idea 'passed over' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled nineteen-eighties corporate boardroom in Dallas with a long table, leather chairs and a portrait wall",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank",
+          "Morris"
+        ],
+        "card_text": "PASSED OVER",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 4,
+        "chapter": "The Chip Inside Everything",
+        "popup": "REJECTED"
+      },
+      {
+        "narration": "That executive was Morris Chang. He was in his fifties, he had just been passed over, and to many people, his best years looked behind him.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks worried, hand on chin, with the idea 'morris chang' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "MORRIS CHANG",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 5,
+        "chapter": "The Chip Inside Everything",
+        "popup": "MORRIS CHANG"
+      },
+      {
+        "narration": "Instead, he was about to build what many now call the most important company in the world.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks smiling, arms up cheering, with the idea 'most important company' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "MOST IMPORTANT COMPANY",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 6,
+        "chapter": "The Chip Inside Everything",
+        "popup": ""
+      },
+      {
+        "narration": "But first, he would have to win over a government, survive investors who kept saying no, and bet everything on an idea the experts thought was pointless.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks talking, pointing, with the idea 'everyone said no' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "EVERYONE SAID NO",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 7,
+        "chapter": "The Chip Inside Everything",
+        "popup": "NO. NO. NO."
+      },
+      {
+        "narration": "So how did one rejected executive end up holding the world's technology in his hands? And why might his company now be protecting an entire island?",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Morris looks thoughtful, shrugging, with the idea 'how?' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HOW?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 8,
+        "chapter": "The Chip Inside Everything",
+        "popup": "HOW?!"
+      },
+      {
+        "narration": "To find out, we have to go back to Texas, and to a young engineer who never planned to work on chips at all.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks calm, standing, with the idea 'back to texas' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "BACK TO TEXAS",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "scene_number": 9,
+        "chapter": "The Chip Inside Everything",
+        "popup": ""
+      },
+      {
+        "narration": "Morris Chang was born in nineteen thirty one in Ningbo, China. His childhood was shaped by war, and his family moved again and again to stay out of danger.",
+        "image_prompt": "Cartoon frame in a busy nineteen-eighties Taipei street: Morris looks worried, standing, with the idea 'a childhood of war' front and center.",
+        "setting": "city_street",
+        "background": "a busy nineteen-eighties Taipei street full of scooters, neon shop signs in Chinese and small factories",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "A CHILDHOOD OF WAR",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 10,
+        "chapter": "Passed Over in Texas",
+        "popup": "BORN 1931"
+      },
+      {
+        "narration": "In nineteen forty nine, he arrived in America to study at Harvard. A year later, he switched to MIT to study mechanical engineering.",
+        "image_prompt": "Cartoon frame in an old university lecture hall: Morris looks smiling, holding something up with a paper, with the idea 'harvard then mit' front and center.",
+        "setting": "classroom",
+        "background": "a nineteen-fifties American university lecture hall with wooden desks, a chalkboard full of engineering equations and tall windows",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HARVARD THEN MIT",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 11,
+        "chapter": "Passed Over in Texas",
+        "popup": "HARVARD > MIT"
+      },
+      {
+        "narration": "His plans for a doctorate there reportedly fell apart after he failed a qualifying exam. So he did what plenty of graduates do. He got a job.",
+        "image_prompt": "Cartoon frame in an old university lecture hall: Morris looks sad, shrugging with a paper, with the idea 'plan b' front and center.",
+        "setting": "classroom",
+        "background": "a nineteen-fifties American university lecture hall with wooden desks, a chalkboard full of engineering equations and tall windows",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "PLAN B",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 12,
+        "chapter": "Passed Over in Texas",
+        "popup": "EXAM FAILED"
+      },
+      {
+        "narration": "In nineteen fifty eight, he joined Texas Instruments, one of the hottest electronics companies in America, right as the computer chip was being born.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks smiling, waving with a briefcase, with the idea 'texas instruments' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "TEXAS INSTRUMENTS",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 13,
+        "chapter": "Passed Over in Texas",
+        "popup": "JOINS TI"
+      },
+      {
+        "narration": "In fact, that same year, a TI engineer named Jack Kilby demonstrated one of the first integrated circuits, an ancestor of every chip you own today.",
+        "image_prompt": "Cartoon frame in an early chip lab: Mia looks talking, pointing, with the idea 'the first chips' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-sixties electronics lab with oscilloscopes, soldering irons, tangled wires and a tiny chip under a magnifier",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE FIRST CHIPS",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 14,
+        "chapter": "Passed Over in Texas",
+        "popup": "1958"
+      },
+      {
+        "narration": "Chang turned out to be brilliant at one thing. Making chip production work better, and squeezing more good chips out of every batch.",
+        "image_prompt": "Cartoon frame in an early chip lab: Morris looks smug, holding something up with a magnifier, with the idea 'master of making' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-sixties electronics lab with oscilloscopes, soldering irons, tangled wires and a tiny chip under a magnifier",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "MASTER OF MAKING",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 15,
+        "chapter": "Passed Over in Texas",
+        "popup": "MORE GOOD CHIPS"
+      },
+      {
+        "narration": "TI even paid for him to earn a doctorate at Stanford, which he finished in nineteen sixty four. The exam failure was behind him.",
+        "image_prompt": "Cartoon frame in an old university lecture hall: Morris looks smiling, arms up cheering with a paper, with the idea 'stanford doctorate' front and center.",
+        "setting": "classroom",
+        "background": "a nineteen-fifties American university lecture hall with wooden desks, a chalkboard full of engineering equations and tall windows",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "STANFORD DOCTORATE",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 16,
+        "chapter": "Passed Over in Texas",
+        "popup": "DR. CHANG"
+      },
+      {
+        "narration": "He climbed all the way to running TI's worldwide semiconductor business. For a while, he looked like a possible future chief executive.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks smug, hands on hips, with the idea 'rising star' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "RISING STAR",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 17,
+        "chapter": "Passed Over in Texas",
+        "popup": "TOP OF CHIPS"
+      },
+      {
+        "narration": "Then the company moved him away from chips and into consumer products, a business he knew far less about.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Hank looks talking, pointing while Morris looks worried, standing, with the idea 'moved sideways' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank",
+          "Morris"
+        ],
+        "card_text": "MOVED SIDEWAYS",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 18,
+        "chapter": "Passed Over in Texas",
+        "popup": "OFF CHIPS"
+      },
+      {
+        "narration": "By his own later account, that business did not improve under his watch. His star began to fade.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks sad, hand on chin, with the idea 'star fading' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "STAR FADING",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 19,
+        "chapter": "Passed Over in Texas",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen eighty three, he left. Accounts say the top job had gone to someone else. Some have speculated his Chinese background played a role, though that has never been proven.",
+        "image_prompt": "Cartoon frame in a Texas boardroom: Hank looks calm, standing while Morris looks sad, standing, with the idea 'the top job went elsewhere' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled nineteen-eighties corporate boardroom in Dallas with a long table, leather chairs and a portrait wall",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank",
+          "Morris"
+        ],
+        "card_text": "THE TOP JOB WENT ELSEWHERE",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 20,
+        "chapter": "Passed Over in Texas",
+        "popup": "PASSED OVER"
+      },
+      {
+        "narration": "So, after twenty five years, Morris Chang walked away from Texas Instruments with a box of his things.",
+        "image_prompt": "Cartoon frame in a nineteen-seventies Texas Instruments office: Morris looks sad, holding something up with a box, with the idea 'twenty five years' front and center.",
+        "setting": "office",
+        "background": "a nineteen-seventies corporate office in Dallas, Texas, with wood paneling, a desk lamp, chip wafers in frames and a window onto a Texas parking lot",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "TWENTY FIVE YEARS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 21,
+        "chapter": "Passed Over in Texas",
+        "popup": "25 YEARS. GONE."
+      },
+      {
+        "narration": "He briefly became president of another company, General Instrument. It was not the right fit, and it did not last.",
+        "image_prompt": "Cartoon frame in a Texas boardroom: Morris looks thoughtful, shrugging with a briefcase, with the idea 'not the right fit' front and center.",
+        "setting": "office",
+        "background": "a wood-paneled nineteen-eighties corporate boardroom in Dallas with a long table, leather chairs and a portrait wall",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "NOT THE RIGHT FIT",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 22,
+        "chapter": "Passed Over in Texas",
+        "popup": ""
+      },
+      {
+        "narration": "Meanwhile, on the other side of the world, Taiwan had a problem.",
+        "image_prompt": "Cartoon frame in a busy nineteen-eighties Taipei street: KT looks worried, hand on chin, with the idea 'taiwan's problem' front and center.",
+        "setting": "city_street",
+        "background": "a busy nineteen-eighties Taipei street full of scooters, neon shop signs in Chinese and small factories",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT"
+        ],
+        "card_text": "TAIWAN'S PROBLEM",
+        "icon": "globe",
+        "sfx": "paper_flip",
+        "scene_number": 23,
+        "chapter": "A Call From Taiwan",
+        "popup": ""
+      },
+      {
+        "narration": "It was known for factories making cheap toys, shoes and plastic goods. Its leaders wanted something far more valuable. High technology.",
+        "image_prompt": "Cartoon frame in a busy nineteen-eighties Taipei street: KT looks talking, pointing, with the idea 'from toys to tech' front and center.",
+        "setting": "city_street",
+        "background": "a busy nineteen-eighties Taipei street full of scooters, neon shop signs in Chinese and small factories",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT"
+        ],
+        "card_text": "FROM TOYS TO TECH",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 24,
+        "chapter": "A Call From Taiwan",
+        "popup": "CHEAP TOYS?"
+      },
+      {
+        "narration": "One of those leaders was K T Li, a powerful minister often called the father of Taiwan's economic miracle.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks smug, hands on hips, with the idea 'k t li' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT"
+        ],
+        "card_text": "K T LI",
+        "icon": "person",
+        "sfx": "none",
+        "scene_number": 25,
+        "chapter": "A Call From Taiwan",
+        "popup": "K.T. LI"
+      },
+      {
+        "narration": "Taiwan had a government research institute working on chips, called ITRI. In nineteen eighty five, Taiwan recruited Morris Chang to run it.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks smiling, waving while Morris looks smiling, waving with a briefcase, with the idea 'recruited' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT",
+          "Morris"
+        ],
+        "card_text": "RECRUITED",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 26,
+        "chapter": "A Call From Taiwan",
+        "popup": "COME TO TAIWAN"
+      },
+      {
+        "narration": "It was a surprising choice. Chang had spent almost his entire career in America. Now he was being asked to help lead an island's technology dream.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: Morris looks thoughtful, shrugging, with the idea 'a surprising choice' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "A SURPRISING CHOICE",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 27,
+        "chapter": "A Call From Taiwan",
+        "popup": ""
+      },
+      {
+        "narration": "And soon, according to many accounts, Li handed him a much bigger assignment. Build Taiwan a real chip company.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks talking, pointing while Morris looks shocked, standing, with the idea 'build a chip company' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT",
+          "Morris"
+        ],
+        "card_text": "BUILD A CHIP COMPANY",
+        "icon": "chip",
+        "sfx": "bass_thud",
+        "scene_number": 28,
+        "chapter": "A Call From Taiwan",
+        "popup": "THE MISSION"
+      },
+      {
+        "narration": "There was just one problem. Taiwan had few world class chip designers, few patents, and no famous chip brands.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: Morris looks worried, hand on chin with a paper, with the idea 'starting from zero' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "STARTING FROM ZERO",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 29,
+        "chapter": "A Call From Taiwan",
+        "popup": "NO BRANDS"
+      },
+      {
+        "narration": "Fighting Intel or Texas Instruments head to head looked hopeless.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Morris looks sad, shrugging, with the idea 'hopeless fight' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HOPELESS FIGHT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 30,
+        "chapter": "A Call From Taiwan",
+        "popup": ""
+      },
+      {
+        "narration": "So Chang thought about the one thing he was truly world class at. Not designing chips. Making them.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: Morris looks thoughtful, hand on chin, with the idea 'not designing. making.' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "NOT DESIGNING. MAKING.",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 31,
+        "chapter": "A Call From Taiwan",
+        "popup": "MAKE THEM"
+      },
+      {
+        "narration": "And he noticed something others had overlooked.",
+        "image_prompt": "Cartoon frame in an early chip lab: Morris looks thoughtful, holding something up with a magnifier, with the idea 'the missed idea' front and center.",
+        "setting": "lab",
+        "background": "a nineteen-sixties electronics lab with oscilloscopes, soldering irons, tangled wires and a tiny chip under a magnifier",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "magnifier"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "THE MISSED IDEA",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 32,
+        "chapter": "A Call From Taiwan",
+        "popup": ""
+      },
+      {
+        "narration": "Chip factories cost a fortune. Small teams with brilliant designs often could not afford one, and many great ideas never got built.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Mia looks sad, shrugging with a paper, with the idea 'factories cost a fortune' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "FACTORIES COST A FORTUNE",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 33,
+        "chapter": "A Call From Taiwan",
+        "popup": "TOO EXPENSIVE"
+      },
+      {
+        "narration": "His idea was simple. A factory that makes chips for other companies, and never sells chips of its own.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks talking, pointing, with the idea 'a factory for hire' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "A FACTORY FOR HIRE",
+        "icon": "factory",
+        "sfx": "bass_thud",
+        "scene_number": 34,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "MAKE, DON'T SELL"
+      },
+      {
+        "narration": "That way, customers would never have to worry that the factory might copy their designs and compete against them.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks smug, holding something up with a paper, with the idea 'no competing' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "NO COMPETING",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 35,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "WE NEVER COMPETE"
+      },
+      {
+        "narration": "Today we call this a pure play foundry. Back then, nobody had built one like it.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks smiling, hands on hips, with the idea 'pure play foundry' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "PURE PLAY FOUNDRY",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 36,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "A NEW IDEA"
+      },
+      {
+        "narration": "To many experts, it sounded crazy. Real chip companies designed and built their own chips. Who would hand their secrets to a stranger?",
+        "image_prompt": "Cartoon frame in an investor meeting room: Hank looks smug, shrugging, with the idea 'sounds crazy' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "shrug",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank"
+        ],
+        "card_text": "SOUNDS CRAZY",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 37,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "WHO WOULD?"
+      },
+      {
+        "narration": "Chang needed money and technology. So he went knocking on doors.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks calm, holding something up with a briefcase, with the idea 'knocking on doors' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "briefcase"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "KNOCKING ON DOORS",
+        "icon": "money",
+        "sfx": "none",
+        "scene_number": 38,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": ""
+      },
+      {
+        "narration": "According to accounts of the period, he approached Intel. Intel said no.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Morris looks sad, standing, with the idea 'intel said no' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "INTEL SAID NO",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 39,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "NO."
+      },
+      {
+        "narration": "His old employer, Texas Instruments, said no too. Motorola reportedly turned him down as well.",
+        "image_prompt": "Cartoon frame in an investor meeting room: Hank looks smug, waving while Morris looks sad, standing, with the idea 'no, no and no' front and center.",
+        "setting": "office",
+        "background": "a nineteen-eighties investor meeting room with an overhead projector showing a simple factory diagram and skeptical empty chairs",
+        "actors": [
+          {
+            "name": "Hank",
+            "pose": "wave",
+            "expression": "smug",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Hank",
+          "Morris"
+        ],
+        "card_text": "NO, NO AND NO",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 40,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "NO AGAIN"
+      },
+      {
+        "narration": "Even inside Taiwan, the biggest companies held back. By some accounts, none of them reached out when they were invited to invest.",
+        "image_prompt": "Cartoon frame in a busy nineteen-eighties Taipei street: Morris looks worried, hand on chin, with the idea 'nobody called' front and center.",
+        "setting": "city_street",
+        "background": "a busy nineteen-eighties Taipei street full of scooters, neon shop signs in Chinese and small factories",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "NOBODY CALLED",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 41,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "SILENCE"
+      },
+      {
+        "narration": "Finally, the Dutch electronics giant Philips agreed to put in about forty million dollars, plus technology, for a stake of roughly twenty eight percent.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: Morris looks smiling, arms up cheering with a money, with the idea 'philips says yes' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "PHILIPS SAYS YES",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 42,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "$40 MILLION"
+      },
+      {
+        "narration": "Taiwan's government development fund put in even more, about seventy million dollars, for nearly half of the company.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks smiling, holding something up with a money, with the idea 'the government bets' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT"
+        ],
+        "card_text": "THE GOVERNMENT BETS",
+        "icon": "bank",
+        "sfx": "cash_register",
+        "scene_number": 43,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "$70 MILLION"
+      },
+      {
+        "narration": "Even then, there were fights. Philips reportedly wanted to design the new factory itself. Chang refused, to protect the company's independence.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: Morris looks angry, hands on hips, with the idea 'he refused' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HE REFUSED",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 44,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "NO WAY"
+      },
+      {
+        "narration": "When talks stalled, accounts say K T Li himself stepped in to settle the dispute.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks talking, pointing while Morris looks thoughtful, standing, with the idea 'li steps in' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT",
+          "Morris"
+        ],
+        "card_text": "LI STEPS IN",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "scene_number": 45,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": ""
+      },
+      {
+        "narration": "In nineteen eighty seven, Taiwan Semiconductor Manufacturing Company opened its doors. Its founder was in his mid fifties, starting over.",
+        "image_prompt": "Cartoon frame in a small early chip factory: Morris looks smiling, waving, with the idea 'tsmc is born' front and center.",
+        "setting": "factory",
+        "background": "a small late-nineteen-eighties chip factory in Hsinchu with older machines, beige control panels and workers in white suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "TSMC IS BORN",
+        "icon": "factory",
+        "sfx": "bass_thud",
+        "scene_number": 46,
+        "chapter": "Nobody Wanted to Invest",
+        "popup": "1987"
+      },
+      {
+        "narration": "At first, it was hard going. TSMC's technology trailed the leaders, and the big chipmakers already had their own factories.",
+        "image_prompt": "Cartoon frame in a small early chip factory: Morris looks worried, hand on chin, with the idea 'a slow start' front and center.",
+        "setting": "factory",
+        "background": "a small late-nineteen-eighties chip factory in Hsinchu with older machines, beige control panels and workers in white suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "A SLOW START",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 47,
+        "chapter": "The Factory With No Products",
+        "popup": "BEHIND"
+      },
+      {
+        "narration": "Then came an early break. Intel's famous leader Andy Grove reportedly came to see the factory for himself.",
+        "image_prompt": "Cartoon frame in a small early chip factory: Grove looks thoughtful, holding something up with a magnifier while Morris looks worried, standing, with the idea 'intel comes to look' front and center.",
+        "setting": "factory",
+        "background": "a small late-nineteen-eighties chip factory in Hsinchu with older machines, beige control panels and workers in white suits",
+        "actors": [
+          {
+            "name": "Grove",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "left",
+            "prop": "magnifier"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Grove",
+          "Morris"
+        ],
+        "card_text": "INTEL COMES TO LOOK",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 48,
+        "chapter": "The Factory With No Products",
+        "popup": "INSPECTION"
+      },
+      {
+        "narration": "Intel put TSMC through its tough quality checks. And around nineteen eighty eight, Intel placed an order.",
+        "image_prompt": "Cartoon frame in a small early chip factory: Grove looks talking, pointing while Morris looks smiling, arms up cheering, with the idea 'intel orders' front and center.",
+        "setting": "factory",
+        "background": "a small late-nineteen-eighties chip factory in Hsinchu with older machines, beige control panels and workers in white suits",
+        "actors": [
+          {
+            "name": "Grove",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Grove",
+          "Morris"
+        ],
+        "card_text": "INTEL ORDERS",
+        "icon": "chip",
+        "sfx": "cash_register",
+        "scene_number": 49,
+        "chapter": "The Factory With No Products",
+        "popup": "FIRST BIG NAME"
+      },
+      {
+        "narration": "It was reportedly a small order. But a seal of approval from Intel told the rest of the industry that TSMC was for real.",
+        "image_prompt": "Cartoon frame in a small early chip factory: Morris looks smug, holding something up with a trophy, with the idea 'seal of approval' front and center.",
+        "setting": "factory",
+        "background": "a small late-nineteen-eighties chip factory in Hsinchu with older machines, beige control panels and workers in white suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "trophy"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "SEAL OF APPROVAL",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 50,
+        "chapter": "The Factory With No Products",
+        "popup": "APPROVED"
+      },
+      {
+        "narration": "Then something bigger happened. Chang's idea did not just serve existing companies. It helped create brand new ones.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Mia looks shocked, pointing, with the idea 'new companies' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "NEW COMPANIES",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "scene_number": 51,
+        "chapter": "The Factory With No Products",
+        "popup": ""
+      },
+      {
+        "narration": "Suddenly, a few engineers with a great chip design did not need billions for a factory. They could send their design to Taiwan instead.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Mia looks smiling, holding something up with a laptop, with the idea 'just send the design' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "JUST SEND THE DESIGN",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 52,
+        "chapter": "The Factory With No Products",
+        "popup": "NO FACTORY NEEDED"
+      },
+      {
+        "narration": "These became known as fabless companies, and over the following years, a whole wave of them appeared.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Mia looks smiling, arms up cheering, with the idea 'the fabless wave' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE FABLESS WAVE",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 53,
+        "chapter": "The Factory With No Products",
+        "popup": "FABLESS"
+      },
+      {
+        "narration": "Nvidia became one of TSMC's most important customers. So did Qualcomm. Later, even AMD gave up its own factories and turned to outside chipmakers like TSMC.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Jensen looks smiling, waving while Mia looks talking, pointing, with the idea 'big names sign up' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Mia"
+        ],
+        "card_text": "BIG NAMES SIGN UP",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 54,
+        "chapter": "The Factory With No Products",
+        "popup": "NVIDIA, QUALCOMM"
+      },
+      {
+        "narration": "So the factory of a man pushed aside in Texas became the engine room behind a whole generation of tech companies.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks smug, hands on hips, with the idea 'the engine room' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "THE ENGINE ROOM",
+        "icon": "factory",
+        "sfx": "none",
+        "scene_number": 55,
+        "chapter": "The Factory With No Products",
+        "popup": ""
+      },
+      {
+        "narration": "And the more customers TSMC served, the more chips it made. The more chips it made, the better it got at making them.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks talking, pointing with a paper, with the idea 'the loop' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE LOOP",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 56,
+        "chapter": "The Factory With No Products",
+        "popup": "BIGGER = BETTER"
+      },
+      {
+        "narration": "That loop would slowly build a lead that almost nobody could catch. But first, Chang would have to come back from retirement.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks thoughtful, hand on chin, with the idea 'a lead no one catches' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "A LEAD NO ONE CATCHES",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 57,
+        "chapter": "The Factory With No Products",
+        "popup": ""
+      },
+      {
+        "narration": "In two thousand five, Chang handed over the chief executive job. Then the global financial crisis hit.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks calm, waving, with the idea 'he steps back' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "wave",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HE STEPS BACK",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 58,
+        "chapter": "Winning the Apple Bet",
+        "popup": "STEPPING BACK"
+      },
+      {
+        "narration": "In two thousand nine, at seventy seven years old, he took the job back.",
+        "image_prompt": "Cartoon frame in a city of glowing stock screens: Morris looks smug, hands on hips, with the idea 'he's back' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline covered in glowing stock ticker screens showing a soaring line",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HE'S BACK",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "scene_number": 59,
+        "chapter": "Winning the Apple Bet",
+        "popup": "AGE 77"
+      },
+      {
+        "narration": "He said he saw both serious challenges and big opportunities in the crisis. Over the next few years, TSMC kept investing heavily in new factories.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks talking, pointing, with the idea 'invest in the storm' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "INVEST IN THE STORM",
+        "icon": "chart_up",
+        "sfx": "none",
+        "scene_number": 60,
+        "chapter": "Winning the Apple Bet",
+        "popup": "KEEP BUILDING"
+      },
+      {
+        "narration": "The biggest prize was Apple. For years, the main chips in iPhones had been made by Samsung, which also sold rival phones.",
+        "image_prompt": "Cartoon frame in a tech launch stage: Mia looks thoughtful, holding something up with a phone, with the idea 'the apple prize' front and center.",
+        "setting": "office",
+        "background": "a big tech product launch stage with a giant screen showing a new smartphone and a dark audience",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE APPLE PRIZE",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 61,
+        "chapter": "Winning the Apple Bet",
+        "popup": "SAMSUNG?"
+      },
+      {
+        "narration": "In twenty fourteen, teardowns of the new iPhone six showed its main processor had been made by TSMC.",
+        "image_prompt": "Cartoon frame in a tech launch stage: Mia looks shocked, arms up cheering with a phone, with the idea 'iphone six' front and center.",
+        "setting": "office",
+        "background": "a big tech product launch stage with a giant screen showing a new smartphone and a dark audience",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "IPHONE SIX",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "scene_number": 62,
+        "chapter": "Winning the Apple Bet",
+        "popup": "MADE BY TSMC"
+      },
+      {
+        "narration": "Winning Apple meant enormous orders, year after year. And that money helped pay for the next generation of factories.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks smiling, holding something up with a money, with the idea 'huge orders' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "HUGE ORDERS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 63,
+        "chapter": "Winning the Apple Bet",
+        "popup": "EVERY YEAR"
+      },
+      {
+        "narration": "Those factories got astonishingly expensive. A single extreme ultraviolet machine from the Dutch firm ASML costs well over a hundred fifty million dollars. The newest models cost around three hundred eighty million.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks shocked, pointing, with the idea 'one machine' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "ONE MACHINE",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 64,
+        "chapter": "Winning the Apple Bet",
+        "popup": "$380 MILLION"
+      },
+      {
+        "narration": "Very few companies can keep paying for that race. One by one, rivals fell behind at the cutting edge.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks worried, shrugging, with the idea 'rivals fall behind' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "RIVALS FALL BEHIND",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 65,
+        "chapter": "Winning the Apple Bet",
+        "popup": ""
+      },
+      {
+        "narration": "In twenty thirteen, Chang went looking for a successor. According to his memoir, he offered the top job to Nvidia's chief executive, Jensen Huang.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Morris looks talking, pointing while Jensen looks shocked, standing, with the idea 'the offer' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Jensen",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris",
+          "Jensen"
+        ],
+        "card_text": "THE OFFER",
+        "icon": "person",
+        "sfx": "paper_flip",
+        "scene_number": 66,
+        "chapter": "Winning the Apple Bet",
+        "popup": "RUN TSMC?"
+      },
+      {
+        "narration": "Huang turned him down. He already had a company to run. Chang reportedly asked again a few weeks later, and got the same answer.",
+        "image_prompt": "Cartoon frame in a cramped startup office: Jensen looks smiling, shrugging while Morris looks sad, standing, with the idea 'no thanks' front and center.",
+        "setting": "office",
+        "background": "a cramped nineteen-nineties startup office with beige computers, pizza boxes and chip design printouts taped to the walls",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "shrug",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Morris",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen",
+          "Morris"
+        ],
+        "card_text": "NO THANKS",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 67,
+        "chapter": "Winning the Apple Bet",
+        "popup": "NO, TWICE"
+      },
+      {
+        "narration": "In twenty eighteen, at eighty six years old, Morris Chang retired for good.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks smiling, waving, with the idea 'retired' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "RETIRED",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 68,
+        "chapter": "Winning the Apple Bet",
+        "popup": "AGE 86"
+      },
+      {
+        "narration": "And in twenty twenty four, TSMC's market value crossed one trillion dollars for the first time.",
+        "image_prompt": "Cartoon frame in a city of glowing stock screens: Mia looks smiling, arms up cheering with a phone, with the idea 'one trillion' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline covered in glowing stock ticker screens showing a soaring line",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "ONE TRILLION",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "scene_number": 69,
+        "chapter": "Winning the Apple Bet",
+        "popup": "$1 TRILLION"
+      },
+      {
+        "narration": "But here, the story turns from a business triumph into something far more nervous.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, hand on chin, with the idea 'the twist' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE TWIST",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 70,
+        "chapter": "One Island, One Weak Spot",
+        "popup": ""
+      },
+      {
+        "narration": "In twenty twenty one, a study by Boston Consulting Group and the Semiconductor Industry Association found that about ninety two percent of the world's most advanced chipmaking capacity was in Taiwan.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks shocked, pointing with a paper, with the idea 'ninety two percent' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "NINETY TWO PERCENT",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "scene_number": 71,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "92% IN TAIWAN"
+      },
+      {
+        "narration": "The rest was in South Korea. America, where the chip was invented, had essentially none of that top tier capacity.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, shrugging, with the idea 'america had none' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "AMERICA HAD NONE",
+        "icon": "chart_down",
+        "sfx": "none",
+        "scene_number": 72,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "USA: ZERO"
+      },
+      {
+        "narration": "That same year, the world got a taste of what a chip shortage feels like.",
+        "image_prompt": "Cartoon frame in a stalled car factory: Mia looks worried, standing, with the idea 'the shortage' front and center.",
+        "setting": "factory",
+        "background": "a quiet car assembly line with half-built cars waiting, robot arms frozen and a sign reading waiting for parts",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE SHORTAGE",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 73,
+        "chapter": "One Island, One Weak Spot",
+        "popup": ""
+      },
+      {
+        "narration": "Car factories stalled for lack of chips. One forecast estimated automakers would lose about two hundred ten billion dollars in sales in twenty twenty one, and around seven point seven million vehicles.",
+        "image_prompt": "Cartoon frame in a stalled car factory: Mia looks shocked, holding something up with a paper, with the idea 'cars not built' front and center.",
+        "setting": "factory",
+        "background": "a quiet car assembly line with half-built cars waiting, robot arms frozen and a sign reading waiting for parts",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "CARS NOT BUILT",
+        "icon": "chart_down",
+        "sfx": "cash_register",
+        "scene_number": 74,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "$210 BILLION"
+      },
+      {
+        "narration": "Those were mostly older, cheaper chips. Now imagine losing the most advanced ones, the chips inside the newest phones and the servers running AI.",
+        "image_prompt": "Cartoon frame in a cozy living room: Mia looks worried, hand on chin with a phone, with the idea 'now imagine' front and center.",
+        "setting": "home",
+        "background": "a cozy modern living room with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "NOW IMAGINE",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 75,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "NO NEW CHIPS?"
+      },
+      {
+        "narration": "In April twenty twenty four, Taiwan was hit by its strongest earthquake in about twenty five years.",
+        "image_prompt": "Cartoon frame in a shaken Taiwanese street: Mia looks shocked, standing, with the idea 'the earthquake' front and center.",
+        "setting": "city_street",
+        "background": "a Taiwanese street just after an earthquake, with tilted signs, cracked pavement and people looking up at the buildings",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE EARTHQUAKE",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 76,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "MAGNITUDE 7.4"
+      },
+      {
+        "narration": "Within ten hours, TSMC said more than seventy percent of its factory tools were back up, and none of its most critical machines were damaged.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks smiling, arms up cheering, with the idea 'back in ten hours' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "BACK IN TEN HOURS",
+        "icon": "clock",
+        "sfx": "none",
+        "scene_number": 77,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "10 HOURS"
+      },
+      {
+        "narration": "Markets relaxed. But the scare made a point. A huge share of the modern world depends on a handful of buildings on one island.",
+        "image_prompt": "Cartoon frame in a city of glowing stock screens: Mia looks talking, pointing, with the idea 'one island' front and center.",
+        "setting": "night_city",
+        "background": "a night city skyline covered in glowing stock ticker screens showing a soaring line",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "ONE ISLAND",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 78,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "ONE ISLAND"
+      },
+      {
+        "narration": "And that island sits roughly a hundred miles from China, which claims Taiwan as its own territory and has not ruled out using force to take it.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, pointing, with the idea 'a hundred miles' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "A HUNDRED MILES",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 79,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "100 MILES"
+      },
+      {
+        "narration": "Which raises an uncomfortable question. What would happen to those factories, and to the world, if there were ever a war?",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, shrugging, with the idea 'what if?' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "WHAT IF?",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "scene_number": 80,
+        "chapter": "One Island, One Weak Spot",
+        "popup": "WHAT IF?"
+      },
+      {
+        "narration": "Back in two thousand, a journalist named Craig Addison wrote about an idea he would expand into a book. He called it a silicon shield.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks thoughtful, holding something up with a paper, with the idea 'the silicon shield' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE SILICON SHIELD",
+        "icon": "lightbulb",
+        "sfx": "paper_flip",
+        "scene_number": 81,
+        "chapter": "The Silicon Shield",
+        "popup": "SILICON SHIELD"
+      },
+      {
+        "narration": "The theory goes like this. If the whole world depends on Taiwan's technology, then the world has a huge reason to keep Taiwan safe.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks talking, pointing, with the idea 'the world needs it' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE WORLD NEEDS IT",
+        "icon": "globe",
+        "sfx": "none",
+        "scene_number": 82,
+        "chapter": "The Silicon Shield",
+        "popup": ""
+      },
+      {
+        "narration": "An attack would wreck the global economy, including China's own. So, the argument goes, the chips themselves help discourage a war.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks smug, hands on hips, with the idea 'chips as a shield' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "CHIPS AS A SHIELD",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 83,
+        "chapter": "The Silicon Shield",
+        "popup": "TOO COSTLY"
+      },
+      {
+        "narration": "Not everyone buys it. Critics point out that China's claim on Taiwan is far older than any chip factory.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks thoughtful, shrugging, with the idea 'not everyone agrees' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "NOT EVERYONE AGREES",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 84,
+        "chapter": "The Silicon Shield",
+        "popup": ""
+      },
+      {
+        "narration": "In twenty twenty one, a paper in a US Army War College journal floated an even darker idea. It was called broken nest.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks worried, hand on chin with a paper, with the idea 'broken nest' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "BROKEN NEST",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "scene_number": 85,
+        "chapter": "The Silicon Shield",
+        "popup": "BROKEN NEST"
+      },
+      {
+        "narration": "It suggested making clear that Taiwan's chip plants would be destroyed rather than captured, so an invasion would win nothing but ruins.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Mia looks shocked, standing, with the idea 'nothing but ruins' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "idle",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "NOTHING BUT RUINS",
+        "icon": "warning",
+        "sfx": "none",
+        "scene_number": 86,
+        "chapter": "The Silicon Shield",
+        "popup": "DESTROY IT?"
+      },
+      {
+        "narration": "Taiwan's defense minister later made clear he would not tolerate anyone trying to destroy the island's chip plants.",
+        "image_prompt": "Cartoon frame in a Taiwanese government office: KT looks angry, hands on hips, with the idea 'taiwan says no' front and center.",
+        "setting": "office",
+        "background": "a formal nineteen-eighties Taiwanese government office with a big wooden desk, a flag stand, stacks of reports and tea cups",
+        "actors": [
+          {
+            "name": "KT",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "KT"
+        ],
+        "card_text": "TAIWAN SAYS NO",
+        "icon": "scale",
+        "sfx": "none",
+        "scene_number": 87,
+        "chapter": "The Silicon Shield",
+        "popup": "NOT HAPPENING"
+      },
+      {
+        "narration": "Meanwhile, America started trying to build its own supply. TSMC was awarded up to six point six billion dollars in US government grants for factories in Arizona.",
+        "image_prompt": "Cartoon frame in an Arizona desert construction site: Mia looks smiling, holding something up with a money, with the idea 'chips in arizona' front and center.",
+        "setting": "desert",
+        "background": "a huge chip factory under construction in the Arizona desert near Phoenix, with cranes, cactus and a blazing sun",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "CHIPS IN ARIZONA",
+        "icon": "money",
+        "sfx": "cash_register",
+        "scene_number": 88,
+        "chapter": "The Silicon Shield",
+        "popup": "$6.6 BILLION"
+      },
+      {
+        "narration": "In March twenty twenty five, TSMC said its total planned investment in the United States would rise to about one hundred sixty five billion dollars.",
+        "image_prompt": "Cartoon frame in an Arizona desert construction site: Mia looks shocked, arms up cheering, with the idea 'one sixty five billion' front and center.",
+        "setting": "desert",
+        "background": "a huge chip factory under construction in the Arizona desert near Phoenix, with cranes, cactus and a blazing sun",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "cheer",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "ONE SIXTY FIVE BILLION",
+        "icon": "factory",
+        "sfx": "cash_register",
+        "scene_number": 89,
+        "chapter": "The Silicon Shield",
+        "popup": "$165 BILLION"
+      },
+      {
+        "narration": "In October twenty twenty five, Nvidia celebrated the first of its Blackwell AI chip wafers made on American soil. But those wafers still went back to Taiwan for final packaging.",
+        "image_prompt": "Cartoon frame in an Arizona desert construction site: Jensen looks smiling, holding something up with a box, with the idea 'made in america, mostly' front and center.",
+        "setting": "desert",
+        "background": "a huge chip factory under construction in the Arizona desert near Phoenix, with cranes, cactus and a blazing sun",
+        "actors": [
+          {
+            "name": "Jensen",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "box"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Jensen"
+        ],
+        "card_text": "MADE IN AMERICA, MOSTLY",
+        "icon": "chip",
+        "sfx": "none",
+        "scene_number": 90,
+        "chapter": "The Silicon Shield",
+        "popup": "STILL TO TAIWAN"
+      },
+      {
+        "narration": "Some worry the shield is slowly thinning. Others say Taiwan will keep its most advanced technology at home. Nobody knows for sure.",
+        "image_prompt": "Cartoon frame in a strategy room with a giant map: Mia looks thoughtful, hand on chin, with the idea 'is it thinning?' front and center.",
+        "setting": "office",
+        "background": "a dim strategy room with a giant glowing wall map of East Asia showing Taiwan, China and the narrow strait between them",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "IS IT THINNING?",
+        "icon": "question",
+        "sfx": "none",
+        "scene_number": 91,
+        "chapter": "The Silicon Shield",
+        "popup": ""
+      },
+      {
+        "narration": "What is certain is this. A man pushed aside in Texas built a factory that sells no chips under its own name, and it became one of the most important companies on Earth.",
+        "image_prompt": "Cartoon frame in a gleaming Taiwanese chip fab: Morris looks smug, hands on hips, with the idea 'pushed aside to the top' front and center.",
+        "setting": "factory",
+        "background": "a spotless modern chip fabrication cleanroom in Hsinchu, Taiwan, glowing yellow light, rows of huge white machines and workers in white bunny suits",
+        "actors": [
+          {
+            "name": "Morris",
+            "pose": "hips",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Morris"
+        ],
+        "card_text": "PUSHED ASIDE TO THE TOP",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "scene_number": 92,
+        "chapter": "The Silicon Shield",
+        "popup": "FROM REJECTED"
+      },
+      {
+        "narration": "So the next time you unlock your phone, remember the chip inside may have started life on that island, because one rejected executive refused to retire quietly.",
+        "image_prompt": "Cartoon frame in a cozy living room: Mia looks smiling, holding something up with a phone, with the idea 'the chip in your hand' front and center.",
+        "setting": "home",
+        "background": "a cozy modern living room with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Mia",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Mia"
+        ],
+        "card_text": "THE CHIP IN YOUR HAND",
+        "icon": "phone",
+        "sfx": "none",
+        "scene_number": 93,
+        "chapter": "The Silicon Shield",
+        "popup": "THANK MORRIS"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The First Computer Bug Was a Real Moth",
+      "description": "Programmers call every glitch a bug. In nineteen forty seven, one Harvard computer had an actual insect inside it, and the logbook page still survives.",
+      "tags": [
+        "computer bug",
+        "first computer bug",
+        "grace hopper",
+        "harvard mark ii",
+        "tech history",
+        "moth",
+        "computer history"
+      ],
+      "hashtags": [
+        "#tech",
+        "#history",
+        "#computers"
+      ],
+      "characters": [
+        {
+          "name": "Grace",
+          "look": "Real computer pioneer Grace Hopper shown in the nineteen-forties with short curly brown hair in a navy uniform",
+          "skin": "fair",
+          "hair": "curly",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#1C2B4A",
+          "bottom": "#1C2B4A",
+          "hat": "none"
+        },
+        {
+          "name": "Ray",
+          "look": "Made up nineteen-forties lab technician with short brown hair in a white shirt and vest",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#7A6A55",
+          "bottom": "#3A3A3A",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In nineteen forty seven, a giant Harvard computer started making mistakes. The culprit? An actual bug.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks shocked, standing, with the idea 'an actual bug' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "AN ACTUAL BUG",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "A REAL BUG"
+        },
+        {
+          "narration": "It was the Harvard Mark Two, a room sized calculator built for the Navy, packed with tiny switches called relays.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks talking, pointing, with the idea 'harvard mark two' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "HARVARD MARK TWO",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": "MARK II"
+        },
+        {
+          "narration": "On September ninth, the team hunted for the problem, and inside one relay, they found it.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks thoughtful, holding something up with a magnifier, with the idea 'the hunt' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "THE HUNT",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "SEPT 9, 1947"
+        },
+        {
+          "narration": "A moth, stuck between the switch contacts.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks shocked, holding something up with a magnifier, with the idea 'a moth' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "magnifier"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "A MOTH",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "A MOTH!"
+        },
+        {
+          "narration": "They taped it into the logbook with a note: first actual case of bug being found.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks smiling, holding something up with a paper, with the idea 'taped in the log' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "TAPED IN THE LOG",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "CASE #1"
+        },
+        {
+          "narration": "The twist? Engineers already called glitches bugs. Thomas Edison used the word in the eighteen seventies.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks smug, shrugging, with the idea 'older than computers' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "OLDER THAN COMPUTERS",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "EDISON SAID IT"
+        },
+        {
+          "narration": "So the note was a joke. They had finally found a bug that was literally a bug.",
+          "image_prompt": "Cartoon frame in a nineteen-forties Harvard computer room: Ray looks smiling, arms up cheering, with the idea 'literally a bug' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-forties Harvard computer room filled with a giant wall of relay switches, cables, punched paper tape and a logbook on a desk",
+          "actors": [
+            {
+              "name": "Ray",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ray"
+          ],
+          "card_text": "LITERALLY A BUG",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "LITERALLY"
+        },
+        {
+          "narration": "Grace Hopper, who worked on the machine, helped make the story famous. The page, moth and all, is now at the Smithsonian.",
+          "image_prompt": "Cartoon frame in a Smithsonian museum display: Grace looks smiling, pointing, with the idea 'grace hopper' front and center.",
+          "setting": "store",
+          "background": "a quiet museum gallery with a glass case holding an old logbook page with a moth taped to it",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "GRACE HOPPER",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "IN A MUSEUM"
+        },
+        {
+          "narration": "The first famous bug had wings. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a Smithsonian museum display: Grace looks smiling, waving, with the idea 'it had wings' front and center.",
+          "setting": "store",
+          "background": "a quiet museum gallery with a glass case holding an old logbook page with a moth taped to it",
+          "actors": [
+            {
+              "name": "Grace",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Grace"
+          ],
+          "card_text": "IT HAD WINGS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    },
+    {
+      "title": "Why Apple Paid Up to $500 Million Over Slow iPhones",
+      "description": "Apple quietly slowed some older iPhones to stop surprise shutdowns. When users found out, it led to an apology, cheap batteries and a settlement of up to five hundred million dollars.",
+      "tags": [
+        "apple",
+        "iphone",
+        "batterygate",
+        "iphone slowdown",
+        "apple settlement",
+        "iphone battery",
+        "tech news"
+      ],
+      "hashtags": [
+        "#apple",
+        "#iphone",
+        "#tech"
+      ],
+      "characters": [
+        {
+          "name": "Jess",
+          "look": "Made up young iPhone owner with long brown hair in a teal hoodie",
+          "skin": "tan",
+          "hair": "long",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#1F8A8A",
+          "bottom": "#2E3A59",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Apple agreed to pay up to five hundred million dollars over one quiet software update.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks shocked, holding something up with a phone, with the idea 'five hundred million' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "FIVE HUNDRED MILLION",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$500 MILLION"
+        },
+        {
+          "narration": "In early twenty seventeen, an update for older iPhones was meant to stop them from suddenly shutting off.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks calm, holding something up with a phone, with the idea 'one update' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "hold",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "ONE UPDATE",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "iOS 10.2.1"
+        },
+        {
+          "narration": "The culprit was worn out batteries. They could not always deliver quick bursts of power.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks worried, shrugging with a phone, with the idea 'tired batteries' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "TIRED BATTERIES",
+          "icon": "power",
+          "sfx": "none",
+          "popup": "SHUTDOWN"
+        },
+        {
+          "narration": "So Apple's fix slowed the phone during those spikes. It stayed on, but it got slower.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks angry, hand on chin with a phone, with the idea 'slower on purpose' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "think",
+              "expression": "angry",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "SLOWER ON PURPOSE",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "SLOWED DOWN"
+        },
+        {
+          "narration": "People noticed. Benchmark tests showed old iPhones speeding back up after a new battery.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks shocked, pointing with a phone, with the idea 'people noticed' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "PEOPLE NOTICED",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": "CAUGHT"
+        },
+        {
+          "narration": "In December twenty seventeen, Apple apologized and cut battery replacements from seventy nine dollars to twenty nine.",
+          "image_prompt": "Cartoon frame in a phone repair counter: Jess looks smiling, holding something up with a money, with the idea 'sorry, here's a deal' front and center.",
+          "setting": "store",
+          "background": "a bright phone store repair counter with a stack of replacement batteries and a price sign",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "SORRY, HERE'S A DEAL",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$79 TO $29"
+        },
+        {
+          "narration": "In twenty twenty, it agreed to settle a US class action for up to five hundred million dollars, without admitting wrongdoing.",
+          "image_prompt": "Cartoon frame in a courtroom: Jess looks smug, hands on hips, with the idea 'the settlement' front and center.",
+          "setting": "courtroom",
+          "background": "a modern American courtroom with wooden benches, a judge's bench and stacks of legal papers",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "THE SETTLEMENT",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": "SETTLED"
+        },
+        {
+          "narration": "Only about three point three million people claimed, so each got about ninety two dollars.",
+          "image_prompt": "Cartoon frame in a courtroom: Jess looks smiling, arms up cheering with a money, with the idea 'ninety two dollars' front and center.",
+          "setting": "courtroom",
+          "background": "a modern American courtroom with wooden benches, a judge's bench and stacks of legal papers",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "NINETY TWO DOLLARS",
+          "icon": "coin",
+          "sfx": "cash_register",
+          "popup": "$92 EACH"
+        },
+        {
+          "narration": "Slow phone? Check the battery. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a cozy bedroom: Jess looks smiling, waving with a phone, with the idea 'check the battery' front and center.",
+          "setting": "home",
+          "background": "a cozy bedroom with a phone charger on the nightstand and a laptop open on the bed",
+          "actors": [
+            {
+              "name": "Jess",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jess"
+          ],
+          "card_text": "CHECK THE BATTERY",
+          "icon": "power",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    },
+    {
+      "title": "The Y2K Bug Cost Hundreds of Billions to Fix",
+      "description": "To save memory, early programmers stored years with two digits. Fixing that shortcut before the year two thousand cost the world hundreds of billions of dollars.",
+      "tags": [
+        "y2k",
+        "y2k bug",
+        "millennium bug",
+        "year 2000",
+        "programming",
+        "tech history",
+        "computer history"
+      ],
+      "hashtags": [
+        "#y2k",
+        "#tech",
+        "#history"
+      ],
+      "characters": [
+        {
+          "name": "Dot",
+          "look": "Made up nineteen-seventies programmer with a brown bun and glasses in a mustard vest",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#C49A2C",
+          "bottom": "#4A3B2A",
+          "hat": "none"
+        },
+        {
+          "name": "Ben",
+          "look": "Made up late-nineties IT worker with spiky black hair in a blue shirt",
+          "skin": "brown",
+          "hair": "spiky",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#2D6CB5",
+          "bottom": "#2B2B2B",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "To save a little memory, programmers dropped two digits. Fixing it cost the world hundreds of billions of dollars.",
+          "image_prompt": "Cartoon frame in a nineteen-seventies computer room: Dot looks smug, holding something up with a paper, with the idea 'two digits' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies computer room with tall tape-drive mainframes, punch cards and blinking lights",
+          "actors": [
+            {
+              "name": "Dot",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dot"
+          ],
+          "card_text": "TWO DIGITS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "TWO DIGITS"
+        },
+        {
+          "narration": "Memory was precious in early computers, so years were stored with two digits. Nineteen seventy two became seventy two.",
+          "image_prompt": "Cartoon frame in a nineteen-seventies computer room: Dot looks talking, pointing, with the idea 'save memory' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies computer room with tall tape-drive mainframes, punch cards and blinking lights",
+          "actors": [
+            {
+              "name": "Dot",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dot"
+          ],
+          "card_text": "SAVE MEMORY",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": "1972 = 72"
+        },
+        {
+          "narration": "But what happens when ninety nine rolls over to zero zero?",
+          "image_prompt": "Cartoon frame in a nineteen-seventies computer room: Dot looks thoughtful, hand on chin, with the idea 'what comes after 99?' front and center.",
+          "setting": "office",
+          "background": "a nineteen-seventies computer room with tall tape-drive mainframes, punch cards and blinking lights",
+          "actors": [
+            {
+              "name": "Dot",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Dot"
+          ],
+          "card_text": "WHAT COMES AFTER 99?",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "99 > 00?"
+        },
+        {
+          "narration": "Computers might think it was nineteen hundred, miscalculating interest or crashing.",
+          "image_prompt": "Cartoon frame in a late-nineties office: Ben looks shocked, standing, with the idea 'back to 1900' front and center.",
+          "setting": "office",
+          "background": "a late-nineteen-nineties office with beige computers, a wall calendar showing December nineteen ninety nine and coffee cups everywhere",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "BACK TO 1900",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "YEAR 1900?!"
+        },
+        {
+          "narration": "This was the Y two K bug, and that code ran banks, power grids and airlines.",
+          "image_prompt": "Cartoon frame in a late-nineties office: Ben looks worried, pointing, with the idea 'everywhere' front and center.",
+          "setting": "office",
+          "background": "a late-nineteen-nineties office with beige computers, a wall calendar showing December nineteen ninety nine and coffee cups everywhere",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "EVERYWHERE",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "Y2K"
+        },
+        {
+          "narration": "So programmers combed through mountains of old code. Estimates of the worldwide bill ran from about three hundred to six hundred billion dollars.",
+          "image_prompt": "Cartoon frame in a late-nineties office: Ben looks worried, holding something up with a laptop, with the idea 'the bill' front and center.",
+          "setting": "office",
+          "background": "a late-nineteen-nineties office with beige computers, a wall calendar showing December nineteen ninety nine and coffee cups everywhere",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "THE BILL",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$300-600 BILLION"
+        },
+        {
+          "narration": "Then midnight came on January first, two thousand, and almost nothing happened.",
+          "image_prompt": "Cartoon frame in a New Year's Eve city: Ben looks smiling, arms up cheering, with the idea 'midnight' front and center.",
+          "setting": "night_city",
+          "background": "a city at midnight on New Year's Eve two thousand with fireworks and a giant countdown clock",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "MIDNIGHT",
+          "icon": "clock",
+          "sfx": "none",
+          "popup": "...NOTHING?"
+        },
+        {
+          "narration": "Many called it hype. Many experts say it went smoothly precisely because people spent years fixing it.",
+          "image_prompt": "Cartoon frame in a New Year's Eve city: Ben looks smug, shrugging, with the idea 'it worked' front and center.",
+          "setting": "night_city",
+          "background": "a city at midnight on New Year's Eve two thousand with fireworks and a giant countdown clock",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "IT WORKED",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "NOT A HOAX"
+        },
+        {
+          "narration": "The disaster you never saw was prevented. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a New Year's Eve city: Ben looks smiling, waving, with the idea 'prevented' front and center.",
+          "setting": "night_city",
+          "background": "a city at midnight on New Year's Eve two thousand with fireworks and a giant countdown clock",
+          "actors": [
+            {
+              "name": "Ben",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Ben"
+          ],
+          "card_text": "PREVENTED",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    },
+    {
+      "title": "The Rocket That Blew Up Because One Number Was Too Big",
+      "description": "In nineteen ninety six, Europe's new Ariane five rocket destroyed itself about forty seconds into its first flight. The cause was one number too big for the old code it was stored in.",
+      "tags": [
+        "ariane 5",
+        "rocket explosion",
+        "software bug",
+        "integer overflow",
+        "space history",
+        "costly bugs",
+        "tech history"
+      ],
+      "hashtags": [
+        "#tech",
+        "#space",
+        "#software"
+      ],
+      "characters": [
+        {
+          "name": "Elise",
+          "look": "Made up European rocket engineer with a brown bun and glasses in a white lab coat",
+          "skin": "light",
+          "hair": "bun",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "labcoat",
+          "top": "#F2F2F2",
+          "bottom": "#2E3A59",
+          "hat": "none"
+        },
+        {
+          "name": "Marc",
+          "look": "Made up mission controller with short black hair and a headset in a blue shirt",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#2D5DA8",
+          "bottom": "#2B2B2B",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Hundreds of millions of dollars, gone about forty seconds after liftoff, because one number was too big.",
+          "image_prompt": "Cartoon frame in a rocket launch over the jungle: Marc looks shocked, standing, with the idea 'forty seconds' front and center.",
+          "setting": "space",
+          "background": "a tropical spaceport in French Guiana with a huge white rocket climbing into the sky over green jungle",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "FORTY SECONDS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "40 SECONDS"
+        },
+        {
+          "narration": "It was June fourth, nineteen ninety six, Ariane five's first launch, carrying four science satellites.",
+          "image_prompt": "Cartoon frame in a rocket launch over the jungle: Marc looks talking, pointing, with the idea 'first flight' front and center.",
+          "setting": "space",
+          "background": "a tropical spaceport in French Guiana with a huge white rocket climbing into the sky over green jungle",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "FIRST FLIGHT",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "JUNE 4, 1996"
+        },
+        {
+          "narration": "Its guidance software was largely reused from the older, smaller Ariane four, which had flown successfully for years.",
+          "image_prompt": "Cartoon frame in a rocket software lab: Elise looks smug, holding something up with a laptop, with the idea 'reused code' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-nineties rocket software lab with chunky monitors full of code and a model rocket on the shelf",
+          "actors": [
+            {
+              "name": "Elise",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elise"
+          ],
+          "card_text": "REUSED CODE",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": "COPY, PASTE"
+        },
+        {
+          "narration": "But Ariane five was faster, and one sideways speed reading grew too big for the slot the code had for it.",
+          "image_prompt": "Cartoon frame in a rocket software lab: Elise looks worried, pointing with a paper, with the idea 'too big to fit' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-nineties rocket software lab with chunky monitors full of code and a model rocket on the shelf",
+          "actors": [
+            {
+              "name": "Elise",
+              "pose": "point",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elise"
+          ],
+          "card_text": "TOO BIG TO FIT",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": "TOO BIG!"
+        },
+        {
+          "narration": "The number overflowed and the guidance computer crashed. The backup ran the same code, and had already failed the same way.",
+          "image_prompt": "Cartoon frame in a mission control room: Marc looks shocked, holding something up with a laptop, with the idea 'both computers crash' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties mission control room with rows of consoles and a big screen showing a rocket trajectory",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "BOTH COMPUTERS CRASH",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "OVERFLOW"
+        },
+        {
+          "narration": "The rocket read the error data as flight data, swung off course, and self destructed.",
+          "image_prompt": "Cartoon frame in a rocket launch over the jungle: Marc looks shocked, standing, with the idea 'self destruct' front and center.",
+          "setting": "space",
+          "background": "a tropical spaceport in French Guiana with a huge white rocket climbing into the sky over green jungle",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "SELF DESTRUCT",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "BOOM"
+        },
+        {
+          "narration": "The worst part? Investigators found that piece of code served no purpose after liftoff at all.",
+          "image_prompt": "Cartoon frame in a rocket software lab: Elise looks sad, shrugging with a paper, with the idea 'useless code' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-nineties rocket software lab with chunky monitors full of code and a model rocket on the shelf",
+          "actors": [
+            {
+              "name": "Elise",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elise"
+          ],
+          "card_text": "USELESS CODE",
+          "icon": "question",
+          "sfx": "paper_flip",
+          "popup": "NOT EVEN NEEDED"
+        },
+        {
+          "narration": "It became a textbook lesson in testing old code.",
+          "image_prompt": "Cartoon frame in a rocket software lab: Elise looks talking, pointing, with the idea 'test old code' front and center.",
+          "setting": "lab",
+          "background": "a nineteen-nineties rocket software lab with chunky monitors full of code and a model rocket on the shelf",
+          "actors": [
+            {
+              "name": "Elise",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Elise"
+          ],
+          "card_text": "TEST OLD CODE",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "LESSON LEARNED"
+        },
+        {
+          "narration": "One number too big. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a mission control room: Marc looks calm, waving, with the idea 'one number' front and center.",
+          "setting": "office",
+          "background": "a nineteen-nineties mission control room with rows of consoles and a big screen showing a rocket trajectory",
+          "actors": [
+            {
+              "name": "Marc",
+              "pose": "wave",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Marc"
+          ],
+          "card_text": "ONE NUMBER",
+          "icon": "chip",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    },
+    {
+      "title": "The $5 Billion Satellite Phone Sold for $25 Million",
+      "description": "Iridium spent about five billion dollars to put a phone network in space. Within months of launch it was bankrupt, and the whole system sold for about twenty five million.",
+      "tags": [
+        "iridium",
+        "satellite phone",
+        "motorola",
+        "business failure",
+        "tech history",
+        "satellites",
+        "bankruptcy"
+      ],
+      "hashtags": [
+        "#tech",
+        "#space",
+        "#business"
+      ],
+      "characters": [
+        {
+          "name": "Nina",
+          "look": "Made up mountain explorer with a red ponytail in a red puffer-style hoodie and helmet",
+          "skin": "fair",
+          "hair": "ponytail",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#C0392B",
+          "bottom": "#2B2B2B",
+          "hat": "helmet"
+        },
+        {
+          "name": "Colussy",
+          "look": "Real former Pan Am president Dan Colussy shown as an older executive with short white hair in a grey suit",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "white",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#4F4F4F",
+          "bottom": "#222222",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A company spent about five billion dollars building a phone network in space. Two years after launch, it sold for twenty five million.",
+          "image_prompt": "Cartoon frame in orbit above Earth: Nina looks shocked, holding something up with a phone, with the idea 'five billion to twenty five million' front and center.",
+          "setting": "space",
+          "background": "low orbit above Earth with a necklace of small satellites circling the blue planet",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "FIVE BILLION TO TWENTY FIVE MILLION",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "$5B TO $25M"
+        },
+        {
+          "narration": "It was Iridium, backed by Motorola: phones that worked anywhere on Earth, using sixty six satellites.",
+          "image_prompt": "Cartoon frame in orbit above Earth: Nina looks smiling, pointing with a phone, with the idea 'call from anywhere' front and center.",
+          "setting": "space",
+          "background": "low orbit above Earth with a necklace of small satellites circling the blue planet",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "point",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "CALL FROM ANYWHERE",
+          "icon": "globe",
+          "sfx": "none",
+          "popup": "66 SATELLITES"
+        },
+        {
+          "narration": "Service launched in November nineteen ninety eight. But the phones were bulky, cost around three thousand dollars, and calls were pricey.",
+          "image_prompt": "Cartoon frame in a remote snowy mountain: Nina looks worried, holding something up with a phone, with the idea 'a pricey brick' front and center.",
+          "setting": "snow",
+          "background": "a remote snowy mountain ridge with no cell towers anywhere and a satellite streaking overhead",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "A PRICEY BRICK",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$3,000 PHONE"
+        },
+        {
+          "narration": "They struggled indoors, while ordinary cell phones got cheaper every year.",
+          "image_prompt": "Cartoon frame in a remote snowy mountain: Nina looks sad, shrugging with a phone, with the idea 'cell phones win' front and center.",
+          "setting": "snow",
+          "background": "a remote snowy mountain ridge with no cell towers anywhere and a satellite streaking overhead",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "CELL PHONES WIN",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "NO SIGNAL"
+        },
+        {
+          "narration": "Customers never came. About nine months after launch, Iridium filed for bankruptcy.",
+          "image_prompt": "Cartoon frame in a bankruptcy courtroom: Nina looks shocked, standing, with the idea 'bankrupt' front and center.",
+          "setting": "courtroom",
+          "background": "a bankruptcy courtroom with stacks of documents and a satellite model on the table",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "idle",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "BANKRUPT",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "9 MONTHS"
+        },
+        {
+          "narration": "The plan was to burn the satellites up in the atmosphere.",
+          "image_prompt": "Cartoon frame in orbit above Earth: Nina looks worried, hand on chin, with the idea 'burn them up' front and center.",
+          "setting": "space",
+          "background": "low orbit above Earth with a necklace of small satellites circling the blue planet",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "BURN THEM UP",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "DEORBIT?"
+        },
+        {
+          "narration": "Then investors led by former airline boss Dan Colussy bought everything for about twenty five million dollars, with the Pentagon as a key customer.",
+          "image_prompt": "Cartoon frame in a bankruptcy courtroom: Colussy looks smug, holding something up with a money, with the idea 'the bargain' front and center.",
+          "setting": "courtroom",
+          "background": "a bankruptcy courtroom with stacks of documents and a satellite model on the table",
+          "actors": [
+            {
+              "name": "Colussy",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Colussy"
+          ],
+          "card_text": "THE BARGAIN",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "$25 MILLION"
+        },
+        {
+          "narration": "Today, Iridium still flies a newer generation of satellites.",
+          "image_prompt": "Cartoon frame in orbit above Earth: Nina looks smiling, arms up cheering with a phone, with the idea 'still flying' front and center.",
+          "setting": "space",
+          "background": "low orbit above Earth with a necklace of small satellites circling the blue planet",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "STILL FLYING",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "STILL HERE"
+        },
+        {
+          "narration": "The priciest phone network became a bargain. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a remote snowy mountain: Nina looks smiling, waving with a phone, with the idea 'best bargain' front and center.",
+          "setting": "snow",
+          "background": "a remote snowy mountain ridge with no cell towers anywhere and a satellite streaking overhead",
+          "actors": [
+            {
+              "name": "Nina",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nina"
+          ],
+          "card_text": "BEST BARGAIN",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    },
+    {
+      "title": "Why Your Keyboard Still Starts With QWERTY",
+      "description": "Your laptop and phone use a key layout designed for an eighteen-seventies typewriter. The famous reason why might not even be true.",
+      "tags": [
+        "qwerty",
+        "keyboard",
+        "typewriter",
+        "christopher sholes",
+        "tech history",
+        "why qwerty",
+        "inventions"
+      ],
+      "hashtags": [
+        "#tech",
+        "#history",
+        "#keyboard"
+      ],
+      "characters": [
+        {
+          "name": "Sholes",
+          "look": "Real typewriter inventor Christopher Latham Sholes shown as an eighteen-seventies man with grey hair and a long grey beard in a dark vest",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": true,
+          "glasses": false,
+          "outfit": "vest",
+          "top": "#3B3B3B",
+          "bottom": "#2A2A2A",
+          "hat": "none"
+        },
+        {
+          "name": "Lily",
+          "look": "Made up modern office worker with curly black hair in a yellow shirt",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#E8B923",
+          "bottom": "#2E3A59",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Your keyboard was designed around a machine from the eighteen seventies, and people still argue about why.",
+          "image_prompt": "Cartoon frame in a modern desk: Lily looks shocked, holding something up with a laptop, with the idea 'from the eighteen seventies' front and center.",
+          "setting": "home",
+          "background": "a modern home desk with a laptop and a phone both showing a QWERTY keyboard",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "FROM THE EIGHTEEN SEVENTIES",
+          "icon": "clock",
+          "sfx": "bass_thud",
+          "popup": "150 YEARS OLD"
+        },
+        {
+          "narration": "It began with Christopher Latham Sholes, a Wisconsin inventor building one of the first practical typewriters.",
+          "image_prompt": "Cartoon frame in an eighteen-seventies workshop: Sholes looks thoughtful, holding something up with a wrench, with the idea 'christopher sholes' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies Milwaukee inventor's workshop with a wooden bench, gears and an early typewriter",
+          "actors": [
+            {
+              "name": "Sholes",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "wrench"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sholes"
+          ],
+          "card_text": "CHRISTOPHER SHOLES",
+          "icon": "person",
+          "sfx": "none",
+          "popup": "THE INVENTOR"
+        },
+        {
+          "narration": "His early versions tried other orders, even something close to alphabetical, before the letters got shuffled.",
+          "image_prompt": "Cartoon frame in an eighteen-seventies workshop: Sholes looks thoughtful, hand on chin, with the idea 'shuffling letters' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies Milwaukee inventor's workshop with a wooden bench, gears and an early typewriter",
+          "actors": [
+            {
+              "name": "Sholes",
+              "pose": "think",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sholes"
+          ],
+          "card_text": "SHUFFLING LETTERS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": "A B C...?"
+        },
+        {
+          "narration": "The famous story says he split up common letter pairs so the metal arms would not jam.",
+          "image_prompt": "Cartoon frame in an eighteen-seventies workshop: Sholes looks talking, pointing, with the idea 'the jamming story' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies Milwaukee inventor's workshop with a wooden bench, gears and an early typewriter",
+          "actors": [
+            {
+              "name": "Sholes",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sholes"
+          ],
+          "card_text": "THE JAMMING STORY",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "NO JAMS"
+        },
+        {
+          "narration": "But two Kyoto University researchers argued telegraph operators, early users typing out Morse code, shaped the layout.",
+          "image_prompt": "Cartoon frame in an old telegraph office: Lily looks thoughtful, pointing with a paper, with the idea 'telegraph theory' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies telegraph office with a clicking telegraph key and paper messages pinned up",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "point",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "TELEGRAPH THEORY",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": "MORSE CODE?"
+        },
+        {
+          "narration": "Either way, Remington began selling the machine in eighteen seventy four.",
+          "image_prompt": "Cartoon frame in an eighteen-seventies workshop: Sholes looks smiling, arms up cheering, with the idea 'on sale' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies Milwaukee inventor's workshop with a wooden bench, gears and an early typewriter",
+          "actors": [
+            {
+              "name": "Sholes",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sholes"
+          ],
+          "card_text": "ON SALE",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "1874"
+        },
+        {
+          "narration": "In eighteen ninety three, big typewriter makers merged, and QWERTY became the standard.",
+          "image_prompt": "Cartoon frame in an eighteen-seventies workshop: Sholes looks smug, hands on hips, with the idea 'the standard' front and center.",
+          "setting": "office",
+          "background": "an eighteen-seventies Milwaukee inventor's workshop with a wooden bench, gears and an early typewriter",
+          "actors": [
+            {
+              "name": "Sholes",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sholes"
+          ],
+          "card_text": "THE STANDARD",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "1893"
+        },
+        {
+          "narration": "Rival layouts came later, but millions had already learned QWERTY. Switching was harder than staying.",
+          "image_prompt": "Cartoon frame in a modern desk: Lily looks smug, shrugging with a laptop, with the idea 'too late to switch' front and center.",
+          "setting": "home",
+          "background": "a modern home desk with a laptop and a phone both showing a QWERTY keyboard",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "shrug",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "TOO LATE TO SWITCH",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": "STUCK WITH IT"
+        },
+        {
+          "narration": "Your phone still follows rules made for a machine with no screen. Follow for a new tech story every day.",
+          "image_prompt": "Cartoon frame in a modern desk: Lily looks smiling, waving with a phone, with the idea 'no screen needed' front and center.",
+          "setting": "home",
+          "background": "a modern home desk with a laptop and a phone both showing a QWERTY keyboard",
+          "actors": [
+            {
+              "name": "Lily",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lily"
+          ],
+          "card_text": "NO SCREEN NEEDED",
+          "icon": "phone",
+          "sfx": "none",
+          "popup": "FOLLOW!"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Shorts: 5 a day at the US-Eastern peak windows for Shorts
   9am (morning scroll), 12pm (lunch), 3pm (after school), 6pm (commute), 9pm (evening binge)
   = 14:00, 17:00, 20:00, 23:00, 02:00(+1 day) UTC.
-Long videos: 2 a week (Wed + Sat) at 2pm Eastern = 19:00 UTC; the first one goes on the start day
+Long videos: 1 a day at 2pm Eastern = 19:00 UTC; the first one goes on the start day
   so the channel opens with a long video.
 Every time lands after the 08:10 UTC daily upload run, so each video is uploaded before its slot.
 Usage: python scripts/make_schedule.py 2026-12-06                      (first batch: scripts/batch)
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 SHORT_SLOTS = [(0, 14), (0, 17), (0, 20), (0, 23), (1, 2)]  # (day offset, UTC hour)
-LONG_DAYS = (2, 5)  # Wednesday, Saturday
+LONG_DAYS = (0, 1, 2, 3, 4, 5, 6)  # a long video every day
 LONG_HOUR = 19
 
 here = Path(__file__).resolve().parent

@@ -1668,7 +1668,7 @@ def produce_long_form(client, cfg: Config, script: dict, mock: bool, yt) -> dict
     hashtags = " ".join(lf.get("hashtags") or ["#explained", "#storytime", "#animation"])
     description = "\n\n".join(filter(None, [
         lf["description"].strip(),
-        "New story every Wednesday and Saturday, plus daily Shorts. Subscribe so you don't miss the next one.",
+        "A new full story every day, plus daily Shorts. Subscribe so you don't miss the next one.",
         chapter_block(segments), f"More stories: {cfg.channel_url}", DISCLAIMER, hashtags]))
     result = {"file": str(video), "thumbnail": str(thumb), "title": lf["title"], "description": description}
     if yt:

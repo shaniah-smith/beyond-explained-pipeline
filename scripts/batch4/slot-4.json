@@ -1,0 +1,4281 @@
+{
+ "topic": "The Gimli Glider: Air Canada Flight 143",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "long_form": {
+  "title": "The Jet That Ran Out of Fuel at 41,000 Feet",
+  "alt_titles": [
+   "How a Pounds and Kilograms Mix-Up Emptied a Boeing 767",
+   "The Glider Pilot Who Landed a Jet With No Fuel",
+   "Why Air Canada Flight 143 Landed on a Race Track",
+   "The Gimli Glider: 17 Minutes With No Engines"
+  ],
+  "description": "In July 1983, Air Canada Flight 143 ran out of fuel at 41,000 feet because of a pounds and kilograms mix-up during Canada's switch to metric. Here is how a glider-flying captain and a first officer who remembered an old air base landed all 69 people safely at Gimli, Manitoba.",
+  "hashtags": [
+   "#aviation",
+   "#history",
+   "#gimliglider"
+  ],
+  "tags": [
+   "gimli glider",
+   "air canada flight 143",
+   "boeing 767 out of fuel",
+   "plane ran out of fuel",
+   "metric conversion mistake",
+   "pounds vs kilograms",
+   "bob pearson",
+   "maurice quintal",
+   "gimli manitoba",
+   "forward slip",
+   "dead stick landing",
+   "aviation history",
+   "aviation disasters",
+   "plane emergency landing",
+   "air canada",
+   "1983",
+   "canada metric",
+   "glider pilot",
+   "aviation explained",
+   "animated explainer"
+  ],
+  "thumbnail_prompt": "A shocked airline captain in a navy uniform in a darkened cockpit holding a fuel gauge reading zero, a silent Boeing 767 gliding over a prairie race track behind him at sunset.",
+  "thumbnail_text": "NO FUEL AT 41,000 FT",
+  "thumbnail_icon": "warning",
+  "thumb": {
+   "top": "OUT OF FUEL AT",
+   "red": "41,000 FEET",
+   "prop": "question",
+   "setting": "outdoors_grass",
+   "expression": "shocked"
+  },
+  "characters": [
+   {
+    "name": "Pearson",
+    "look": "Real Air Canada captain Bob Pearson shown in nineteen eighty three with short grey hair in a navy airline pilot uniform with gold stripes",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "grey",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#1A237E",
+    "bottom": "#1A237E",
+    "hat": "none"
+   },
+   {
+    "name": "Quintal",
+    "look": "Real Air Canada first officer Maurice Quintal shown in nineteen eighty three with short dark hair in a navy airline pilot uniform",
+    "skin": "light",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#1A237E",
+    "bottom": "#1A237E",
+    "hat": "none"
+   },
+   {
+    "name": "Rene",
+    "look": "Made up airline ground technician representing the maintenance and fuelling crews, in a yellow safety vest and cap",
+    "skin": "medium",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "vest",
+    "top": "#F9A825",
+    "bottom": "#37474F",
+    "hat": "cap"
+   },
+   {
+    "name": "Dana",
+    "look": "Made up Winnipeg air traffic controller in a brown shirt with a headset",
+    "skin": "brown",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": false,
+    "outfit": "shirt",
+    "top": "#5D4037",
+    "bottom": "#263238",
+    "hat": "none"
+   },
+   {
+    "name": "Lena",
+    "look": "Made up flight attendant representing the cabin crew, in a red nineteen-eighties airline uniform",
+    "skin": "fair",
+    "hair": "bun",
+    "hair_color": "blonde",
+    "beard": false,
+    "glasses": false,
+    "outfit": "uniform",
+    "top": "#B71C1C",
+    "bottom": "#212121",
+    "hat": "none"
+   },
+   {
+    "name": "Max",
+    "look": "Made up young racing fan at Gimli and passenger stand in, in a blue hoodie and jeans",
+    "skin": "tan",
+    "hair": "spiky",
+    "hair_color": "brown",
+    "beard": false,
+    "glasses": false,
+    "outfit": "hoodie",
+    "top": "#1565C0",
+    "bottom": "#1E3A5F",
+    "hat": "none"
+   },
+   {
+    "name": "Morgan",
+    "look": "Made up accident inquiry investigator in a grey suit and glasses",
+    "skin": "dark",
+    "hair": "short",
+    "hair_color": "black",
+    "beard": false,
+    "glasses": true,
+    "outfit": "suit",
+    "top": "#424242",
+    "bottom": "#212121",
+    "hat": "none"
+   }
+  ],
+  "chapters": [
+   "Silence at Forty One Thousand Feet",
+   "The Newest Jet in Canada",
+   "The Blank Fuel Gauges",
+   "The Math That Went Wrong",
+   "Both Engines Go Quiet",
+   "A Glider Pilot Takes Over",
+   "Race Day at Gimli",
+   "What the Gimli Glider Changed"
+  ],
+  "scenes": [
+   {
+    "narration": "On July twenty third, nineteen eighty three, a brand new Boeing seven sixty seven was cruising forty one thousand feet above Canada. Then, one after the other, both of its engines went quiet.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks shocked, standing while Quintal looks shocked, standing, with the idea 'both engines quiet' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "BOTH ENGINES QUIET",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "41,000 FEET",
+    "scene_number": 1,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "There was no fire, no bird strike and no bomb. The jet had simply run out of fuel, far from any big airport, with sixty nine people on board.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks worried, shrugging, with the idea 'out of fuel' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "OUT OF FUEL",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "69 ON BOARD",
+    "scene_number": 2,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "Sixty one passengers and eight crew were suddenly riding in one of the biggest gliders ever flown. And the clock on that glide had already started.",
+    "image_prompt": "Cartoon frame in an airliner cabin: Lena looks worried, standing while Max looks worried, standing, with the idea 'a giant glider' front and center.",
+    "setting": "office",
+    "background": "the passenger cabin of a nineteen-eighties airliner with rows of seats, overhead bins and small oval windows",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena",
+     "Max"
+    ],
+    "card_text": "A GIANT GLIDER",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "NO ENGINES",
+    "scene_number": 3,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "How does a modern airliner, almost fresh from the factory, run its tanks dry? The answer is not a leak or a broken engine. It is a math problem.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks thoughtful, hand on chin, with the idea 'a math problem' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "A MATH PROBLEM",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "HOW?!",
+    "scene_number": 4,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "Somewhere on the ground, a number meant for pounds had been treated as kilograms. That tiny mix up meant the plane left with less than half the fuel it needed.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks worried, holding something up with a paper, with the idea 'pounds or kilograms' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "POUNDS OR KILOGRAMS",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "LESS THAN HALF",
+    "scene_number": 5,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "And yet, by the end of that evening, every single person on board would walk away alive. A few people had minor injuries, but nobody died.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks smiling, arms up cheering, with the idea 'nobody died' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "NOBODY DIED",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "ALL SURVIVED",
+    "scene_number": 6,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "This is the story of how a measurement mix up nearly brought down a jet, and how two pilots turned a silent airliner into a glider.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks talking, pointing while Quintal looks talking, pointing, with the idea 'the gimli glider' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "talk",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "THE GIMLI GLIDER",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 7,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "It involves a broken fuel gauge, a misunderstanding passed from crew to crew, and a captain with a very unusual weekend hobby.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Pearson looks smug, hands on hips, with the idea 'an unusual hobby' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hips",
+      "expression": "smug",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "AN UNUSUAL HOBBY",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 8,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "It also involves an old air force runway that, on that very evening, was full of race cars, campers and families.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks smiling, waving, with the idea 'race day' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "RACE DAY",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "RACE CARS?!",
+    "scene_number": 9,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "To understand how it all went wrong, we need to go back to a country in the middle of changing the way it measured almost everything.",
+    "image_prompt": "Cartoon frame in a metric classroom: Rene looks thoughtful, hand on chin, with the idea 'a country changing' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "A COUNTRY CHANGING",
+    "icon": "globe",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 10,
+    "chapter": "Silence at Forty One Thousand Feet"
+   },
+   {
+    "narration": "In the nineteen seventies and early eighties, Canada was switching from the old imperial system to metric. Miles were becoming kilometres. Pounds were becoming kilograms.",
+    "image_prompt": "Cartoon frame in a metric classroom: Rene looks talking, pointing, with the idea 'going metric' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "GOING METRIC",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "LB TO KG",
+    "scene_number": 11,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "Road signs changed. Grocery labels changed. And airlines had to change too, which is a lot harder when your machines burn tons of fuel every single hour.",
+    "image_prompt": "Cartoon frame in a metric classroom: Rene looks calm, shrugging, with the idea 'everything changes' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "EVERYTHING CHANGES",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 12,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "Air Canada's newest planes were Boeing seven sixty sevens. They were the first jets in its fleet calibrated for metric, measuring their fuel in kilograms.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks smiling, pointing, with the idea 'first metric jets' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "FIRST METRIC JETS",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "KILOGRAMS",
+    "scene_number": 13,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "But the rest of the fleet still measured fuel in pounds. So the same airline, and many of the same ground crews, were working in two different systems at once.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks worried, shrugging with a paper, with the idea 'two systems' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "TWO SYSTEMS",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "POUNDS + KILOS",
+    "scene_number": 14,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "The seven sixty seven also had a modern glass cockpit, with electronic screens instead of rows of old fashioned dials. It was the pride of the fleet.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks smiling, waving, with the idea 'glass cockpit' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "GLASS COCKPIT",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "HIGH TECH",
+    "scene_number": 15,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "The jet in our story was almost brand new. On that July day, it was scheduled to fly Air Canada Flight one forty three.",
+    "image_prompt": "Cartoon frame in an airport ramp: Lena looks smiling, waving, with the idea 'flight one forty three' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena"
+    ],
+    "card_text": "FLIGHT ONE FORTY THREE",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "AC 143",
+    "scene_number": 16,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "The route was Montreal to Edmonton, with a stop in Ottawa along the way. A normal summer trip across the country.",
+    "image_prompt": "Cartoon frame in an airliner cabin: Lena looks talking, pointing while Max looks smiling, standing, with the idea 'montreal to edmonton' front and center.",
+    "setting": "office",
+    "background": "the passenger cabin of a nineteen-eighties airliner with rows of seats, overhead bins and small oval windows",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena",
+     "Max"
+    ],
+    "card_text": "MONTREAL TO EDMONTON",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "VIA OTTAWA",
+    "scene_number": 17,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "In the left seat sat Captain Bob Pearson, a highly experienced Air Canada pilot who had spent many years flying airliners.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks calm, waving, with the idea 'captain bob pearson' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "wave",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "CAPTAIN BOB PEARSON",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "THE CAPTAIN",
+    "scene_number": 18,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "But Pearson had a hobby that would soon matter more than anyone could imagine. In his spare time, he flew gliders, aircraft with no engine at all.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks smiling, holding something up, with the idea 'glider pilot' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "GLIDER PILOT",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "NO ENGINE",
+    "scene_number": 19,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "In the right seat sat First Officer Maurice Quintal. Years earlier, he had served at an air force base in a small Manitoba town called Gimli.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Quintal looks talking, pointing, with the idea 'remember gimli' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "REMEMBER GIMLI",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "GIMLI?",
+    "scene_number": 20,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "A glider pilot, and a man who remembered an old runway in Manitoba. Two details that seemed like trivia. They were about to become everything.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks calm, standing while Quintal looks calm, standing, with the idea 'two details' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "TWO DETAILS",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 21,
+    "chapter": "The Newest Jet in Canada"
+   },
+   {
+    "narration": "The trouble actually started the day before, in Edmonton. During a routine check, the plane's fuel gauges in the cockpit suddenly went blank.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks shocked, standing with a wrench, with the idea 'blank gauges' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "BLANK GAUGES",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BLANK!",
+    "scene_number": 22,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "The seven sixty seven measured its fuel with a computer system that had two channels. Each channel kept an eye on the other.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks talking, pointing with a laptop, with the idea 'two channels' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "TWO CHANNELS",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 23,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "If one channel failed, the other could keep working. But then the fuel had to be double checked by hand before takeoff, using a measuring stick in the tanks.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks calm, holding something up with a wrench, with the idea 'check by hand' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "CHECK BY HAND",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "MEASURING STICK",
+    "scene_number": 24,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "If both channels failed, the gauges went dark, and the plane was not supposed to fly at all.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks worried, hands on hips, with the idea 'not allowed to fly' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hips",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "NOT ALLOWED TO FLY",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "GROUNDED",
+    "scene_number": 25,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "An engineer in Edmonton had seen this fault before. With no spare part available, he pulled a circuit breaker to switch off one channel, and tagged it so others would know.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks thoughtful, holding something up with a wrench, with the idea 'breaker pulled' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "BREAKER PULLED",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "TAGGED",
+    "scene_number": 26,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "That brought the gauges back. But the note he wrote in the logbook did not make it clear what was really going on.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks calm, holding something up with a paper, with the idea 'an unclear note' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "AN UNCLEAR NOTE",
+    "icon": "question",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 27,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "Then a misunderstanding started passing from person to person. The pilot who flew the jet to Montreal came away believing it had already flown with blank gauges the day before.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Rene looks talking, pointing while Pearson looks thoughtful, hand on chin, with the idea 'a misunderstanding' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene",
+     "Pearson"
+    ],
+    "card_text": "A MISUNDERSTANDING",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 28,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "In Montreal, that belief was handed on to Pearson and Quintal. To them, blank gauges sounded like a known problem with a known workaround.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks calm, shrugging while Quintal looks calm, standing, with the idea 'passed along' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "shrug",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "PASSED ALONG",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 29,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "Meanwhile, a technician in Montreal switched the channel back on to test it. The gauges went blank again. Then he was called away before switching it back off.",
+    "image_prompt": "Cartoon frame in a maintenance hangar: Rene looks worried, waving, with the idea 'called away' front and center.",
+    "setting": "factory",
+    "background": "an airline maintenance hangar at night with a white Boeing 767 parked under floodlights, toolboxes and a logbook on a cart",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "wave",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "CALLED AWAY",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "OOPS",
+    "scene_number": 30,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "The breaker still had its tag on it. So when Pearson climbed into the cockpit, he saw exactly what he had been told to expect. Blank gauges and a tagged breaker.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks thoughtful, hand on chin, with the idea 'exactly as expected' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "EXACTLY AS EXPECTED",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 31,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "The official equipment list said the plane was not legal to fly with blank fuel gauges. But Pearson believed it was fine, as long as the fuel was checked by hand.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks calm, holding something up with a paper, with the idea 'check it by hand' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "CHECK IT BY HAND",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "",
+    "scene_number": 32,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "Investigators later found that the rules for this brand new jet had been changed fifty five times in under four months. Even the paperwork was confusing.",
+    "image_prompt": "Cartoon frame in a board of inquiry room: Morgan looks thoughtful, holding something up with a paper, with the idea 'confusing rules' front and center.",
+    "setting": "courtroom",
+    "background": "a formal nineteen-eighties hearing room with long tables, binders of reports and a Canadian flag",
+    "actors": [
+     {
+      "name": "Morgan",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Morgan"
+    ],
+    "card_text": "CONFUSING RULES",
+    "icon": "warning",
+    "sfx": "paper_flip",
+    "popup": "55 CHANGES",
+    "scene_number": 33,
+    "chapter": "The Blank Fuel Gauges"
+   },
+   {
+    "narration": "With the gauges dark, the crew had to work out the fuel the old fashioned way. Measure it, then do the math.",
+    "image_prompt": "Cartoon frame in an airport ramp: Pearson looks thoughtful, hand on chin while Quintal looks thoughtful, holding something up with a paper, with the idea 'do the math' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "DO THE MATH",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 34,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "The flight plan needed twenty two thousand three hundred kilograms of fuel to reach Edmonton. That target number was correct.",
+    "image_prompt": "Cartoon frame in an airport ramp: Quintal looks talking, pointing with a paper, with the idea 'the target' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "THE TARGET",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "22,300 KG",
+    "scene_number": 35,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "The measuring stick showed about seven thousand seven hundred litres already in the tanks. Now they had to turn litres into weight.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks calm, holding something up with a wrench, with the idea 'litres to weight' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "LITRES TO WEIGHT",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "7,682 LITRES",
+    "scene_number": 36,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "To do that, you multiply by the fuel's density. The correct metric figure was about zero point eight kilograms for every litre.",
+    "image_prompt": "Cartoon frame in a metric classroom: Rene looks talking, pointing, with the idea 'the right number' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "THE RIGHT NUMBER",
+    "icon": "lightbulb",
+    "sfx": "crayon_scribble",
+    "popup": "0.803 KG/L",
+    "scene_number": 37,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "But the number they used was one point seven seven. That was the density in pounds per litre, the figure the ground crew was used to.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks calm, holding something up with a paper, with the idea 'the wrong number' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "THE WRONG NUMBER",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "1.77 LB/L",
+    "scene_number": 38,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "The pilots treated it as kilograms. Suddenly, the fuel already on board looked more than twice as heavy as it really was.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Quintal looks thoughtful, holding something up with a paper, with the idea 'twice as heavy' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "TWICE AS HEAVY",
+    "icon": "scale",
+    "sfx": "none",
+    "popup": "x2",
+    "scene_number": 39,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "So the math said they only needed a little more. They added just under five thousand litres.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks smiling, holding something up with a wrench, with the idea 'a little more' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "wrench"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "A LITTLE MORE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "4,917 LITRES",
+    "scene_number": 40,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "The correct amount was about twenty thousand litres. They had loaded only around a quarter of the extra fuel they really needed.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks shocked, standing, with the idea 'only a quarter' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "ONLY A QUARTER",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "NEEDED 20,088 L",
+    "scene_number": 41,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "In total, the plane held twenty two thousand three hundred pounds of fuel, instead of twenty two thousand three hundred kilograms. Less than half.",
+    "image_prompt": "Cartoon frame in a metric classroom: Rene looks worried, shrugging, with the idea 'pounds not kilos' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "shrug",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "POUNDS NOT KILOS",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "LESS THAN HALF",
+    "scene_number": 42,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "Same number. Wrong unit. And nobody caught it, because the final number looked exactly like the one everyone expected to see.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks calm, standing while Quintal looks calm, standing, with the idea 'same number' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "SAME NUMBER",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "WRONG UNIT",
+    "scene_number": 43,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "In Ottawa, the plane stopped and the fuel was checked by hand again. Once again, the same pounds per litre figure crept into the math.",
+    "image_prompt": "Cartoon frame in an airport ramp: Rene looks calm, holding something up with a paper while Quintal looks thoughtful, hand on chin, with the idea 'checked again' front and center.",
+    "setting": "city_street",
+    "background": "an airport ramp at Montreal with a fuel truck parked beside a Boeing 767, fuel hoses on the ground",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "hold",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "paper"
+     },
+     {
+      "name": "Quintal",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene",
+     "Quintal"
+    ],
+    "card_text": "CHECKED AGAIN",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "OTTAWA",
+    "scene_number": 44,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "The flight computer was told it had more than twenty thousand kilograms on board. In reality, it had about nine thousand. And the computer believed every word.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks smiling, holding something up with a laptop, with the idea 'the computer believed' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "laptop"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "THE COMPUTER BELIEVED",
+    "icon": "chip",
+    "sfx": "none",
+    "popup": "REAL: 9,250 KG",
+    "scene_number": 45,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "Flight one forty three took off from Ottawa, heading west for Edmonton, with its tanks already running toward empty.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks calm, standing, with the idea 'heading west' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "HEADING WEST",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "TANKS DRAINING",
+    "scene_number": 46,
+    "chapter": "The Math That Went Wrong"
+   },
+   {
+    "narration": "A little after eight in the evening, the jet was cruising at forty one thousand feet over Red Lake, Ontario. Then a warning beeped.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks worried, standing while Quintal looks worried, standing, with the idea 'a warning' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "A WARNING",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "RED LAKE",
+    "scene_number": 47,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "It was a fuel pressure alarm on the left side. The pilots suspected a bad fuel pump. Then, seconds later, the right side alarm went off too.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Quintal looks shocked, pointing, with the idea 'both sides' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "BOTH SIDES",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "BEEP BEEP",
+    "scene_number": 48,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Two failing pumps at the same time seemed very unlikely. The crew decided to divert to Winnipeg, the nearest big airport.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks talking, pointing, with the idea 'divert to winnipeg' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "DIVERT TO WINNIPEG",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "WINNIPEG",
+    "scene_number": 49,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Then the left engine stopped. The captain started preparing for a one engine landing, something airline pilots practice for.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks worried, standing, with the idea 'left engine out' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "LEFT ENGINE OUT",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "ONE ENGINE",
+    "scene_number": 50,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Moments later, a sound filled the cockpit that none of them could remember ever hearing before. A sharp bong.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Pearson looks shocked, standing while Quintal looks shocked, standing, with the idea 'a sharp bong' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "A SHARP BONG",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BONG!",
+    "scene_number": 51,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "It was the all engines out alarm. The right engine had stopped too. The jet was now completely silent, still miles above the ground.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Quintal looks shocked, standing, with the idea 'all engines out' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "ALL ENGINES OUT",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "SILENCE",
+    "scene_number": 52,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Then the high tech screens went dark. They ran on electricity made by the engines. With no engines, the glass cockpit simply switched off.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks shocked, shrugging, with the idea 'screens go dark' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "shrug",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "SCREENS GO DARK",
+    "icon": "power",
+    "sfx": "bass_thud",
+    "popup": "BLACKOUT",
+    "scene_number": 53,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "The pilots were left with a handful of small backup instruments, showing basics like their airspeed, their altitude and which way was level.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks worried, pointing, with the idea 'backup dials' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "BACKUP DIALS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 54,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "But there was no backup gauge to show how fast they were sinking. They could see their height, but not how quickly it was falling.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks worried, hand on chin, with the idea 'no sink rate' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "NO SINK RATE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "HOW FAST?",
+    "scene_number": 55,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "A small propeller swung out of the plane's belly. This ram air turbine spins in the passing wind to give just enough hydraulic power to move the controls.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Rene looks talking, pointing, with the idea 'ram air turbine' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Rene",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Rene"
+    ],
+    "card_text": "RAM AIR TURBINE",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "MINI PROPELLER",
+    "scene_number": 56,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Even the transponder died. Controllers in Winnipeg lost the plane's usual signal, and had to follow it as a plain blip on their radar.",
+    "image_prompt": "Cartoon frame in a radar control room: Dana looks worried, standing, with the idea 'just a blip' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen-eighties air traffic control room in Winnipeg with green radar scopes and headsets",
+    "actors": [
+     {
+      "name": "Dana",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dana"
+    ],
+    "card_text": "JUST A BLIP",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 57,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "In the cabin, passengers could tell something was badly wrong. The engine noise was gone, and the flight attendants were getting everyone ready for an emergency landing.",
+    "image_prompt": "Cartoon frame in an airliner cabin: Lena looks worried, pointing while Max looks worried, standing, with the idea 'getting ready' front and center.",
+    "setting": "office",
+    "background": "the passenger cabin of a nineteen-eighties airliner with rows of seats, overhead bins and small oval windows",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "point",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena",
+     "Max"
+    ],
+    "card_text": "GETTING READY",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "BRACE",
+    "scene_number": 58,
+    "chapter": "Both Engines Go Quiet"
+   },
+   {
+    "narration": "Airline pilots train for all kinds of emergencies. But almost nobody had trained for a seven sixty seven running completely out of fuel at cruising height.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks thoughtful, hand on chin, with the idea 'no playbook' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "NO PLAYBOOK",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 59,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "This is where Captain Pearson's hobby took over. A glider pilot spends every flight thinking about one question. How far can I glide from here?",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks thoughtful, hands on hips, with the idea 'how far?' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hips",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "HOW FAR?",
+    "icon": "question",
+    "sfx": "bass_thud",
+    "popup": "GLIDER MODE",
+    "scene_number": 60,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "Every plane has a best glide speed, the speed that covers the most ground for each foot of height it loses. Pearson had to pick it without a chart.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks talking, pointing, with the idea 'best glide speed' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "BEST GLIDE SPEED",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 61,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "He chose two hundred twenty knots, and he held it carefully, trading height for distance as gently as he could.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks calm, standing, with the idea 'two twenty knots' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "TWO TWENTY KNOTS",
+    "icon": "clock",
+    "sfx": "none",
+    "popup": "220 KNOTS",
+    "scene_number": 62,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "Meanwhile, Quintal did the math that mattered most. Using distances radioed by the Winnipeg controller, he tracked how much height they were losing.",
+    "image_prompt": "Cartoon frame in a radar control room: Dana looks talking, pointing while Quintal looks thoughtful, holding something up with a paper, with the idea 'quintal's math' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen-eighties air traffic control room in Winnipeg with green radar scopes and headsets",
+    "actors": [
+     {
+      "name": "Dana",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "hold",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dana",
+     "Quintal"
+    ],
+    "card_text": "QUINTAL'S MATH",
+    "icon": "scale",
+    "sfx": "crayon_scribble",
+    "popup": "",
+    "scene_number": 63,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "Over ten nautical miles, they had dropped about five thousand feet. So the jet was gliding roughly twelve feet forward for every foot it fell.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Quintal looks talking, pointing, with the idea 'twelve to one' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "TWELVE TO ONE",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "12 TO 1",
+    "scene_number": 64,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "Quintal checked the numbers, and the answer was grim. At that rate, they were not going to make it to Winnipeg.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks sad, standing, with the idea 'winnipeg too far' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "WINNIPEG TOO FAR",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "TOO FAR",
+    "scene_number": 65,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "So Quintal suggested somewhere else. Gimli. The old air force base where he had once served, with long concrete runways out in the countryside.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks talking, pointing while Pearson looks thoughtful, standing, with the idea 'what about gimli?' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "thinking",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal",
+     "Pearson"
+    ],
+    "card_text": "WHAT ABOUT GIMLI?",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "GIMLI!",
+    "scene_number": 66,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "The controller agreed and guided them toward it. Pearson turned the silent jet, now aiming for a runway he had never landed on.",
+    "image_prompt": "Cartoon frame in a radar control room: Dana looks talking, pointing, with the idea 'turn for gimli' front and center.",
+    "setting": "night_city",
+    "background": "a nineteen-eighties air traffic control room in Winnipeg with green radar scopes and headsets",
+    "actors": [
+     {
+      "name": "Dana",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Dana"
+    ],
+    "card_text": "TURN FOR GIMLI",
+    "icon": "globe",
+    "sfx": "none",
+    "popup": "NEW TARGET",
+    "scene_number": 67,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "But there was something neither Quintal nor the controller knew. Part of the old base had been turned into a motorsports park.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks smiling, waving, with the idea 'a motorsports park' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "A MOTORSPORTS PARK",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "SURPRISE",
+    "scene_number": 68,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "And on that warm Saturday evening, part of the old runway was being used for a car race, surrounded by racers, campers and families.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks smiling, arms up cheering, with the idea 'race night' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "RACE NIGHT",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "PEOPLE BELOW",
+    "scene_number": 69,
+    "chapter": "A Glider Pilot Takes Over"
+   },
+   {
+    "narration": "At Gimli, people were enjoying a summer evening of racing. A metal guardrail had been set up right down the middle of the old runway.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks smiling, standing, with the idea 'a guardrail' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "A GUARDRAIL",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 70,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Nobody on the ground heard a jet engine coming. Because there was no engine. The airliner was coming in almost totally silent.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks calm, standing, with the idea 'silent approach' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "SILENT APPROACH",
+    "icon": "question",
+    "sfx": "none",
+    "popup": "SHHH",
+    "scene_number": 71,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "In the cockpit, the crew lowered the landing gear. Without normal hydraulic power, they had to let it drop down by gravity.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks worried, holding something up, with the idea 'gravity drop' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "GRAVITY DROP",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "GEAR DOWN",
+    "scene_number": 72,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "The main wheels swung down and locked. But the nose wheel did not lock into place.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks shocked, pointing, with the idea 'nose gear unlocked' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "point",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "NOSE GEAR UNLOCKED",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "UH OH",
+    "scene_number": 73,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Then Pearson saw a new problem. They were too high and too fast. And without hydraulic pressure, the wing flaps that normally slow a jet down would not work.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks worried, standing, with the idea 'too high, too fast' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "TOO HIGH, TOO FAST",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "NO FLAPS",
+    "scene_number": 74,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Circling to lose height was too risky, because they might not have enough height to finish the turn. So the glider pilot reached for a trick from his hobby.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks thoughtful, hand on chin, with the idea 'a glider trick' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "think",
+      "expression": "thinking",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "A GLIDER TRICK",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 75,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "It is called a forward slip. The pilot crosses the controls, so the plane flies tilted and slightly sideways, like a giant air brake.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Pearson looks talking, pointing, with the idea 'a forward slip' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "A FORWARD SLIP",
+    "icon": "chart_down",
+    "sfx": "bass_thud",
+    "popup": "SIDEWAYS!",
+    "scene_number": 76,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Glider pilots use this move all the time. In a big passenger jet, it was almost unheard of. And it came with a real risk.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Quintal looks worried, standing while Pearson looks calm, hands on hips, with the idea 'a risky move' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Pearson",
+      "pose": "hips",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal",
+     "Pearson"
+    ],
+    "card_text": "A RISKY MOVE",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 77,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Flying sideways disturbed the air reaching the little ram air turbine. That cut its power, and made the controls even heavier just when Pearson needed them most.",
+    "image_prompt": "Cartoon frame in a darkened 767 cockpit: Pearson looks worried, holding something up, with the idea 'heavy controls' front and center.",
+    "setting": "lab",
+    "background": "the same Boeing 767 cockpit with the electronic screens gone black, only a few small round backup dials lit, dusky sky outside",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "hold",
+      "expression": "worried",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "HEAVY CONTROLS",
+    "icon": "power",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 78,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "On the runway, people suddenly saw a huge jet dropping toward them. Two boys on bicycles were near the landing area, and pedaled out of the way.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks shocked, standing, with the idea 'two boys on bikes' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "TWO BOYS ON BIKES",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "MOVE!",
+    "scene_number": 79,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "At the last moment, Pearson straightened the plane and touched down. He braked hard, and two of the tires blew out.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Pearson looks shocked, standing, with the idea 'touchdown' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson"
+    ],
+    "card_text": "TOUCHDOWN",
+    "icon": "warning",
+    "sfx": "bass_thud",
+    "popup": "BANG!",
+    "scene_number": 80,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "The unlocked nose gear folded up. The nose hit the runway and scraped along the concrete, and that friction helped slow the heavy jet down.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks shocked, standing, with the idea 'nose down' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "shocked",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "NOSE DOWN",
+    "icon": "chart_down",
+    "sfx": "none",
+    "popup": "SCRAPE",
+    "scene_number": 81,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "The main wheels straddled the guardrail, and the plane finally came to a stop, about seventeen minutes after running out of fuel.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Pearson looks calm, standing while Quintal looks calm, standing, with the idea 'stopped' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "neutral",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "STOPPED",
+    "icon": "clock",
+    "sfx": "bass_thud",
+    "popup": "17 MINUTES",
+    "scene_number": 82,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "A small fire broke out near the nose. Racers and course workers ran over with fire extinguishers and put it out.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Max looks talking, pointing, with the idea 'racers to the rescue' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "RACERS TO THE RESCUE",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "FIRE OUT",
+    "scene_number": 83,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "Everyone evacuated down the emergency slides. With the nose on the ground, the tail sat high, and the rear slides were too short. Some people were hurt on the way down.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Lena looks talking, pointing while Max looks worried, standing, with the idea 'slides too short' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "point",
+      "expression": "talk",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Max",
+      "pose": "idle",
+      "expression": "worried",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena",
+     "Max"
+    ],
+    "card_text": "SLIDES TOO SHORT",
+    "icon": "warning",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 84,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "But none of the injuries were serious. All sixty nine people survived. The jet that ran out of fuel at forty one thousand feet was safely on the ground.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Pearson looks smiling, arms up cheering while Quintal looks smiling, arms up cheering while Lena looks smiling, arms up cheering, with the idea 'all sixty nine survived' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     },
+     {
+      "name": "Lena",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal",
+     "Lena"
+    ],
+    "card_text": "ALL SIXTY NINE SURVIVED",
+    "icon": "person",
+    "sfx": "bass_thud",
+    "popup": "EVERYONE LIVED",
+    "scene_number": 85,
+    "chapter": "Race Day at Gimli"
+   },
+   {
+    "narration": "At first, Air Canada disciplined the pilots. Pearson was demoted for six months, and Quintal was suspended for two weeks. Three maintenance workers were suspended too.",
+    "image_prompt": "Cartoon frame in a board of inquiry room: Pearson looks sad, standing while Quintal looks sad, standing, with the idea 'blamed at first' front and center.",
+    "setting": "courtroom",
+    "background": "a formal nineteen-eighties hearing room with long tables, binders of reports and a Canadian flag",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "sad",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "BLAMED AT FIRST",
+    "icon": "scale",
+    "sfx": "bass_thud",
+    "popup": "PUNISHED?",
+    "scene_number": 86,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "But a board of inquiry told a fuller story. Its final report, in nineteen eighty five, blamed corporate and equipment problems at Air Canada.",
+    "image_prompt": "Cartoon frame in a board of inquiry room: Morgan looks talking, holding something up with a paper, with the idea 'the inquiry' front and center.",
+    "setting": "courtroom",
+    "background": "a formal nineteen-eighties hearing room with long tables, binders of reports and a Canadian flag",
+    "actors": [
+     {
+      "name": "Morgan",
+      "pose": "hold",
+      "expression": "talk",
+      "position": "center",
+      "prop": "paper"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Morgan"
+    ],
+    "card_text": "THE INQUIRY",
+    "icon": "scale",
+    "sfx": "paper_flip",
+    "popup": "1985 REPORT",
+    "scene_number": 87,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "The report praised the crew for their professionalism and skill. It called for clearer fuel rules, more spare parts and better metric training.",
+    "image_prompt": "Cartoon frame in a board of inquiry room: Morgan looks smiling, pointing, with the idea 'praise for the crew' front and center.",
+    "setting": "courtroom",
+    "background": "a formal nineteen-eighties hearing room with long tables, binders of reports and a Canadian flag",
+    "actors": [
+     {
+      "name": "Morgan",
+      "pose": "point",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Morgan"
+    ],
+    "card_text": "PRAISE FOR THE CREW",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 88,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "That same year, Pearson and Quintal received a diploma for outstanding airmanship from the international air sports federation.",
+    "image_prompt": "Cartoon frame in a board of inquiry room: Pearson looks smiling, arms up cheering while Quintal looks smiling, arms up cheering, with the idea 'outstanding airmanship' front and center.",
+    "setting": "courtroom",
+    "background": "a formal nineteen-eighties hearing room with long tables, binders of reports and a Canadian flag",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "cheer",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "OUTSTANDING AIRMANSHIP",
+    "icon": "person",
+    "sfx": "none",
+    "popup": "FAI DIPLOMA",
+    "scene_number": 89,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "Quintal went on to become a captain himself in nineteen eighty nine. Pearson kept flying for years, and retired in the mid nineties.",
+    "image_prompt": "Cartoon frame in a Boeing 767 cockpit: Quintal looks smiling, waving, with the idea 'back in the air' front and center.",
+    "setting": "lab",
+    "background": "the cockpit of a brand new nineteen-eighties Boeing 767 with glowing screens, throttles and two pilot seats, blue evening sky outside the windows",
+    "actors": [
+     {
+      "name": "Quintal",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Quintal"
+    ],
+    "card_text": "BACK IN THE AIR",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "CAPTAIN QUINTAL",
+    "scene_number": 90,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "And the plane? It was repaired, returned to service, and carried passengers for about twenty five more years. People called it the Gimli Glider.",
+    "image_prompt": "Cartoon frame in the sky above Canada: Lena looks smiling, waving, with the idea 'the gimli glider' front and center.",
+    "setting": "space",
+    "background": "a deep blue evening sky high above Canadian forests and lakes, a white Boeing 767 gliding silently with no engine exhaust",
+    "actors": [
+     {
+      "name": "Lena",
+      "pose": "wave",
+      "expression": "happy",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Lena"
+    ],
+    "card_text": "THE GIMLI GLIDER",
+    "icon": "chart_up",
+    "sfx": "none",
+    "popup": "25 MORE YEARS",
+    "scene_number": 91,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "In two thousand eight, it made its final flight to an aircraft storage yard in the Mojave desert in California. Some of its metal was later turned into luggage tags.",
+    "image_prompt": "Cartoon frame in a desert aircraft boneyard: Max looks smiling, holding something up with a box, with the idea 'luggage tags' front and center.",
+    "setting": "desert",
+    "background": "a dusty aircraft storage yard in Mojave, California with rows of retired airliners under a hot sun",
+    "actors": [
+     {
+      "name": "Max",
+      "pose": "hold",
+      "expression": "happy",
+      "position": "center",
+      "prop": "box"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Max"
+    ],
+    "card_text": "LUGGAGE TAGS",
+    "icon": "house",
+    "sfx": "none",
+    "popup": "SOUVENIRS",
+    "scene_number": 92,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "Today, the Gimli Glider is still used as a lesson in units, in checklists, and in the danger of everyone assuming someone else has checked.",
+    "image_prompt": "Cartoon frame in a metric classroom: Morgan looks talking, pointing, with the idea 'the lesson' front and center.",
+    "setting": "classroom",
+    "background": "a nineteen-seventies Canadian classroom with a chalkboard showing miles turning into kilometres and pounds into kilograms",
+    "actors": [
+     {
+      "name": "Morgan",
+      "pose": "point",
+      "expression": "talk",
+      "position": "center",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Morgan"
+    ],
+    "card_text": "THE LESSON",
+    "icon": "lightbulb",
+    "sfx": "none",
+    "popup": "",
+    "scene_number": 93,
+    "chapter": "What the Gimli Glider Changed"
+   },
+   {
+    "narration": "The worst came down to one number with the wrong label. And the best came down to a glider hobby, and a memory of an old runway in Manitoba.",
+    "image_prompt": "Cartoon frame in the Gimli race track: Pearson looks smiling, standing while Quintal looks smiling, standing, with the idea 'one number' front and center.",
+    "setting": "outdoors_grass",
+    "background": "an old air force runway at Gimli, Manitoba on a summer evening, with race cars, campers, a metal guardrail down the middle and flat green prairie",
+    "actors": [
+     {
+      "name": "Pearson",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "left",
+      "prop": "none"
+     },
+     {
+      "name": "Quintal",
+      "pose": "idle",
+      "expression": "happy",
+      "position": "right",
+      "prop": "none"
+     }
+    ],
+    "speaker": "narrator",
+    "characters": [
+     "Pearson",
+     "Quintal"
+    ],
+    "card_text": "ONE NUMBER",
+    "icon": "lightbulb",
+    "sfx": "bass_thud",
+    "popup": "ONE NUMBER",
+    "scene_number": 94,
+    "chapter": "What the Gimli Glider Changed"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "title": "The Pilot Who Got Sucked Out of His Own Window",
+   "description": "In 1990 a British Airways captain was pulled halfway out of his cockpit window at about 17,300 feet. His crew held on for around twenty minutes.",
+   "tags": [
+    "british airways flight 5390",
+    "pilot sucked out window",
+    "tim lancaster",
+    "aviation story",
+    "plane emergency",
+    "aviation history",
+    "windscreen blowout",
+    "nigel ogden"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Lancaster",
+     "look": "Real British Airways captain Tim Lancaster shown in nineteen ninety in a dark navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    },
+    {
+     "name": "Nigel",
+     "look": "Real British Airways flight attendant Nigel Ogden shown in nineteen ninety in a grey cabin crew uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#263238",
+     "bottom": "#263238",
+     "hat": "none"
+    },
+    {
+     "name": "Alastair",
+     "look": "Real British Airways first officer Alastair Atchison shown in nineteen ninety in a dark navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In nineteen ninety, a pilot was sucked halfway out of his cockpit window at seventeen thousand feet. He survived.",
+     "image_prompt": "Cartoon frame in a damaged airliner cockpit: Lancaster looks shocked, standing, with the idea 'sucked out' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-ninety British airliner with the front windscreen blown out and wind roaring through",
+     "actors": [
+      {
+       "name": "Lancaster",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lancaster"
+     ],
+     "card_text": "SUCKED OUT",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "17,000+ FEET"
+    },
+    {
+     "narration": "A British Airways jet had just left Birmingham for Spain, with eighty seven people aboard.",
+     "image_prompt": "Cartoon frame in a nineteen-ninety airliner cabin: Nigel looks smiling, waving, with the idea 'birmingham to malaga' front and center.",
+     "setting": "office",
+     "background": "the cabin of a small British airliner in nineteen ninety with rows of seats and worried passengers",
+     "actors": [
+      {
+       "name": "Nigel",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nigel"
+     ],
+     "card_text": "BIRMINGHAM TO MALAGA",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "87 ON BOARD"
+    },
+    {
+     "narration": "Suddenly, a loud bang. Captain Tim Lancaster's windscreen blew out, and the rushing air dragged him through the hole.",
+     "image_prompt": "Cartoon frame in a damaged airliner cockpit: Lancaster looks shocked, shrugging, with the idea 'windscreen gone' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-ninety British airliner with the front windscreen blown out and wind roaring through",
+     "actors": [
+      {
+       "name": "Lancaster",
+       "pose": "shrug",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lancaster"
+     ],
+     "card_text": "WINDSCREEN GONE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "BANG!"
+    },
+    {
+     "narration": "Flight attendant Nigel Ogden grabbed his legs, as the captain was pinned outside against the top of the plane.",
+     "image_prompt": "Cartoon frame in a damaged airliner cockpit: Nigel looks shocked, holding something up, with the idea 'grabbed his legs' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-ninety British airliner with the front windscreen blown out and wind roaring through",
+     "actors": [
+      {
+       "name": "Nigel",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nigel"
+     ],
+     "card_text": "GRABBED HIS LEGS",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "HOLD ON!"
+    },
+    {
+     "narration": "Other crew took turns holding on, as freezing wind battered him for around twenty minutes.",
+     "image_prompt": "Cartoon frame in a damaged airliner cockpit: Nigel looks worried, holding something up, with the idea 'twenty minutes' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-ninety British airliner with the front windscreen blown out and wind roaring through",
+     "actors": [
+      {
+       "name": "Nigel",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nigel"
+     ],
+     "card_text": "TWENTY MINUTES",
+     "icon": "clock",
+     "sfx": "none",
+     "popup": "DON'T LET GO"
+    },
+    {
+     "narration": "Meanwhile, First Officer Alastair Atchison flew alone and landed safely at Southampton.",
+     "image_prompt": "Cartoon frame in Southampton airport: Alastair looks talking, pointing, with the idea 'landed safely' front and center.",
+     "setting": "city_street",
+     "background": "a British airport runway at Southampton with fire trucks waiting on a grey morning",
+     "actors": [
+      {
+       "name": "Alastair",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alastair"
+     ],
+     "card_text": "LANDED SAFELY",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "SOUTHAMPTON"
+    },
+    {
+     "narration": "The captain had frostbite and broken bones, but he lived, and was back at work within five months.",
+     "image_prompt": "Cartoon frame in Southampton airport: Lancaster looks smiling, waving, with the idea 'he survived' front and center.",
+     "setting": "city_street",
+     "background": "a British airport runway at Southampton with fire trucks waiting on a grey morning",
+     "actors": [
+      {
+       "name": "Lancaster",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lancaster"
+     ],
+     "card_text": "HE SURVIVED",
+     "icon": "person",
+     "sfx": "bass_thud",
+     "popup": "BACK IN 5 MONTHS"
+    },
+    {
+     "narration": "The cause? The windscreen had just been replaced, and eighty four of its ninety screws were slightly too thin.",
+     "image_prompt": "Cartoon frame in a nineteen-ninety airliner cabin: Alastair looks thoughtful, holding something up with a wrench, with the idea 'the wrong screws' front and center.",
+     "setting": "office",
+     "background": "the cabin of a small British airliner in nineteen ninety with rows of seats and worried passengers",
+     "actors": [
+      {
+       "name": "Alastair",
+       "pose": "hold",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "wrench"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Alastair"
+     ],
+     "card_text": "THE WRONG SCREWS",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "84 OF 90"
+    },
+    {
+     "narration": "Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in a nineteen-ninety airliner cabin: Nigel looks smiling, waving, with the idea 'follow for more' front and center.",
+     "setting": "office",
+     "background": "the cabin of a small British airliner in nineteen ninety with rows of seats and worried passengers",
+     "actors": [
+      {
+       "name": "Nigel",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nigel"
+     ],
+     "card_text": "FOLLOW FOR MORE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "DAILY"
+    }
+   ]
+  },
+  {
+   "title": "Sully Had About 200 Seconds to Save 155 People",
+   "description": "In 2009 US Airways Flight 1549 lost both engines over New York. About three and a half minutes later, it was floating on the Hudson River.",
+   "tags": [
+    "miracle on the hudson",
+    "sully sullenberger",
+    "us airways 1549",
+    "hudson river landing",
+    "bird strike",
+    "aviation story",
+    "jeff skiles",
+    "plane emergency"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#sully",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Sully",
+     "look": "Real US Airways captain Chesley Sully Sullenberger shown in two thousand nine with short white hair and a white mustache in a navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "white",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    },
+    {
+     "name": "Skiles",
+     "look": "Real US Airways first officer Jeff Skiles shown in two thousand nine in a navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "grey",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "About three and a half minutes. That is all Captain Sully Sullenberger had to save one hundred fifty five people.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Sully looks worried, standing, with the idea 'three and a half minutes' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully"
+     ],
+     "card_text": "THREE AND A HALF MINUTES",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": "~200 SECONDS"
+    },
+    {
+     "narration": "In January two thousand nine, US Airways Flight fifteen forty nine took off from LaGuardia in New York.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Skiles looks smiling, waving, with the idea 'flight fifteen forty nine' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Skiles",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Skiles"
+     ],
+     "card_text": "FLIGHT FIFTEEN FORTY NINE",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "155 ON BOARD"
+    },
+    {
+     "narration": "Barely two minutes later, under three thousand feet, it hit a flock of Canada geese. Both engines lost power.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Sully looks shocked, standing while Skiles looks shocked, standing, with the idea 'bird strike' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Skiles",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully",
+      "Skiles"
+     ],
+     "card_text": "BIRD STRIKE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "GEESE!"
+    },
+    {
+     "narration": "Controllers offered LaGuardia, or nearby Teterboro. Sully judged they could reach neither.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Sully looks thoughtful, hand on chin, with the idea 'no runway' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully"
+     ],
+     "card_text": "NO RUNWAY",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "UNABLE"
+    },
+    {
+     "narration": "So, with First Officer Jeff Skiles beside him, he chose the only long, flat space left. The Hudson River.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Sully looks talking, pointing while Skiles looks worried, standing, with the idea 'the hudson' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Skiles",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully",
+      "Skiles"
+     ],
+     "card_text": "THE HUDSON",
+     "icon": "globe",
+     "sfx": "bass_thud",
+     "popup": "RIVER!"
+    },
+    {
+     "narration": "He glided down so smoothly that the plane stayed in one piece, and floated.",
+     "image_prompt": "Cartoon frame in the Hudson River: Sully looks calm, standing, with the idea 'it floated' front and center.",
+     "setting": "snow",
+     "background": "the icy Hudson River beside the Manhattan skyline in winter, an airliner floating with passengers standing on its wings and ferries approaching",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "idle",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully"
+     ],
+     "card_text": "IT FLOATED",
+     "icon": "chart_down",
+     "sfx": "none",
+     "popup": "SPLASH"
+    },
+    {
+     "narration": "Ferries raced over, pulling people off the wings. All one hundred fifty five survived.",
+     "image_prompt": "Cartoon frame in the Hudson River: Skiles looks smiling, arms up cheering, with the idea 'all survived' front and center.",
+     "setting": "snow",
+     "background": "the icy Hudson River beside the Manhattan skyline in winter, an airliner floating with passengers standing on its wings and ferries approaching",
+     "actors": [
+      {
+       "name": "Skiles",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Skiles"
+     ],
+     "card_text": "ALL SURVIVED",
+     "icon": "person",
+     "sfx": "bass_thud",
+     "popup": "155 SAVED"
+    },
+    {
+     "narration": "Simulations later showed an instant turn back sometimes worked. With a realistic thirty five second delay, it crashed.",
+     "image_prompt": "Cartoon frame in an A320 cockpit over New York: Skiles looks thoughtful, hand on chin, with the idea 'simulator test' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of an Airbus A320 climbing over New York City on a cold January afternoon",
+     "actors": [
+      {
+       "name": "Skiles",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Skiles"
+     ],
+     "card_text": "SIMULATOR TEST",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "35 SEC DELAY"
+    },
+    {
+     "narration": "The river was the right call. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in the Hudson River: Sully looks smiling, waving, with the idea 'the right call' front and center.",
+     "setting": "snow",
+     "background": "the icy Hudson River beside the Manhattan skyline in winter, an airliner floating with passengers standing on its wings and ferries approaching",
+     "actors": [
+      {
+       "name": "Sully",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Sully"
+     ],
+     "card_text": "THE RIGHT CALL",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "DAILY"
+    }
+   ]
+  },
+  {
+   "title": "The Jumbo Jet That Lost All Four Engines at Night",
+   "description": "In 1982 British Airways Flight 9 flew into volcanic ash and every engine stopped. Here is how 263 people made it to Jakarta.",
+   "tags": [
+    "british airways flight 9",
+    "volcanic ash plane",
+    "eric moody",
+    "jumbo jet four engines",
+    "galunggung",
+    "aviation story",
+    "boeing 747",
+    "plane emergency"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#volcano",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Moody",
+     "look": "Real British Airways captain Eric Moody shown in nineteen eighty two in a navy pilot uniform",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#0D1B3E",
+     "bottom": "#0D1B3E",
+     "hat": "none"
+    },
+    {
+     "name": "Ava",
+     "look": "Made up passenger in a teal shirt",
+     "skin": "medium",
+     "hair": "long",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "shirt",
+     "top": "#00897B",
+     "bottom": "#37474F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "In nineteen eighty two, a jumbo jet lost all four engines at night. Then it got them back.",
+     "image_prompt": "Cartoon frame in the night sky over Indonesia: Moody looks shocked, standing, with the idea 'all four engines' front and center.",
+     "setting": "space",
+     "background": "a dark night sky over the Indian Ocean with a Boeing 747 glowing with eerie blue sparks across its nose",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody"
+     ],
+     "card_text": "ALL FOUR ENGINES",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "ZERO ENGINES"
+    },
+    {
+     "narration": "British Airways Flight nine was crossing Indonesia with two hundred sixty three people aboard.",
+     "image_prompt": "Cartoon frame in a jumbo jet cabin: Ava looks smiling, standing, with the idea 'flight nine' front and center.",
+     "setting": "office",
+     "background": "the cabin of a nineteen-eighties jumbo jet at night with faint smoke drifting between the seats",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "idle",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "FLIGHT NINE",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": "263 ON BOARD"
+    },
+    {
+     "narration": "Glowing sparks danced across the windscreen. In the cabin, there was smoke, and a sulphur smell.",
+     "image_prompt": "Cartoon frame in a 747 cockpit at night: Moody looks worried, pointing while Ava looks worried, standing, with the idea 'strange sparks' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-eighties Boeing 747 at night with glowing blue sparks dancing across the windscreen",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "point",
+       "expression": "worried",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ava",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody",
+      "Ava"
+     ],
+     "card_text": "STRANGE SPARKS",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "WHAT IS THAT?"
+    },
+    {
+     "narration": "Then, one by one, all four engines stopped, at thirty seven thousand feet.",
+     "image_prompt": "Cartoon frame in the night sky over Indonesia: Moody looks shocked, standing, with the idea 'gliding' front and center.",
+     "setting": "space",
+     "background": "a dark night sky over the Indian Ocean with a Boeing 747 glowing with eerie blue sparks across its nose",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody"
+     ],
+     "card_text": "GLIDING",
+     "icon": "chart_down",
+     "sfx": "bass_thud",
+     "popup": "37,000 FEET"
+    },
+    {
+     "narration": "Captain Eric Moody calmly told passengers they had a small problem. All four engines had stopped.",
+     "image_prompt": "Cartoon frame in a jumbo jet cabin: Moody looks talking, pointing while Ava looks shocked, standing, with the idea 'a small problem' front and center.",
+     "setting": "office",
+     "background": "the cabin of a nineteen-eighties jumbo jet at night with faint smoke drifting between the seats",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "point",
+       "expression": "talk",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ava",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody",
+      "Ava"
+     ],
+     "card_text": "A SMALL PROBLEM",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "SMALL?!"
+    },
+    {
+     "narration": "They had flown into invisible ash from a volcano, Mount Galunggung. It never showed on weather radar.",
+     "image_prompt": "Cartoon frame in the night sky over Indonesia: Moody looks thoughtful, hand on chin, with the idea 'volcanic ash' front and center.",
+     "setting": "space",
+     "background": "a dark night sky over the Indian Ocean with a Boeing 747 glowing with eerie blue sparks across its nose",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody"
+     ],
+     "card_text": "VOLCANIC ASH",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "INVISIBLE"
+    },
+    {
+     "narration": "The ash choked the engines. Gliding down out of the cloud, the crew kept trying restarts.",
+     "image_prompt": "Cartoon frame in a 747 cockpit at night: Moody looks worried, holding something up, with the idea 'keep trying' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-eighties Boeing 747 at night with glowing blue sparks dancing across the windscreen",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "hold",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody"
+     ],
+     "card_text": "KEEP TRYING",
+     "icon": "power",
+     "sfx": "none",
+     "popup": "RESTART"
+    },
+    {
+     "narration": "At around thirteen thousand feet, one engine roared back. Then the others followed.",
+     "image_prompt": "Cartoon frame in a 747 cockpit at night: Moody looks smiling, arms up cheering, with the idea 'engines back' front and center.",
+     "setting": "lab",
+     "background": "the cockpit of a nineteen-eighties Boeing 747 at night with glowing blue sparks dancing across the windscreen",
+     "actors": [
+      {
+       "name": "Moody",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Moody"
+     ],
+     "card_text": "ENGINES BACK",
+     "icon": "chart_up",
+     "sfx": "bass_thud",
+     "popup": "VROOM"
+    },
+    {
+     "narration": "With a sandblasted windscreen, they landed in Jakarta almost blind. Everyone survived. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in a jumbo jet cabin: Ava looks smiling, arms up cheering, with the idea 'everyone survived' front and center.",
+     "setting": "office",
+     "background": "the cabin of a nineteen-eighties jumbo jet at night with faint smoke drifting between the seats",
+     "actors": [
+      {
+       "name": "Ava",
+       "pose": "cheer",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ava"
+     ],
+     "card_text": "EVERYONE SURVIVED",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "JAKARTA"
+    }
+   ]
+  },
+  {
+   "title": "Why Airplane Black Boxes Are Actually Bright Orange",
+   "description": "The famous black box is not black at all. Here is why flight recorders are painted orange, and how tough they really are.",
+   "tags": [
+    "black box",
+    "flight recorder",
+    "why is the black box orange",
+    "flight data recorder",
+    "cockpit voice recorder",
+    "david warren",
+    "aviation facts",
+    "plane facts"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#planes",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Nora",
+     "look": "Made up air crash investigator in a white lab coat",
+     "skin": "brown",
+     "hair": "curly",
+     "hair_color": "black",
+     "beard": false,
+     "glasses": false,
+     "outfit": "labcoat",
+     "top": "#ECEFF1",
+     "bottom": "#37474F",
+     "hat": "none"
+    },
+    {
+     "name": "Warren",
+     "look": "Real Australian scientist David Warren shown in the nineteen fifties in a brown shirt",
+     "skin": "light",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": true,
+     "outfit": "shirt",
+     "top": "#5D4037",
+     "bottom": "#3E2723",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "The black box on an airplane is not black. It is bright orange, on purpose.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks smug, holding something up with a box, with the idea 'not black' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "smug",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "NOT BLACK",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "IT'S ORANGE"
+    },
+    {
+     "narration": "After a crash, investigators may search wreckage spread across fields, forests, or the sea floor.",
+     "image_prompt": "Cartoon frame in a crash search site: Nora looks worried, hand on chin with a magnifier, with the idea 'the search' front and center.",
+     "setting": "forest",
+     "background": "a search area in a forest with scattered grey debris and one bright orange box standing out",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "think",
+       "expression": "worried",
+       "position": "center",
+       "prop": "magnifier"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "THE SEARCH",
+     "icon": "globe",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "A dark box would vanish in the debris. So recorders are painted international orange, which stands out almost anywhere.",
+     "image_prompt": "Cartoon frame in a crash search site: Nora looks smiling, pointing, with the idea 'international orange' front and center.",
+     "setting": "forest",
+     "background": "a search area in a forest with scattered grey debris and one bright orange box standing out",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "point",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "INTERNATIONAL ORANGE",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "EASY TO SPOT"
+    },
+    {
+     "narration": "Many also carry an underwater beacon that starts pinging if they land in water.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks talking, holding something up with a box, with the idea 'ping ping' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "PING PING",
+     "icon": "phone",
+     "sfx": "none",
+     "popup": "BEACON"
+    },
+    {
+     "narration": "Most airliners have two. One records flight data, like speed and altitude. The other records cockpit sounds and voices.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks talking, pointing, with the idea 'two recorders' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "TWO RECORDERS",
+     "icon": "chip",
+     "sfx": "paper_flip",
+     "popup": "DATA + VOICE"
+    },
+    {
+     "narration": "They are tested against crushing impacts, and fires of around eleven hundred degrees Celsius.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks shocked, holding something up with a box, with the idea 'built tough' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "hold",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "box"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "BUILT TOUGH",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "SUPER TOUGH"
+    },
+    {
+     "narration": "The modern recorder is often credited to Australian scientist David Warren, who had the idea in the nineteen fifties.",
+     "image_prompt": "Cartoon frame in a nineteen-fifties lab: Warren looks thoughtful, hand on chin, with the idea 'david warren' front and center.",
+     "setting": "lab",
+     "background": "a nineteen-fifties Australian research lab with reel-to-reel tape machines and blueprints",
+     "actors": [
+      {
+       "name": "Warren",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Warren"
+     ],
+     "card_text": "DAVID WARREN",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "1950s"
+    },
+    {
+     "narration": "So why black box? Nobody is sure. Maybe early ones were black, or it was old air force slang for gadgets.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks thoughtful, shrugging, with the idea 'why black?' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "shrug",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "WHY BLACK?",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "MYSTERY"
+    },
+    {
+     "narration": "Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an investigation lab: Nora looks smiling, waving, with the idea 'follow for more' front and center.",
+     "setting": "lab",
+     "background": "an air crash investigation lab with a bright orange flight recorder on a workbench under bright lights",
+     "actors": [
+      {
+       "name": "Nora",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Nora"
+     ],
+     "card_text": "FOLLOW FOR MORE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "DAILY"
+    }
+   ]
+  },
+  {
+   "title": "Why Planes Dim the Cabin Lights Before Landing",
+   "description": "Cabin lights go dim for takeoff and landing. It is not mood lighting. It is about getting your eyes ready for an emergency.",
+   "tags": [
+    "why do planes dim lights",
+    "cabin lights landing",
+    "airplane safety",
+    "flight attendant secrets",
+    "aviation facts",
+    "plane facts",
+    "takeoff and landing",
+    "window shades up"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#travel",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Lena",
+     "look": "Made up flight attendant in a red airline uniform",
+     "skin": "fair",
+     "hair": "bun",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#B71C1C",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Ted",
+     "look": "Made up airline passenger in a green hoodie",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#2E7D32",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "Ever notice the cabin lights dim before takeoff and landing? It is not for napping. It is a safety trick.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Ted looks thoughtful, hand on chin, with the idea 'lights down' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "LIGHTS DOWN",
+     "icon": "lightbulb",
+     "sfx": "bass_thud",
+     "popup": "WHY?"
+    },
+    {
+     "narration": "Takeoff and landing are the most critical moments of a flight. If something goes wrong, it is most likely then.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks talking, pointing, with the idea 'critical moments' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "CRITICAL MOMENTS",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "Walk from a bright room into a dark one, and for a few seconds you can barely see.",
+     "image_prompt": "Cartoon frame in a bright airliner cabin: Ted looks worried, shrugging, with the idea 'bright to dark' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin with bright white lights and rows of blue seats",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "shrug",
+       "expression": "worried",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "BRIGHT TO DARK",
+     "icon": "lightbulb",
+     "sfx": "none",
+     "popup": "CAN'T SEE"
+    },
+    {
+     "narration": "Now imagine that during an emergency evacuation, when every second counts.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks worried, pointing while Ted looks worried, standing, with the idea 'every second counts' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "worried",
+       "position": "left",
+       "prop": "none"
+      },
+      {
+       "name": "Ted",
+       "pose": "idle",
+       "expression": "worried",
+       "position": "right",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena",
+      "Ted"
+     ],
+     "card_text": "EVERY SECOND COUNTS",
+     "icon": "clock",
+     "sfx": "bass_thud",
+     "popup": ""
+    },
+    {
+     "narration": "Dimming early lets your eyes adjust to the dark before anything happens.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks smiling, hands on hips, with the idea 'eyes adjusted' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hips",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "EYES ADJUSTED",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "READY"
+    },
+    {
+     "narration": "It also makes the glowing exit signs easier to spot, and cuts glare on the windows.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks talking, pointing, with the idea 'exit signs pop' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "EXIT SIGNS POP",
+     "icon": "warning",
+     "sfx": "none",
+     "popup": "EXIT"
+    },
+    {
+     "narration": "That helps the crew look outside for fire or danger before opening an exit.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks thoughtful, hand on chin, with the idea 'look outside' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "LOOK OUTSIDE",
+     "icon": "question",
+     "sfx": "none",
+     "popup": "CHECK FIRST"
+    },
+    {
+     "narration": "It is also why you may be asked to raise your window shade. You can see out, and rescuers can see in.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Ted looks smiling, holding something up with a phone, with the idea 'shades up' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "hold",
+       "expression": "happy",
+       "position": "center",
+       "prop": "phone"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "SHADES UP",
+     "icon": "house",
+     "sfx": "none",
+     "popup": "OPEN IT"
+    },
+    {
+     "narration": "Tiny detail, huge difference. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in a dimmed airliner cabin: Lena looks smiling, waving, with the idea 'follow for more' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin at dusk with the lights dimmed low and glowing exit signs",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "FOLLOW FOR MORE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "DAILY"
+    }
+   ]
+  },
+  {
+   "title": "Why Some Planes Have No Row Thirteen",
+   "description": "On some airlines, row twelve jumps straight to row fourteen. The seats are still there. The number is not.",
+   "tags": [
+    "no row 13 on planes",
+    "row 13",
+    "airline superstition",
+    "lufthansa row 13",
+    "airplane seats",
+    "aviation facts",
+    "plane facts",
+    "unlucky number 13"
+   ],
+   "hashtags": [
+    "#aviation",
+    "#travel",
+    "#shorts"
+   ],
+   "characters": [
+    {
+     "name": "Lena",
+     "look": "Made up flight attendant in a red airline uniform",
+     "skin": "fair",
+     "hair": "bun",
+     "hair_color": "blonde",
+     "beard": false,
+     "glasses": false,
+     "outfit": "uniform",
+     "top": "#B71C1C",
+     "bottom": "#212121",
+     "hat": "none"
+    },
+    {
+     "name": "Ted",
+     "look": "Made up airline passenger in a green hoodie",
+     "skin": "tan",
+     "hair": "short",
+     "hair_color": "brown",
+     "beard": false,
+     "glasses": false,
+     "outfit": "hoodie",
+     "top": "#2E7D32",
+     "bottom": "#1E3A5F",
+     "hat": "none"
+    }
+   ],
+   "scenes": [
+    {
+     "narration": "On some planes, row twelve is followed straight by row fourteen. So where did row thirteen go?",
+     "image_prompt": "Cartoon frame in an airliner aisle: Ted looks shocked, pointing with a paper, with the idea 'where is row 13?' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "point",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "WHERE IS ROW 13?",
+     "icon": "question",
+     "sfx": "bass_thud",
+     "popup": "12, 14..."
+    },
+    {
+     "narration": "No seats are missing. The airline simply skips the number.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Lena looks smug, shrugging, with the idea 'number skipped' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "shrug",
+       "expression": "smug",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "NUMBER SKIPPED",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "No aviation rule requires it. Airlines do it because some passengers feel uneasy in an unlucky row.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Lena looks talking, pointing, with the idea 'superstition' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "point",
+       "expression": "talk",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "SUPERSTITION",
+     "icon": "scale",
+     "sfx": "none",
+     "popup": "NOT A RULE"
+    },
+    {
+     "narration": "Thirteen is seen as unlucky in many Western countries, the same reason some buildings skip the thirteenth floor.",
+     "image_prompt": "Cartoon frame in a hotel elevator: Ted looks thoughtful, hand on chin, with the idea 'the thirteenth floor' front and center.",
+     "setting": "city_street",
+     "background": "a hotel elevator panel with floor buttons that jump from twelve to fourteen",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "think",
+       "expression": "thinking",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "THE THIRTEENTH FLOOR",
+     "icon": "house",
+     "sfx": "none",
+     "popup": "NO 13"
+    },
+    {
+     "narration": "Lufthansa, for example, has skipped row thirteen. Some airlines reportedly skip seventeen too, a number seen as unlucky in Italy.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Lena looks talking, holding something up with a paper, with the idea 'row seventeen too' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "hold",
+       "expression": "talk",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "ROW SEVENTEEN TOO",
+     "icon": "globe",
+     "sfx": "paper_flip",
+     "popup": "NO 17?"
+    },
+    {
+     "narration": "But plenty of airlines number every row in order, and people sit in row thirteen every day without trouble.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Ted looks smiling, waving, with the idea 'row 13 is fine' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "ROW 13 IS FINE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "TOTALLY FINE"
+    },
+    {
+     "narration": "Numbering can even change between plane types at the same airline.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Lena looks calm, shrugging, with the idea 'it varies' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "shrug",
+       "expression": "neutral",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "IT VARIES",
+     "icon": "question",
+     "sfx": "none",
+     "popup": ""
+    },
+    {
+     "narration": "So if your boarding pass says row fourteen, you might really be sitting in the thirteenth row.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Ted looks shocked, standing with a paper, with the idea 'surprise' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Ted",
+       "pose": "idle",
+       "expression": "shocked",
+       "position": "center",
+       "prop": "paper"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Ted"
+     ],
+     "card_text": "SURPRISE",
+     "icon": "warning",
+     "sfx": "bass_thud",
+     "popup": "ACTUALLY 13"
+    },
+    {
+     "narration": "Lucky you. Follow for a new aviation story every day.",
+     "image_prompt": "Cartoon frame in an airliner aisle: Lena looks smiling, waving, with the idea 'follow for more' front and center.",
+     "setting": "office",
+     "background": "a modern airliner cabin aisle with row number signs above the seats, row twelve followed by row fourteen",
+     "actors": [
+      {
+       "name": "Lena",
+       "pose": "wave",
+       "expression": "happy",
+       "position": "center",
+       "prop": "none"
+      }
+     ],
+     "speaker": "narrator",
+     "characters": [
+      "Lena"
+     ],
+     "card_text": "FOLLOW FOR MORE",
+     "icon": "person",
+     "sfx": "none",
+     "popup": "DAILY"
+    }
+   ]
+  }
+ ]
+}

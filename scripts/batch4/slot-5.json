@@ -1,0 +1,4205 @@
+{
+  "topic": "How Robinhood Made Money From Free Trades",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "long_form": {
+    "title": "How Robinhood Made Millions Giving Away Free Trades",
+    "alt_titles": [
+      "Robinhood's Free Trades Were Never Really Free",
+      "The Day Robinhood Took Away the Buy Button",
+      "How a Free App Got Paid Nearly $700 Million a Year",
+      "Robinhood vs GameStop: The $3.7 Billion Phone Call"
+    ],
+    "description": "Robinhood promised stock trades for zero dollars, then reportedly collected nearly seven hundred million dollars in a single year from the firms that handled those trades. Here is how payment for order flow works, how the app exploded during the pandemic, why it shut off buying of GameStop in January 2021, and what happened next. This video is for education only and is not investment advice.",
+    "hashtags": [
+      "#robinhood",
+      "#gamestop",
+      "#finance"
+    ],
+    "tags": [
+      "robinhood",
+      "how robinhood makes money",
+      "payment for order flow",
+      "pfof",
+      "free stock trading",
+      "gamestop short squeeze",
+      "gamestop 2021",
+      "robinhood gamestop",
+      "wallstreetbets",
+      "roaring kitty",
+      "keith gill",
+      "vlad tenev",
+      "citadel securities",
+      "melvin capital",
+      "short squeeze explained",
+      "market maker",
+      "robinhood ipo",
+      "fintech",
+      "business explained",
+      "animated explainer"
+    ],
+    "thumbnail_prompt": "A shocked young investor in a bright green hoodie staring at a phone where the BUY button has vanished, while a smug trader in a suit behind her hugs a giant bag of money, on a glowing night city street full of stock charts.",
+    "thumbnail_text": "FREE TRADES?",
+    "thumbnail_icon": "money",
+    "thumb": {
+      "top": "FREE TRADES?",
+      "red": "$700 MILLION",
+      "prop": "phone",
+      "setting": "night_city",
+      "expression": "shocked"
+    },
+    "characters": [
+      {
+        "name": "Vlad",
+        "look": "Real Robinhood co-founder and chief executive Vlad Tenev shown with short dark hair in a navy zip hoodie over a grey shirt",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#1F2A44",
+        "bottom": "#424242",
+        "hat": "none"
+      },
+      {
+        "name": "Baiju",
+        "look": "Real Robinhood co-founder Baiju Bhatt shown with short black hair in a green button shirt",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "shirt",
+        "top": "#2E7D32",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Keith",
+        "look": "Real individual investor Keith Gill, known online as Roaring Kitty, shown with short brown hair in a grey hoodie",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#757575",
+        "bottom": "#37474F",
+        "hat": "none"
+      },
+      {
+        "name": "Maya",
+        "look": "Composite first-time young investor with curly dark hair in a bright green hoodie, always holding her phone",
+        "skin": "brown",
+        "hair": "curly",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": false,
+        "outfit": "hoodie",
+        "top": "#00C805",
+        "bottom": "#263238",
+        "hat": "none"
+      },
+      {
+        "name": "Marcus",
+        "look": "Composite Wall Street market-maker trader with glasses in a sharp charcoal suit",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#37474F",
+        "bottom": "#212121",
+        "hat": "none"
+      },
+      {
+        "name": "Dana",
+        "look": "Composite financial regulator with grey hair in a bun, wearing a navy suit",
+        "skin": "dark",
+        "hair": "bun",
+        "hair_color": "grey",
+        "beard": false,
+        "glasses": true,
+        "outfit": "suit",
+        "top": "#1A237E",
+        "bottom": "#212121",
+        "hat": "none"
+      }
+    ],
+    "chapters": [
+      "The Day the Buy Button Vanished",
+      "Two Friends and a Waitlist",
+      "Free Has a Price Tag",
+      "Confetti and Rocket Fuel",
+      "The Kitty and the Hedge Fund",
+      "Three Point Seven Billion Before Breakfast",
+      "Fines, Hearings and a Wall Street Debut",
+      "Who Really Pays for Free?"
+    ],
+    "scenes": [
+      {
+        "narration": "On the morning of January twenty eighth, twenty twenty one, millions of people opened a free trading app and found that the buy button for one stock was simply gone.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks shocked, holding something up with a phone, with the idea 'the buy button is gone' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "THE BUY BUTTON IS GONE",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "popup": "GONE?!",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 1
+      },
+      {
+        "narration": "The stock was GameStop, a struggling chain of video game stores. That same day, it swung as high as about four hundred and eighty three dollars a share.",
+        "image_prompt": "Cartoon frame in a strip-mall game store: Maya looks shocked, pointing, with the idea 'four hundred eighty three' front and center.",
+        "setting": "store",
+        "background": "a strip-mall video game store with posters, a checkout counter and shelves of game cases",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "FOUR HUNDRED EIGHTY THREE",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "$483 A SHARE",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 2
+      },
+      {
+        "narration": "Just a few months earlier, the same stock had been trading for only a few dollars.",
+        "image_prompt": "Cartoon frame in a strip-mall game store: Maya looks thoughtful, shrugging, with the idea 'a few dollars' front and center.",
+        "setting": "store",
+        "background": "a strip-mall video game store with posters, a checkout counter and shelves of game cases",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A FEW DOLLARS",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 3
+      },
+      {
+        "narration": "The app was Robinhood. Its name came from the outlaw who robbed the rich to give to the poor. And now, angry users said, it was protecting the rich.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Maya looks angry, hands on hips while Vlad looks worried, standing, with the idea 'robbing who?' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Vlad"
+        ],
+        "card_text": "ROBBING WHO?",
+        "icon": "question",
+        "sfx": "bass_thud",
+        "popup": "TRAITOR?",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 4
+      },
+      {
+        "narration": "Customers could still sell. They just could not buy more. To millions of people, it looked like the game had been rigged in the middle of the game.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks angry, holding something up with a phone, with the idea 'sell only' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SELL ONLY",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "SELL ONLY",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 5
+      },
+      {
+        "narration": "But the real story of that morning starts years earlier, with a strange question that most users never thought to ask.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Maya looks thoughtful, hand on chin, with the idea 'a strange question' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "A STRANGE QUESTION",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 6
+      },
+      {
+        "narration": "If Robinhood charged nothing to trade stocks, how was it making any money at all?",
+        "image_prompt": "Cartoon frame in a glowing city at night: Maya looks thoughtful, shrugging with a phone, with the idea 'how is free profitable?' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "HOW IS FREE PROFITABLE?",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "FREE?",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 7
+      },
+      {
+        "narration": "The answer was a little-known Wall Street arrangement worth hundreds of millions of dollars a year.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Marcus looks smug, holding something up with a money, with the idea 'hundreds of millions' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "HUNDREDS OF MILLIONS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 8
+      },
+      {
+        "narration": "And that same arrangement would put Robinhood at the center of one of the wildest weeks in stock market history.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Vlad looks worried, standing while Marcus looks smug, standing, with the idea 'the wildest week' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Marcus",
+            "pose": "idle",
+            "expression": "smug",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Marcus"
+        ],
+        "card_text": "THE WILDEST WEEK",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 9
+      },
+      {
+        "narration": "To understand how it all happened, we need to go back to two friends who met at Stanford.",
+        "image_prompt": "Cartoon frame in a university lecture hall: Vlad looks smiling, waving while Baiju looks smiling, waving, with the idea 'back to the beginning' front and center.",
+        "setting": "classroom",
+        "background": "a university lecture hall with chalkboards covered in math and physics equations",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Baiju",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "BACK TO THE BEGINNING",
+        "icon": "clock",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "The Day the Buy Button Vanished",
+        "scene_number": 10
+      },
+      {
+        "narration": "Vlad Tenev was born in Bulgaria and moved to the United States as a child. He loved math so much that he went on to study it at Stanford.",
+        "image_prompt": "Cartoon frame in a university lecture hall: Vlad looks smiling, holding something up with a paper, with the idea 'the math kid' front and center.",
+        "setting": "classroom",
+        "background": "a university lecture hall with chalkboards covered in math and physics equations",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THE MATH KID",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 11
+      },
+      {
+        "narration": "Baiju Bhatt grew up in Virginia, the son of immigrants from India. He studied physics.",
+        "image_prompt": "Cartoon frame in a university lecture hall: Baiju looks smiling, pointing, with the idea 'the physics kid' front and center.",
+        "setting": "classroom",
+        "background": "a university lecture hall with chalkboards covered in math and physics equations",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "THE PHYSICS KID",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 12
+      },
+      {
+        "narration": "The two became friends at Stanford, and after school they did something unusual for a pair of science nerds. They moved to New York and built software for Wall Street.",
+        "image_prompt": "Cartoon frame in a New York trading software office: Vlad looks smiling, standing with a laptop while Baiju looks smiling, standing with a laptop, with the idea 'software for wall street' front and center.",
+        "setting": "office",
+        "background": "a cramped New York City software office with rows of monitors streaming blinking stock quotes",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "left",
+            "prop": "laptop"
+          },
+          {
+            "name": "Baiju",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "right",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "SOFTWARE FOR WALL STREET",
+        "icon": "chip",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 13
+      },
+      {
+        "narration": "Their customers were professional trading firms that buy and sell stocks in tiny fractions of a second. Firms like that paid almost nothing to trade.",
+        "image_prompt": "Cartoon frame in a New York trading software office: Vlad looks talking, pointing, with the idea 'fractions of a second' front and center.",
+        "setting": "office",
+        "background": "a cramped New York City software office with rows of monitors streaming blinking stock quotes",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "FRACTIONS OF A SECOND",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 14
+      },
+      {
+        "narration": "Meanwhile, ordinary people were paying big brokers several dollars every single time they bought or sold a stock.",
+        "image_prompt": "Cartoon frame in a New York trading software office: Baiju looks worried, shrugging, with the idea 'several dollars a trade' front and center.",
+        "setting": "office",
+        "background": "a cramped New York City software office with rows of monitors streaming blinking stock quotes",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "SEVERAL DOLLARS A TRADE",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 15
+      },
+      {
+        "narration": "Even Charles Schwab, one of the biggest names in the business, was still charging about five dollars per online trade as late as twenty nineteen.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Baiju looks thoughtful, holding something up with a paper, with the idea 'about five dollars a trade' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "ABOUT FIVE DOLLARS A TRADE",
+        "icon": "coin",
+        "sfx": "paper_flip",
+        "popup": "$4.95",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 16
+      },
+      {
+        "narration": "For someone investing fifty dollars at a time, a five dollar fee is ten percent gone before you even start.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks sad, holding something up with a money, with the idea 'ten percent gone' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "TEN PERCENT GONE",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "-10%",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 17
+      },
+      {
+        "narration": "So in April twenty thirteen, the two friends founded a company with a simple promise. Trading stocks would cost zero dollars.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, arms up cheering while Baiju looks smiling, arms up cheering, with the idea 'zero dollar trades' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Baiju",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "ZERO DOLLAR TRADES",
+        "icon": "lightbulb",
+        "sfx": "cash_register",
+        "popup": "$0 TRADES",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 18
+      },
+      {
+        "narration": "They named it Robinhood. And before the app even launched, people started lining up.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smug, pointing with a phone, with the idea 'the robinhood promise' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THE ROBINHOOD PROMISE",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 19
+      },
+      {
+        "narration": "By the time the iPhone app arrived in late twenty fourteen, around half a million people had joined the waitlist. When it opened to everyone in March twenty fifteen, the list had grown past seven hundred thousand.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, standing while Baiju looks shocked, holding something up with a laptop, with the idea 'seven hundred thousand waiting' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Baiju",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "SEVEN HUNDRED THOUSAND WAITING",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "popup": "700K WAITING",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 20
+      },
+      {
+        "narration": "Investors loved it too. Venture capital poured in. But that only made the big question louder. Where was the money coming from?",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Baiju looks thoughtful, hand on chin, with the idea 'where is the money?' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "WHERE IS THE MONEY?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Two Friends and a Waitlist",
+        "scene_number": 21
+      },
+      {
+        "narration": "Here is how a stock trade actually works. When you tap buy, your order does not usually go straight to a stock exchange.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks calm, holding something up with a phone, with the idea 'where your order goes' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHERE YOUR ORDER GOES",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 22
+      },
+      {
+        "narration": "Instead, your broker can send it to a company called a market maker. Its job is to stand in the middle, ready to buy from sellers and sell to buyers all day long.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks talking, holding something up with a laptop, with the idea 'the market maker' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "talk",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "THE MARKET MAKER",
+        "icon": "robot",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 23
+      },
+      {
+        "narration": "Every stock has two prices at any moment. A slightly lower price that buyers will pay, and a slightly higher price that sellers want.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks talking, pointing, with the idea 'two prices' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "TWO PRICES",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 24
+      },
+      {
+        "narration": "The tiny gap between them is called the spread. It might be just a penny or less on a popular stock.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smug, holding something up with a money, with the idea 'the spread' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "THE SPREAD",
+        "icon": "coin",
+        "sfx": "none",
+        "popup": "A PENNY",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 25
+      },
+      {
+        "narration": "But if you are trading billions of shares, those pennies become a mountain of money. That is how a market maker earns its living.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smiling, arms up cheering with a money, with the idea 'pennies into mountains' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "PENNIES INTO MOUNTAINS",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 26
+      },
+      {
+        "narration": "Market makers also love orders from small, everyday investors. Those orders are usually small and are less likely to come from someone who knows something the market does not.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smug, hand on chin, with the idea 'why small orders matter' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "think",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "WHY SMALL ORDERS MATTER",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 27
+      },
+      {
+        "narration": "So market makers pay brokers to send them those orders. That practice has a name. Payment for order flow.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smug, holding something up with a money while Vlad looks smiling, holding something up with a phone, with the idea 'payment for order flow' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus",
+          "Vlad"
+        ],
+        "card_text": "PAYMENT FOR ORDER FLOW",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "PFOF",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 28
+      },
+      {
+        "narration": "It was not invented by Robinhood. In fact, it is often credited to a man you may have heard of. Bernie Madoff, years before his giant fraud was exposed.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Marcus looks thoughtful, shrugging, with the idea 'an awkward origin story' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "AN AWKWARD ORIGIN STORY",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "popup": "MADOFF?!",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 29
+      },
+      {
+        "narration": "Payment for order flow is legal in the United States. But the United Kingdom effectively banned it for retail stock trading back in twenty twelve.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks calm, holding something up with a paper, with the idea 'banned in the uk' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "BANNED IN THE UK",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 30
+      },
+      {
+        "narration": "Critics say it creates a conflict. Is the broker sending your order where you get the best price, or where the broker gets paid the most?",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks worried, pointing, with the idea 'best price or best paycheck?' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "BEST PRICE OR BEST PAYCHECK?",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 31
+      },
+      {
+        "narration": "Supporters say it is a fair trade. Market makers often give customers a price slightly better than the public quote, and the customer pays no commission.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smiling, holding something up with a paper, with the idea 'the case for it' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "THE CASE FOR IT",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 32
+      },
+      {
+        "narration": "Robinhood leaned on this model harder than almost anyone. In twenty twenty, reports estimated it collected nearly seven hundred million dollars from market makers.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smug, holding something up with a money, with the idea 'nearly seven hundred million' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "NEARLY SEVEN HUNDRED MILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$700 MILLION",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 33
+      },
+      {
+        "narration": "Trading-related revenue made up about three quarters of everything Robinhood earned that year. The trades were free. The customers were the product being sold.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks calm, standing while Maya looks thoughtful, holding something up with a phone, with the idea 'the customer is the product' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Maya"
+        ],
+        "card_text": "THE CUSTOMER IS THE PRODUCT",
+        "icon": "person",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Free Has a Price Tag",
+        "scene_number": 34
+      },
+      {
+        "narration": "Robinhood did not look like a bank or a broker. It looked like a game. Bright colors, simple swipes, and one button to buy.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks smiling, holding something up with a phone, with the idea 'it looked like a game' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "IT LOOKED LIKE A GAME",
+        "icon": "phone",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 35
+      },
+      {
+        "narration": "Starting in twenty sixteen, when you made certain moves, like your very first trade, digital confetti rained down your screen.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks smiling, arms up cheering with a phone, with the idea 'digital confetti' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "DIGITAL CONFETTI",
+        "icon": "phone",
+        "sfx": "crayon_scribble",
+        "popup": "CONFETTI!",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 36
+      },
+      {
+        "narration": "It also made it easy to trade options, which are complex bets on where a stock will go. They can multiply gains, and they can wipe out money just as fast.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks worried, hand on chin with a phone, with the idea 'complex bets, one tap' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "COMPLEX BETS, ONE TAP",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 37
+      },
+      {
+        "narration": "Critics called this gamification. They argued the app made serious, risky financial decisions feel like a casual mobile game.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks angry, pointing with a paper, with the idea 'gamification' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "GAMIFICATION",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 38
+      },
+      {
+        "narration": "Then in October twenty nineteen, the whole industry blinked. Charles Schwab announced it would drop its online stock commissions to zero.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Baiju looks shocked, holding something up with a paper, with the idea 'schwab goes to zero' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "SCHWAB GOES TO ZERO",
+        "icon": "chart_down",
+        "sfx": "paper_flip",
+        "popup": "$0 AT SCHWAB",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 39
+      },
+      {
+        "narration": "Within hours, TD Ameritrade matched it. E Trade followed the next day. Free trading, Robinhood's big idea, was suddenly everywhere.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Baiju looks worried, shrugging while Vlad looks worried, shrugging, with the idea 'everyone goes free' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Vlad",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju",
+          "Vlad"
+        ],
+        "card_text": "EVERYONE GOES FREE",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 40
+      },
+      {
+        "narration": "It looked like the end of Robinhood's advantage. Instead, a few months later, the world shut down.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Vlad looks worried, hand on chin, with the idea 'then the world shut down' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THEN THE WORLD SHUT DOWN",
+        "icon": "clock",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 41
+      },
+      {
+        "narration": "In twenty twenty, the pandemic sent millions of people home. Sports were cancelled. Many had extra time, stimulus checks, and a phone in their hand.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks thoughtful, standing with a phone, with the idea 'stuck at home' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "STUCK AT HOME",
+        "icon": "house",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 42
+      },
+      {
+        "narration": "So they started trading. Robinhood's funded accounts jumped from about five million at the end of twenty nineteen to about twelve and a half million by the end of twenty twenty.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, arms up cheering, with the idea 'five million to twelve' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "FIVE MILLION TO TWELVE",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "12.5 MILLION",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 43
+      },
+      {
+        "narration": "More users meant more orders. More orders meant more payment for order flow. Robinhood finally turned a profit for the year.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, holding something up with a money while Baiju looks smiling, arms up cheering, with the idea 'more orders, more money' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Baiju",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "MORE ORDERS, MORE MONEY",
+        "icon": "money",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 44
+      },
+      {
+        "narration": "But the cracks were showing. In December twenty twenty, the S E C fined Robinhood sixty five million dollars.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks angry, holding something up with a paper, with the idea 'a sixty five million fine' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "A SIXTY FIVE MILLION FINE",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "$65M FINE",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 45
+      },
+      {
+        "narration": "Regulators said it had not been clear with customers about payment for order flow, and that from twenty sixteen to twenty nineteen its customers got worse prices that cost them about thirty four million dollars, even after counting the free commissions. Robinhood settled without admitting or denying the findings.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks talking, pointing while Vlad looks worried, standing, with the idea 'worse prices' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Vlad"
+        ],
+        "card_text": "WORSE PRICES",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "-$34 MILLION",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 46
+      },
+      {
+        "narration": "That same month, Massachusetts regulators filed a complaint calling out the app's game-like design, confetti included. Robinhood pushed back. And then came January.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks angry, holding something up with a paper, with the idea 'and then came january' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "AND THEN CAME JANUARY",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Confetti and Rocket Fuel",
+        "scene_number": 47
+      },
+      {
+        "narration": "While Robinhood was growing, a man in Massachusetts was quietly studying GameStop.",
+        "image_prompt": "Cartoon frame in a basement home office: Keith looks thoughtful, standing with a laptop, with the idea 'the quiet researcher' front and center.",
+        "setting": "home",
+        "background": "a cozy basement home office with a desk, a webcam, a cat poster on the wall and a spreadsheet on the monitor",
+        "actors": [
+          {
+            "name": "Keith",
+            "pose": "idle",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "laptop"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Keith"
+        ],
+        "card_text": "THE QUIET RESEARCHER",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 48
+      },
+      {
+        "narration": "Keith Gill worked in financial education. Online, he posted on Reddit's WallStreetBets forum, and on YouTube he went by the name Roaring Kitty.",
+        "image_prompt": "Cartoon frame in a basement home office: Keith looks smiling, waving, with the idea 'roaring kitty' front and center.",
+        "setting": "home",
+        "background": "a cozy basement home office with a desk, a webcam, a cat poster on the wall and a spreadsheet on the monitor",
+        "actors": [
+          {
+            "name": "Keith",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Keith"
+        ],
+        "card_text": "ROARING KITTY",
+        "icon": "person",
+        "sfx": "none",
+        "popup": "ROARING KITTY",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 49
+      },
+      {
+        "narration": "Gill argued that GameStop was badly undervalued. In one twenty twenty video, he walked viewers through his case while the stock sat at around four dollars.",
+        "image_prompt": "Cartoon frame in a basement home office: Keith looks talking, pointing with a paper, with the idea 'around four dollars' front and center.",
+        "setting": "home",
+        "background": "a cozy basement home office with a desk, a webcam, a cat poster on the wall and a spreadsheet on the monitor",
+        "actors": [
+          {
+            "name": "Keith",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Keith"
+        ],
+        "card_text": "AROUND FOUR DOLLARS",
+        "icon": "coin",
+        "sfx": "paper_flip",
+        "popup": "~$4",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 50
+      },
+      {
+        "narration": "Meanwhile, big hedge funds were betting the other way. They were short selling GameStop, betting its price would fall.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks smug, holding something up with a paper, with the idea 'betting on the fall' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "smug",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "BETTING ON THE FALL",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 51
+      },
+      {
+        "narration": "Here is how short selling works. You borrow shares, sell them, and hope to buy them back cheaper later. If the price drops, you keep the difference.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks talking, pointing, with the idea 'how shorting works' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "HOW SHORTING WORKS",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 52
+      },
+      {
+        "narration": "But if the price rises, your losses have no ceiling. A stock can only fall to zero, but in theory it can rise forever.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks worried, shrugging, with the idea 'no ceiling on losses' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "NO CEILING ON LOSSES",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 53
+      },
+      {
+        "narration": "So much of GameStop had been sold short that the bets on its decline were bigger than all the shares readily available to trade.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks worried, hand on chin, with the idea 'more shorts than shares' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "think",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "MORE SHORTS THAN SHARES",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 54
+      },
+      {
+        "narration": "Users on WallStreetBets noticed. If enough people bought, short sellers might be forced to buy too, just to stop the bleeding. That is called a short squeeze.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Maya looks smiling, pointing with a phone while Keith looks smiling, arms up cheering, with the idea 'the short squeeze' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "happy",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Keith",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Keith"
+        ],
+        "card_text": "THE SHORT SQUEEZE",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "SQUEEZE!",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 55
+      },
+      {
+        "narration": "In January twenty twenty one, it happened. GameStop's price shot up day after day. Many of the buyers were tapping buy on Robinhood.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks smiling, arms up cheering with a phone, with the idea 'up, up, up' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "UP, UP, UP",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 56
+      },
+      {
+        "narration": "One hedge fund, Melvin Capital, was hit especially hard. Reports said it lost more than half its money that month.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks shocked, holding something up with a paper, with the idea 'more than half gone' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "MORE THAN HALF GONE",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "-53%",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 57
+      },
+      {
+        "narration": "It needed a rescue. Citadel and its partners, along with another firm called Point Seventy Two, put in a combined two point seven five billion dollars.",
+        "image_prompt": "Cartoon frame in a glass hedge fund office: Marcus looks worried, holding something up with a money, with the idea 'a two point seven five billion rescue' front and center.",
+        "setting": "office",
+        "background": "a sleek glass-walled hedge fund office high above Manhattan with screens full of red numbers",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "A TWO POINT SEVEN FIVE BILLION RESCUE",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$2.75 BILLION",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 58
+      },
+      {
+        "narration": "Remember that name, Citadel. A separate company in its family, Citadel Securities, was one of the biggest market makers paying Robinhood for its customers' orders.",
+        "image_prompt": "Cartoon frame in a market maker's server room: Marcus looks smug, pointing, with the idea 'remember that name' front and center.",
+        "setting": "office",
+        "background": "a high-tech market maker trading floor packed with humming servers and screens streaming stock prices",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "REMEMBER THAT NAME",
+        "icon": "question",
+        "sfx": "paper_flip",
+        "popup": "CITADEL",
+        "chapter": "The Kitty and the Hedge Fund",
+        "scene_number": 59
+      },
+      {
+        "narration": "Early on the morning of January twenty eighth, before the market opened, Robinhood's phone rang with very bad news.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Vlad looks worried, holding something up with a phone, with the idea 'a very early phone call' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "A VERY EARLY PHONE CALL",
+        "icon": "phone",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 60
+      },
+      {
+        "narration": "When you buy a stock, the trade does not fully settle right away. Back then, it took two business days.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Dana looks talking, pointing, with the idea 'two days to settle' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "TWO DAYS TO SETTLE",
+        "icon": "clock",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 61
+      },
+      {
+        "narration": "During that gap, a clearinghouse stands in the middle to guarantee the trade. It makes brokers post a cash deposit, in case something goes wrong.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Dana looks calm, holding something up with a paper, with the idea 'the clearinghouse' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE CLEARINGHOUSE",
+        "icon": "bank",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 62
+      },
+      {
+        "narration": "The wilder the trading, the bigger the deposit. And GameStop trading was about as wild as it gets.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Dana looks worried, shrugging, with the idea 'wilder means bigger' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "WILDER MEANS BIGGER",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 63
+      },
+      {
+        "narration": "That morning, the clearinghouse reportedly asked Robinhood for about three point seven billion dollars. Robinhood reportedly had only around seven hundred million dollars on hand for the deposit.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Dana looks calm, holding something up with a paper while Vlad looks shocked, holding something up with a phone, with the idea 'three point seven billion' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "paper"
+          },
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "right",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Vlad"
+        ],
+        "card_text": "THREE POINT SEVEN BILLION",
+        "icon": "bank",
+        "sfx": "bass_thud",
+        "popup": "$3.7 BILLION",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 64
+      },
+      {
+        "narration": "After hours of calls, the demand was reportedly lowered to about one point four billion. Then, after Robinhood agreed to stop customers from buying the hottest stocks, it reportedly came down to roughly the amount Robinhood had.",
+        "image_prompt": "Cartoon frame in a clearinghouse control room: Vlad looks worried, holding something up with a phone, with the idea 'the demand drops' front and center.",
+        "setting": "office",
+        "background": "a vast clearinghouse control room with steel vault doors and glowing risk dashboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THE DEMAND DROPS",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "$1.4 BILLION",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 65
+      },
+      {
+        "narration": "That is why the buy button vanished. On GameStop, AMC and a handful of other stocks, customers could only sell.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks angry, holding something up with a phone, with the idea 'sell only' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "SELL ONLY",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "NO BUYING",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 66
+      },
+      {
+        "narration": "The stock that had hit about four hundred and eighty three dollars that morning crashed and closed the day down by more than forty percent.",
+        "image_prompt": "Cartoon frame in a strip-mall game store: Maya looks sad, holding something up with a phone, with the idea 'down forty percent' front and center.",
+        "setting": "store",
+        "background": "a strip-mall video game store with posters, a checkout counter and shelves of game cases",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "sad",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "DOWN FORTY PERCENT",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "-40%",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 67
+      },
+      {
+        "narration": "Users were furious. Many suspected Robinhood was protecting hedge funds, especially since a Citadel company was one of its biggest customers.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Maya looks angry, hands on hips while Keith looks angry, hands on hips, with the idea 'rigged?' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Keith",
+            "pose": "hips",
+            "expression": "angry",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Keith"
+        ],
+        "card_text": "RIGGED?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "RIGGED?!",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 68
+      },
+      {
+        "narration": "Robinhood and Citadel both denied that. Robinhood said the decision was driven by the clearinghouse deposit, not by any request from a hedge fund.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks talking, pointing, with the idea 'the official explanation' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "point",
+            "expression": "talk",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THE OFFICIAL EXPLANATION",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 69
+      },
+      {
+        "narration": "Either way, Robinhood had to raise cash fast. Within days, it pulled in about three point four billion dollars from its investors.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks worried, holding something up with a money while Baiju looks worried, holding something up with a money, with the idea 'an emergency three billion' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "left",
+            "prop": "money"
+          },
+          {
+            "name": "Baiju",
+            "pose": "hold",
+            "expression": "worried",
+            "position": "right",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "AN EMERGENCY THREE BILLION",
+        "icon": "money",
+        "sfx": "cash_register",
+        "popup": "$3.4 BILLION",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 70
+      },
+      {
+        "narration": "The app that promised to give power to the little guy had just learned how little power it really had over its own plumbing.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Vlad looks sad, standing, with the idea 'the plumbing problem' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "THE PLUMBING PROBLEM",
+        "icon": "warning",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Three Point Seven Billion Before Breakfast",
+        "scene_number": 71
+      },
+      {
+        "narration": "Less than three weeks later, on February eighteenth, Congress wanted answers.",
+        "image_prompt": "Cartoon frame in a congressional hearing room: Dana looks angry, holding something up with a paper, with the idea 'congress wants answers' front and center.",
+        "setting": "courtroom",
+        "background": "a congressional hearing room with a long wooden dais, microphones, nameplates and a big video screen",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "CONGRESS WANTS ANSWERS",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 72
+      },
+      {
+        "narration": "The House Financial Services Committee held a hearing over video. Robinhood's chief executive Vlad Tenev testified, along with Citadel's Ken Griffin, Reddit's chief executive, and others.",
+        "image_prompt": "Cartoon frame in a congressional hearing room: Vlad looks worried, standing while Dana looks talking, pointing, with the idea 'the hearing' front and center.",
+        "setting": "courtroom",
+        "background": "a congressional hearing room with a long wooden dais, microphones, nameplates and a big video screen",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "talk",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Dana"
+        ],
+        "card_text": "THE HEARING",
+        "icon": "scale",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 73
+      },
+      {
+        "narration": "So did Keith Gill. He told lawmakers he still liked the stock, and he joked that he was not a cat, a nod to a viral video call from a few weeks earlier.",
+        "image_prompt": "Cartoon frame in a congressional hearing room: Keith looks smiling, waving, with the idea 'still likes the stock' front and center.",
+        "setting": "courtroom",
+        "background": "a congressional hearing room with a long wooden dais, microphones, nameplates and a big video screen",
+        "actors": [
+          {
+            "name": "Keith",
+            "pose": "wave",
+            "expression": "happy",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Keith"
+        ],
+        "card_text": "STILL LIKES THE STOCK",
+        "icon": "person",
+        "sfx": "crayon_scribble",
+        "popup": "NOT A CAT",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 74
+      },
+      {
+        "narration": "The hearing did not settle much. But it put payment for order flow, a phrase most people had never heard, on the nightly news.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Dana looks thoughtful, shrugging, with the idea 'pfof goes primetime' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "PFOF GOES PRIMETIME",
+        "icon": "globe",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 75
+      },
+      {
+        "narration": "About six weeks later, the confetti was gone. Robinhood replaced it with new animations, saying the debate had become a distraction.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks calm, shrugging with a phone, with the idea 'bye bye confetti' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "BYE BYE CONFETTI",
+        "icon": "phone",
+        "sfx": "crayon_scribble",
+        "popup": "NO CONFETTI",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 76
+      },
+      {
+        "narration": "Then, in June twenty twenty one, the regulator FINRA ordered Robinhood to pay about seventy million dollars, including restitution to customers.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks angry, holding something up with a paper, with the idea 'about seventy million' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "hold",
+            "expression": "angry",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "ABOUT SEVENTY MILLION",
+        "icon": "scale",
+        "sfx": "bass_thud",
+        "popup": "$70 MILLION",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 77
+      },
+      {
+        "narration": "FINRA said it was the largest financial penalty it had ever ordered, over issues including outages and misleading information. Robinhood again neither admitted nor denied the claims.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks talking, pointing while Vlad looks sad, standing, with the idea 'a record penalty' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "talk",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana",
+          "Vlad"
+        ],
+        "card_text": "A RECORD PENALTY",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "RECORD",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 78
+      },
+      {
+        "narration": "And yet, a month later, Robinhood went public anyway. On July twenty ninth, twenty twenty one, it listed on the Nasdaq at thirty eight dollars a share.",
+        "image_prompt": "Cartoon frame in Times Square: Vlad looks smiling, arms up cheering while Baiju looks smiling, arms up cheering, with the idea 'robinhood goes public' front and center.",
+        "setting": "city_street",
+        "background": "Times Square with a giant electronic stock exchange billboard flashing a new stock listing",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Baiju",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "ROBINHOOD GOES PUBLIC",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "$38 A SHARE",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 79
+      },
+      {
+        "narration": "On day one, it fell about eight percent. Then meme stock fans piled in, and within days the stock rocketed to roughly eighty five dollars.",
+        "image_prompt": "Cartoon frame in Times Square: Vlad looks shocked, holding something up with a phone, with the idea 'down, then rocket' front and center.",
+        "setting": "city_street",
+        "background": "Times Square with a giant electronic stock exchange billboard flashing a new stock listing",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "shocked",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "DOWN, THEN ROCKET",
+        "icon": "chart_up",
+        "sfx": "none",
+        "popup": "~$85",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 80
+      },
+      {
+        "narration": "It did not last. Trading cooled, users drifted away, and by mid twenty twenty two the stock had sunk below ten dollars.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Vlad looks sad, standing, with the idea 'below ten dollars' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "BELOW TEN DOLLARS",
+        "icon": "chart_down",
+        "sfx": "bass_thud",
+        "popup": "UNDER $10",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 81
+      },
+      {
+        "narration": "To many people, Robinhood looked like a pandemic fad, a company that peaked the week everyone was talking about it.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Baiju looks sad, shrugging, with the idea 'a pandemic fad?' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Baiju",
+            "pose": "shrug",
+            "expression": "sad",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Baiju"
+        ],
+        "card_text": "A PANDEMIC FAD?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Fines, Hearings and a Wall Street Debut",
+        "scene_number": 82
+      },
+      {
+        "narration": "But the story did not end there. Robinhood kept building. Retirement accounts, crypto trading, a credit card, and interest on cash.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, pointing with a phone, with the idea 'it kept building' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "point",
+            "expression": "happy",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "IT KEPT BUILDING",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 83
+      },
+      {
+        "narration": "In twenty twenty four, it reported nearly three billion dollars in revenue and about one point four billion in profit.",
+        "image_prompt": "Cartoon frame in a Silicon Valley startup office: Vlad looks smiling, holding something up with a money, with the idea 'nearly three billion' front and center.",
+        "setting": "office",
+        "background": "a bright Silicon Valley startup office with green feather logos on the walls, standing desks and beanbag chairs",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "money"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad"
+        ],
+        "card_text": "NEARLY THREE BILLION",
+        "icon": "chart_up",
+        "sfx": "cash_register",
+        "popup": "$2.95 BILLION",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 84
+      },
+      {
+        "narration": "And in September twenty twenty five, Robinhood was added to the S and P five hundred, the index of America's biggest public companies.",
+        "image_prompt": "Cartoon frame in Times Square: Vlad looks smiling, arms up cheering while Baiju looks smiling, arms up cheering, with the idea 's and p five hundred' front and center.",
+        "setting": "city_street",
+        "background": "Times Square with a giant electronic stock exchange billboard flashing a new stock listing",
+        "actors": [
+          {
+            "name": "Vlad",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "left",
+            "prop": "none"
+          },
+          {
+            "name": "Baiju",
+            "pose": "cheer",
+            "expression": "happy",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Vlad",
+          "Baiju"
+        ],
+        "card_text": "S AND P FIVE HUNDRED",
+        "icon": "chart_up",
+        "sfx": "bass_thud",
+        "popup": "S&P 500",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 85
+      },
+      {
+        "narration": "So who really pays for a free trade? The honest answer is complicated.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks thoughtful, hand on chin with a phone, with the idea 'who pays for free?' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "think",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "WHO PAYS FOR FREE?",
+        "icon": "question",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 86
+      },
+      {
+        "narration": "Supporters point out that small investors today pay far less to trade than they did a decade ago. Robinhood forced the whole industry to go free.",
+        "image_prompt": "Cartoon frame in a Wall Street block: Marcus looks smiling, holding something up with a paper, with the idea 'trading got cheaper' front and center.",
+        "setting": "city_street",
+        "background": "a busy Wall Street block with stone columns, yellow taxis and a giant stock ticker glowing above the street",
+        "actors": [
+          {
+            "name": "Marcus",
+            "pose": "hold",
+            "expression": "happy",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Marcus"
+        ],
+        "card_text": "TRADING GOT CHEAPER",
+        "icon": "chart_down",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 87
+      },
+      {
+        "narration": "Critics say the cost did not disappear. It moved into hidden places, like order routing, and into design choices that may nudge people to trade more often.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks worried, pointing, with the idea 'the cost moved' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "point",
+            "expression": "worried",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "THE COST MOVED",
+        "icon": "warning",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 88
+      },
+      {
+        "narration": "Regulators have debated changing the rules for years. But in the United States, payment for order flow is still legal, and it is still how much of free trading gets paid for.",
+        "image_prompt": "Cartoon frame in a regulator's office: Dana looks calm, shrugging with a paper, with the idea 'still legal' front and center.",
+        "setting": "office",
+        "background": "a government regulator's office with filing cabinets, a flag in the corner and stacks of legal papers",
+        "actors": [
+          {
+            "name": "Dana",
+            "pose": "shrug",
+            "expression": "neutral",
+            "position": "center",
+            "prop": "paper"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Dana"
+        ],
+        "card_text": "STILL LEGAL",
+        "icon": "scale",
+        "sfx": "paper_flip",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 89
+      },
+      {
+        "narration": "The lesson of Robinhood is not that free things are bad. It is that free always has a business model hiding behind it.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Maya looks thoughtful, holding something up with a phone, with the idea 'free has a business model' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "hold",
+            "expression": "thinking",
+            "position": "center",
+            "prop": "phone"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "FREE HAS A BUSINESS MODEL",
+        "icon": "lightbulb",
+        "sfx": "none",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 90
+      },
+      {
+        "narration": "If you are not paying for the product, it is worth asking who is, and what they are getting in return.",
+        "image_prompt": "Cartoon frame in a small apartment: Maya looks smug, pointing, with the idea 'ask who is paying' front and center.",
+        "setting": "home",
+        "background": "a small apartment living room at night with a couch, a lamp and a phone glowing on the coffee table",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "point",
+            "expression": "smug",
+            "position": "center",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya"
+        ],
+        "card_text": "ASK WHO IS PAYING",
+        "icon": "money",
+        "sfx": "bass_thud",
+        "popup": "WHO PAYS?",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 91
+      },
+      {
+        "narration": "Because on one morning in January twenty twenty one, millions of people found out that the button they thought they controlled was connected to a much bigger machine.",
+        "image_prompt": "Cartoon frame in a glowing city at night: Maya looks calm, standing with a phone while Vlad looks worried, standing, with the idea 'a much bigger machine' front and center.",
+        "setting": "night_city",
+        "background": "a city skyline at night with green and red stock charts glowing on giant billboards",
+        "actors": [
+          {
+            "name": "Maya",
+            "pose": "idle",
+            "expression": "neutral",
+            "position": "left",
+            "prop": "phone"
+          },
+          {
+            "name": "Vlad",
+            "pose": "idle",
+            "expression": "worried",
+            "position": "right",
+            "prop": "none"
+          }
+        ],
+        "speaker": "narrator",
+        "characters": [
+          "Maya",
+          "Vlad"
+        ],
+        "card_text": "A MUCH BIGGER MACHINE",
+        "icon": "globe",
+        "sfx": "bass_thud",
+        "popup": "",
+        "chapter": "Who Really Pays for Free?",
+        "scene_number": 92
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "title": "The Man Who Paid 10,000 Bitcoin for Two Pizzas",
+      "description": "In 2010, a programmer traded 10,000 bitcoin for two pizzas. At bitcoin's peaks, that dinner has been worth around a billion dollars. Not financial advice, just a wild money story.",
+      "tags": [
+        "bitcoin pizza",
+        "bitcoin pizza day",
+        "laszlo hanyecz",
+        "10000 bitcoin",
+        "bitcoin history",
+        "crypto history",
+        "money story",
+        "fintech"
+      ],
+      "hashtags": [
+        "#bitcoin",
+        "#crypto",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Laszlo",
+          "look": "Real early Bitcoin programmer Laszlo Hanyecz shown in twenty-ten with short brown hair and glasses in a blue T-shirt style shirt",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": true,
+          "outfit": "shirt",
+          "top": "#1976D2",
+          "bottom": "#424242",
+          "hat": "none"
+        },
+        {
+          "name": "Jeremy",
+          "look": "Real nineteen-year-old Bitcoin forum user Jeremy Sturdivant shown in twenty-ten with short dark hair in a red hoodie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#C62828",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "A man once paid for two pizzas with bitcoin that, at times, has been worth around a billion dollars.",
+          "image_prompt": "Cartoon frame in a glowing city at night: Laszlo looks smiling, holding something up with a food, with the idea 'a billion dollar dinner' front and center.",
+          "setting": "night_city",
+          "background": "a city skyline at night with a giant golden coin glowing on a billboard",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "A BILLION DOLLAR DINNER",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$1 BILLION?!"
+        },
+        {
+          "narration": "In May twenty ten, a Florida programmer named Laszlo Hanyecz posted an offer on a Bitcoin forum.",
+          "image_prompt": "Cartoon frame in a 2010 home office: Laszlo looks talking, pointing with a laptop, with the idea 'will pay in bitcoin' front and center.",
+          "setting": "home",
+          "background": "a cluttered twenty-ten home office with a chunky computer monitor showing an online forum",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "WILL PAY IN BITCOIN",
+          "icon": "phone",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Ten thousand bitcoin for a couple of pizzas. Back then, bitcoin was a nerdy experiment almost nobody accepted.",
+          "image_prompt": "Cartoon frame in a 2010 home office: Laszlo looks thoughtful, holding something up with a laptop, with the idea 'ten thousand bitcoin' front and center.",
+          "setting": "home",
+          "background": "a cluttered twenty-ten home office with a chunky computer monitor showing an online forum",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "TEN THOUSAND BITCOIN",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "10,000 BTC"
+        },
+        {
+          "narration": "A nineteen year old named Jeremy Sturdivant took the deal and had two Papa John's pizzas delivered.",
+          "image_prompt": "Cartoon frame in a front doorstep: Jeremy looks smiling, holding something up with a food while Laszlo looks smiling, waving, with the idea 'the deal is done' front and center.",
+          "setting": "home",
+          "background": "a suburban front doorstep at night with a delivery car parked outside",
+          "actors": [
+            {
+              "name": "Jeremy",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "food"
+            },
+            {
+              "name": "Laszlo",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jeremy",
+            "Laszlo"
+          ],
+          "card_text": "THE DEAL IS DONE",
+          "icon": "money",
+          "sfx": "cash_register",
+          "popup": "2 PIZZAS"
+        },
+        {
+          "narration": "Those ten thousand bitcoin were worth about forty one dollars at the time.",
+          "image_prompt": "Cartoon frame in a front doorstep: Jeremy looks smiling, arms up cheering, with the idea 'about forty one dollars' front and center.",
+          "setting": "home",
+          "background": "a suburban front doorstep at night with a delivery car parked outside",
+          "actors": [
+            {
+              "name": "Jeremy",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jeremy"
+          ],
+          "card_text": "ABOUT FORTY ONE DOLLARS",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "~$41"
+        },
+        {
+          "narration": "It is remembered as bitcoin's first real purchase. May twenty second is now Bitcoin Pizza Day.",
+          "image_prompt": "Cartoon frame in a glowing city at night: Laszlo looks smiling, arms up cheering with a food, with the idea 'bitcoin pizza day' front and center.",
+          "setting": "night_city",
+          "background": "a city skyline at night with a giant golden coin glowing on a billboard",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "BITCOIN PIZZA DAY",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "MAY 22"
+        },
+        {
+          "narration": "Then bitcoin passed one hundred thousand dollars a coin, and that pizza money was suddenly worth around a billion.",
+          "image_prompt": "Cartoon frame in a glowing city at night: Laszlo looks shocked, holding something up with a food, with the idea 'around a billion' front and center.",
+          "setting": "night_city",
+          "background": "a city skyline at night with a giant golden coin glowing on a billboard",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "AROUND A BILLION",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "$1,000,000,000"
+        },
+        {
+          "narration": "Laszlo has said he has no regrets. Someone had to prove bitcoin worked.",
+          "image_prompt": "Cartoon frame in a 2010 home office: Jeremy looks calm, shrugging while Laszlo looks smiling, shrugging, with the idea 'no regrets' front and center.",
+          "setting": "home",
+          "background": "a cluttered twenty-ten home office with a chunky computer monitor showing an online forum",
+          "actors": [
+            {
+              "name": "Jeremy",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Laszlo",
+              "pose": "shrug",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Jeremy",
+            "Laszlo"
+          ],
+          "card_text": "NO REGRETS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "The priciest pizza ever. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a front doorstep: Laszlo looks smiling, waving with a food, with the idea 'priciest pizza ever' front and center.",
+          "setting": "home",
+          "background": "a suburban front doorstep at night with a delivery car parked outside",
+          "actors": [
+            {
+              "name": "Laszlo",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "food"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Laszlo"
+          ],
+          "card_text": "PRICIEST PIZZA EVER",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    },
+    {
+      "title": "Why Card Companies Profit Even When You Pay in Full",
+      "description": "You pay your credit card bill in full every month and never pay interest. The card system still earns money from your purchases. Here is how swipe fees work. Not financial advice.",
+      "tags": [
+        "interchange fees",
+        "swipe fees",
+        "credit card fees",
+        "how credit cards make money",
+        "merchant fees",
+        "credit card rewards",
+        "money story",
+        "fintech"
+      ],
+      "hashtags": [
+        "#creditcard",
+        "#money",
+        "#finance"
+      ],
+      "characters": [
+        {
+          "name": "Riley",
+          "look": "Composite careful credit card user with a blonde ponytail in a purple sweater",
+          "skin": "fair",
+          "hair": "ponytail",
+          "hair_color": "blonde",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#6A1B9A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Omar",
+          "look": "Composite small coffee shop owner with a short beard in a brown apron",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": true,
+          "glasses": false,
+          "outfit": "apron",
+          "top": "#6D4C41",
+          "bottom": "#3E2723",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In twenty twenty four, American businesses paid about one hundred eighty seven billion dollars just to accept cards.",
+          "image_prompt": "Cartoon frame in a busy checkout counter: Omar looks shocked, holding something up with a paper, with the idea 'one hundred eighty seven billion' front and center.",
+          "setting": "store",
+          "background": "a busy shop checkout counter with a card reader and a long line of customers",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "ONE HUNDRED EIGHTY SEVEN BILLION",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "$187 BILLION"
+        },
+        {
+          "narration": "Riley pays her credit card in full every month and never pays interest. So the card company earns nothing, right?",
+          "image_prompt": "Cartoon frame in a living room: Riley looks smug, hands on hips with a phone, with the idea 'never paid interest' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Riley",
+              "pose": "hips",
+              "expression": "smug",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Riley"
+          ],
+          "card_text": "NEVER PAID INTEREST",
+          "icon": "person",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Wrong. Every tap, the store pays a fee, much of it to the bank that issued her card.",
+          "image_prompt": "Cartoon frame in a busy checkout counter: Riley looks smiling, holding something up with a phone while Omar looks worried, standing, with the idea 'the interchange fee' front and center.",
+          "setting": "store",
+          "background": "a busy shop checkout counter with a card reader and a long line of customers",
+          "actors": [
+            {
+              "name": "Riley",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Omar",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Riley",
+            "Omar"
+          ],
+          "card_text": "THE INTERCHANGE FEE",
+          "icon": "bank",
+          "sfx": "cash_register",
+          "popup": "SWIPE FEE"
+        },
+        {
+          "narration": "On a typical credit purchase, those swipe fees run around two percent.",
+          "image_prompt": "Cartoon frame in a coffee shop: Omar looks worried, holding something up with a money, with the idea 'around two percent' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "AROUND TWO PERCENT",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": "~2%"
+        },
+        {
+          "narration": "So on a five dollar coffee, Omar hands roughly a dime to the card system, on every single tap.",
+          "image_prompt": "Cartoon frame in a coffee shop: Omar looks sad, shrugging with a coffee while Riley looks smiling, holding something up with a coffee, with the idea 'a dime per coffee' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "shrug",
+              "expression": "sad",
+              "position": "left",
+              "prop": "coffee"
+            },
+            {
+              "name": "Riley",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "right",
+              "prop": "coffee"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar",
+            "Riley"
+          ],
+          "card_text": "A DIME PER COFFEE",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "For small shops, that is one of the biggest costs after rent and staff.",
+          "image_prompt": "Cartoon frame in a coffee shop: Omar looks sad, holding something up with a paper, with the idea 'a huge hidden cost' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "A HUGE HIDDEN COST",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "And those fees help fund Riley's cash back and travel points.",
+          "image_prompt": "Cartoon frame in a living room: Riley looks smiling, arms up cheering with a phone, with the idea 'who pays for rewards' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Riley",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Riley"
+          ],
+          "card_text": "WHO PAYS FOR REWARDS",
+          "icon": "lightbulb",
+          "sfx": "none",
+          "popup": "POINTS!"
+        },
+        {
+          "narration": "Stores build the cost into prices, so even cash payers chip in.",
+          "image_prompt": "Cartoon frame in a busy checkout counter: Omar looks talking, pointing, with the idea 'cash payers chip in' front and center.",
+          "setting": "store",
+          "background": "a busy shop checkout counter with a card reader and a long line of customers",
+          "actors": [
+            {
+              "name": "Omar",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Omar"
+          ],
+          "card_text": "CASH PAYERS CHIP IN",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Paying in full is still smart. The card company gets paid either way. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a living room: Riley looks smug, pointing with a phone, with the idea 'paid either way' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Riley",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Riley"
+          ],
+          "card_text": "PAID EITHER WAY",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    },
+    {
+      "title": "How a Software Glitch Lost $440 Million in 45 Minutes",
+      "description": "On August 1, 2012, old code woke up inside one of Wall Street's biggest trading firms. In about 45 minutes, Knight Capital lost roughly $440 million.",
+      "tags": [
+        "knight capital",
+        "knight capital glitch",
+        "440 million",
+        "software bug",
+        "algorithmic trading",
+        "trading glitch",
+        "money story",
+        "fintech"
+      ],
+      "hashtags": [
+        "#wallstreet",
+        "#tech",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Sam",
+          "look": "Composite Knight Capital trader in twenty-twelve with short red hair in a blue suit",
+          "skin": "fair",
+          "hair": "short",
+          "hair_color": "red",
+          "beard": false,
+          "glasses": false,
+          "outfit": "suit",
+          "top": "#1565C0",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Lena",
+          "look": "Composite software engineer with long black hair and glasses in a teal hoodie",
+          "skin": "tan",
+          "hair": "long",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": true,
+          "outfit": "hoodie",
+          "top": "#00897B",
+          "bottom": "#263238",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "In about forty five minutes, one Wall Street firm lost roughly four hundred forty million dollars.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Sam looks shocked, holding something up with a paper, with the idea 'four hundred forty million' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "FOUR HUNDRED FORTY MILLION",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": "-$440M"
+        },
+        {
+          "narration": "Knight Capital was one of America's biggest stock traders.",
+          "image_prompt": "Cartoon frame in a Wall Street block: Sam looks smug, standing with a briefcase, with the idea 'a wall street giant' front and center.",
+          "setting": "city_street",
+          "background": "a busy Wall Street block with stone columns and a giant stock ticker",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "idle",
+              "expression": "smug",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "A WALL STREET GIANT",
+          "icon": "bank",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "On August first, twenty twelve, it installed new trading software. But one of its eight servers never got the update.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Lena looks worried, holding something up with a laptop, with the idea 'one server missed' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "ONE SERVER MISSED",
+          "icon": "chip",
+          "sfx": "paper_flip",
+          "popup": "1 OF 8"
+        },
+        {
+          "narration": "That server still held old test code called Power Peg, built to buy high and sell low.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Lena looks shocked, pointing with a laptop, with the idea 'power peg wakes up' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "point",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "POWER PEG WAKES UP",
+          "icon": "robot",
+          "sfx": "none",
+          "popup": "POWER PEG"
+        },
+        {
+          "narration": "At the opening bell, a reused setting switched it back on, and it started firing off millions of orders.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Sam looks shocked, holding something up with a phone while Lena looks shocked, holding something up with a laptop, with the idea 'millions of orders' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "left",
+              "prop": "phone"
+            },
+            {
+              "name": "Lena",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "right",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam",
+            "Lena"
+          ],
+          "card_text": "MILLIONS OF ORDERS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": "9:30 AM"
+        },
+        {
+          "narration": "Buy high, sell low, over and over, across about a hundred and fifty stocks.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Sam looks worried, shrugging, with the idea 'buy high, sell low' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "BUY HIGH, SELL LOW",
+          "icon": "chart_down",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "By the time engineers shut it down, Knight was stuck with billions in stock it never wanted.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Lena looks worried, hand on chin with a laptop, with the idea 'billions it never wanted' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "BILLIONS IT NEVER WANTED",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Its shares collapsed. It needed an emergency rescue, and within a year it was merged away.",
+          "image_prompt": "Cartoon frame in a Wall Street block: Sam looks sad, standing with a briefcase, with the idea 'rescued, then gone' front and center.",
+          "setting": "city_street",
+          "background": "a busy Wall Street block with stone columns and a giant stock ticker",
+          "actors": [
+            {
+              "name": "Sam",
+              "pose": "idle",
+              "expression": "sad",
+              "position": "center",
+              "prop": "briefcase"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Sam"
+          ],
+          "card_text": "RESCUED, THEN GONE",
+          "icon": "chart_down",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "One forgotten server. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a 2012 trading floor: Lena looks talking, pointing with a laptop, with the idea 'one forgotten server' front and center.",
+          "setting": "office",
+          "background": "a chaotic trading floor with rows of monitors flashing red numbers",
+          "actors": [
+            {
+              "name": "Lena",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Lena"
+          ],
+          "card_text": "ONE FORGOTTEN SERVER",
+          "icon": "chip",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    },
+    {
+      "title": "Banks Don't Lend Your Savings. They Create New Money",
+      "description": "Most people think banks lend out other customers' savings. According to the Bank of England, most money is actually created when banks make loans. Here is how.",
+      "tags": [
+        "how banks create money",
+        "money creation",
+        "bank of england",
+        "where does money come from",
+        "bank loans",
+        "economics explained",
+        "money story",
+        "fintech"
+      ],
+      "hashtags": [
+        "#banking",
+        "#economics",
+        "#money"
+      ],
+      "characters": [
+        {
+          "name": "Pat",
+          "look": "Composite friendly bank loan officer with short grey hair in a navy suit and tie",
+          "skin": "light",
+          "hair": "short",
+          "hair_color": "grey",
+          "beard": false,
+          "glasses": true,
+          "outfit": "suit",
+          "top": "#1A237E",
+          "bottom": "#212121",
+          "hat": "none"
+        },
+        {
+          "name": "Nia",
+          "look": "Composite small business owner borrowing a loan, with curly black hair in a yellow shirt",
+          "skin": "dark",
+          "hair": "curly",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#F9A825",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Most of the money in your bank account was never printed. It was typed in when someone took out a loan.",
+          "image_prompt": "Cartoon frame in a bank office: Pat looks smug, holding something up with a laptop, with the idea 'typed into existence' front and center.",
+          "setting": "office",
+          "background": "a marble bank office with a vault door and stacks of paper statements",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "TYPED INTO EXISTENCE",
+          "icon": "bank",
+          "sfx": "bass_thud",
+          "popup": "NOT PRINTED"
+        },
+        {
+          "narration": "We are taught banks lend out other people's savings. The Bank of England says that is mostly backwards.",
+          "image_prompt": "Cartoon frame in a central bank office: Pat looks thoughtful, shrugging, with the idea 'mostly backwards' front and center.",
+          "setting": "office",
+          "background": "a grand central bank office with tall windows, portraits and a big screen of money charts",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "MOSTLY BACKWARDS",
+          "icon": "question",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A twenty fourteen paper explained that most money is created by banks making loans.",
+          "image_prompt": "Cartoon frame in a central bank office: Pat looks talking, holding something up with a paper, with the idea 'the twenty fourteen paper' front and center.",
+          "setting": "office",
+          "background": "a grand central bank office with tall windows, portraits and a big screen of money charts",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "hold",
+              "expression": "talk",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "THE TWENTY FOURTEEN PAPER",
+          "icon": "lightbulb",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "Say Nia gets a ten thousand dollar loan for her bakery.",
+          "image_prompt": "Cartoon frame in a bank office: Nia looks smiling, holding something up with a paper while Pat looks talking, pointing, with the idea 'a ten thousand loan' front and center.",
+          "setting": "office",
+          "background": "a marble bank office with a vault door and stacks of paper statements",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "left",
+              "prop": "paper"
+            },
+            {
+              "name": "Pat",
+              "pose": "point",
+              "expression": "talk",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia",
+            "Pat"
+          ],
+          "card_text": "A TEN THOUSAND LOAN",
+          "icon": "money",
+          "sfx": "none",
+          "popup": "$10,000"
+        },
+        {
+          "narration": "The bank does not move anyone else's money. It just adds ten thousand dollars to her account. A brand new deposit.",
+          "image_prompt": "Cartoon frame in a bank office: Pat looks smug, holding something up with a laptop, with the idea 'a brand new deposit' front and center.",
+          "setting": "office",
+          "background": "a marble bank office with a vault door and stacks of paper statements",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "hold",
+              "expression": "smug",
+              "position": "center",
+              "prop": "laptop"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "A BRAND NEW DEPOSIT",
+          "icon": "bank",
+          "sfx": "cash_register",
+          "popup": "+$10,000"
+        },
+        {
+          "narration": "That is real money. She spends it, others spend it again.",
+          "image_prompt": "Cartoon frame in a bank office: Nia looks smiling, arms up cheering with a money, with the idea 'it is real money' front and center.",
+          "setting": "office",
+          "background": "a marble bank office with a vault door and stacks of paper statements",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "IT IS REAL MONEY",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "When she repays the loan, that money is erased.",
+          "image_prompt": "Cartoon frame in a living room: Nia looks thoughtful, holding something up with a paper, with the idea 'repaying erases it' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Nia",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Nia"
+          ],
+          "card_text": "REPAYING ERASES IT",
+          "icon": "scale",
+          "sfx": "none",
+          "popup": "POOF"
+        },
+        {
+          "narration": "There are limits, like rules, interest rates and borrowers who can repay. Still, deposits were about ninety seven percent of broad money.",
+          "image_prompt": "Cartoon frame in a central bank office: Pat looks talking, pointing, with the idea 'ninety seven percent' front and center.",
+          "setting": "office",
+          "background": "a grand central bank office with tall windows, portraits and a big screen of money charts",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "NINETY SEVEN PERCENT",
+          "icon": "chart_up",
+          "sfx": "bass_thud",
+          "popup": "97%"
+        },
+        {
+          "narration": "Money does not grow on trees. It grows on loans. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a bank office: Pat looks smiling, waving, with the idea 'it grows on loans' front and center.",
+          "setting": "office",
+          "background": "a marble bank office with a vault door and stacks of paper statements",
+          "actors": [
+            {
+              "name": "Pat",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Pat"
+          ],
+          "card_text": "IT GROWS ON LOANS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    },
+    {
+      "title": "Why 1.4 Billion Dollar Coins Sat Unused in Vaults",
+      "description": "The US Mint made so many presidential dollar coins that about 1.4 billion of them reportedly piled up in Federal Reserve vaults. Here is why Americans refused to use them.",
+      "tags": [
+        "presidential dollar coin",
+        "dollar coin",
+        "us mint",
+        "federal reserve",
+        "coin stockpile",
+        "money facts",
+        "money story",
+        "fintech"
+      ],
+      "hashtags": [
+        "#money",
+        "#coins",
+        "#history"
+      ],
+      "characters": [
+        {
+          "name": "Gus",
+          "look": "Composite coin collector with a white beard in a green vest and a flat cap",
+          "skin": "light",
+          "hair": "bald",
+          "hair_color": "white",
+          "beard": true,
+          "glasses": true,
+          "outfit": "vest",
+          "top": "#2E7D32",
+          "bottom": "#5D4037",
+          "hat": "flatcap"
+        },
+        {
+          "name": "Tess",
+          "look": "Composite cashier with a dark bun in a red uniform shirt",
+          "skin": "medium",
+          "hair": "bun",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "uniform",
+          "top": "#C62828",
+          "bottom": "#212121",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "By twenty eleven, around one point four billion unwanted dollar coins were reportedly sitting in Federal Reserve vaults.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks shocked, holding something up with a money, with the idea 'one point four billion' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "ONE POINT FOUR BILLION",
+          "icon": "coin",
+          "sfx": "bass_thud",
+          "popup": "1.4 BILLION"
+        },
+        {
+          "narration": "A two thousand five law put every past president on a one dollar coin, four new designs a year.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks talking, pointing with a money, with the idea 'a coin for every president' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "point",
+              "expression": "talk",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "A COIN FOR EVERY PRESIDENT",
+          "icon": "person",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "And the Mint kept producing them in huge numbers.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks worried, shrugging, with the idea 'keep making them' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "shrug",
+              "expression": "worried",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "KEEP MAKING THEM",
+          "icon": "factory",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "One problem. Americans would not use them. With dollar bills still around, people reached for paper.",
+          "image_prompt": "Cartoon frame in a coffee shop: Tess looks calm, shrugging with a money, with the idea 'people prefer paper' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "shrug",
+              "expression": "neutral",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "PEOPLE PREFER PAPER",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Registers had no slot for them, and earlier dollar coins had been confused with quarters.",
+          "image_prompt": "Cartoon frame in a coffee shop: Tess looks worried, holding something up with a money, with the idea 'no slot for them' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess"
+          ],
+          "card_text": "NO SLOT FOR THEM",
+          "icon": "question",
+          "sfx": "cash_register",
+          "popup": ""
+        },
+        {
+          "narration": "So banks sent them back to the Fed, where they piled up.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks sad, holding something up with a money, with the idea 'sent straight back' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "hold",
+              "expression": "sad",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "SENT STRAIGHT BACK",
+          "icon": "bank",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "In December twenty eleven, the government suspended production for circulation, saying it would save about fifty million dollars a year.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks thoughtful, standing, with the idea 'production stopped' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "idle",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "PRODUCTION STOPPED",
+          "icon": "scale",
+          "sfx": "bass_thud",
+          "popup": "$50M SAVED"
+        },
+        {
+          "narration": "Collector versions continued until the series ended in twenty sixteen.",
+          "image_prompt": "Cartoon frame in a Federal Reserve vault: Gus looks smiling, arms up cheering with a money, with the idea 'only collectors care' front and center.",
+          "setting": "office",
+          "background": "a huge Federal Reserve vault stacked high with bags of gold-colored coins",
+          "actors": [
+            {
+              "name": "Gus",
+              "pose": "cheer",
+              "expression": "happy",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Gus"
+          ],
+          "card_text": "ONLY COLLECTORS CARE",
+          "icon": "coin",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "A billion dollars nobody wanted to spend. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in a coffee shop: Tess looks smiling, waving while Gus looks smiling, waving, with the idea 'nobody wanted them' front and center.",
+          "setting": "kitchen",
+          "background": "a small coffee shop counter with a cash register and a tip jar full of coins",
+          "actors": [
+            {
+              "name": "Tess",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Gus",
+              "pose": "wave",
+              "expression": "happy",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Tess",
+            "Gus"
+          ],
+          "card_text": "NOBODY WANTED THEM",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    },
+    {
+      "title": "How Buy Now, Pay Later Makes Money With No Interest",
+      "description": "Pay-in-four apps often charge shoppers zero interest. So who pays? Mostly the stores. Here is how buy now, pay later really makes money. Not financial advice.",
+      "tags": [
+        "buy now pay later",
+        "bnpl",
+        "how bnpl makes money",
+        "pay in four",
+        "merchant fees",
+        "klarna",
+        "afterpay",
+        "money story"
+      ],
+      "hashtags": [
+        "#bnpl",
+        "#money",
+        "#fintech"
+      ],
+      "characters": [
+        {
+          "name": "Zoe",
+          "look": "Composite online shopper with long brown hair in a pink hoodie",
+          "skin": "fair",
+          "hair": "long",
+          "hair_color": "brown",
+          "beard": false,
+          "glasses": false,
+          "outfit": "hoodie",
+          "top": "#EC407A",
+          "bottom": "#263238",
+          "hat": "none"
+        },
+        {
+          "name": "Raj",
+          "look": "Composite clothing store manager with short black hair in a teal button shirt",
+          "skin": "medium",
+          "hair": "short",
+          "hair_color": "black",
+          "beard": false,
+          "glasses": false,
+          "outfit": "shirt",
+          "top": "#00838F",
+          "bottom": "#37474F",
+          "hat": "none"
+        }
+      ],
+      "scenes": [
+        {
+          "narration": "Buy now, pay later apps split your purchase into four payments with zero interest. So how do they make money?",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Zoe looks thoughtful, holding something up with a phone, with the idea 'zero interest?' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "thinking",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "ZERO INTEREST?",
+          "icon": "question",
+          "sfx": "bass_thud",
+          "popup": "0% INTEREST"
+        },
+        {
+          "narration": "Zoe buys a one hundred twenty dollar jacket. Pay in four means thirty dollars today, then thirty every two weeks.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Zoe looks smiling, holding something up with a phone, with the idea 'pay in four' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "happy",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "PAY IN FOUR",
+          "icon": "phone",
+          "sfx": "cash_register",
+          "popup": "4 x $30"
+        },
+        {
+          "narration": "No interest for her. The money mostly comes from the store.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Zoe looks thoughtful, shrugging while Raj looks worried, standing, with the idea 'from the store' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "shrug",
+              "expression": "thinking",
+              "position": "left",
+              "prop": "none"
+            },
+            {
+              "name": "Raj",
+              "pose": "idle",
+              "expression": "worried",
+              "position": "right",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe",
+            "Raj"
+          ],
+          "card_text": "FROM THE STORE",
+          "icon": "money",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Stores pay the app a fee on every sale. Regulators say those merchant fees are the main revenue source.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Raj looks worried, holding something up with a paper, with the idea 'the merchant fee' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "THE MERCHANT FEE",
+          "icon": "scale",
+          "sfx": "paper_flip",
+          "popup": ""
+        },
+        {
+          "narration": "They are often higher than a typical card swipe fee. Some reports put them up to six percent.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Raj looks shocked, holding something up with a money, with the idea 'often higher than cards' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "hold",
+              "expression": "shocked",
+              "position": "center",
+              "prop": "money"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "OFTEN HIGHER THAN CARDS",
+          "icon": "coin",
+          "sfx": "bass_thud",
+          "popup": "UP TO 6%"
+        },
+        {
+          "narration": "Why pay more? Splitting the price makes big purchases feel smaller, so shoppers buy more.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Raj looks smug, pointing, with the idea 'bigger baskets' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Raj",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "none"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Raj"
+          ],
+          "card_text": "BIGGER BASKETS",
+          "icon": "chart_up",
+          "sfx": "none",
+          "popup": ""
+        },
+        {
+          "narration": "Some apps also charge late fees, and longer loans can carry real interest.",
+          "image_prompt": "Cartoon frame in a living room: Zoe looks worried, holding something up with a phone, with the idea 'miss one, pay more' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "hold",
+              "expression": "worried",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "MISS ONE, PAY MORE",
+          "icon": "warning",
+          "sfx": "none",
+          "popup": "LATE FEE"
+        },
+        {
+          "narration": "Regulators worry about people stacking several loans at once.",
+          "image_prompt": "Cartoon frame in a living room: Zoe looks worried, hand on chin with a paper, with the idea 'stacking loans' front and center.",
+          "setting": "home",
+          "background": "a cozy living room with a laptop on the coffee table and a pile of bills",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "think",
+              "expression": "worried",
+              "position": "center",
+              "prop": "paper"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "STACKING LOANS",
+          "icon": "warning",
+          "sfx": "bass_thud",
+          "popup": ""
+        },
+        {
+          "narration": "Zero interest for you can mean a big fee for someone else. Follow for a new money story every day.",
+          "image_prompt": "Cartoon frame in an online checkout screen in a clothing store: Zoe looks smug, pointing with a phone, with the idea 'someone always pays' front and center.",
+          "setting": "store",
+          "background": "a trendy clothing store with a giant checkout screen offering four easy payments",
+          "actors": [
+            {
+              "name": "Zoe",
+              "pose": "point",
+              "expression": "smug",
+              "position": "center",
+              "prop": "phone"
+            }
+          ],
+          "speaker": "narrator",
+          "characters": [
+            "Zoe"
+          ],
+          "card_text": "SOMEONE ALWAYS PAYS",
+          "icon": "money",
+          "sfx": "bass_thud",
+          "popup": "FOLLOW"
+        }
+      ]
+    }
+  ]
+}

@@ -99,7 +99,7 @@ SHORT = {  # original title: (new title, hook line, hashtags)
  "Why Crows Hold Grudges": ("Crows Remember Your Face and Hold Grudges", "And they teach their kids to hate you too.", "#animals #birds #mindblown"),
 }
 
-LONG_FOOTER = ("\n\nNew story every Wednesday and Saturday, plus daily Shorts. Subscribe so you don't miss the next one.")
+LONG_FOOTER = ("\n\nA new full story every day, plus daily Shorts. Subscribe so you don't miss the next one.")
 SHORT_FOOTER = "\n\nFollow for a new 60-second story every day."
 
 out = {}
