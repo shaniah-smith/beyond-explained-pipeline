@@ -89,7 +89,18 @@ def outline_mat():
     em.inputs["Color"].default_value = (0.02, 0.018, 0.02, 1)
     tr = nt.nodes.new("ShaderNodeBsdfTransparent")
     geo = nt.nodes.new("ShaderNodeNewGeometry")
-    nt.links.new(geo.outputs["Backfacing"], mix.inputs["Fac"])
+    # Show the hull only to camera rays. Light/shadow/bounce rays must pass straight through it,
+    # otherwise the shell blocks all light and every outlined object renders black.
+    lp = nt.nodes.new("ShaderNodeLightPath")
+    notcam = nt.nodes.new("ShaderNodeMath")
+    notcam.operation = "SUBTRACT"
+    notcam.inputs[0].default_value = 1.0
+    nt.links.new(lp.outputs["Is Camera Ray"], notcam.inputs[1])
+    fac = nt.nodes.new("ShaderNodeMath")
+    fac.operation = "MAXIMUM"
+    nt.links.new(geo.outputs["Backfacing"], fac.inputs[0])
+    nt.links.new(notcam.outputs["Value"], fac.inputs[1])
+    nt.links.new(fac.outputs["Value"], mix.inputs["Fac"])
     nt.links.new(em.outputs["Emission"], mix.inputs[1])
     nt.links.new(tr.outputs["BSDF"], mix.inputs[2])
     nt.links.new(mix.outputs["Shader"], out.inputs["Surface"])
@@ -535,9 +546,9 @@ def render_sprite(job):
     size = job.get("size", 1024)
     cycles(size, size, job.get("samples", 24), True)
     world("#DDE6F0", 0.55)
-    sun((50, 0, -35), 3.2, (1.0, 0.97, 0.92))       # warm key, upper left front
+    sun((50, 0, -35), 2.6, (1.0, 0.97, 0.92))       # warm key, upper left front
     sun((70, 0, 60), 1.0, (0.85, 0.9, 1.0))          # cool fill
-    sun((-35, 0, 170), 2.4, (1.0, 1.0, 1.0))         # rim from behind
+    sun((-35, 0, 170), 1.6, (1.0, 1.0, 1.0))         # rim from behind
     build_character(job["look"], job["expr"], job["arms"], job.get("prop"), job["state"], job.get("facing", 1))
     cam = camera((0, -12, 1.5 + 12 * math.tan(math.radians(5))), (85, 0, 0), ortho=3.4)
     bpy.context.view_layer.update()
@@ -678,8 +689,8 @@ def render_set(job):
         box((0, 3.98, 0.12), (40, 0.04, 0.24), mat(accent), bevel=0, outline=0)  # skirting
         for x in (-7.5, 7.5):
             box((x, 0, 3), (0.1, 12, 6), mat(wall, rough=0.9), bevel=0, outline=0)
-        area((0, 0, 5.5), (0, 0, 0), 8, 900, (1.0, 0.97, 0.9))
-        sun((55, 0, -30), 1.6, (1.0, 0.95, 0.88))
+        area((0, 0, 5.5), (0, 0, 0), 8, 500, (1.0, 0.97, 0.9))
+        sun((55, 0, -30), 1.1, (1.0, 0.95, 0.88))
         furniture(setting, rng, accent)
     else:
         ground, sky = OUT.get(setting, OUT["outdoors_grass"])
@@ -689,7 +700,7 @@ def render_set(job):
             sun((60, 0, -40), 1.2, (0.7, 0.8, 1.0))
             area((0, -3, 6), (20, 0, 0), 10, 600, (0.8, 0.85, 1.0))
         else:
-            sun((50, 0, -35), 4.0, (1.0, 0.96, 0.88), angle=3)
+            sun((50, 0, -35), 3.0, (1.0, 0.96, 0.88), angle=3)
         if setting in ("outdoors_grass", "forest"):
             n = 6 if setting == "outdoors_grass" else 14
             for _ in range(n):
