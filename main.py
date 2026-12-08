@@ -1514,6 +1514,11 @@ def upload_pending(cfg: Config, root: Path) -> int:
         key = json.loads(p_.read_text())["title"].strip().lower()
         if key not in by_title or run_id(p_) > run_id(by_title[key]):
             by_title[key] = p_
+    try:
+        long_id = latest_long_id(channel_videos(yt))
+    except Exception as exc:  # noqa: BLE001 - links are a nice-to-have
+        log.warning("Could not find the latest long video: %s", exc)
+        long_id = None
     queued = sorted(by_title.values(),  # earliest scheduled first, so nothing misses its slot
                     key=lambda p_: publish_time(json.loads(p_.read_text())["title"]) or "9999")
     for meta_path in queued:
@@ -1526,6 +1531,7 @@ def upload_pending(cfg: Config, root: Path) -> int:
         if title.strip().lower() in have:
             log.info("Already on the channel, skipping: %s", title)
             continue
+        description = with_header(description, promo_header(cfg, long_id, "#shorts" in title.lower()))
         try:
             upload_video(yt, cfg, video, title, description, tags, thumb, schedule_key=meta["title"])
             done += 1
@@ -1537,6 +1543,79 @@ def upload_pending(cfg: Config, root: Path) -> int:
                 break
     log.info("Pending uploads: %d uploaded, %d failed", done, failed)
     return 0 if not failed else 1
+
+
+PROMO_MARK = "🔔 Subscribe"
+
+
+def channel_videos(yt) -> list[dict]:
+    """Every video on the channel with snippet + status (cheap: 1 quota unit per 50)."""
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids: list[str] = []
+    token = None
+    while True:
+        page = yt.playlistItems().list(part="contentDetails", playlistId=uploads, maxResults=50,
+                                       pageToken=token).execute()
+        ids += [it["contentDetails"]["videoId"] for it in page.get("items", [])]
+        token = page.get("nextPageToken")
+        if not token:
+            break
+    videos: list[dict] = []
+    for i in range(0, len(ids), 50):
+        videos += yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute().get("items", [])
+    return videos
+
+
+def is_short(video: dict) -> bool:
+    return "#shorts" in video["snippet"]["title"].lower()
+
+
+def latest_long_id(videos: list[dict]) -> Optional[str]:
+    """Newest public long video: Shorts point their viewers at it."""
+    longs = [v for v in videos if not is_short(v) and v["status"]["privacyStatus"] == "public"]
+    longs.sort(key=lambda v: v["snippet"]["publishedAt"], reverse=True)
+    return longs[0]["id"] if longs else None
+
+
+def promo_header(cfg: Config, long_id: Optional[str], short: bool) -> str:
+    """Top-of-description lines: the subscribe link (opens the subscribe prompt) and, on Shorts, the full story."""
+    sub = f"{PROMO_MARK} for a new story every day: {cfg.channel_url}?sub_confirmation=1"
+    if short and long_id:
+        return f"▶ Watch the full story: https://youtu.be/{long_id}\n{sub}"
+    return sub
+
+
+def with_header(description: str, header: str) -> str:
+    lines = description.split("\n")
+    while lines and (lines[0].startswith("▶ Watch the full story") or lines[0].startswith(PROMO_MARK) or not lines[0].strip()):
+        lines.pop(0)  # replace an older header
+    return header + "\n\n" + "\n".join(lines)
+
+
+def promote(cfg: Config) -> int:
+    """One-off: add the subscribe / full-story header to videos already on the channel (public or scheduled)."""
+    yt = youtube_client()
+    videos = channel_videos(yt)
+    long_id = latest_long_id(videos)
+    changed = 0
+    for v in videos:
+        st = v["status"]
+        if st["privacyStatus"] != "public" and not st.get("publishAt"):
+            continue  # private on purpose
+        sn = v["snippet"]
+        want = with_header(sn.get("description", ""), promo_header(cfg, long_id, is_short(v)))
+        if want == sn.get("description", ""):
+            continue
+        body = {"id": v["id"], "snippet": {"title": sn["title"], "description": want[:4900],
+                                           "categoryId": sn.get("categoryId", "27"), "tags": sn.get("tags", []),
+                                           "defaultLanguage": sn.get("defaultLanguage", "en"),
+                                           "defaultAudioLanguage": sn.get("defaultAudioLanguage", "en")}}
+        yt.videos().update(part="snippet", body=body).execute()
+        changed += 1
+        log.info("Added subscribe/full-story links: %s", sn["title"])
+    log.info("Promote: %d videos updated (full story -> %s)", changed, long_id)
+    return 0
 
 
 # --------------------------------------------------------------------------------------
@@ -1688,7 +1767,7 @@ def check_credentials(cfg: Config) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Beyond Explained daily video pipeline")
-    parser.add_argument("--mode", choices=["CHECK", "PLAN", "LONG_FORM", "SHORTS", "ALL", "UPLOAD_PENDING"], default=env("MODE", "ALL"))
+    parser.add_argument("--mode", choices=["CHECK", "PLAN", "LONG_FORM", "SHORTS", "ALL", "UPLOAD_PENDING", "PROMOTE"], default=env("MODE", "ALL"))
     parser.add_argument("--script", help="Use an existing script JSON instead of planning a new one")
     parser.add_argument("--script-out", help="Write the script JSON here")
     parser.add_argument("--mock", action="store_true", help="No Gemini/Imagen calls: placeholder images + mock script")
@@ -1699,6 +1778,8 @@ def main() -> int:
     cfg = Config()
     if args.mode == "UPLOAD_PENDING":
         return upload_pending(cfg, Path(args.script or cfg.out))
+    if args.mode == "PROMOTE":
+        return promote(cfg)
     if args.mode == "CHECK":
         return check_credentials(cfg)
     if args.no_upload or args.mock:
